@@ -1,0 +1,1805 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-11-28T22:37:09Z",
+  "newsGeneratedAt": "2026-11-28T22:29:21Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-11-28T00:01:58Z",
+  "usage": {
+    "input": 85543,
+    "output": 80897,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-0e09d9767c5ff0",
+      "title": "Italy says drone that killed two Italians in Kuwait was made in Iran",
+      "titleEnglish": "Italy says drone that killed two Italians in Kuwait was made in Iran",
+      "url": "https://bdnews24.com/world/btfqyv091x",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2026-11-28T05:10:24Z",
+      "seenAt": "2026-11-28T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-861a494439ea7f",
+      "title": "\"فايننشال تايمز\": إيران مشتبهة بالوقوف وراء المسـيّرات التي هاجمت القاعدة التي تستخدمها أميركا ببريطانيا - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Financial Times: Iran suspected of being behind the drones that attacked the US base in Britain - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/350360",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-11-28T06:33:44Z",
+      "seenAt": "2026-11-28T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-ae1b63ed54e881",
+      "title": "Канада викликала посла РФ через падіння російських ракет у Польщі",
+      "titleEnglish": "Canada summons Russian ambassador over fall of Russian missiles in Poland",
+      "url": "https://lb.ua/world/2026/11/28/784462_kanada_viklikala_posla_rf_cherez.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2026-11-28T13:17:00Z",
+      "seenAt": "2026-11-28T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    },
+    {
+      "id": "n-9f20edaf716bc9",
+      "title": "Selenskyj: Angriff auf Kriegsschiff in Libyen nicht abgesprochen",
+      "titleEnglish": "Zelensky: attack on warship in Libya was not agreed",
+      "url": "https://www.handelsblatt.com/politik/international/selenskyj-angriff-auf-kriegsschiff-in-libyen-nicht-abgesprochen/27982126.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-11-28T15:52:00Z",
+      "seenAt": "2026-11-28T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-ed4aa4111da35c",
+      "title": "Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+      "titleEnglish": "Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+      "url": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-11-28T20:55:56Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-20eecd2e93878c",
+      "title": "이란 외교장관, 조현에 “외국군 주둔은 분쟁 범위 확대” 경고",
+      "titleEnglish": "Iranian foreign minister warns Cho Hyun that foreign troop presence would expand the scope of conflict",
+      "url": "https://www.hani.co.kr/arti/international/arabafrica/1289378.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-11-27T00:40:00Z",
+      "seenAt": "2026-11-28T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-bdb649935f4d2b",
+      "title": "「廢除非核家園」公投同意過關 政院：由專業部門審慎進行作業 | ETtoday政治新聞 | ETtoday新聞雲",
+      "titleEnglish": "'Abolish nuclear-free homeland' referendum passes; Executive Yuan: professional departments will carry out the work carefully | ETtoday Politics | ETtoday News Cloud",
+      "url": "https://www.ettoday.net/news/20261128/3280235.htm",
+      "publisher": "ETtoday新聞雲",
+      "publisherDomain": "ettoday.net",
+      "publishedAt": "2026-11-28T13:41:00Z",
+      "seenAt": "2026-11-28T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-d69489e47163ed",
+      "title": "La Argentina nuclear: quién dice que todo está perdido",
+      "titleEnglish": "Nuclear Argentina: who says everything is lost",
+      "url": "https://www.clarin.com/economia/argentina-nuclear-dice-perdido_0_t2p8qwuEiw.html",
+      "publisher": "Clarín",
+      "publisherDomain": "clarin.com",
+      "publishedAt": "2026-11-28T15:21:04Z",
+      "seenAt": "2026-11-28T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-5f3a746c008cd4",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "titleEnglish": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.com/news/articles/c84gnq3qq9rno",
+      "publisher": "bbc.com",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-11-28T13:02:39Z",
+      "seenAt": "2026-11-28T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-b175c04dbee8a2",
+      "title": "El Tribunal del Derecho del Mar rechaza las medidas cautelares pedidas por Argentina contra las perforaciones petroleras al norte de las Malvinas",
+      "titleEnglish": "International Tribunal for the Law of the Sea rejects Argentina's request for provisional measures against oil drilling north of the Malvinas",
+      "url": "https://www.elmundo.es/internacional/2026/11/28/6b0ac4c021efa09a3f8b45a2.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-11-28T12:23:42Z",
+      "seenAt": "2026-11-28T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-ddd45710c7f6b8",
+      "title": "国际海洋法法庭驳回阿根廷要求暂停马岛附近石油开发的申请",
+      "titleEnglish": "International Tribunal for the Law of the Sea rejects Argentina's request to suspend oil development near the Malvinas",
+      "url": "https://www.nbd.com.cn/articles/2026-11-28/4661998.html",
+      "publisher": "nbd.com.cn",
+      "publisherDomain": "nbd.com.cn",
+      "publishedAt": "2026-11-28T13:47:00Z",
+      "seenAt": "2026-11-28T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-7944988215ef48",
+      "title": "Tinubu Approves Eastern Gas Pipeline, Railway Line",
+      "titleEnglish": "Tinubu Approves Eastern Gas Pipeline, Railway Line",
+      "url": "https://leadership.ng/tinubu-approves-eastern-gas-pipeline-railway-line/",
+      "publisher": "LEADERSHIP Newspapers",
+      "publisherDomain": "leadership.ng",
+      "publishedAt": "2026-11-28T18:32:25Z",
+      "seenAt": "2026-11-28T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-99c3b32f097a8c",
+      "title": "SDP presidential candidate promises N200/litre petrol without subsidy",
+      "titleEnglish": "SDP presidential candidate promises N200/litre petrol without subsidy",
+      "url": "https://punchng.com/sdp-presidential-candidate-promises-n200-litre-petrol-without-subsidy/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-11-28T07:05:13Z",
+      "seenAt": "2026-11-28T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-ba1a9c5b8804be",
+      "title": "El Gobierno iraquí intenta recuperar el control de su petróleo frente a los kurdos y las milicias",
+      "titleEnglish": "Iraqi government tries to regain control of its oil from the Kurds and militias",
+      "url": "https://elpais.com/internacional/2026-11-28/el-gobierno-iraqui-intenta-recuperar-el-control-de-su-petroleo-frente-a-los-kurdos-y-las-milicias.html",
+      "publisher": "El País",
+      "publisherDomain": "elpais.com",
+      "publishedAt": "2026-11-28T04:30:01Z",
+      "seenAt": "2026-11-28T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-f853c983ce1e25",
+      "title": "Energie: Uniper könnte mit bis zu 16 Milliarden Euro bewertet werden",
+      "titleEnglish": "Energy: Uniper could be valued at up to 16 billion euros",
+      "url": "https://www.handelsblatt.com/unternehmen/energie/energie-uniper-koennte-mit-bis-zu-16-milliarden-euro-bewertet-werden/100273352.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-11-28T12:32:36Z",
+      "seenAt": "2026-11-28T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-ae60572469aa44",
+      "title": "El apoyo de Abelardo de la Espriella a Santiago Abascal: \"España merece un presidente como tú\"",
+      "titleEnglish": "Abelardo de la Espriella's support for Santiago Abascal: \"Spain deserves a president like you\"",
+      "url": "https://www.lapatria.com/politica/el-apoyo-de-abelardo-de-la-espriella-santiago-abascal-espana-merece-un-presidente-como-tu",
+      "publisher": "La Patria",
+      "publisherDomain": "lapatria.com",
+      "publishedAt": "2026-11-28T20:05:39Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-7424b90516bb88",
+      "title": "Milei volta a atacar Lula e chama presidente de 'ladrão' e 'corrupto'",
+      "titleEnglish": "Milei attacks Lula again and calls the president a 'thief' and 'corrupt'",
+      "url": "https://www.em.com.br/politica/2026/11/7546025-milei-volta-a-atacar-lula-e-chama-presidente-de-ladrao-e-corrupto.html",
+      "publisher": "Estado de Minas",
+      "publisherDomain": "em.com.br",
+      "publishedAt": "2026-11-28T15:17:00Z",
+      "seenAt": "2026-11-28T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-689a7f7efa70c3",
+      "title": "Milei confirma que não foi convidado para posse de Lula e volta a atacá-lo",
+      "titleEnglish": "Milei confirms he was not invited to Lula's inauguration and attacks him again",
+      "url": "https://www.em.com.br/politica/2026/11/7546024-milei-confirma-que-nao-foi-convidado-para-posse-de-lula-e-volta-a-ataca-lo.html",
+      "publisher": "Estado de Minas",
+      "publisherDomain": "em.com.br",
+      "publishedAt": "2026-11-28T15:09:00Z",
+      "seenAt": "2026-11-28T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-5f372d31803f40",
+      "title": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à des élections palestiniennes « au premier trimestre 2027 »",
+      "titleEnglish": "Palestine: eight countries, including France and the United Kingdom, call for Palestinian elections \"in the first quarter of 2027\"",
+      "url": "https://www.sudouest.fr/international/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-des-elections-palestiniennes-au-premier-trimestre-2027-31711900.php",
+      "publisher": "SudOuest.fr",
+      "publisherDomain": "sudouest.fr",
+      "publishedAt": "2026-11-28T21:17:00Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-8fd2cbc5971f0e",
+      "title": "Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
+      "titleEnglish": "Eight countries, including France, call for elections in Palestine \"in the first quarter of 2027\"",
+      "url": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html",
+      "publisher": "franceinfo",
+      "publisherDomain": "franceinfo.fr",
+      "publishedAt": "2026-11-28T18:35:11Z",
+      "seenAt": "2026-11-28T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-958576adee111e",
+      "title": "Nahost-Konflikte: Acht Staaten fordern Palästinenserwahl bis Ende März",
+      "titleEnglish": "Middle East conflicts: Eight states call for Palestinian election by end of March",
+      "url": "https://www.handelsblatt.com/politik/international/nahost-konflikte-acht-staaten-fordern-palaestinenserwahl-bis-ende-maerz/100273467.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-11-28T20:28:11Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-c682a538037f5c",
+      "title": "Taipei conferma il sindaco: a Taiwan ha vinto ancora la democrazia (e la Cina schiera aerei da guerra intorno all'isola)",
+      "titleEnglish": "Taipei confirms the mayor: Taiwan's democracy has won again (and China deploys warplanes around the island)",
+      "url": "https://www.corriere.it/esteri/26_novembre_28/taipei-conferma-il-sindaco-a-taiwan-ha-vinto-ancora-la-democrazia-e-la-cina-schiera-aerei-da-guerra-intorno-all-isola-7d3a01bc-c70c-440e-be63-87da1a8adxlk.shtml",
+      "publisher": "Corriere della sera",
+      "publisherDomain": "corriere.it",
+      "publishedAt": "2026-11-28T18:45:56Z",
+      "seenAt": "2026-11-28T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-35b07f58210b48",
+      "title": "台湾野党、台北市長選で勝利 統一地方選、中国が注視",
+      "titleEnglish": "Taiwan opposition wins Taipei mayoral election; China watches unified local elections",
+      "url": "https://www.47news.jp/15298849p4.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-11-28T13:17:00Z",
+      "seenAt": "2026-11-28T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-8b8053ab734e8e",
+      "title": "沈伯洋敗選！曹興誠讚「洋流」創造奇蹟：賞了中共一記重重耳光 | ETtoday政治新聞 | ETtoday新聞雲",
+      "titleEnglish": "Shen Boyang loses election! Cao Xingcheng praises 'ocean current' for creating a miracle: gave the CCP a heavy slap in the face | ETtoday Politics | ETtoday News Cloud",
+      "url": "https://www.ettoday.net/news/20261128/3280230.htm",
+      "publisher": "ETtoday新聞雲",
+      "publisherDomain": "ettoday.net",
+      "publishedAt": "2026-11-28T13:35:00Z",
+      "seenAt": "2026-11-28T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-eb3ff64b8a60e4",
+      "title": "AI不是演员对手是新工具，真人表演更稀缺",
+      "titleEnglish": "AI is not an acting rival but a new tool; live performance is becoming scarcer",
+      "url": "https://k.sina.com.cn/article_1198951411_m47768bf303302ifuq.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-11-22T23:05:20Z",
+      "seenAt": "2026-11-22T15:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-390587e2620861",
+      "title": "再见了，唐国强，再见了，古月，中国影视进入“新特型演员”时代",
+      "titleEnglish": "Goodbye Tang Guoqiang, goodbye Gu Yue: Chinese film and TV enter the era of \"new character actors\"",
+      "url": "https://www.163.com/dy/article/LCGKIL8P05178QIN.html",
+      "publisher": "163.com",
+      "publisherDomain": "163.com",
+      "publishedAt": "2026-11-25T00:25:18Z",
+      "seenAt": "2026-11-25T00:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-47b43f7620691b",
+      "title": "AI时代成毅这样的演员为何稀缺？本人回应与行业现状给出答案",
+      "titleEnglish": "Why are actors like Cheng Yi scarce in the AI era? His own response and industry status provide answers",
+      "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802jvxe.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-11-25T02:22:40Z",
+      "seenAt": "2026-11-24T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-a9f2ee706cb8b3",
+      "title": "丑狐隐喻是什么？AI短剧《丑狐》改编聊斋志异，相由心生设定为何引发共鸣？",
+      "titleEnglish": "What is the metaphor of the ugly fox? AI short drama 'Ugly Fox' adapts Strange Tales from Liaozhai, why did the setting that 'appearance comes from the heart' resonate?",
+      "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802k577.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-11-28T21:11:41Z",
+      "seenAt": "2026-11-28T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-ff54e44958ac12",
+      "title": "冯骥8000字长文谈AI冲击：未来文娱行业或只剩下两种形态",
+      "titleEnglish": "Feng Ji's 8,000-word long article on the AI impact: the future entertainment industry may have only two forms",
+      "url": "https://t.cj.sina.com.cn/articles/view/1651428902/m626ece2603301m32x",
+      "publisher": "新浪财经",
+      "publisherDomain": "t.cj.sina.com.cn",
+      "publishedAt": "2026-11-28T13:35:06Z",
+      "seenAt": "2026-11-28T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-3a0b72202c801a",
+      "title": "AI连克数学堡垒：当聪明人“无足轻重”，人类的价值在哪里",
+      "titleEnglish": "AI conquers mathematical fortresses: when clever people become 'insignificant', where is the value of humans?",
+      "url": "https://k.sina.com.cn/article_6105713761_16bedcc6101902gdl7.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-11-26T23:36:46Z",
+      "seenAt": "2026-11-26T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-7c25642a96e79f",
+      "title": "AI探索黎曼猜想現重大進展！陶哲軒曾估2050突破 數學家憂迎「李世乭時刻」",
+      "titleEnglish": "AI explores the Riemann hypothesis, major breakthrough now! Terence Tao once estimated a breakthrough by 2050; mathematicians worry about a \"Lee Sedol moment\"",
+      "url": "https://news.tvbs.com.tw/tech/4057098",
+      "publisher": "TVBS新聞網",
+      "publisherDomain": "news.tvbs.com.tw",
+      "publishedAt": "2026-11-27T08:41:29Z",
+      "seenAt": "2026-11-27T08:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-d7037e3ba95235",
+      "title": "삼성 임원인사도 반도체만 웃었다…DX 승진 34% 급감",
+      "titleEnglish": "Samsung executive reshuffle also favours only semiconductors: DX promotions down 34%",
+      "url": "https://www.newspim.com/news/view/20261124000670",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-11-24T02:37:00Z",
+      "seenAt": "2026-11-24T02:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-bc430b02ae47f9",
+      "title": "삼성전자, HBM 인재에 확실한 보상…검증된 로봇·여성 리더 발탁",
+      "titleEnglish": "Samsung Electronics gives firm rewards to HBM talent, promotes proven robotics and female leaders",
+      "url": "https://biz.heraldcorp.com/article/10947235",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-11-24T02:05:23Z",
+      "seenAt": "2026-11-24T02:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-8fe2c71b07245f",
+      "title": "AI 사업 대가 산정, 기능점수 대신 '맨먼스' 중심으로…KOSA, 로드맵 공개",
+      "titleEnglish": "AI project pricing: KOSA publishes roadmap, shifting from function points to 'man-months'",
+      "url": "https://www.ddaily.co.kr:443/page/view/2026112414432601810",
+      "publisher": "디지털데일리",
+      "publisherDomain": "ddaily.co.kr",
+      "publishedAt": "2026-11-24T06:32:00Z",
+      "seenAt": "2026-11-24T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-87216c3aada12e",
+      "title": "삼성이 투자하고 LG가 키운다…피지컬 AI 유망주에 동반 러브콜",
+      "titleEnglish": "Samsung invests and LG nurtures: both court promising physical AI talent",
+      "url": "https://www.newspim.com/news/view/20261126000706",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-11-26T06:05:00Z",
+      "seenAt": "2026-11-26T06:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-1beba25e3e66a6",
+      "title": "Indian SMB's with AI skills expand teams 5.2% faster than peers",
+      "titleEnglish": "Indian SMB's with AI skills expand teams 5.2% faster than peers",
+      "url": "https://www.thehindubusinessline.com/info-tech/indian-smbs-with-ai-talent-grow-teams-52-faster-than-peers/article71746037.ece",
+      "publisher": "BusinessLine",
+      "publisherDomain": "thehindubusinessline.com",
+      "publishedAt": "2026-11-26T11:43:59Z",
+      "seenAt": "2026-11-26T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-1ea38c83937507",
+      "title": "AI类岗位扩容、技能人才需求旺 就业市场出现哪些新趋势？",
+      "titleEnglish": "AI jobs expand, demand for skilled talent rises: what new trends are emerging in the job market?",
+      "url": "https://k.sina.com.cn/article_5426766895_14375e42f0010315ee.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-11-21T17:25:40Z",
+      "seenAt": "2026-11-21T09:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-2e437ba01b44b7",
+      "title": "\"Придется жить на пособия\": эксперт по безопасности ИИ дал мрачный прогноз рынку труда",
+      "titleEnglish": "\"We will have to live on benefits\": AI safety expert gives grim forecast for the job market",
+      "url": "https://www.unian.net/techno/neiroseti/raboty-bolshe-ne-budet-ekspert-anthropic-predupredil-o-budushchem-chelovechestva-13566870.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-11-21T13:02:00Z",
+      "seenAt": "2026-11-21T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-90b71124e6c66c",
+      "title": "Kila nilichosomea hakina thamani: AI inavyobadili ajira - BBC News Swahili",
+      "titleEnglish": "The Things I Never Imagined Would Be Worth Anything: How AI Is Changing Jobs - BBC News Swahili",
+      "url": "https://www.bbc.com/swahili/articles/c50md1we7r9no",
+      "publisher": "BBC News Swahili",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-11-21T05:58:15Z",
+      "seenAt": "2026-11-21T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "sw"
+    },
+    {
+      "id": "n-9a75cc247a54ee",
+      "title": "Sztuczna inteligencja zabierze część miejsc pracy. Pracodawcy: powstaną nowe",
+      "titleEnglish": "Artificial intelligence will take some jobs. Employers: new ones will be created",
+      "url": "https://www.dw.com/pl/ai-zmieni-rynek-pracy-niekt%C3%B3re-miejsca-znikn%C4%85-ale-powstan%C4%85-inne/a-80054649",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-11-25T21:02:00Z",
+      "seenAt": "2026-11-25T21:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "pl"
+    },
+    {
+      "id": "n-d696072fc87a47",
+      "title": "Mikko Meriläisen Lahti-pelissä mukana doping ja mopomiitit – tekoäly avaa pelinkehityksen uusille tekijöille",
+      "titleEnglish": "Doping and mopeds in Mikko Meriläinen's Lahti match – artificial intelligence opens game development to new creators",
+      "url": "https://yle.fi/a/74-20257855",
+      "publisher": "Yle Uutiset",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-11-22T15:07:35Z",
+      "seenAt": "2026-11-22T15:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-e4bb9c1137393c",
+      "title": "من التعليم إلى التوظيف.. هل ينجح المجلس الأعلى لتنمية مهارات الموارد البشرية في سد فجوة سوق العمل وتوفير 3 ملايين فرصة عمل.. وكيف تستعد مصر لوظائف المستقبل؟ - اليوم السابع",
+      "titleEnglish": "From education to employment: will the Supreme Council for Human Resources Skills Development succeed in closing the labour market gap and creating 3 million jobs? And how is Egypt preparing for future jobs? - Al-Youm Al-Sabea",
+      "url": "https://www.youm7.com/story/2026/11/28/%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA/7633539",
+      "publisher": "اليوم السابع",
+      "publisherDomain": "youm7.com",
+      "publishedAt": "2026-11-28T23:00:00Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261107T201404-el-nino-first-weeks-bring-rain-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261120T224019-data-centres-absorb-investment-2",
+      "status": "kept",
+      "how": "headline"
+    }
+  ],
+  "readings": [
+    {
+      "id": "strikes-abroad-left-unclaimed",
+      "line": "Strikes far from any front now arrive unclaimed or disowned, so the country hit must work out for itself who fired.",
+      "kicker": "ATTRIBUTION / DENIAL / BYSTANDERS",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "The British government formally names Iran as responsible for the drone attack on the US base in Britain.",
+          "by": "2026-12-19",
+          "because": "If the country hit now does the attribution itself, London's next step is a formal finding rather than silence or retaliation.",
+          "id": "20261128T222921-strikes-abroad-left-unclaimed-1"
+        },
+        {
+          "what": "Libya, Kuwait or Italy asks a UN body or an international court to establish responsibility for a strike on its territory or citizens.",
+          "by": "2026-12-26",
+          "because": "When the side that fired neither claims nor admits the strike, the host's remaining route is to have an outside body make the finding for it.",
+          "id": "20261128T222921-strikes-abroad-left-unclaimed-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Abqaiq in September 2019. The Houthis claimed drone and missile strikes that halved Saudi oil output for days, Washington and Riyadh named Iran, and nobody fired back. That arrangement held because the target was a party to a regional rivalry. The present differs because the places hit now include Kuwait, Britain, Poland and Libya, which are outside both wars, and because two wars at once are supplying the weapons.",
+        "paths": [
+          {
+            "name": "Findings and summonses, no retaliation",
+            "weight": "favoured",
+            "text": "Over the coming months, governments hit by deniable or stray strikes publish where the weapon was made, summon ambassadors and add names to sanctions lists, and do not strike back. A finding commits a government to nothing further, and both wars are in talks that none of these governments wants to upset.",
+            "sign": "A European government publishes a technical finding naming the maker of a drone or missile that hit its territory or killed its citizens."
+          },
+          {
+            "name": "A bystander joins a Gulf coalition",
+            "weight": "possible",
+            "text": "A country whose citizens have been killed or threatened, such as Italy or South Korea, sends ships or troops to a Gulf escort mission and accepts Iran's warning that this puts it in range. This becomes likelier if a second strike kills its nationals before the US-Iran talks produce a deal.",
+            "sign": "A government that is not a party to the war sends naval forces to escort Gulf shipping and names attacks on its citizens as the reason."
+          },
+          {
+            "name": "Attribution turns into retaliation",
+            "weight": "unlikely",
+            "text": "Britain or another host state strikes the source of a drone attack on its soil. This is unlikely while talks continue and while the evidence is a newspaper's report of suspicion rather than a published government finding.",
+            "sign": "A European state strikes a target in Iran or Yemen and cites an attack on its own territory."
+          }
+        ],
+        "decade": "Over ten years, working out who fired becomes a standing function of states outside wars, with forensic agencies, insurers and courts doing the naming that declarations of war once did."
+      },
+      "continues": "",
+      "change": "On 24 November this narrative followed Libya threatening to take Ukraine to court over the strike off Benghazi and a damaged ship being towed away. Since then Zelensky has said the attack on the warship in Libya was not agreed, Italy has named Iran as the maker of the drone that killed two Italians in Kuwait, and Canada has summoned Russia's ambassador over Russian missiles that fell in Poland. No court filing has been reported.",
+      "claim": "Italy says the drone that killed two Italians in Kuwait was made in Iran, the Financial Times reports Iran is suspected over drones that hit a US base in Britain, Canada has summoned Russia's ambassador over Russian missiles that fell in Poland, and Zelensky says Ukraine's attack on a warship off Libya was not agreed. In each case the country where the damage fell, or an ally of it, is the one establishing who was responsible, because the side that fired has not said so or says the decision was not its own. Iran meanwhile warns South Korea that sending troops would bring it within the war's range. The reach of both wars has grown faster than anyone's willingness to sign for what they hit, and the work of naming the attacker has moved to the countries least involved.",
+      "events": [
+        {
+          "label": "Italy names Iranian drone that killed Italians",
+          "articleIds": [
+            "n-0e09d9767c5ff0"
+          ]
+        },
+        {
+          "label": "Iran suspected over drones at British base",
+          "articleIds": [
+            "n-861a494439ea7f"
+          ]
+        },
+        {
+          "label": "Canada summons Russian envoy over Poland",
+          "articleIds": [
+            "n-ae1b63ed54e881"
+          ]
+        },
+        {
+          "label": "Kyiv disowns warship strike off Libya",
+          "articleIds": [
+            "n-9f20edaf716bc9"
+          ]
+        },
+        {
+          "label": "Houthi missiles aimed at Riyadh airport",
+          "articleIds": [
+            "n-ed4aa4111da35c"
+          ]
+        },
+        {
+          "label": "Tehran warns Seoul against sending troops",
+          "articleIds": [
+            "n-20eecd2e93878c"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-obs-1",
+          "kind": "observation",
+          "label": "Where the damage fell",
+          "fragments": [
+            {
+              "id": "a-obs-1-f1",
+              "label": "Kuwait and Britain",
+              "text": "Bangladesh's bdnews24 reports Italy saying the drone that killed two Italians in Kuwait was made in Iran. Lebanon's Al-Anbaa, citing the Financial Times, reports that Iran is suspected of being behind the drones that attacked the US base in Britain. Neither headline reports a claim of responsibility; both report a finding or a suspicion about where the weapon came from.",
+              "articleIds": [
+                "n-0e09d9767c5ff0",
+                "n-861a494439ea7f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-obs-1-f2",
+              "label": "Poland, Libya and Riyadh",
+              "text": "Ukraine's LB.ua reports Canada summoning the Russian ambassador over Russian missiles falling in Poland, so the protest came from an ally across an ocean as well as from the country hit. Handelsblatt reports Zelensky saying the attack on a warship in Libya was not agreed, which disowns the strike without denying it happened. The Hindu reports Saudi Arabia intercepting missiles as the Houthis claim attacks on Riyadh airport and energy sites.",
+              "articleIds": [
+                "n-ae1b63ed54e881",
+                "n-9f20edaf716bc9",
+                "n-ed4aa4111da35c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-obs-2",
+          "kind": "observation",
+          "label": "A warning before joining",
+          "fragments": [
+            {
+              "id": "a-obs-2-f1",
+              "label": "Seoul told it would be in range",
+              "text": "Hankyoreh reports Iran's foreign minister warning South Korea's Cho Hyun that a foreign troop presence would expand the scope of the conflict. It is the same question as the other headlines asked in advance: a state outside the war is told that taking part in Gulf security would make it a target.",
+              "articleIds": [
+                "n-20eecd2e93878c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-int-1",
+          "kind": "interpretation",
+          "label": "Who names the attacker",
+          "fragments": [
+            {
+              "id": "a-int-1-f1",
+              "label": "The finding falls to the host",
+              "text": "In none of these cases does a government at war announce what it did. Iran's role is reported as a finding by Rome and a suspicion by a newspaper, Russia's missiles in Poland are answered by a summons in Ottawa, and Kyiv says its own strike was not authorised. The naming that a declaration of war used to do is now done afterwards, with debris and diplomatic notes, by the states the weapons land in. Naming the maker of a drone is also a way of not escalating, because it commits the government to nothing further.",
+              "articleIds": [
+                "n-0e09d9767c5ff0",
+                "n-ae1b63ed54e881",
+                "n-9f20edaf716bc9"
+              ],
+              "bookIds": [
+                "theory-of-the-drone"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-int-1-f2",
+              "label": "Claims made by others",
+              "text": "The Houthi claim on Riyadh is the older version of the same arrangement: a group claims what a state is suspected of directing, as at Abqaiq in 2019. Iran's warning to Seoul is the other side of it. States outside the war are told in advance that joining an escort or a coalition removes the protection their distance gave them.",
+              "articleIds": [
+                "n-ed4aa4111da35c",
+                "n-20eecd2e93878c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "abqaiq-2019"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-break-f1",
+              "label": "Two wars and a stray missile",
+              "text": "The events part in important ways. The Kuwait and Britain drones belong to Iran's war with the United States and Israel, the Polish missiles and the Libyan warship to Russia's war with Ukraine, and the Houthi attack on Riyadh to a campaign with its own history. A missile straying into Poland is not a deliberate strike on a bystander at all, and Zelensky's remark may concern coordination with allies rather than who gave the order.",
+              "articleIds": [
+                "n-ae1b63ed54e881",
+                "n-9f20edaf716bc9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-break-f2",
+              "label": "What gets reported",
+              "text": "The pattern may also reflect what reaches headlines. A summons and a forensic finding are announced; a covert response is not, so governments that appear to answer only with words may be answering quietly in other ways. The Houthis did claim Riyadh openly, which is the opposite of an unclaimed strike.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "DRONES / RANGE / DENIAL",
+          "text": "The conditions of this decade made long-range, low-cost strikes ordinary. In forty-four days in 2020, Turkish and Israeli drones decided the war over Nagorno-Karabakh, and defence ministries everywhere changed what they bought. Russia's full invasion of Ukraine in February 2022 turned Iranian-designed Shahed drones into a mass-produced weapon, and in June 2025 Ukraine launched drones from parked lorries against bombers thousands of kilometres inside Russia. The same month the twelve-day war between Israel and Iran ended with American bombs on Fordow. By these headlines both conflicts have since spread their effects to Kuwait, Britain, Poland and Libya. What the decade put in place is a weapon whose range exceeds the political reach of whoever launched it. That is why Zelensky can say a strike off Libya was not agreed, and why it is Rome, not Tehran, that says where the drone that killed two Italians in Kuwait was made.",
+          "trajectoryIds": [
+            "karabakh-2020",
+            "spiderweb-2025",
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PROXIES / CLAIMS / INQUIRIES",
+          "text": "The years after 2008 taught states to fight without signing their work. Russia took Crimea in 2014 with soldiers who wore no insignia, and the downing of MH17 that July was traced to a Russian Buk launcher only after a Dutch-led inquiry that took more than two years. The war in Yemen from 2015 gave the Houthis missiles and drones that reached Saudi cities, and in September 2019 the strike on Abqaiq halved Saudi oil output for days: the Houthis claimed it, Washington blamed Iran, and nobody fired back. Mary Kaldor's account of new wars, fought through networks and proxies rather than between declared armies, fits this period. What it left in place is a routine in which a militia claims, a state is suspected and the country hit carries both the damage and the investigation. The Hindu's report of Houthi missiles at Riyadh's airport follows that routine, and Rome's finding on the drone in Kuwait is the investigation moved to a bystander.",
+          "trajectoryIds": [
+            "abqaiq-2019"
+          ],
+          "bookIds": [
+            "new-and-old-wars"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "PRECISION / SATELLITES / ALLIANCE",
+          "text": "When the Cold War ended, striking precisely at a distance was close to an American monopoly. On 1 May 2000 Washington switched off the deliberate error in civilian GPS, and accurate navigation became available to anyone with a receiver. In October 2001 an armed Predator flew its first strike in Afghanistan, and for a decade the remote strike was used by the United States and Israel against armed groups rather than states. Grégoire Chamayou argued in 2013 that such weapons let one side wage war without being hit back. The monopoly did not last: a Shahed and a hobby quadcopter both depend on the opening of 2000. NATO enlarged eastward in 1999 and 2004 on the assumption that its new members would not see Russian missiles land on them. Canada's summons over the missiles in Poland is that alliance answering, from across an ocean, for a member that was hit.",
+          "trajectoryIds": [
+            "gps-2000",
+            "predator-2001"
+          ],
+          "bookIds": [
+            "theory-of-the-drone"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "LAW / SOVEREIGNTY / PROTEST",
+          "text": "The postwar order rested on the idea that an attack on a state's territory is a public act with a name attached. The UN Charter of 1945 banned the use of force except in self-defence, which presumes an attacker that can be identified. The Nuremberg trials held states' leaders answerable for their wars, and the Geneva Conventions of 1949 and Protocol I of 1977 set rules for what may be struck, all written for parties that declare themselves and can be held to account. The tools the order left an injured neutral are the summons, the protest note and the referral to a court. Canada's summons of the Russian ambassador and Libya's earlier threat of a case are those tools. They assume the attacker admits it is fighting. When a government says its own strike was not agreed, or lets a militia claim it, the instruments of 1945 still work but answer only half the question.",
+          "trajectoryIds": [
+            "nuremberg-1945",
+            "geneva-1949",
+            "protocol-1977"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261124T025350/bystanders-move-war-off-territory",
+      "builds": "",
+      "articleIds": [
+        "n-0e09d9767c5ff0",
+        "n-861a494439ea7f",
+        "n-ae1b63ed54e881",
+        "n-9f20edaf716bc9",
+        "n-ed4aa4111da35c",
+        "n-20eecd2e93878c"
+      ]
+    },
+    {
+      "id": "energy-at-home-backed-by-vote-and-court",
+      "line": "With imported fuel a wartime risk, voters and courts now favour energy produced at home, whether nuclear or oil.",
+      "kicker": "SUPPLY / SOVEREIGNTY / CONSENT",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Taiwan's government or Taipower names a shut reactor, such as Maanshan, for a restart safety review or a licence application.",
+          "by": "2026-12-26",
+          "because": "If supply security rather than local party politics carried the referendum, even a government that opposed it will be pushed to act within weeks.",
+          "id": "20261128T222921-energy-at-home-backed-by-vote-and-court-1"
+        },
+        {
+          "what": "Another government or court lets a paused domestic oil, gas, coal or nuclear project proceed, citing supply security or import costs.",
+          "by": "2026-12-20",
+          "because": "The join says the objections that used to stop domestic energy now lose to the risk on imports, so the same decision should appear in a further country.",
+          "id": "20261128T222921-energy-at-home-backed-by-vote-and-court-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the response to the October 1973 oil embargo. France launched the Messmer plan in 1974 and built most of its reactor fleet within fifteen years, while Britain and Norway sped up North Sea oil. That worked because importers had capital and faced one external threat. The present differs because climate targets remain in law, because Taiwan's reactors are shut and must be restarted rather than built, and because the threat is a chokepoint that talks could reopen.",
+        "paths": [
+          {
+            "name": "Slow restarts, faster drilling",
+            "weight": "favoured",
+            "text": "Taiwan begins restart reviews in the coming months but no reactor runs within a year, because licences, fuel and inspections take time. Drilling and pipelines elsewhere move faster because they need no new law, and through 2027 more governments approve domestic oil and gas with supply named as the reason.",
+            "sign": "Taipower files a restart or licence extension plan for a shut reactor."
+          },
+          {
+            "name": "Hormuz reopens and the push fades",
+            "weight": "possible",
+            "text": "If the US-Iran talks reopen the strait and LNG prices fall, the urgency goes. Taiwan's cabinet sets no timetable and the referendum result sits unimplemented, as the 2018 one did.",
+            "sign": "Tankers resume regular passage through Hormuz and Taiwan's cabinet announces no date for a nuclear review."
+          },
+          {
+            "name": "Climate rules block a project",
+            "weight": "unlikely",
+            "text": "A court or a revived climate agreement stops one of these projects on emissions grounds within the year. Unlikely while the climate talks have collapsed and governments are framing energy as defence.",
+            "sign": "A court halts a domestic oil, gas or nuclear project citing climate obligations."
+          }
+        ],
+        "decade": "Over ten years, energy produced inside a country's borders, nuclear included, regains the political premium it lost after Fukushima, and arguments over it turn on safety and cost rather than emissions."
+      },
+      "continues": "fuel-first-after-talks-collapse",
+      "change": "Yesterday's narrative followed governments securing their own fuel after the climate talks collapsed, with the cost of switching left to buyers and donors. Today the same priority has been endorsed by voters, in Taiwan's referendum to abolish the nuclear-free homeland policy, and left standing by an international tribunal that refused to halt drilling near the Falklands. Nothing new today on costs falling to donors.",
+      "claim": "Taiwan's voters have passed a referendum to abolish the 'nuclear-free homeland' policy, the International Tribunal for the Law of the Sea has refused Argentina's request to suspend oil development north of the Falklands, Nigeria's president has approved the Eastern Gas Pipeline, and Iraq's government is trying to take control of its oil back from Kurdish authorities and militias. Each is a decision to keep or expand energy produced inside one jurisdiction, and in each the objection that lost was about safety, sovereignty or revenue rather than climate. With fuel that crosses the Gulf now a wartime risk, the bodies able to block domestic production, an electorate and a court among them, are letting it go ahead.",
+      "events": [
+        {
+          "label": "Taiwan votes to end nuclear-free policy",
+          "articleIds": [
+            "n-bdb649935f4d2b"
+          ]
+        },
+        {
+          "label": "Tribunal lets Falklands drilling proceed",
+          "articleIds": [
+            "n-ddd45710c7f6b8",
+            "n-5f3a746c008cd4",
+            "n-b175c04dbee8a2"
+          ]
+        },
+        {
+          "label": "Argentine case for its nuclear industry",
+          "articleIds": [
+            "n-d69489e47163ed"
+          ]
+        },
+        {
+          "label": "Nigeria approves eastern gas pipeline",
+          "articleIds": [
+            "n-7944988215ef48",
+            "n-99c3b32f097a8c"
+          ]
+        },
+        {
+          "label": "Baghdad moves to reclaim Kurdish oil",
+          "articleIds": [
+            "n-ba1a9c5b8804be"
+          ]
+        },
+        {
+          "label": "Germany prices its nationalised gas importer",
+          "articleIds": [
+            "n-f853c983ce1e25"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-obs-1",
+          "kind": "observation",
+          "label": "A referendum and a ruling",
+          "fragments": [
+            {
+              "id": "b-obs-1-f1",
+              "label": "Taiwan votes on nuclear power",
+              "text": "ETtoday reports that the referendum to abolish the 'nuclear-free homeland' passed and that the Executive Yuan says its departments will 'carry out the work carefully', the wording of a government promising to implement a result it did not seek. On the same day Argentina's Clarín runs a column under the title 'Nuclear Argentina: who says everything is lost', defending the country's own nuclear industry.",
+              "articleIds": [
+                "n-bdb649935f4d2b",
+                "n-d69489e47163ed"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-obs-1-f2",
+              "label": "Drilling near the Falklands",
+              "text": "The BBC, El Mundo and China's National Business Daily report the Hamburg tribunal rejecting Argentina's request for provisional measures against drilling north of the islands. Production goes ahead while the sovereignty dispute stays where it was.",
+              "articleIds": [
+                "n-5f3a746c008cd4",
+                "n-b175c04dbee8a2",
+                "n-ddd45710c7f6b8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-obs-2",
+          "kind": "observation",
+          "label": "Pipelines, control and sale",
+          "fragments": [
+            {
+              "id": "b-obs-2-f1",
+              "label": "Nigeria and Iraq",
+              "text": "Leadership reports Tinubu approving the Eastern Gas Pipeline together with a railway line. Punch reports an SDP presidential candidate promising petrol at N200 a litre without subsidy, a promise that rests on fuel refined at home. El País reports Baghdad trying to regain control of its oil from the Kurds and militias.",
+              "articleIds": [
+                "n-7944988215ef48",
+                "n-99c3b32f097a8c",
+                "n-ba1a9c5b8804be"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-obs-2-f2",
+              "label": "Germany's gas importer",
+              "text": "Handelsblatt reports that Uniper could be valued at up to 16 billion euros. Berlin took over the gas importer in 2022 when Russian supply stopped; the valuation shows supply security has become an asset the state now expects to sell.",
+              "articleIds": [
+                "n-f853c983ce1e25"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-int-1",
+          "kind": "interpretation",
+          "label": "The objection that lost",
+          "fragments": [
+            {
+              "id": "b-int-1-f1",
+              "label": "Imports priced as risk",
+              "text": "In each case a body able to stop or slow domestic energy declined to: Taiwan's electorate on reactor safety, the tribunal on Argentina's sovereignty claim, Nigeria's presidency on a pipeline long delayed by cost. None of these headlines mentions climate commitments. Read with yesterday's reports of the climate talks collapsing, the common cause is the Gulf: fuel that must pass Hormuz or arrive by LNG tanker is now treated as a risk, and energy produced at home looks safer even with its old objections attached.",
+              "articleIds": [
+                "n-bdb649935f4d2b",
+                "n-5f3a746c008cd4",
+                "n-7944988215ef48"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "oil-embargo-1973"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-break-f1",
+              "label": "Separate histories",
+              "text": "Taiwan's referendum has a domestic history: voters struck out the phase-out deadline once before, in 2018, and the vote came with local elections in which the KMT, which campaigns for nuclear power, held Taipei. The tribunal ruled only on provisional measures, on legal tests unrelated to energy security. Nigeria's pipeline has been planned for years, and Iraq's quarrel with Erbil is about revenue sharing under its constitution, not about supply. What the events do not share is a decision-maker or a motive: one is a vote, one a procedural ruling, one a budget approval and one a federal dispute, and only Taiwan imports nearly all its energy by sea.",
+              "articleIds": [
+                "n-bdb649935f4d2b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "WAR / CHOKEPOINTS / SUPPLY",
+          "text": "This decade put supply ahead of price and emissions. Russia's invasion in February 2022 ended most pipeline gas to Europe, and Berlin took over Uniper, Germany's largest gas importer, that year at a cost of tens of billions of euros; Handelsblatt now puts its value at up to sixteen billion. Taiwan shut its last reactor, Maanshan 2, in May 2025, and in August 2025 a referendum on restarting it won a majority but fell short of the turnout threshold. The Israel-Iran war of June 2025 and, by these headlines, the closure of Hormuz and the collapse of the climate talks in 2026 made imported fuel a security question rather than a trade one. A grid that runs mostly on LNG shipped past a hostile navy is exposed in a way voters can see, and today's result is the second time in fifteen months that Taiwanese voters have said so.",
+          "trajectoryIds": [
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "FUKUSHIMA / SHALE / EXIT",
+          "text": "Two developments after 2008 set the terms these votes now reverse. In March 2011 the Fukushima meltdown led Angela Merkel to order Germany's reactors closed, the last in April 2023, and led Taiwan to halt its unfinished Lungmen plant in 2014; in 2017 Tsai Ing-wen's government wrote a 2025 deadline for a nuclear-free homeland into the Electricity Act. At the same time cheap credit after the 2008 crash financed American shale, which made the United States an exporter of oil and LNG and made imported gas look plentiful. Taiwan's voters struck the deadline out once, in November 2018, but the reactors still closed as their licences ran out. Off the Falklands, Rockhopper found the Sea Lion field in 2010 and Argentina has contested each step since. What this period left is a set of exits from nuclear power and from domestic oil that assumed a sea of cheap imports, and the Executive Yuan's promise to proceed 'carefully' shows how much of it is still in law.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "DEMOCRACY / SEA LAW / FEDERALISM",
+          "text": "The end of the Cold War spread both elections and international law to the questions these headlines settle. Taiwan held its first direct presidential vote in 1996 and passed a Referendum Act in 2003, which is why its nuclear policy is decided at the ballot box. The UN Convention on the Law of the Sea came into force in 1994 and set up the tribunal in Hamburg that has now refused Argentina's request; Argentina's constitution of the same year made recovering the islands a permanent aim. Nigeria returned to civilian rule in 1999 with oil revenue shared by formula, and the 2003 invasion of Iraq produced a 2005 constitution under which Baghdad and Erbil still argue over who sells Kurdish oil. Samuel Huntington described these years as a wave of democratisation. It also built the institutions, a referendum law, a sea tribunal and a federal constitution, through which energy is now argued over.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": [
+            "third-wave"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "OIL / ATOMS / INSURANCE",
+          "text": "The postwar order treated oil as a strategic good guaranteed by Washington. Roosevelt's meeting with Ibn Saud in February 1945 traded protection for supply, and Daniel Yergin's history of oil shows how that bargain organised alliances for half a century. Nuclear power arrived under Eisenhower's Atoms for Peace in 1953; Argentina had founded its National Atomic Energy Commission in 1950 and opened Atucha I, the first power reactor in Latin America, in 1974. That is the industry Clarín's columnist defends today. The October 1973 embargo taught importers that a regional war becomes a national price, and France answered in 1974 with a programme that built most of its reactors within fifteen years. Britain and Argentina fought over the Falklands in 1982, before oil had been found there. What 1945 put in place is the habit of treating energy produced at home as insurance against a war elsewhere, which is how Taiwan's vote reads now.",
+          "trajectoryIds": [
+            "quincy-1945",
+            "oil-embargo-1973"
+          ],
+          "bookIds": [
+            "the-prize"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-bdb649935f4d2b",
+        "n-d69489e47163ed",
+        "n-5f3a746c008cd4",
+        "n-b175c04dbee8a2",
+        "n-ddd45710c7f6b8",
+        "n-7944988215ef48",
+        "n-99c3b32f097a8c",
+        "n-ba1a9c5b8804be",
+        "n-f853c983ce1e25"
+      ]
+    },
+    {
+      "id": "foreign-leaders-address-other-voters",
+      "line": "Foreign leaders speak openly to other countries' voters before and after polling, and risk at most a missed invitation.",
+      "kicker": "ELECTIONS / NON-INTERFERENCE / ALIGNMENT",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A foreign president or prime minister publicly attacks Pedro Sánchez or another named Spanish candidate during or after Spain's election.",
+          "by": "2026-12-20",
+          "because": "If addressing other countries' voters is now part of leaders' own politics, Spain's vote should draw it from more than one capital, not only from a Colombian candidate.",
+          "id": "20261128T222921-foreign-leaders-address-other-voters-1"
+        },
+        {
+          "what": "China announces sanctions, a wanted notice or a named military exercise aimed at Taiwanese politicians or the island after the local elections.",
+          "by": "2026-12-12",
+          "because": "The warplanes were a message to Taiwanese voters; the join predicts Beijing follows with a named measure rather than letting the result pass.",
+          "id": "20261128T222921-foreign-leaders-address-other-voters-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest cases are April 2016, when Barack Obama told British voters in London that leaving the EU would put them at the back of the queue for a trade deal and they voted to leave two months later, and May 2024, when Spain recalled its ambassador from Buenos Aires after Milei insulted Sánchez's wife at a Vox rally in Madrid. In both, the intervention was open and the cost was limited to words or one ambassador. The present differs in that such statements now come from candidates and presidents of neighbouring democracies week after week, and in Taiwan's case from a state that answers a municipal vote with aircraft.",
+        "paths": [
+          {
+            "name": "Open interventions without consequences",
+            "weight": "favoured",
+            "text": "Through Spain's vote and Lula's inauguration, more leaders take sides in public and governments reply with statements, while ambassadors stay in place. Leaders gain at home from the exchange, and no government wants a diplomatic break over a speech while trade and the two wars need attention.",
+            "sign": "A Spanish or Brazilian minister answers a foreign leader's remark about the election with a statement, not a summons."
+          },
+          {
+            "name": "A recall or formal protest",
+            "weight": "possible",
+            "text": "As in 2024, Madrid or Brasília recalls an ambassador or summons an envoy after a foreign president's remarks. This becomes likelier if Milei comments on Spain's result, given his history with Sánchez.",
+            "sign": "Spain or Brazil summons a foreign envoy over a leader's remarks about its election or president."
+          },
+          {
+            "name": "Regional rules against campaigning abroad",
+            "weight": "unlikely",
+            "text": "Mercosur or the EU asks its members' leaders to stay out of each other's elections. Unlikely because the parties doing it gain from it and the bodies decide by consensus.",
+            "sign": "Mercosur or the EU issues a statement asking leaders not to comment on members' elections."
+          }
+        ],
+        "decade": "Over ten years, a national election becomes an event in which neighbouring leaders campaign openly, and governments come to treat it as ordinary politics rather than as interference."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Abelardo de la Espriella, a Colombian right-wing politician, has told Vox's Santiago Abascal that 'Spain deserves a president like you' ahead of Spain's vote; Javier Milei, not invited to Lula's coming inauguration, has called Brazil's president a thief; eight governments including France and Britain have asked for Palestinian elections in the first quarter of 2027; and China flew warplanes around Taiwan as its local results came in. In each, people outside a country address its voters or its result openly, as part of their own politics at home. The cost recorded in these headlines is small: Milei loses a seat at a ceremony, and nobody has recalled an ambassador.",
+      "events": [
+        {
+          "label": "Colombian politician endorses Vox leader",
+          "articleIds": [
+            "n-ae60572469aa44"
+          ]
+        },
+        {
+          "label": "Milei shut out of Lula's inauguration",
+          "articleIds": [
+            "n-7424b90516bb88",
+            "n-689a7f7efa70c3"
+          ]
+        },
+        {
+          "label": "Eight states set Palestinian election deadline",
+          "articleIds": [
+            "n-5f372d31803f40",
+            "n-958576adee111e",
+            "n-8fd2cbc5971f0e"
+          ]
+        },
+        {
+          "label": "Chinese warplanes after Taiwan's local vote",
+          "articleIds": [
+            "n-c682a538037f5c",
+            "n-35b07f58210b48",
+            "n-8b8053ab734e8e"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-obs-1",
+          "kind": "observation",
+          "label": "Endorsements and insults",
+          "fragments": [
+            {
+              "id": "c-obs-1-f1",
+              "label": "Bogotá to Madrid",
+              "text": "Colombia's La Patria reports de la Espriella's support for Abascal, quoting him: 'Spain deserves a president like you'. It is a Colombian politician speaking to Spanish voters in a Spanish campaign, reported in his own country.",
+              "articleIds": [
+                "n-ae60572469aa44"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-obs-1-f2",
+              "label": "Buenos Aires to Brasília",
+              "text": "Estado de Minas reports Milei attacking Lula again as a 'thief' and 'corrupt', and confirming he was not invited to Lula's inauguration. The insult and the exclusion come in the same week; the second is the only penalty reported.",
+              "articleIds": [
+                "n-7424b90516bb88",
+                "n-689a7f7efa70c3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-obs-2",
+          "kind": "observation",
+          "label": "Dates and warplanes",
+          "fragments": [
+            {
+              "id": "c-obs-2-f1",
+              "label": "A vote set from outside",
+              "text": "Sud Ouest, franceinfo and Handelsblatt report eight countries, among them France and Britain, calling for Palestinian elections 'in the first quarter of 2027'. The date for another people's election is announced by foreign governments.",
+              "articleIds": [
+                "n-5f372d31803f40",
+                "n-8fd2cbc5971f0e",
+                "n-958576adee111e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-obs-2-f2",
+              "label": "A result met by aircraft",
+              "text": "Corriere della Sera reports Taipei confirming its mayor and China deploying warplanes around the island. Japan's 47NEWS notes that China watched the local elections, and ETtoday quotes the businessman Robert Tsao saying the result gave the Communist Party 'a heavy slap in the face'.",
+              "articleIds": [
+                "n-c682a538037f5c",
+                "n-35b07f58210b48",
+                "n-8b8053ab734e8e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-int-1",
+          "kind": "interpretation",
+          "label": "Voters addressed from outside",
+          "fragments": [
+            {
+              "id": "c-int-1-f1",
+              "label": "Done in public, aimed at home",
+              "text": "In each case the outsider treats a vote as part of their own politics. De la Espriella speaks to Colombian voters as much as Spanish ones, Milei's insults are for Argentines, and Beijing's warplanes are aimed at Taiwanese voters and at Washington. What joins them is that these are statements and deployments made in public, by named leaders, with no attempt at denial, and that the only cost in these headlines is an invitation withheld.",
+              "articleIds": [
+                "n-ae60572469aa44",
+                "n-689a7f7efa70c3",
+                "n-c682a538037f5c"
+              ],
+              "bookIds": [
+                "how-democracies-die"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-int-1-f2",
+              "label": "Asking for a vote is also taking a side",
+              "text": "The Palestinian call looks like the opposite, a request for an election rather than an attack on one. But the eight governments want a different Palestinian leadership and are setting the calendar to get it, which places them inside the vote before it is held.",
+              "articleIds": [
+                "n-958576adee111e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "santiago-1970"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-break-f1",
+              "label": "Old practice, different acts",
+              "text": "Much of this is old. Washington backed the 1964 coup in Brazil, Obama urged Britons to stay in the EU in 2016, Washington tied support for Argentina to Milei's midterm result in October 2025, and China has staged military pressure around Taiwanese votes since 1996. The four events also part sharply: one is an endorsement by a politician out of office, one a personal feud between presidents, one a diplomatic demand from donors to the Palestinian Authority, and one a military signal from a state that claims the territory. Openness may be what this sample happens to show rather than what has changed.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": [
+                "brazil-1964"
+              ]
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "DENIAL / NETWORKS / CAMPAIGNS",
+          "text": "In this decade the rejection of election results became a script shared across countries. The storming of the Capitol on 6 January 2021 was followed on 8 January 2023 by Bolsonaro's supporters storming the three powers in Brasília. Right-wing parties built networks to carry it: Vox's foundation launched the Madrid Forum in 2020 to gather allies in Latin America, and Milei spoke at a Vox rally in Madrid in May 2024, insulting Sánchez's wife, after which Spain recalled its ambassador from Buenos Aires. In October 2025 Washington tied financial support for Argentina to the outcome of Milei's midterm vote. By these headlines Lula has since been re-elected, Milei is left off the inauguration list, and a Colombian right-winger tells Abascal that Spain deserves a president like him. Steven Levitsky and Daniel Ziblatt asked which unwritten rules keep an election from becoming a war; restraint about other countries' votes is one they did not list, and it has gone.",
+          "trajectoryIds": [
+            "washington-2021",
+            "brasilia-2023"
+          ],
+          "bookIds": [
+            "how-democracies-die"
+          ]
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / POPULISM / IMITATION",
+          "text": "After 2008 leaders gained the means to speak to foreign publics without diplomats. Twitter, Facebook and WhatsApp carried a president's words straight to another country's voters. In April 2016 Barack Obama told British voters in London that leaving the EU would put them at the back of the queue for a trade deal, and they left. That same year Russian services interfered covertly in the US election, which became the model of what interference was supposed to look like. Ivan Krastev and Stephen Holmes argued that after 2008 many countries tired of imitating the West, and nationalist leaders began to imitate each other instead, which is the network now visible between Bogotá, Buenos Aires and Madrid. On Taiwan, the Sunflower protests of 2014 and Tsai Ing-wen's victory in 2016 made each Taiwanese vote a contest Beijing watched openly; 47NEWS reporting that China watched the local results is that habit.",
+          "trajectoryIds": [
+            "brexit-2016"
+          ],
+          "bookIds": [
+            "light-that-failed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "THIRD WAVE / CONDITIONALITY / REACTION",
+          "text": "The wave of democratisation Samuel Huntington described put elections at the centre of foreign policy. Western donors made aid conditional on votes, and observers from the OSCE and the EU went to watch them. The Oslo Accords of 1993 created a Palestinian Authority that held elections in 1996 and 2006; Hamas won the second and there has been no national vote since, which is why eight governments now ask for one by March 2027. Taiwan's first direct presidential election in March 1996 was met with Chinese missile tests in the strait, the first time Beijing answered a Taiwanese vote with force. The export of elections reached its limit with the invasion of Iraq in 2003, and the colour revolutions from Tbilisi that year taught Moscow and Beijing to treat any foreign interest in a vote as hostile. Both habits, asking for votes and punishing them, run through today's headlines.",
+          "trajectoryIds": [
+            "iraq-2003",
+            "tbilisi-2003"
+          ],
+          "bookIds": [
+            "third-wave"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "COLD WAR / COUPS / SECRECY",
+          "text": "The UN Charter of 1945 committed states not to intervene in matters within each other's domestic jurisdiction. The Cold War broke the commitment in secret. In 1948 the United States funded Italy's Christian Democrats against the communists; in 1964 Washington backed the generals who overthrew Brazil's government; in 1970 Nixon ordered the CIA to make Chile's economy scream after Allende won. The rule was kept in form: interference was denied, and exposure was a scandal. Taiwan's separate government dates from 1949, when the Nationalists retreated to the island, and Beijing has never accepted that its votes are a foreign matter. What 1945 left in place is a norm of non-interference with secrecy as the tribute paid to it. In today's headlines a Colombian endorses a Spaniard and an Argentine president insults a Brazilian one in public: the interference remains and the secrecy has been dropped.",
+          "trajectoryIds": [
+            "brazil-1964",
+            "santiago-1970"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-ae60572469aa44",
+        "n-7424b90516bb88",
+        "n-689a7f7efa70c3",
+        "n-5f372d31803f40",
+        "n-8fd2cbc5971f0e",
+        "n-958576adee111e",
+        "n-c682a538037f5c",
+        "n-35b07f58210b48",
+        "n-8b8053ab734e8e"
+      ]
+    },
+    {
+      "id": "ai-and-hiring",
+      "line": "Two weeks of reports show AI changing which workers are paid well far more than how many have jobs.",
+      "kicker": "WAGES / TALENT / STATUS",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A Korean, Taiwanese, Chinese or Japanese company announces bonuses or pay rises for AI or chip staff while freezing pay or hiring in other divisions.",
+          "by": "2026-12-20",
+          "because": "If AI reprices skills before it removes posts, the next sign is a split pay round inside a single firm rather than a lay-off.",
+          "id": "20261128T222921-ai-and-hiring-1"
+        },
+        {
+          "what": "A film, television or games company in China, Korea or Japan announces a production using AI-generated performers or voices in place of hired actors.",
+          "by": "2026-12-26",
+          "because": "The Chinese screen reports describe performers' scarcity eroding; the join predicts a named production that turns that into a casting decision.",
+          "id": "20261128T222921-ai-and-hiring-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the computerisation of offices in the 1980s and 1990s. Robert Solow remarked in 1987 that computers showed up everywhere but in the productivity statistics, and David Autor, Frank Levy and Richard Murnane later showed that the main effect was on which tasks were paid, hollowing out routine clerical work and raising the premium for degrees, more than on total employment. The present differs in that the first reported effects fall on expert and creative work, actors and mathematicians, rather than on routine clerks, and that the rewards gather in a handful of chip and AI firms.",
+        "paths": [
+          {
+            "name": "Pay splits before jobs go",
+            "weight": "favoured",
+            "text": "Through 2027 firms keep headcount roughly steady but split their pay rounds, with bonuses for AI and chip staff and flat pay elsewhere, while screen industries commission fewer, cheaper roles. Employers avoid naming AI in cuts because of the political cost, so the change shows in promotions and casting first.",
+            "sign": "A large employer announces a bonus pool for AI staff alongside a pay freeze for others."
+          },
+          {
+            "name": "AI named in mass lay-offs",
+            "weight": "possible",
+            "text": "A large bank, telecoms or outsourcing firm cuts thousands of jobs within months and names AI as the reason, ending the period in which the change shows only in pay. This becomes likelier if the AI share sell-off pushes firms to show savings.",
+            "sign": "A company with more than 10,000 staff announces cuts and names AI as the main reason."
+          },
+          {
+            "name": "The skill premium falls back",
+            "weight": "unlikely",
+            "text": "AI demand slows with the sell-off and memory makers cut the rewards they have just raised. Unlikely within a year because data-centre orders already placed keep chip demand high.",
+            "sign": "Samsung or SK Hynix cuts performance bonuses for memory staff."
+          }
+        ],
+        "decade": "Over ten years, AI is more likely to reprice skills that were scarce, expert and creative ones included, than to empty offices, so the disputes will be over pay and status before they are over jobs."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 21 November, outlets in China, South Korea, India, Germany, Finland, Ukraine, Taiwan, Britain and now Egypt have reported on AI and work: Chinese film and TV writing about fewer star actors and AI-made dramas, mathematicians in Taiwan and China fearing a 'Lee Sedol moment' on the Riemann hypothesis, Samsung and LG rewarding chip and robotics staff while other promotions fall, and governments and employers in Germany and Egypt promising new jobs. No single day showed it, but over the fortnight the reports describe a change in which skills are rewarded and which lose their scarcity, concentrated in prestige work and in a few firms. No employer in these fourteen days has named AI as the reason for cutting jobs; the forecast of people living on benefits comes from an AI safety expert, not from a payroll.",
+      "events": [
+        {
+          "label": "Chinese screen industry rethinks actors",
+          "articleIds": [
+            "n-a9f2ee706cb8b3",
+            "n-ff54e44958ac12",
+            "n-47b43f7620691b",
+            "n-390587e2620861",
+            "n-eb3ff64b8a60e4"
+          ]
+        },
+        {
+          "label": "Mathematicians face AI on old problems",
+          "articleIds": [
+            "n-7c25642a96e79f",
+            "n-3a0b72202c801a"
+          ]
+        },
+        {
+          "label": "Korean and Indian firms price AI skills",
+          "articleIds": [
+            "n-87216c3aada12e",
+            "n-d7037e3ba95235",
+            "n-bc430b02ae47f9",
+            "n-8fe2c71b07245f",
+            "n-1beba25e3e66a6"
+          ]
+        },
+        {
+          "label": "Governments and employers promise new jobs",
+          "articleIds": [
+            "n-9a75cc247a54ee",
+            "n-e4bb9c1137393c",
+            "n-1ea38c83937507"
+          ]
+        },
+        {
+          "label": "Forecasts of work lost and opened",
+          "articleIds": [
+            "n-2e437ba01b44b7",
+            "n-90b71124e6c66c",
+            "n-d696072fc87a47"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "d-obs-1",
+          "kind": "observation",
+          "label": "Screen work and mathematics",
+          "fragments": [
+            {
+              "id": "d-obs-1-f1",
+              "label": "Actors and AI dramas",
+              "text": "On 22 November Sina called AI a new tool rather than an acting rival and said live performance was becoming scarcer. On 25 November 163.com wrote of 'new character actors' replacing Tang Guoqiang's generation, and Sina asked why actors like Cheng Yi are scarce in the AI era. Today Sina discusses the AI short drama 'Ugly Fox', adapted from Strange Tales from Liaozhai, and Sina Finance carries Feng Ji's 8,000-word argument that entertainment may soon take only two forms.",
+              "articleIds": [
+                "n-eb3ff64b8a60e4",
+                "n-390587e2620861",
+                "n-47b43f7620691b",
+                "n-a9f2ee706cb8b3",
+                "n-ff54e44958ac12"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-obs-1-f2",
+              "label": "Mathematicians",
+              "text": "On 27 November Sina asked where human value lies when AI conquers mathematical fortresses. On 28 November Taiwan's TVBS reported AI working on the Riemann hypothesis, with mathematicians fearing a 'Lee Sedol moment'. The German and Polish Wikipedias also had the Riemann hypothesis among their most-viewed pages on 27 November.",
+              "articleIds": [
+                "n-3a0b72202c801a",
+                "n-7c25642a96e79f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-obs-2",
+          "kind": "observation",
+          "label": "Pay, promotion and promises",
+          "fragments": [
+            {
+              "id": "d-obs-2-f1",
+              "label": "Korean and Indian firms",
+              "text": "On 24 November Newspim reported Samsung's executive reshuffle favouring semiconductors, with DX division promotions down 34%, and Herald Business reported firm rewards for HBM staff. On 25 November Korea's software association moved AI project pricing to man-months, and on 27 November Newspim reported Samsung investing in and LG training 'physical AI' talent. BusinessLine reported on 27 November that Indian small firms with AI skills grow their teams 5.2% faster than peers.",
+              "articleIds": [
+                "n-d7037e3ba95235",
+                "n-bc430b02ae47f9",
+                "n-8fe2c71b07245f",
+                "n-87216c3aada12e",
+                "n-1beba25e3e66a6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-obs-2-f2",
+              "label": "Promises and forecasts",
+              "text": "On 21 November Sina reported AI jobs expanding and demand for skilled staff rising, while Unian quoted an AI safety expert saying 'we will have to live on benefits'. DW reported employers saying on 26 November that new jobs will be created, and Yle on 22 November described AI opening game development to new creators. Today Youm7 asks whether Egypt's new Supreme Council for skills can close the labour-market gap and create three million jobs.",
+              "articleIds": [
+                "n-1ea38c83937507",
+                "n-2e437ba01b44b7",
+                "n-90b71124e6c66c",
+                "n-9a75cc247a54ee",
+                "n-d696072fc87a47",
+                "n-e4bb9c1137393c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-int-1",
+          "kind": "interpretation",
+          "label": "Scarcity changing hands",
+          "fragments": [
+            {
+              "id": "d-int-1-f1",
+              "label": "Price before post",
+              "text": "What the fortnight shows that no single day did is where the measurable change falls: in who is promoted, rewarded or cast, not in headcounts. Samsung's promotions move toward chip divisions, Chinese studios cast fewer stars and try AI dramas, and mathematicians see a rare skill becoming less rare. The forecast of mass job loss stays a forecast, and governments answer it with job targets. For a worker the nearer risk is to the price of what they know, before it is to the post they hold.",
+              "articleIds": [
+                "n-d7037e3ba95235",
+                "n-a9f2ee706cb8b3",
+                "n-7c25642a96e79f",
+                "n-e4bb9c1137393c"
+              ],
+              "bookIds": [
+                "shock-of-the-old"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "d-break-f1",
+              "label": "Sample, season and lag",
+              "text": "The sample is dominated by Chinese and Korean outlets, where AI coverage is heavy and where Samsung's annual reshuffle falls in late November every year; a reshuffle favouring chips reflects the memory cycle as much as AI. The Chinese stories about actors are partly about the state's curbs on star pay since 2018 and about short-form drama, not AI alone. The absence of AI-named lay-offs may be a lag, since firms rarely name AI when they cut. The events do not share an employer or a market: one is a Korean pay round, one a debate among mathematicians, one a Chinese entertainment industry, and one an Egyptian skills plan answering an unemployment problem of its own.",
+              "articleIds": [
+                "n-d7037e3ba95235",
+                "n-e4bb9c1137393c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "PANDEMIC / CHATBOTS / MEMORY CHIPS",
+          "text": "The pandemic in 2020 moved office work onto screens, and in November 2022 ChatGPT reached a hundred million users in two months, turning a research demonstration into a product. Within a year the people most exposed had organised: the Writers Guild struck from May to September 2023 and the actors' union SAG-AFTRA from July to November, winning consent and payment rules for digital replicas. In May 2023 the heads of the main laboratories signed a one-sentence statement that extinction from AI should be a global priority, and the forecast of 'living on benefits' that Unian carried on 21 November belongs to that school of warning. Demand for training chips and high-bandwidth memory made Samsung and SK Hynix pay and promote by division. By these headlines the decade's first measurable effect on work is in casting and promotion: Chinese studios making AI dramas such as 'Ugly Fox', and Samsung rewarding HBM staff while DX promotions fall by a third.",
+          "trajectoryIds": [
+            "chatgpt-2022",
+            "extinction-statement-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / STARDOM / MACHINES",
+          "text": "The years after 2008 reorganised creative and expert work around platforms. China's streaming services, iQiyi from 2010 among them, drove star salaries so high that the government capped them in 2018 after the Fan Bingbing tax case and again in its 2021 campaign against celebrity culture; the 'new character actors' 163.com wrote about on 25 November work in an industry already told to pay its stars less. In March 2016 DeepMind's AlphaGo beat Lee Sedol four games to one in Seoul, and Lee retired in 2019, saying AI could not be beaten; the mathematicians TVBS quoted on 28 November fear a moment of the same kind. Cheap money after the Lehman collapse financed the cloud and the platforms that now buy the chips. What this period left is a market for talent in which a few firms and a few stars take most of the reward, and in which a machine beating the best human became a public event.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "SOFTWARE / OUTSOURCING / SKILL PREMIUM",
+          "text": "India's opening in 1991 and the Netscape listing in 1995 built an industry that sold skilled labour by the hour and code by the line. Indian outsourcing firms billed in man-months, the unit Korea's software association has just returned to for pricing AI projects. Economists in the 1990s found that computers raised the pay of graduates and hollowed out routine clerical work, and the dot-com crash of 2000 showed how far valuations could run ahead of earnings. Korea's 1997 crisis pushed its conglomerates to concentrate on a few export lines, and Samsung became the world's largest memory maker; its November reshuffles have favoured chips since. David Edgerton argued that the history of technology is mostly a history of use rather than invention. BusinessLine's report that Indian small firms with AI skills grow their teams faster is that kind of history, counted in hiring rather than in product launches.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": [
+            "shock-of-the-old"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "THE STATE / SCIENCE / EMPLOYMENT",
+          "text": "After 1945 governments made employment their responsibility and science their project. Britain's 1944 white paper committed the state to a high and stable level of employment; Vannevar Bush's 1945 report argued that public money for research would create new industries; and in 1956 a summer workshop at Dartmouth, funded by the Rockefeller Foundation, named artificial intelligence. After Sputnik in 1957 Washington founded ARPA. Egypt under Nasser went further and guaranteed a public job to every graduate, a promise later governments could not keep. Youm7's report on Egypt's Supreme Council for Human Resources Skills Development, promising three million jobs and preparation for 'future jobs', is that postwar commitment in its present form. The state still answers for employment, while the technology it once commissioned is now built by companies whose hiring it does not control. Karl Polanyi's question, what moves to pull markets back when they move too far, sits behind the employers' promise of new jobs in DW's report.",
+          "trajectoryIds": [
+            "dartmouth-1956",
+            "sputnik-1957"
+          ],
+          "bookIds": [
+            "great-transformation"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "ai-and-hiring",
+      "built": {
+        "key": "ai-and-hiring",
+        "subject": "Reports of AI changing which jobs exist and who is hired, across countries",
+        "firstSeen": "2026-11-21",
+        "days": 7
+      },
+      "articleIds": [
+        "n-eb3ff64b8a60e4",
+        "n-390587e2620861",
+        "n-47b43f7620691b",
+        "n-a9f2ee706cb8b3",
+        "n-ff54e44958ac12",
+        "n-3a0b72202c801a",
+        "n-7c25642a96e79f",
+        "n-d7037e3ba95235",
+        "n-bc430b02ae47f9",
+        "n-8fe2c71b07245f",
+        "n-87216c3aada12e",
+        "n-1beba25e3e66a6",
+        "n-1ea38c83937507",
+        "n-2e437ba01b44b7",
+        "n-90b71124e6c66c",
+        "n-9a75cc247a54ee",
+        "n-d696072fc87a47",
+        "n-e4bb9c1137393c"
+      ]
+    }
+  ]
+}
