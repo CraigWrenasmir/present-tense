@@ -1,0 +1,1984 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-11-30T15:34:33Z",
+  "newsGeneratedAt": "2026-11-30T15:24:43Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-11-28T22:29:21Z",
+  "usage": {
+    "input": 98333,
+    "output": 84639,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-dc011adbef4278",
+      "title": "Merz mahnt Ukraine nach Angriffen in der Ostsee: „Wir wollen ⁠es nicht“ - WELT",
+      "titleEnglish": "Merz warns Ukraine after attacks in the Baltic Sea: \"We do not want it\" - WELT",
+      "url": "https://www.welt.de/politik/ausland/article6b0d8a1b39eb86163fa23d71/merz-mahnt-ukraine-nach-angriffen-in-der-ostsee-wir-wollen-es-nicht.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-11-30T15:17:00Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-181cc445c717a0",
+      "title": "Meloni riceve Merz a Palazzo Chigi, la premier: «Sarebbe un errore portare il conflitto nel Mediterraneo»",
+      "titleEnglish": "Meloni receives Merz at Palazzo Chigi, the premier: \"It would be a mistake to bring the conflict into the Mediterranean\"",
+      "url": "https://www.ilmessaggero.it:443/politica/meloni_merz_cosa_ha_detto_guerra_ucraina_ultime_notizie-9922632.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-11-30T14:02:30Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-eb5f62bb1722da",
+      "title": "إيران.. ترمب: يجب على إسرائيل عدم مهاجمة إيران قبل تشكيل حكومة جديدة",
+      "titleEnglish": "Iran.. Trump: Israel must not attack Iran before a new government is formed",
+      "url": "https://www.aljazeera.net/news/liveblog/2026/11/30/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2?update=10176959",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-11-30T12:17:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-76aeb44601bb22",
+      "title": "Moyen-Orient : Donald Trump estime qu’Israël ne devrait pas frapper l’Iran avant d’avoir formé un gouvernement, Gadi Eisenkot salue cet appel",
+      "titleEnglish": "Middle East: Donald Trump believes Israel should not strike Iran before a government is formed; Gadi Eisenkot welcomes this call",
+      "url": "https://www.sudouest.fr/international/etats-unis/donald-trump/moyen-orient-donald-trump-estime-qu-israel-ne-devrait-pas-frapper-l-iran-avant-d-avoir-forme-un-gouvernement-gadi-eisenkot-salue-cet-appel-31730384.php",
+      "publisher": "SudOuest.fr",
+      "publisherDomain": "sudouest.fr",
+      "publishedAt": "2026-11-30T14:17:00Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-fa99098eb8ba7a",
+      "title": "Trump: geen nieuwe aanval op Iran voordat Israël regering heeft",
+      "titleEnglish": "Trump: no new attack on Iran before Israel has a government",
+      "url": "https://nieuws.nl/buitenland/trump-geen-nieuwe-aanval-op-iran-voordat-israel-regering-heeft",
+      "publisher": "Nieuws.nl",
+      "publisherDomain": "nieuws.nl",
+      "publishedAt": "2026-11-30T11:25:44Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-e7cca206c7b1f9",
+      "title": "إيران.. إصابة ناقلة بمضيق هرمز وترمب يحذر إسرائيل من مهاجمة طهران",
+      "titleEnglish": "Iran: tanker hit in Strait of Hormuz and Trump warns Israel against attacking Tehran",
+      "url": "https://www.aljazeera.net/news/liveblog/2026/11/30/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2?update=10178097",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-11-30T15:17:00Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-354f44b7232ca2",
+      "title": "Армия России поразила в Черном море судно с грузами военного назначения для ВСУ",
+      "titleEnglish": "Russian army hits vessel carrying military cargo for Ukrainian forces in Black Sea",
+      "url": "https://iz.ru/2210764/vs-rossii-porazili-v-chernom-more-sudno-s-gruzami-voennogo-naznacheniia-dlia-vsu-izi",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-11-30T13:56:12Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-abfdcb9d8fe30a",
+      "title": "Зеленский заявил о провале переговоров",
+      "titleEnglish": "Zelensky announced the failure of negotiations",
+      "url": "https://lenta.ru/news/2026/11/30/zelenskiy-zayavil-o-provale-peregovorov/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-11-30T12:17:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-0897c2f3d2fae9",
+      "title": "В Кремле сделали заявление о новом раунде мирных переговоров",
+      "titleEnglish": "Kremlin makes statement about a new round of peace talks",
+      "url": "https://www.unian.net/world/mirnye-peregovory-v-kremle-skazali-kogda-budet-novyy-raund-13575300.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-11-30T06:47:00Z",
+      "seenAt": "2026-11-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-7fbab24d038618",
+      "title": "Gjykata e Apelit në Paris konfirmon dënimin me 5 vjet burg për ish-presidentin Sarkozy në rastin e financimit nga Libia",
+      "titleEnglish": "Paris Court of Appeal upholds five-year prison sentence for former president Sarkozy in Libya financing case",
+      "url": "https://www.aa.com.tr/sq/bota/gjykata-e-apelit-n%c3%ab-paris-konfirmon-d%c3%abnimin-me-5-vjet-burg-p%c3%abr-ish-presidentin-sarkozy-n%c3%ab-rastin-e-financimit-nga-libia/4143089",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-11-30T17:52:09Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "sq"
+    },
+    {
+      "id": "n-614e1380e5a748",
+      "title": "\"קשירת קשר פלילי\": חמש שנות מאסר נגזרו על סרקוזי | וואלה חדשות",
+      "titleEnglish": "\"Conspiracy to commit crime\": Sarkozy sentenced to five years in prison | Walla News",
+      "url": "https://www.walla.co.il:443/news/breaking-news/383963838",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-11-30T15:17:00Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-3b872c4616d558",
+      "title": "Justice. Financement libyen : Nicolas Sarkozy de retour en prison ? La cour d'appel va rendre sa décision",
+      "titleEnglish": "Justice. Libyan financing: Nicolas Sarkozy returning to prison? The appeals court is to issue its decision",
+      "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/30/financement-libyen-nicolas-sarkozy-de-retour-en-prison-la-cour-d-appel-va-rendre-sa-decision",
+      "publisher": "estrepublicain.fr",
+      "publisherDomain": "estrepublicain.fr",
+      "publishedAt": "2026-11-30T12:10:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-348d663661c8b9",
+      "title": "French ex-President Sarkozy faces return to prison over alleged deal with then Libyan leader Gadhafi",
+      "titleEnglish": "French ex-President Sarkozy faces return to prison over alleged deal with then Libyan leader Gadhafi",
+      "url": "https://www.niagarafallsreview.ca/business/french-ex-president-sarkozy-faces-return-to-prison-over-alleged-deal-with-then-libyan-leader-gadhafi/article_eca94eba-5a16-5ea2-aee4-e37f267aaf13.html",
+      "publisher": "Niagara Falls Review",
+      "publisherDomain": "niagarafallsreview.ca",
+      "publishedAt": "2026-11-30T06:17:00Z",
+      "seenAt": "2026-11-30T06:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-e894a0a75b3caa",
+      "title": "Ex-Philippine leader Duterte faces ICC murder trial",
+      "titleEnglish": "Ex-Philippine leader Duterte faces ICC murder trial",
+      "url": "https://www.straitstimes.com/asia/se-asia/ex-philippine-leader-duterte-faces-icc-murder-trial",
+      "publisher": "The Straits Times",
+      "publisherDomain": "straitstimes.com",
+      "publishedAt": "2026-11-30T00:07:24Z",
+      "seenAt": "2026-11-30T03:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-46250007709d07",
+      "title": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown",
+      "titleEnglish": "Ex-Philippine President Duterte's trial opens at International Criminal Court over drug crackdown",
+      "url": "https://www.wsls.com/news/world/2026/11/29/ex-philippine-president-dutertes-trial-opens-at-international-criminal-court-over-drug-crackdown/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-11-29T18:19:03Z",
+      "seenAt": "2026-11-30T03:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-9819c090a4b2a5",
+      "title": "Duterte pleads not guilty to crimes against humanity at ICC",
+      "titleEnglish": "Duterte pleads not guilty to crimes against humanity at ICC",
+      "url": "https://www.thisisoxfordshire.co.uk/news/national/26773302.duterte-pleads-not-guilty-crimes-humanity-icc/",
+      "publisher": "This is Oxfordshire",
+      "publisherDomain": "thisisoxfordshire.co.uk",
+      "publishedAt": "2026-11-30T12:17:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-15561cd5e5ea07",
+      "title": "Ex-presidente das Filipinas Duterte se declara inocente em julgamento; entenda como 'guerra às drogas' levou político ao TPI",
+      "titleEnglish": "Ex-presidente das Filipinas Duterte se declara inocente em julgamento; entenda como 'guerra às drogas' levou político ao TPI",
+      "url": "https://oglobo.globo.com/mundo/noticia/2026/11/30/ex-presidente-das-filipinas-duterte-se-declara-inocente-em-julgamento-entenda-como-guerra-as-drogas-levou-politico-ao-tpi.ghtml",
+      "publisher": "O Globo",
+      "publisherDomain": "oglobo.globo.com",
+      "publishedAt": "2026-11-30T14:17:00Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "en"
+    },
+    {
+      "id": "n-212dff5df3ec50",
+      "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+      "titleEnglish": "Can Duterte's 'drug war' trial restore faith in international justice?",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "publisher": "NPR",
+      "publisherDomain": "npr.org",
+      "publishedAt": "2026-11-30T14:17:00Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-6314c63343cb3f",
+      "title": "Lebanon arrests Syria ex-general wanted by France: security official to AFP",
+      "titleEnglish": "Lebanon arrests Syria ex-general wanted by France: security official to AFP",
+      "url": "https://www.arabnews.com/middle-east/lebanon-arrests-syria-ex-general-wanted-by-france-security-official-to-afp-3014627",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-11-30T14:08:39Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-d4729353fd7fb7",
+      "title": "赤根氏、米制裁を改めて批判 ICC会議、裁判官改選も",
+      "titleEnglish": "Akane criticises US sanctions again at ICC meeting; judges re-election also",
+      "url": "https://www.47news.jp/15309378p2.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-11-30T12:17:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-8b3dbae4ea2f9d",
+      "title": "“부당한 탄핵 등 정치적 시도 반대”…조희대 탄핵에 법관대표들 목소리 냈다[세상&]",
+      "titleEnglish": "\"Opposing unjust impeachment and other political attempts\"… judge representatives speak out over Cho Hee-dae impeachment",
+      "url": "https://biz.heraldcorp.com/article/10954448",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-0a48cf291f1005",
+      "title": "법관대표회의 \"부당한 탄핵 반대\"…사법부 집단 반발로 확산되나",
+      "titleEnglish": "Judges' representatives: \"Opposing unjust impeachment\"; does collective judicial backlash spread?",
+      "url": "https://www.newspim.com/news/view/20261130001368",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-11-30T11:48:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-998511b160265b",
+      "title": "법관대표회의 '탄핵 반대'…野 \"사법부 독립 의지 박수\" vs 與 \"조희대 방탄 유감\"",
+      "titleEnglish": "Judges' representatives 'oppose impeachment'; opposition: \"applause for judicial independence\" vs ruling party: \"regret Cho Hee-dae's shielding\"",
+      "url": "https://www.newspim.com/news/view/20261130001387",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-11-30T11:44:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-8faaae458a1e3a",
+      "title": "Croatia cuts fuel prices for 4th consecutive week",
+      "titleEnglish": "Croatia cuts fuel prices for 4th consecutive week",
+      "url": "https://english.news.cn/europe/20261130/9fec6c4f311a40749833ee868f4643fa/c.html",
+      "publisher": "english.news.cn",
+      "publisherDomain": "english.news.cn",
+      "publishedAt": "2026-11-30T15:17:00Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "en"
+    },
+    {
+      "id": "n-3d5e0965de7c85",
+      "title": "Carburants : le sans-plomb passe sous la barre des 2 euros à La Réunion - Outre-mer La 1ère",
+      "titleEnglish": "Fuel: unleaded petrol drops below 2 euros in La Réunion - Outre-mer La 1ère",
+      "url": "https://la1ere.franceinfo.fr/reunion/carburants-le-sans-plomb-passe-sous-la-barre-des-2-euros-a-la-reunion-1763024.html",
+      "publisher": "La Réunion La 1ère",
+      "publisherDomain": "la1ere.franceinfo.fr",
+      "publishedAt": "2026-11-30T14:17:00Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-1b026e63eca489",
+      "title": "Opec+ puts off contentious production capacity decision",
+      "titleEnglish": "Opec+ puts off contentious production capacity decision",
+      "url": "https://www.bangkokpost.com/business/general/3363599/opec-puts-off-contentious-production-capacity-decision",
+      "publisher": "https://www.bangkokpost.com",
+      "publisherDomain": "bangkokpost.com",
+      "publishedAt": "2026-11-30T03:17:00Z",
+      "seenAt": "2026-11-30T03:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Thailand",
+      "sourceCountryCode": "TH",
+      "sourceRegion": "Asia",
+      "sourceLat": 15,
+      "sourceLon": 101,
+      "language": "en"
+    },
+    {
+      "id": "n-0d6867a7b413a4",
+      "title": "Lights out: more homes lose power as energy debts mount",
+      "titleEnglish": "Lights out: more homes lose power as energy debts mount",
+      "url": "https://www.katherinetimes.com.au/story/9400893/lights-out-more-homes-lose-power-as-energy-debts-mount/",
+      "publisher": "katherinetimes.com.au",
+      "publisherDomain": "katherinetimes.com.au",
+      "publishedAt": "2026-11-30T06:28:22Z",
+      "seenAt": "2026-11-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-a0c9b0592b6c45",
+      "title": "Caro bollette, Cgia: '2,4 milioni di famiglie in povertà energetica'",
+      "titleEnglish": "Expensive bills, Cgia: '2.4 million families in energy poverty'",
+      "url": "https://tg24.sky.it/economia/2026/11/21/bollette-cgia-famiglie-poverta-energetica",
+      "publisher": "tg24.sky.it",
+      "publisherDomain": "tg24.sky.it",
+      "publishedAt": "2026-11-21T13:02:00Z",
+      "seenAt": "2026-11-21T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-7b92fd49dc75d9",
+      "title": "60% of people feeling less in control of their power bills",
+      "titleEnglish": "60% of people feeling less in control of their power bills",
+      "url": "https://www.rnz.co.nz/news/personal-finance/2805255/60-percent-of-people-feeling-less-in-control-of-their-power-bills",
+      "publisher": "RNZ",
+      "publisherDomain": "rnz.co.nz",
+      "publishedAt": "2026-11-26T18:17:00Z",
+      "seenAt": "2026-11-26T18:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-31ce94b33b5841",
+      "title": "Casas frías y bolsillos apretados: la alerta sanitaria de la vivienda en Asturias | El Comercio: Diario de Asturias",
+      "titleEnglish": "Cold houses and tight wallets: the health alert over housing in Asturias | El Comercio: Diario de Asturias",
+      "url": "https://www.elcomercio.es/asturias/casas-frias-bolsillos-apretados-alerta-sanitaria-vivienda-20261126183328-nt.html",
+      "publisher": "El Comercio: Diario de Asturias",
+      "publisherDomain": "elcomercio.es",
+      "publishedAt": "2026-11-26T17:33:28Z",
+      "seenAt": "2026-11-26T18:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-538827c80032c2",
+      "title": "Question Time - 2026: 'We’re scared to turn the heating on'",
+      "titleEnglish": "Question Time - 2026: 'We’re scared to turn the heating on'",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034rb2/question-time-2026-were-scared-to-turn-the-heating-on?at_audience_id=SS&at_bbc_team=BBC&at_brand=b006t1q9&at_campaign=Question_Time_2026_Were_scared_to_turn_the_heating_on_news_rail&at_campaign_type=owned&at_creation=News&at_format=image&at_link_title=Question_Time_2026_Were_scared_to_turn_the_heating_on_news_rail&at_medium=display_ad&at_mid=g6z9uLPvFE&at_nation=NET&at_objective=consumption&at_product=iplayer&at_ptr_name=bbc&at_ptr_type=media",
+      "publisher": "BBC iPlayer",
+      "publisherDomain": "bbc.co.uk",
+      "publishedAt": "2026-11-27T12:17:00Z",
+      "seenAt": "2026-11-27T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-3b5e99a9d6daaf",
+      "title": "البنك الدولي يصرف 361 مليون دولار لبرنامج كفاءة قطاع الكهرباء بالأردن",
+      "titleEnglish": "World Bank Disburses $361 Million for Electricity Sector Efficiency Program in Jordan",
+      "url": "https://www.khaberni.com/news/871872-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%8A%D8%B5%D8%B1%D9%81-361-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%83%D9%81%D8%A7%D8%A1%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%A8%D8%A7%D9%84%D8%A7%D8%B1%D8%AF%D9%86",
+      "publisher": "خبرني - ننقل لك أخبار الأردن والعالم بموثوقية وتميّز",
+      "publisherDomain": "khaberni.com",
+      "publishedAt": "2026-11-30T06:17:00Z",
+      "seenAt": "2026-11-30T06:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Jordan",
+      "sourceCountryCode": "JO",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31,
+      "sourceLon": 36,
+      "language": "ar"
+    },
+    {
+      "id": "n-dde3cf04e2a856",
+      "title": "MSEDCL plans to file for IPO of up to $1 billion",
+      "titleEnglish": "MSEDCL plans to file for IPO of up to $1 billion",
+      "url": "https://www.thehindubusinessline.com/markets/msedcl-plans-to-file-for-ipo-of-up-to-1-billion/article71759992.ece",
+      "publisher": "BusinessLine",
+      "publisherDomain": "thehindubusinessline.com",
+      "publishedAt": "2026-11-30T06:25:34Z",
+      "seenAt": "2026-11-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-1de55add613c5f",
+      "title": "How to check if you will receive £100 energy bill support payment",
+      "titleEnglish": "How to check if you will receive £100 energy bill support payment",
+      "url": "https://www.bournemouthecho.co.uk/news/26682646.check-will-receive-100-energy-bill-support/",
+      "publisher": "Bournemouth Echo",
+      "publisherDomain": "bournemouthecho.co.uk",
+      "publishedAt": "2026-11-24T16:02:00Z",
+      "seenAt": "2026-11-24T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-0adf98c5a55c60",
+      "title": "繼續凍漲！下週汽、柴油價格不調整 中油已吸收357.3億元",
+      "titleEnglish": "Prices keep frozen: no change in gasoline and diesel prices next week; CPC has absorbed 35.73 billion NT dollars",
+      "url": "https://news.tvbs.com.tw/life/4054040",
+      "publisher": "TVBS新聞網",
+      "publisherDomain": "news.tvbs.com.tw",
+      "publishedAt": "2026-11-21T09:17:55Z",
+      "seenAt": "2026-11-21T09:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-7875d7f0963143",
+      "title": "जींद में किसानों की बड़ी जीत: पावर ट्रांसमिशन लाइन का काम रुका, एक सप्ताह से ढांडा खेड़ी गांव में धरने पर बैठे थे",
+      "titleEnglish": "Farmers win big in Jind: work on power transmission line halted; farmers who sat in protest in Dhanda Kheri village for a week",
+      "url": "https://haryana.punjabkesari.in/haryana/news/major-victory-for-farmers-in-jind-work-on-power-transmission-line-halted-they-2404561",
+      "publisher": "punjabkesari",
+      "publisherDomain": "haryana.punjabkesari.in",
+      "publishedAt": "2026-11-30T13:30:11Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "hi"
+    },
+    {
+      "id": "n-ee217bab976f5e",
+      "title": "Newly elected Victorian government confirms plans to scrap VNI West",
+      "titleEnglish": "Newly elected Victorian government confirms plans to scrap VNI West",
+      "url": "https://www.abc.net.au/news/2026-11-30/does-a-coalition-government-mean-vni-west-is-dead/107439790",
+      "publisher": "abc.net.au",
+      "publisherDomain": "abc.net.au",
+      "publishedAt": "2026-11-30T04:30:40Z",
+      "seenAt": "2026-11-30T09:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-b2d021ccecc43a",
+      "title": "1주택자 종부세 차등화·전기차 국내생산 세액공제…재경위 통과",
+      "titleEnglish": "Differentiated comprehensive property tax for one-home owners, tax credit for domestically produced electric cars… passes Committee",
+      "url": "https://biz.heraldcorp.com/article/10954443",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-11-30T11:54:46Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-daafffc4daae95",
+      "title": "불가피한 비거주도 최대 4년 인정…부부 공동명의 종부세, 과세당국이 유불리 판단",
+      "titleEnglish": "Unavoidable non-residence recognised for up to four years; tax authorities to judge advantages and disadvantages of joint-name comprehensive property tax for couples",
+      "url": "https://biz.heraldcorp.com/article/10954451",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-11-30T11:54:37Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-8e6f811fde9b1a",
+      "title": "김우리 종부세 ‘6056만원!’ 재산세까지 9000만원?…“낼 건 좀 내라” vs “집값 오른 게 내 책임이냐”",
+      "titleEnglish": "Kim Woo-ri comprehensive property tax 60.56 million won! Property tax up to 90 million?… \"Pay what you should\" vs \"Is it my fault house prices rose?\"",
+      "url": "https://biz.heraldcorp.com/article/10954126",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-096e1bb8562001",
+      "title": "\"내년까지 팔아라\" 등록임대 시한부 稅 혜택, 결국 헌재 간다",
+      "titleEnglish": "\"Sell by next year\": time-limited tax benefit for registered rentals goes to Constitutional Court",
+      "url": "https://www.fnnews.com/news/202611221819344748",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-11-22T09:18:44Z",
+      "seenAt": "2026-11-22T12:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-97be20e37e3168",
+      "title": "פטור ממס לצעירים ודירות חדשות: התוכנית של רה\"מ החדש בספרד",
+      "titleEnglish": "Tax exemption for young people and new homes: the plan of Spain's new prime minister",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001565571",
+      "publisher": "גלובס",
+      "publisherDomain": "globes.co.il",
+      "publishedAt": "2026-11-30T15:00:00Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-d614684fb686ce",
+      "title": "La cabeza de lista del Partido Popular al Congreso por Asturias promete aliviar la compra de vivienda con una rebaja fiscal del 60% | El Comercio: Diario de Asturias",
+      "titleEnglish": "The Partido Popular's lead candidate for Congress in Asturias promises to ease home purchases with a 60% tax cut | El Comercio: Diario de Asturias",
+      "url": "https://www.elcomercio.es/asturias/cabeza-lista-partido-popular-congreso-asturias-promete-20261123210119-nt.html",
+      "publisher": "El Comercio: Diario de Asturias",
+      "publisherDomain": "elcomercio.es",
+      "publishedAt": "2026-11-23T20:01:20Z",
+      "seenAt": "2026-11-23T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-409b4615744901",
+      "title": "Bustinduy pide en Oviedo expropiar viviendas a los fondos buitre | El Comercio: Diario de Asturias",
+      "titleEnglish": "Bustinduy calls in Oviedo for expropriating homes from vulture funds | El Comercio: Diario de Asturias",
+      "url": "https://www.elcomercio.es/asturias/bustinduy-pide-oviedo-expropiar-viviendas-fondos-buitre-20261123212651-nt.html",
+      "publisher": "El Comercio: Diario de Asturias",
+      "publisherDomain": "elcomercio.es",
+      "publishedAt": "2026-11-23T20:26:51Z",
+      "seenAt": "2026-11-23T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-0ecda35dd91ca6",
+      "title": "San Lorenzo, blitz degli studenti allo studentato Social Hub: «Basta speculazione»",
+      "titleEnglish": "San Lorenzo, students' flash protest at Social Hub student housing: \"Enough speculation\"",
+      "url": "https://roma.corriere.it/notizie/cronaca/26_novembre_30/san-lorenzo-blitz-degli-studenti-allo-studentato-social-hub-basta-speculazione-5e1ff053-29d2-499b-b20d-8503a36dexlk.shtml",
+      "publisher": "Corriere della sera",
+      "publisherDomain": "roma.corriere.it",
+      "publishedAt": "2026-11-30T11:23:39Z",
+      "seenAt": "2026-11-30T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-3df957e426ee54",
+      "title": "Federal plan targets homelessness, leaving Nova Scotia’s operating bill in question | CBC News",
+      "titleEnglish": "Federal plan targets homelessness, leaving Nova Scotia’s operating bill in question | CBC News",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/prime-minister-carney-plan-to-end-homelessness-nova-scotia-9.7439555",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2026-11-30T14:17:00Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-851361a332eedc",
+      "title": "Habitação. Acampada de Coimbra é um direito que a Câmara não limita, diz autarca",
+      "titleEnglish": "Housing. Coimbra encampment is a right the City Council does not limit, says local official",
+      "url": "https://observador.pt/2026/11/27/habitacao-acampada-de-coimbra-e-um-direito-que-a-camara-nao-limita-diz-autarca/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-11-27T15:17:00Z",
+      "seenAt": "2026-11-27T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-2fd7b46e6ecd65",
+      "title": "아파트값 내림세 한강 따라 번져…하락장 접어들까?",
+      "titleEnglish": "Apartment prices fall spreads along the Han River; will a downturn set in?",
+      "url": "https://www.hani.co.kr/arti/economy/property/1289809.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-11-30T09:05:00Z",
+      "seenAt": "2026-11-30T09:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-2cb9d9fb5e0ed3",
+      "title": "“매물 1년새 3배 쌓였는데 전화 한통도 없어”…강남3구, ‘30억선’ 호가 깨지는 곳 속속 등장 [부동산360]",
+      "titleEnglish": "\"Listings tripled in a year but not a single phone call\"… Gangnam 3 districts, places where the asking price of 3 billion won is breaking down [Real Estate 360]",
+      "url": "https://biz.heraldcorp.com/article/10952101",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-11-28T04:00:00Z",
+      "seenAt": "2026-11-28T04:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-37a2f87882e178",
+      "title": "Ενεργοποιείται ο Φορέας Απόκτησης και Επαναμίσθωσης Ακινήτων για τα ευάλωτα νοικοκυριά - iefimerida.gr",
+      "titleEnglish": "The Property Acquisition and Re-leasing Body for Vulnerable Households Is Activated - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/oikonomia/energopoieitai-o-foreas-apoktisis-epanamisthosis-akiniton",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-11-27T13:25:54Z",
+      "seenAt": "2026-11-27T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-ccf136db78ff27",
+      "title": "Immobilien: Warum diese neue Pflichtversicherung für Vermieter teuer werden kann",
+      "titleEnglish": "Real estate: Why this new compulsory insurance for landlords could become expensive",
+      "url": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-warum-diese-neue-pflichtversicherung-fuer-vermieter-teuer-werden-kann-01/100266164.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-11-24T06:12:00Z",
+      "seenAt": "2026-11-24T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261128T222921-foreign-leaders-address-other-voters-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261031T013540-war-prices-reach-wage-talks-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261031T013540-russia-shunned-and-courted-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261031T013540-one-weekend-of-protest-bans-and-talks-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261101T010841-ai-gains-concentrated-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261110T001511-oil-prices-follow-talk-not-the-gulf-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261110T214741-ukraine-talks-and-who-pays-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261114T204311-backup-left-to-households-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "backers-limit-their-own-side",
+      "line": "Governments that arm a side now tell it in public where and when not to strike, as its attacks reach waters near their own coasts.",
+      "kicker": "PATRONS / RESTRAINT / SEA LANES",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Ukraine says it will pause, limit or move away from attacks on ships in the Baltic Sea or the Mediterranean.",
+          "by": "2026-12-21",
+          "because": "If backers' public limits now decide where the war is fought, the side they arm should change its targets, which one warning from Merz alone would not predict.",
+          "id": "20261130T152443-backers-limit-their-own-side-1"
+        },
+        {
+          "what": "Another EU government publicly asks Ukraine not to attack ships or ports near its own coast.",
+          "by": "2026-12-14",
+          "because": "The join says each backer's limit follows its own exposure, so other coastal governments that arm Ukraine should draw their own lines.",
+          "id": "20261130T152443-backers-limit-their-own-side-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "From 2022 Washington limited where Ukraine could use American weapons inside Russia, eased the rule for the Kharkiv border in May 2024 and lifted it for long-range missiles in November 2024; Kyiv complied and lobbied. In January 1991 the United States persuaded Israel not to answer Iraqi Scud attacks so that the Gulf War coalition held. The difference now is that the European limits are set to protect the backers' own seas and shipping, not to manage escalation with Russia in general.",
+        "paths": [
+          {
+            "name": "Ukraine moves its targets east",
+            "weight": "favoured",
+            "text": "Over the next few weeks Ukraine stops attacks near EU coasts and concentrates on the Black Sea, Russian ports and Russian oil sites, while Israel waits for its government before any strike on Iran. This is favoured because both depend on their backers for money and weapons and have other targets that cost them nothing with their suppliers.",
+            "sign": "Ukraine claims a strike on a Russian port or Black Sea tanker while no new attack is reported in the Baltic or Mediterranean."
+          },
+          {
+            "name": "Aid comes with written target rules",
+            "weight": "possible",
+            "text": "Germany, Italy or the EU writes conditions on where Ukraine may strike into a new aid package or into the stalled talks, within three to six months. Possible because public warnings that are ignored invite written ones, but it is less likely than quiet compliance because written conditions would also bind the backers.",
+            "sign": "An aid agreement or EU decision names sea areas or kinds of ship that Ukraine may not attack."
+          },
+          {
+            "name": "The clients ignore the warnings",
+            "weight": "unlikely",
+            "text": "Attacks on ships in the Baltic or Mediterranean continue and are traced to Ukraine, or Israel strikes Iran before its government is formed, and the backers do nothing. Unlikely in the coming months because both clients are short of the weapons only these backers supply.",
+            "sign": "A new attack on a ship in the Baltic or Mediterranean is attributed to Ukraine after Merz's warning."
+          }
+        ],
+        "decade": "Over ten years, wars fought with long-range drones will be limited less by enemy defences than by what the states supplying them will accept near their own coasts, so a backer's rules on targets become part of how wars are fought."
+      },
+      "continues": "strikes-abroad-left-unclaimed",
+      "change": "The previous edition followed strikes far from any front that arrived unclaimed. Today Germany's chancellor named Ukraine in a warning over attacks in the Baltic Sea, Italy's prime minister said the conflict must stay out of the Mediterranean, and Trump told Israel to hold off Iran. The question has moved from who fired to whether their own suppliers can stop them.",
+      "claim": "Germany's chancellor Friedrich Merz warned Ukraine after attacks in the Baltic Sea, saying 'we do not want it'; receiving him in Rome, Giorgia Meloni said bringing the conflict into the Mediterranean would be a mistake; and Donald Trump said Israel should not strike Iran before it forms a government, on a day a tanker was hit near Hormuz and Russia reported striking a cargo ship in the Black Sea. In each case a government that supplies a side at war set it a public limit, on place or on timing. The limits follow the backers' own exposure, their seas and shipping in Europe and Washington's own dealings with Tehran. With Zelensky reported announcing that negotiations had failed, these public conditions are doing part of the work a settlement would have done.",
+      "events": [
+        {
+          "label": "Merz warns Ukraine over Baltic attacks",
+          "articleIds": [
+            "n-dc011adbef4278"
+          ]
+        },
+        {
+          "label": "Meloni says keep war out of Mediterranean",
+          "articleIds": [
+            "n-181cc445c717a0"
+          ]
+        },
+        {
+          "label": "Trump tells Israel to wait on Iran",
+          "articleIds": [
+            "n-eb5f62bb1722da",
+            "n-76aeb44601bb22",
+            "n-fa99098eb8ba7a",
+            "n-e7cca206c7b1f9"
+          ]
+        },
+        {
+          "label": "Russia strikes cargo ship in Black Sea",
+          "articleIds": [
+            "n-354f44b7232ca2"
+          ]
+        },
+        {
+          "label": "Ukraine talks reported to have failed",
+          "articleIds": [
+            "n-abfdcb9d8fe30a",
+            "n-0897c2f3d2fae9"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "European warnings to Ukraine",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Merz on the Baltic",
+              "text": "Die Welt reports Friedrich Merz warning Ukraine after attacks in the Baltic Sea, with the words 'We do not want it'. The warning is addressed to the country Germany arms, not to Russia.",
+              "articleIds": [
+                "n-dc011adbef4278"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Meloni on the Mediterranean",
+              "text": "Il Messaggero reports Giorgia Meloni receiving Merz at Palazzo Chigi and saying it would be a mistake to bring the conflict into the Mediterranean. Italy also supplies Ukraine, and the sea she names is the one Italy lies in.",
+              "articleIds": [
+                "n-181cc445c717a0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Iran, ships and failed talks",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Washington on Israel",
+              "text": "Al Jazeera, Sud Ouest and Nieuws.nl report Trump saying Israel should not attack Iran before a new government is formed; Sud Ouest adds that Gadi Eisenkot welcomed the call. Al Jazeera runs it in the same headline as a tanker hit in the Strait of Hormuz.",
+              "articleIds": [
+                "n-eb5f62bb1722da",
+                "n-76aeb44601bb22",
+                "n-fa99098eb8ba7a",
+                "n-e7cca206c7b1f9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Ships and talks",
+              "text": "Izvestia reports the Russian army hitting a vessel carrying military cargo for Ukraine in the Black Sea. Lenta reports Zelensky announcing the failure of negotiations, and UNIAN carries a Kremlin statement on a new round.",
+              "articleIds": [
+                "n-354f44b7232ca2",
+                "n-abfdcb9d8fe30a",
+                "n-0897c2f3d2fae9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Limits set by the suppliers",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "Limits drawn by exposure",
+              "text": "In each case the state that supplies weapons or money says publicly where or when its side may not fight. The German and Italian limits follow their own seas; the American one follows the timing of Israeli politics and Washington's dealings with Tehran. With the Ukraine talks reported failed, these conditions are doing some of the work an agreement would have done.",
+              "articleIds": [
+                "n-dc011adbef4278",
+                "n-181cc445c717a0",
+                "n-eb5f62bb1722da",
+                "n-abfdcb9d8fe30a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f6",
+              "label": "From who fired to who can stop it",
+              "text": "Yesterday's edition followed strikes that arrived with nobody claiming them. A backer's warning works only once the attacker is named, and Merz has now named Ukraine. The country hit is no longer the only one with a stake in attribution; so is the country that supplied the weapon.",
+              "articleIds": [
+                "n-dc011adbef4278"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "suez-1956"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "Three different requests",
+              "text": "Merz's warning concerns attacks near Germany, Meloni's statement does not name Ukraine at all, and Trump's condition is about Israel's coalition politics, not geography. What they do not share is a reason: one is about a sea, one about a region, one about a calendar. Public restraint of a client is also old: Eisenhower at Suez in 1956, Washington with Israel in 1991, the US limits on Ukraine's missiles from 2022 to 2024. The join may be one day on which three leaders spoke about where fighting should stop.",
+              "articleIds": [
+                "n-181cc445c717a0",
+                "n-76aeb44601bb22"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "DRONES / SHIPPING / SANCTIONS",
+          "text": "The war at sea that Merz and Meloni now want kept from their coasts was built after February 2022. Ukraine, with almost no navy, sank the cruiser Moskva in April 2022 and used sea drones to force much of Russia's Black Sea Fleet to move east from Sevastopol by 2024. Western sanctions and the oil price cap of December 2022 produced a fleet of old tankers carrying Russian oil through the Baltic and the Mediterranean, and those ships became targets in turn. In June 2025 drones launched from lorries hit bombers deep inside Russia, and in the same month American bombers struck Iran's Fordow site. The Black Sea strike Izvestia reports today and the tanker hit near Hormuz belong to that shift: both wars now meet the rest of the world's trade on ships, where any coastal state that arms one side is also exposed to it.",
+          "trajectoryIds": [
+            "spiderweb-2025",
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "RED LINES / PROXIES / RESTRAINT",
+          "text": "Since 2008 the large powers have mostly fought through others and have had to manage the others' choices. Russia's wars in Georgia in 2008 and Crimea in 2014 were answered with sanctions, not troops. In Syria after 2013 outside powers armed sides and argued in public about red lines. From November 2023 the Houthis attacked Red Sea shipping and a Western naval coalition escorted ships before striking back. Washington limited where Ukraine could use American weapons inside Russia from 2022 and lifted the limit on long-range missiles in November 2024. In April 2024, after Iran's first direct strike on Israel, Biden publicly urged Israel to limit its reply. Trump's statement today belongs to that line of public conditions. Grégoire Chamayou's A Theory of the Drone describes weapons that let a side fight without being hit back; for the side using them, its supplier's conditions are often the main limit left.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "theory-of-the-drone"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "COALITIONS / CLIENTS / ENLARGEMENT",
+          "text": "After 1989, restraining a client became a way of holding coalitions together. In January 1991, as Iraqi Scud missiles fell on Israel, the United States persuaded Israel not to reply so that Arab states stayed in the coalition, and sent Patriot batteries instead. NATO's enlargement in 1999 and 2004 brought Poland and the Baltic states in and turned most of the Baltic coast into allied territory. The assumption of those years was that the allies would set the rules for wars elsewhere and not be exposed to them. The 2003 invasion of Iraq removed Iran's main enemy and opened the rivalry that Trump's warning to Israel, reported by Al Jazeera, now manages. Merz's warning to Ukraine about the Baltic is the first sign in these headlines that a sea made allied in this period is where the client's war now arrives.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "PATRONS / SEA LANES / LAW OF WAR",
+          "text": "The postwar order gave patrons both the means and the habit of overruling their clients. In November 1956 Eisenhower forced Britain, France and Israel to halt at Suez by pressing on Britain's currency, the clearest case of a backer ending its own side's operation. In 1951 Truman dismissed MacArthur for pressing to widen the Korean war. In the Iran-Iraq tanker war of 1984 to 1988 the United States reflagged and escorted Kuwaiti tankers, treating free passage of oil as its own interest. The Geneva Conventions of 1949 and the law of the sea agreed in 1982 set the rules on attacking merchant ships that every side now cites. Today's headlines show the Suez pattern at a lower level: Germany and Italy telling the state they arm what they will not accept near their coasts, without yet saying what they would do if it is ignored.",
+          "trajectoryIds": [
+            "suez-1956",
+            "geneva-1949"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-dc011adbef4278",
+        "n-181cc445c717a0",
+        "n-eb5f62bb1722da",
+        "n-76aeb44601bb22",
+        "n-fa99098eb8ba7a",
+        "n-e7cca206c7b1f9",
+        "n-354f44b7232ca2",
+        "n-abfdcb9d8fe30a",
+        "n-0897c2f3d2fae9"
+      ]
+    },
+    {
+      "id": "former-rulers-and-their-judges",
+      "line": "Courts now reach former rulers at home and abroad, and the fight has moved from the verdicts to the judges who give them.",
+      "kicker": "IMMUNITY / JUDICIAL INDEPENDENCE / RETALIATION",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A French minister or a senior Les Républicains or Rassemblement National figure publicly attacks the judges who upheld Sarkozy's sentence.",
+          "by": "2026-12-14",
+          "because": "If the fight has moved from verdicts to judges, the reaction to a second ruling against a former president should aim at the bench rather than the evidence.",
+          "id": "20261130T152443-former-rulers-and-their-judges-1"
+        },
+        {
+          "what": "South Korea's National Assembly formally tables or votes on a motion to impeach Chief Justice Cho Hee-dae.",
+          "by": "2026-12-21",
+          "because": "The join expects those in power to press on against judges despite the judges' collective objection, rather than drop the move.",
+          "id": "20261130T152443-former-rulers-and-their-judges-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is Italy under Silvio Berlusconi, prosecuted in many cases from 1994, who called the magistrates politicised and passed laws to protect himself; he was convicted of tax fraud in 2013 and expelled from the Senate, but the attacks on judges outlasted him. The present differs in two ways: an international court is trying a former head of state from a country that left it in 2019, and the pressure on that court comes from a foreign government's sanctions rather than a domestic party.",
+        "paths": [
+          {
+            "name": "Verdicts stand, judges are pressed",
+            "weight": "favoured",
+            "text": "Over the next six months Sarkozy's case goes to the Court of Cassation and stands or is narrowed, Duterte's trial continues, and the pressure lands on judges instead: further US measures against the ICC and a Korean impeachment motion or bill on how the Supreme Court is staffed. Favoured because in each case the verdict is hard to undo on appeal, so those who object gain more by acting on the court.",
+            "sign": "A government or party announces a measure aimed at named judges rather than at a ruling."
+          },
+          {
+            "name": "Legislatures change the courts",
+            "weight": "possible",
+            "text": "Korea's ruling majority impeaches the chief justice or enlarges the Supreme Court within months, and other majorities copy the move. Less likely than the first path because the judges' joint statement and the opposition's support raise the political cost.",
+            "sign": "Korea's National Assembly passes a bill changing the number or appointment of Supreme Court justices."
+          },
+          {
+            "name": "Former rulers walk free",
+            "weight": "unlikely",
+            "text": "The Court of Cassation quashes the Sarkozy conviction or the ICC suspends the Duterte case. Unlikely within a year because cassation reviews law rather than facts and the Duterte trial has already opened.",
+            "sign": "Sarkozy's conviction is annulled or the ICC suspends the Duterte trial."
+          }
+        ],
+        "decade": "Over ten years more former heads of state will be tried, and the deciding fights will be over who appoints, impeaches and sanctions judges, so a court's independence will be argued over as openly as an election result."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "A Paris appeal court upheld Nicolas Sarkozy's five-year sentence in the Libya financing case, Rodrigo Duterte pleaded not guilty at the International Criminal Court, the court's president Tomoko Akane again criticised US sanctions on it, Korea's judges' representatives opposed the ruling party's move to impeach Chief Justice Cho Hee-dae, and Lebanon arrested a former Syrian general wanted by France. In each, a court is reaching someone who once held power, or is being reached by those who hold it now. Trials of former rulers are no longer the surprise. What is being contested is the standing of the judges, through sanctions from abroad and impeachment at home.",
+      "events": [
+        {
+          "label": "Sarkozy's five-year sentence upheld on appeal",
+          "articleIds": [
+            "n-7fbab24d038618",
+            "n-614e1380e5a748",
+            "n-3b872c4616d558",
+            "n-348d663661c8b9"
+          ]
+        },
+        {
+          "label": "Duterte's ICC trial opens",
+          "articleIds": [
+            "n-e894a0a75b3caa",
+            "n-46250007709d07",
+            "n-9819c090a4b2a5",
+            "n-15561cd5e5ea07",
+            "n-212dff5df3ec50"
+          ]
+        },
+        {
+          "label": "ICC president criticises US sanctions",
+          "articleIds": [
+            "n-d4729353fd7fb7"
+          ]
+        },
+        {
+          "label": "Korean judges oppose chief justice impeachment",
+          "articleIds": [
+            "n-8b3dbae4ea2f9d",
+            "n-0a48cf291f1005",
+            "n-998511b160265b"
+          ]
+        },
+        {
+          "label": "Lebanon holds Syrian general for France",
+          "articleIds": [
+            "n-6314c63343cb3f"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Former rulers in court",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Sarkozy's appeal fails",
+              "text": "Anadolu, in its Albanian service, reports the Paris Court of Appeal upholding the five-year sentence for Nicolas Sarkozy in the Libya financing case; Walla leads on 'conspiracy to commit crime'. L'Est Républicain and the Niagara Falls Review framed the day beforehand as whether he returns to prison.",
+              "articleIds": [
+                "n-7fbab24d038618",
+                "n-614e1380e5a748",
+                "n-3b872c4616d558",
+                "n-348d663661c8b9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Duterte pleads not guilty",
+              "text": "The Straits Times, WSLS and This is Oxfordshire report Duterte's trial over his drug crackdown opening at the ICC and his plea of not guilty to crimes against humanity. O Globo explains how the drug war took him to The Hague, and NPR asks whether the trial can restore faith in international justice.",
+              "articleIds": [
+                "n-e894a0a75b3caa",
+                "n-46250007709d07",
+                "n-9819c090a4b2a5",
+                "n-15561cd5e5ea07",
+                "n-212dff5df3ec50"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f3",
+              "label": "A French warrant served in Lebanon",
+              "text": "Arab News carries an AFP report that Lebanon has arrested a former Syrian general wanted by France. A French court's warrant reached an official of another country's former government through a third country's police.",
+              "articleIds": [
+                "n-6314c63343cb3f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Judges under pressure",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "Sanctions on the court",
+              "text": "47NEWS reports ICC president Tomoko Akane criticising US sanctions on the court again at its meeting of member states, where the re-election of judges was also on the agenda. The court trying Duterte is itself working under measures from a state that is not a party to it.",
+              "articleIds": [
+                "n-d4729353fd7fb7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f5",
+              "label": "Korea's judges speak together",
+              "text": "Herald Kyungje and Newspim report judges' representatives opposing what they call the unjust impeachment of Chief Justice Cho Hee-dae. Newspim reports the opposition applauding judicial independence and the ruling party regretting that the chief justice is being shielded, and asks whether a collective backlash by judges will spread.",
+              "articleIds": [
+                "n-8b3dbae4ea2f9d",
+                "n-0a48cf291f1005",
+                "n-998511b160265b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "From the verdict to the judge",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "The same move in two places",
+              "text": "Where a verdict is hard to overturn on appeal, those who object act on the people who give it. Washington's sanctions on the ICC and the Korean majority's impeachment move are different tools with the same target: the standing of the judge rather than the reasoning of the ruling. The headlines do not give the grounds for the Korean motion; the ruling party's complaint, as Newspim reports it, is that the chief justice is being protected.",
+              "articleIds": [
+                "n-d4729353fd7fb7",
+                "n-998511b160265b"
+              ],
+              "bookIds": [
+                "how-democracies-die"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f7",
+              "label": "Reach no longer depends on home",
+              "text": "Duterte was tried away from a country that had left the court, and a Syrian general was arrested for France in Lebanon. Because courts can now reach former officials outside their own states, the pressure on courts has become international too, which is why a sanction from Washington is part of the same story as a French appeal ruling.",
+              "articleIds": [
+                "n-6314c63343cb3f",
+                "n-15561cd5e5ea07",
+                "n-7fbab24d038618"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "pinochet-1998"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f8",
+              "label": "Different courts, different fights",
+              "text": "Sarkozy was tried by his own country's ordinary courts, and no government is reported attacking the Paris judges. The US sanctions on the ICC predate the Duterte trial and were not imposed over it. Korea's dispute is a domestic contest between a parliamentary majority and the judiciary. What these do not share is a defendant, a government or a reason. Attacks on judges are also old: Berlusconi from 1994, Poland's government from 2015, Israel's in 2023. The join may only be a day on which several court stories coincided.",
+              "articleIds": [
+                "n-7fbab24d038618"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "SANCTIONS / ARRESTS / FORMER LEADERS",
+          "text": "The years since 2020 put former leaders in the dock at a pace not seen before, and in the same years governments began to act against the judges. Rodrigo Duterte was arrested in Manila in March 2025 and flown to The Hague. Nicolas Sarkozy became, in October 2025, the first former French head of state imprisoned since Philippe Pétain, and was released pending the appeal now decided against him. Jair Bolsonaro, whose supporters stormed the three powers in Brasília in January 2023, was convicted by Brazil's Supreme Court in September 2025. The counter-move came from Washington: in 2025 the United States sanctioned the ICC's prosecutor and several of its judges, and in July sanctioned the Brazilian justice running Bolsonaro's case, Alexandre de Moraes. Tomoko Akane's renewed complaint, reported by 47NEWS today, is about measures that began then. The pattern of this decade is that a verdict against a former ruler is followed by action against the person who gave it.",
+          "trajectoryIds": [
+            "brasilia-2023",
+            "washington-2021"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "POPULISM / REFEREES / MAJORITIES",
+          "text": "After 2008, elected governments that lost patience with courts learned to change them rather than defy them. Steven Levitsky and Daniel Ziblatt called this capturing the referees in How Democracies Die (2018). Hungary's Fidesz rewrote the constitution in 2011 and lowered judges' retirement age, which the EU's Court of Justice ruled against in 2012. Poland's Law and Justice government reshaped the Constitutional Tribunal from 2015 and drew EU fines of a million euros a day in 2021. Israel's government passed a law limiting the Supreme Court's review in 2023 while the prime minister was on trial, and the court struck it down in January 2024. Korea used its constitutional tools on presidents: Park Geun-hye was impeached in 2017 and jailed, and Yoon Suk Yeol was removed in 2025. The judges quoted by Newspim today are answering a majority that now points the same tool at the bench.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "how-democracies-die"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "TRIBUNALS / UNIVERSAL JURISDICTION / EXTRADITION",
+          "text": "The end of the Cold War made it possible to try former rulers away from home. The UN set up tribunals for Yugoslavia in 1993 and Rwanda in 1994; Slobodan Milošević was handed to The Hague in 2001 and died in 2006 before a verdict. Korea sentenced two former presidents, Chun Doo-hwan and Roh Tae-woo, in 1996. In October 1998 London police arrested Augusto Pinochet on a Spanish judge's warrant, and the idea that a national court could reach another country's former leader took hold. The Rome Statute was signed the same year and the ICC opened in 2002. France built one of the most active practices of universal jurisdiction, and in May 2024 a Paris court convicted three senior Syrian officials in their absence. The Arab News report that Lebanon has arrested a former Syrian general wanted by France is that practice reaching a defendant in person.",
+          "trajectoryIds": [
+            "pinochet-1998",
+            "icc-2002",
+            "chun-1996"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "NUREMBERG / SOVEREIGNTY / IMMUNITY",
+          "text": "The order built after 1945 gave two answers to the question of who judges a ruler, and they still pull against each other. Nuremberg in 1945 and 1946 established that leaders could be tried for acts of state, and Hannah Arendt's Eichmann in Jerusalem (1963) argued that such trials judge individuals, not history. Against that, the UN Charter rested on the sovereign equality of states and the immunity of their heads. France tried Philippe Pétain in 1945; his death sentence was commuted, and no former French head of state was imprisoned again until Sarkozy. West Germany tried its own citizens for Auschwitz from 1963, and Argentina tried its juntas in 1985. Each of those courts acted with a government behind it. Today's headlines show courts acting against a government's wishes, Washington's at The Hague and the ruling party's in Seoul.",
+          "trajectoryIds": [
+            "nuremberg-1945",
+            "frankfurt-1963",
+            "juntas-1985"
+          ],
+          "bookIds": [
+            "eichmann-in-jerusalem"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-7fbab24d038618",
+        "n-614e1380e5a748",
+        "n-3b872c4616d558",
+        "n-348d663661c8b9",
+        "n-e894a0a75b3caa",
+        "n-46250007709d07",
+        "n-9819c090a4b2a5",
+        "n-15561cd5e5ea07",
+        "n-212dff5df3ec50",
+        "n-6314c63343cb3f",
+        "n-d4729353fd7fb7",
+        "n-8b3dbae4ea2f9d",
+        "n-0a48cf291f1005",
+        "n-998511b160265b"
+      ]
+    },
+    {
+      "id": "energy-costs-carried-by-states",
+      "line": "Cheaper oil reaches the pump within weeks, but not the power bill, so households keep falling behind and states keep paying.",
+      "kicker": "NETWORKS / ARREARS / SUBSIDY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A government or energy regulator in Europe, Australia or New Zealand bans or pauses disconnections of households for unpaid power or gas bills.",
+          "by": "2026-12-21",
+          "because": "If the war's cost stays in power and gas bills while oil falls, arrears grow and the policy answer turns to disconnection rules, not pump prices.",
+          "id": "20261130T152443-energy-costs-carried-by-states-1"
+        },
+        {
+          "what": "A national energy regulator in Europe or Australasia says household electricity prices will rise from January, naming network or grid charges.",
+          "by": "2026-12-28",
+          "because": "The join holds that the network part of the bill does not follow oil down, so tariffs should hold or rise on grid costs as pump prices fall.",
+          "id": "20261130T152443-energy-costs-carried-by-states-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Britain in 2022 and 2023: wholesale gas prices peaked in August 2022 and fell by more than half by the spring, but the regulated price cap stayed high until July 2023, the government's Energy Price Guarantee paid tens of billions of pounds towards bills, and household energy debt kept rising into 2024. The present differs because the shock came through oil, shipping and Gulf LNG, and because spending on new power lines is a larger and growing share of the bill.",
+        "paths": [
+          {
+            "name": "Arrears grow through the winter",
+            "weight": "favoured",
+            "text": "From December to March pump prices stay lower while power and gas bills hold, and regulators report more households in arrears or on hardship plans; governments answer with one-off payments and disconnection rules rather than tariff cuts. Favoured because network and contract costs are fixed for the coming months and the support schemes already exist.",
+            "sign": "A regulator reports a rise in households behind on energy bills or disconnected."
+          },
+          {
+            "name": "Lines cancelled to hold bills",
+            "weight": "possible",
+            "text": "More governments, especially newly elected ones, delay or cancel transmission projects to keep network charges down, as Victoria has done. Possible because it buys short-term relief, but limited by renewable targets and by the need to connect new supply.",
+            "sign": "Another government delays or cancels a transmission line, citing its cost to bill payers."
+          },
+          {
+            "name": "Power bills follow oil down",
+            "weight": "unlikely",
+            "text": "Regulated household electricity tariffs fall sharply from January in step with oil. Unlikely because little power is made from oil, gas contracts and tariffs are set months ahead, and network costs are rising.",
+            "sign": "A regulator cuts household electricity tariffs and names lower oil prices as the reason."
+          }
+        ],
+        "decade": "As heating and cars move onto electricity over the next ten years, the power bill and the network behind it become the energy price households watch, and who pays for new lines becomes the argument pump prices used to be."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Croatia cut fuel prices for a fourth week running and unleaded in La Réunion fell below two euros, while in Australia more homes lost power over energy debts, the World Bank paid $361m into Jordan's electricity sector, Maharashtra's distributor MSEDCL planned a share sale of up to $1bn, and new transmission lines were halted by farmers in Haryana and scrapped by Victoria's new government. Since 21 November the notebook has gathered Italy's 2.4 million families in energy poverty, Taiwan's state refiner absorbing NT$35.73bn, New Zealanders losing control of power bills and a British audience scared to turn the heating on. Pump prices are set week by week from oil and follow it down; electricity and heating are priced through gas contracts, regulated tariffs and the cost of networks, so the war's price stays in them. The difference lands on households as arrears and on governments and lenders as support.",
+      "events": [
+        {
+          "label": "Pump prices cut week after week",
+          "articleIds": [
+            "n-8faaae458a1e3a",
+            "n-3d5e0965de7c85",
+            "n-1b026e63eca489"
+          ]
+        },
+        {
+          "label": "Homes cut off or cold over bills",
+          "articleIds": [
+            "n-0d6867a7b413a4",
+            "n-538827c80032c2",
+            "n-7b92fd49dc75d9",
+            "n-31ce94b33b5841",
+            "n-a0c9b0592b6c45"
+          ]
+        },
+        {
+          "label": "States and lenders pay for power",
+          "articleIds": [
+            "n-3b5e99a9d6daaf",
+            "n-dde3cf04e2a856",
+            "n-1de55add613c5f",
+            "n-0adf98c5a55c60"
+          ]
+        },
+        {
+          "label": "New power lines halted or scrapped",
+          "articleIds": [
+            "n-7875d7f0963143",
+            "n-ee217bab976f5e"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Fuel cheaper at the pump",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Weekly cuts",
+              "text": "Xinhua reports Croatia cutting fuel prices for the fourth consecutive week, and La Réunion La 1ère reports unleaded dropping below two euros on the island. The Bangkok Post reports OPEC+ putting off its contentious decision on production capacity. Where the state sets pump prices by formula, the fall in oil has reached drivers within a month.",
+              "articleIds": [
+                "n-8faaae458a1e3a",
+                "n-3d5e0965de7c85",
+                "n-1b026e63eca489"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Homes behind on power",
+          "fragments": [
+            {
+              "id": "f2",
+              "label": "Disconnections today",
+              "text": "The Katherine Times reports more Australian homes losing power as energy debts mount. It is the same day the pump price falls are reported in Croatia and La Réunion.",
+              "articleIds": [
+                "n-0d6867a7b413a4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f3",
+              "label": "A fortnight of arrears",
+              "text": "On 21 November Sky TG24 reported the Cgia's count of 2.4 million Italian families in energy poverty. On 27 November RNZ reported 60% of New Zealanders feeling less in control of power bills and El Comercio a health alert over cold houses in Asturias. On 28 November a BBC Question Time audience said it was scared to turn the heating on.",
+              "articleIds": [
+                "n-a0c9b0592b6c45",
+                "n-7b92fd49dc75d9",
+                "n-31ce94b33b5841",
+                "n-538827c80032c2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Who carries the gap",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "States and lenders pay",
+              "text": "The World Bank disbursed $361m for an electricity efficiency programme in Jordan, and BusinessLine reports MSEDCL planning a share sale of up to $1bn. Earlier, on 25 November, the Bournemouth Echo explained the £100 energy bill support payment, and on 21 November TVBS reported Taiwan's CPC had absorbed NT$35.73bn to keep pump prices frozen. The part of the energy bill that does not follow oil is being paid by budgets, lenders and share buyers as well as by households.",
+              "articleIds": [
+                "n-3b5e99a9d6daaf",
+                "n-dde3cf04e2a856",
+                "n-1de55add613c5f",
+                "n-0adf98c5a55c60"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f5",
+              "label": "The network is the fixed cost",
+              "text": "Punjab Kesari reports farmers in Jind halting work on a power transmission line after a week's sit-in, and ABC reports Victoria's newly elected government confirming it will scrap the VNI West line. The cost of building and running the grid is the part of the bill that oil prices do not touch, and building more of it now meets resistance from landholders and new governments.",
+              "articleIds": [
+                "n-7875d7f0963143",
+                "n-ee217bab976f5e"
+              ],
+              "bookIds": [
+                "shock-of-the-old"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "Different markets, different seasons",
+              "text": "Pump prices and household power are different markets, and most of these countries make little electricity from oil, so the lag may have nothing to do with the war. The Jind protest is about land and compensation for farmers, not bills, and the headline does not say why Victoria is scrapping VNI West. The Australian disconnections happen in early summer and reflect debt rather than heating. Croatia and La Réunion set fuel prices by formula and would move with any oil fall. What the events do not share is a single price: fuel, gas, power and network charges each move on their own rules.",
+              "articleIds": [
+                "n-7875d7f0963143",
+                "n-0d6867a7b413a4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "WAR / GAS / BILL SUPPORT",
+          "text": "The bills households cannot pay today were set in motion in 2021 and 2022. Gas prices rose as economies reopened, then Russia's invasion of Ukraine in February 2022 cut Europe's main supply. Governments paid on a scale not seen in peacetime: Britain's Energy Price Guarantee from October 2022, Germany's 200 billion euro shield, caps and tax cuts across the EU. Wholesale prices fell back in 2023, but tariffs, network charges and arrears did not return to where they had been. By these headlines a second shock followed the confrontation with Iran that American bombers opened at Fordow in June 2025: a war that closed the Strait of Hormuz and left state firms such as Taiwan's CPC absorbing the difference. The weekly cuts reported in Croatia show how fast the pump follows oil down; the arrears reported from Australia and Britain show how slowly the rest of the bill follows.",
+          "trajectoryIds": [
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "RENEWABLES / NETWORKS / UTILITY DEBT",
+          "text": "After 2008 the cost of electricity moved from fuel towards wires. Germany's decision in 2011, after Fukushima, to close its nuclear plants and expand renewables was paid for through a surcharge on household bills that peaked in 2017. In Australia network companies spent heavily on poles and wires from about 2009, and the competition regulator's 2018 inquiry found network charges the largest single part of household bills. India's state distributors piled up losses, and the UDAY scheme of 2015 moved much of their debt onto state budgets. Each country learned that building and keeping a network is a fixed cost that does not fall when fuel does. That is the background to today's two headlines on lines, the Jind farmers halting work and Victoria scrapping VNI West, and to MSEDCL seeking up to a billion dollars from share buyers.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "shock-of-the-old"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "PRIVATISATION / MARKETS / REGULATION",
+          "text": "The years after 1989 split electricity systems into parts and sold many of them. Britain privatised generation and supply from 1990. Victoria broke up its State Electricity Commission and sold the pieces between 1993 and 1999, and Australia's National Electricity Market opened in 1998. The EU's first electricity directive of 1996 began opening national markets, and India's Electricity Act of 2003 led state boards to be unbundled, which is how Maharashtra's MSEDCL came into being in 2005. Karl Polanyi argued in The Great Transformation (1944) that markets in essentials push society to bring them back under control, and the reversals since have followed that pattern: price caps, retail regulators, hardship rules. The disconnections reported by the Katherine Times are handled as a retailer's unpaid account, which is the form household power took in this period.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "great-transformation"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "OIL / ELECTRIFICATION / THE STATE",
+          "text": "After 1945 most governments treated electricity as a public service and oil as cheap. France created EDF in 1946, Britain nationalised its industry in 1948, and India set up state electricity boards under the Electricity (Supply) Act of 1948. Oil from the Gulf, secured by arrangements such as Roosevelt's meeting with Ibn Saud in February 1945, kept fuel cheap for a generation. The 1973 embargo ended that and taught governments to manage pump prices directly, through taxes, formulas and weekly or monthly ceilings, a history Daniel Yergin tells in The Prize. Croatia's frequent price setting and the regulated price in La Réunion descend from those formulas, which is why they pass a fall in oil on quickly. Electricity never had such a formula; its price was set by the cost of building and running the system, and still is.",
+          "trajectoryIds": [
+            "quincy-1945",
+            "oil-embargo-1973"
+          ],
+          "bookIds": [
+            "the-prize"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "energy-costs-carried-by-states",
+      "built": {
+        "key": "energy-costs-carried-by-states",
+        "subject": "Households unable to pay energy bills while governments and state firms absorb fuel costs",
+        "firstSeen": "2026-11-21",
+        "days": 4
+      },
+      "articleIds": [
+        "n-8faaae458a1e3a",
+        "n-3d5e0965de7c85",
+        "n-1b026e63eca489",
+        "n-0d6867a7b413a4",
+        "n-a0c9b0592b6c45",
+        "n-7b92fd49dc75d9",
+        "n-31ce94b33b5841",
+        "n-538827c80032c2",
+        "n-3b5e99a9d6daaf",
+        "n-dde3cf04e2a856",
+        "n-1de55add613c5f",
+        "n-0adf98c5a55c60",
+        "n-7875d7f0963143",
+        "n-ee217bab976f5e"
+      ]
+    },
+    {
+      "id": "rental-rules-shift-costs",
+      "line": "Nine days of housing rules show help going through the tax on owners and buyers, which does not reach people who rent.",
+      "kicker": "PROPERTY TAX / OWNERSHIP / TENANCY",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "South Korea's National Assembly passes the comprehensive property tax change for one-home owners in a plenary vote.",
+          "by": "2026-12-14",
+          "because": "The join holds that housing help is now delivered through owners' tax, so the committee's relief should become law rather than stall.",
+          "id": "20261130T152443-rental-rules-shift-costs-1"
+        },
+        {
+          "what": "Spain's PP and Vox announce a governing agreement that includes a tax cut or exemption for home buyers.",
+          "by": "2026-12-28",
+          "because": "If the incoming government follows the pattern, its first housing commitment in a pact should be buyer tax relief rather than a rent measure.",
+          "id": "20261130T152443-rental-rules-shift-costs-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Spain had an income tax deduction for buying a main home for decades; Rajoy's PP government ended it for new buyers from January 2013, after a bubble that economists linked partly to it. Britain's Help to Buy, from 2013 to 2023, was found by the National Audit Office to have helped many people who could have bought anyway. The present differs because relief is now aimed at the young and at new homes, in markets where Seoul prices are falling and Spain's argument is about rents.",
+        "paths": [
+          {
+            "name": "Relief passes, rents untouched",
+            "weight": "favoured",
+            "text": "Within six months Korea enacts the owners' tax change and Spain's new government legislates buyer tax breaks, while the rent caps allowed under Spain's 2023 law are left unused or rolled back. Favoured because tax relief can be passed quickly by a new majority and is what both governments have committed to, while rent rules need regions and courts.",
+            "sign": "Spain's new housing minister announces a buyer tax measure before any rent measure."
+          },
+          {
+            "name": "Courts keep rent rules alive",
+            "weight": "possible",
+            "text": "Regional governments or courts defend existing rent caps in Spain, and Korea's Constitutional Court rules on the rental tax benefit, keeping tenancy rules in play. Possible because the cases and regional powers already exist.",
+            "sign": "A court rules on a rent cap or a rental tax benefit in Spain or Korea."
+          },
+          {
+            "name": "The state builds for renters",
+            "weight": "unlikely",
+            "text": "A government announces a large public rental programme with money attached. Unlikely because budgets are tight and the new majorities campaigned on ownership.",
+            "sign": "A government announces tens of thousands of public rental homes with a budget line."
+          }
+        ],
+        "decade": "If help keeps going through owners' and buyers' tax, over ten years the gap between those who own and those who rent will shape politics in rich cities more than the gap between incomes."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "South Korea's parliamentary committee passed a differentiated comprehensive property tax for one-home owners as apartment prices fell along the Han River, Spain's incoming prime minister set out tax exemptions for young buyers and new homes, students in Rome's San Lorenzo protested against speculation at a private student residence, and Canada's federal homelessness plan left Nova Scotia unsure who pays the running costs. Over the days the notebook has followed since 22 November, Spain's campaign set a 60% purchase tax cut against a call to expropriate funds' homes, and Korea sent a rental tax benefit to the Constitutional Court. Where governments acted, they acted through the tax owners and buyers pay, which helps those who already own or can borrow. Tenants and the homeless appear in the same headlines as protesters, or as a bill one level of government leaves to another.",
+      "events": [
+        {
+          "label": "Korea eases property tax for one-home owners",
+          "articleIds": [
+            "n-b2d021ccecc43a",
+            "n-daafffc4daae95",
+            "n-8e6f811fde9b1a",
+            "n-096e1bb8562001"
+          ]
+        },
+        {
+          "label": "Seoul prices fall as listings pile up",
+          "articleIds": [
+            "n-2fd7b46e6ecd65",
+            "n-2cb9d9fb5e0ed3"
+          ]
+        },
+        {
+          "label": "Spain's winners promise buyers tax breaks",
+          "articleIds": [
+            "n-97be20e37e3168",
+            "n-d614684fb686ce",
+            "n-409b4615744901"
+          ]
+        },
+        {
+          "label": "Renters and homeless left to protest",
+          "articleIds": [
+            "n-0ecda35dd91ca6",
+            "n-3df957e426ee54",
+            "n-851361a332eedc"
+          ]
+        },
+        {
+          "label": "Rules aimed at landlords and the state",
+          "articleIds": [
+            "n-37a2f87882e178",
+            "n-ccf136db78ff27"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Tax relief for owners and buyers",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Korea's committee vote",
+              "text": "Herald Kyungje reports a differentiated comprehensive property tax for one-home owners passing committee, a rule recognising up to four years of unavoidable non-residence, and tax officials judging joint ownership for couples. It also reports an argument over a celebrity's 60.56 million won property tax bill. On 22 November Financial News reported a time-limited tax benefit for registered rentals going to the Constitutional Court.",
+              "articleIds": [
+                "n-b2d021ccecc43a",
+                "n-daafffc4daae95",
+                "n-8e6f811fde9b1a",
+                "n-096e1bb8562001"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Spain's offer to buyers",
+              "text": "Globes reports the plan of Spain's new prime minister: tax exemptions for young people and new homes. On 24 November El Comercio reported the PP's lead candidate in Asturias promising a 60% tax cut on home purchases, and Sumar's Pablo Bustinduy calling for expropriating homes from vulture funds. The side offering tax relief won.",
+              "articleIds": [
+                "n-97be20e37e3168",
+                "n-d614684fb686ce",
+                "n-409b4615744901"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Renters and the homeless",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Outside the relief",
+              "text": "Corriere della Sera reports a flash protest by students at the Social Hub residence in Rome's San Lorenzo, under the slogan 'Enough speculation'. CBC reports a federal homelessness plan that leaves Nova Scotia's operating bill in question. On 28 November Observador reported a Coimbra official saying a housing encampment was a right the council does not limit.",
+              "articleIds": [
+                "n-0ecda35dd91ca6",
+                "n-3df957e426ee54",
+                "n-851361a332eedc"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Why tax is the tool",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "Falling prices, owners' tax",
+              "text": "Hankyoreh reports apartment price falls spreading along the Han River, and on 28 November Herald Kyungje reported Gangnam listings tripled in a year with no calls. When prices fall, easing the tax on owners supports them; when a new majority arrives, as in Spain, a tax break is the quickest thing it can pass. Rent and supply rules need regions, courts and years, so over these nine days the tax on owners and buyers has been where governments moved first.",
+              "articleIds": [
+                "n-2fd7b46e6ecd65",
+                "n-2cb9d9fb5e0ed3",
+                "n-b2d021ccecc43a",
+                "n-97be20e37e3168"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "Other rules point the other way",
+              "text": "On 28 November Greece activated a body to buy homes and re-let them to vulnerable households, and on 25 November Handelsblatt reported a new compulsory insurance for German landlords; both put costs on the state or on owners, not relief. Korea's change is differentiated and may raise tax on owners of several homes, and Spain's plan is not yet law. The Rome protest is about one private residence and Nova Scotia's question is about homelessness funding, not tax. What the events do not share is a housing system: Korea's jeonse market, Spain's owners and Canada's provinces work by different rules, and the sample leans on Korean and Spanish outlets.",
+              "articleIds": [
+                "n-37a2f87882e178",
+                "n-ccf136db78ff27"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "RATES / PRICES / RENT CAPS",
+          "text": "Low interest rates in 2020 and 2021 pushed house prices up across rich countries, and the rate rises from 2022 then cut what buyers could borrow. Korea's government raised the comprehensive real estate holding tax sharply in 2020 and 2021, and the next government cut it in 2022 and 2023, so the tax has moved with each change of power. Spain passed its first national housing law in May 2023, letting regions cap rents in stressed areas, and Catalonia applied caps from March 2024; the law belonged to the coalition that has now lost office. By these headlines Seoul's prices are falling along the Han River and Gangnam listings have tripled. The committee vote reported by Herald Kyungje, easing the tax for one-home owners, is the latest change in a tax that each government since 2020 has raised or cut, and the first test of whether Spain's incoming government treats its rent law the same way.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CRASH / FORECLOSURE / FUNDS",
+          "text": "The crash of 2008 ended Spain's building boom with millions of empty or unfinished homes and hundreds of thousands of foreclosures. The Platform for People Affected by Mortgages began in 2009, the indignados camped in Puerta del Sol in May 2011, and both fed the parties that later entered government. The state's bad bank, SAREB, created in 2012, and the banks sold homes and loans to investment funds; in 2013 Madrid sold social housing to a Blackstone vehicle. These are the vulture funds Bustinduy proposed to expropriate, as El Comercio reported on 24 November. In 2013 Rajoy's PP government ended the income tax deduction for buying a main home. Adam Tooze's Crashed traces how a mortgage crisis became a decade of politics; Spain's election shows its housing part still being fought, now with the PP back on the side of tax relief for buyers.",
+          "trajectoryIds": [
+            "lehman-2008",
+            "sol-2011"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "FINANCE / DEREGULATION / RENTS",
+          "text": "After 1989 housing became the main place households kept savings and banks lent money. Spain's 1998 land law opened more land to building, and a lending boom followed the euro in 1999. Italy's 1998 rent law replaced the fixed fair rents of 1978 with freely agreed contracts, the regime the students outside Rome's San Lorenzo residence now rent under. Korea's 1997 crisis and IMF programme was followed by a property boom in Seoul, and in 2005 Roh Moo-hyun's government introduced the comprehensive real estate holding tax to cool it; from then on taxing owners was the lever Korean governments pulled, in either direction. In Canada, Ottawa stopped funding most new social housing in 1993 and passed administration to the provinces in the years after, which is why a federal homelessness plan still leaves Nova Scotia asking who pays to run it.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "OWNERSHIP / WELFARE STATE / FAMILY",
+          "text": "The postwar settlement divided rich countries into those that housed people by renting and those that housed them by owning. Britain, the Netherlands and Sweden built large public rental sectors. Spain went the other way: in 1957 the housing minister José Luis Arrese said the regime wanted a country of owners, not proletarians, and by the 2000s more than eight in ten Spanish households owned their home. Italy's INA-Casa plan of 1949 built for ownership as well as rent. In South Korea the Gangnam apartment blocks built from the 1970s became the family's main asset, with the jeonse deposit system tying tenants' savings to owners' loans. Tony Judt's Postwar shows welfare states that differed most from country to country in housing. Where ownership was the postwar promise, tax relief for owners and buyers remains the first response, which is the choice Spain's incoming government is making.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "rental-rules-shift-costs",
+      "built": {
+        "key": "rental-rules-shift-costs",
+        "subject": "Rules moving housing costs between owners, buyers, tenants and the state, and disputes over them",
+        "firstSeen": "2026-11-22",
+        "days": 4
+      },
+      "articleIds": [
+        "n-b2d021ccecc43a",
+        "n-daafffc4daae95",
+        "n-8e6f811fde9b1a",
+        "n-096e1bb8562001",
+        "n-97be20e37e3168",
+        "n-d614684fb686ce",
+        "n-409b4615744901",
+        "n-0ecda35dd91ca6",
+        "n-3df957e426ee54",
+        "n-851361a332eedc",
+        "n-2fd7b46e6ecd65",
+        "n-2cb9d9fb5e0ed3",
+        "n-37a2f87882e178",
+        "n-ccf136db78ff27"
+      ]
+    }
+  ]
+}
