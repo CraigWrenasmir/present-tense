@@ -1,0 +1,2239 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-02T08:10:17Z",
+  "newsGeneratedAt": "2026-12-02T07:58:57Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-11-30T15:24:43Z",
+  "usage": {
+    "input": 97776,
+    "output": 80828,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-becfe95f0cadd5",
+      "title": "بمليار دولار.. النفط الإيراني يتسلل عبر الحصار الأميركي - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Worth $1 billion: Iranian oil slips through the US blockade - Al-Anba Online",
+      "url": "https://anbaaonline.com/news/350844",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-02T06:07:07Z",
+      "seenAt": "2026-12-02T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-03414f45f3eaf0",
+      "title": "أساليب إيران الجديدة لكسر الحصار عنها - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Iran's new methods to break the blockade on it - Al-Anba Online",
+      "url": "https://anbaaonline.com/news/350839",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-02T06:00:34Z",
+      "seenAt": "2026-12-02T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-2a4b61e261678d",
+      "title": "صحيفة \"وول ستريت جورنال\": إيران تستخدم طرقًا بحرية وبرية لتمرير النفط والوقود لخرق الحصار الأميركي - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Wall Street Journal: Iran uses sea and land routes to move oil and fuel to break the US blockade - Al-Anba Online",
+      "url": "https://anbaaonline.com/news/350836",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-02T05:53:56Z",
+      "seenAt": "2026-12-02T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-588c64f7de20fd",
+      "title": "一艘伊朗散货船在安扎利港沉没，已有15人失踪",
+      "titleEnglish": "Iranian bulk carrier sinks at Anzali port, 15 people missing",
+      "url": "https://news.bjd.com.cn/2026/12/02/12051735.shtml",
+      "publisher": "京报网",
+      "publisherDomain": "news.bjd.com.cn",
+      "publishedAt": "2026-12-02T07:24:07Z",
+      "seenAt": "2026-12-02T07:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-17f4c4b82c561d",
+      "title": "إيران.. مباحثات بين ترمب وآيزنكوت بشأن طهران وانفجار 3 ناقلات نفط في هرمز",
+      "titleEnglish": "Iran: talks between Trump and Eisenkot over Tehran and explosion of 3 oil tankers in Hormuz",
+      "url": "https://www.aljazeera.net/news/liveblog/2026/12/1/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%A8%D9%87%D8%B1%D9%85%D8%B2?update=10184432",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-01T16:47:00Z",
+      "seenAt": "2026-12-01T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-4144de9c822c44",
+      "title": "صحيفة عمون : النفط يقفز نحو 5% مع تصاعد المخاوف بشأن الملاحة في مضيق هرمز",
+      "titleEnglish": "Ammon News: Oil jumps around 5% as concerns over navigation in the Strait of Hormuz escalate",
+      "url": "https://www.ammonnews.net/article/1049367",
+      "publisher": "وكالة عمون الاخبارية",
+      "publisherDomain": "ammonnews.net",
+      "publishedAt": "2026-12-01T22:47:00Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Jordan",
+      "sourceCountryCode": "JO",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31,
+      "sourceLon": 36,
+      "language": "ar"
+    },
+    {
+      "id": "n-c2a70de66b16df",
+      "title": "النفط يواصل ارتفاعه - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Oil continues to rise - Al-Anba Online",
+      "url": "https://anbaaonline.com/news/350830",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-02T05:46:40Z",
+      "seenAt": "2026-12-02T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-8e9e8cb33851d4",
+      "title": "Каллас сообщила о высадке военных ЕС на танкер без флага в Аравийском море",
+      "titleEnglish": "Kallas reports EU military boarding of a flagless tanker in the Arabian Sea",
+      "url": "https://lenta.ru/news/2026/12/02/kallas-soobschila-o-vysadke-voennyh-es-na-tanker-bez-flaga-v-araviyskom-more/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-01T23:17:00Z",
+      "seenAt": "2026-12-01T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-9010e0edd95478",
+      "title": "Ölpreis: Warum Diesel und Benzin trotz Ölpreisverfall teuer bleiben dürften",
+      "titleEnglish": "Oil price: why diesel and petrol are likely to stay expensive despite the oil price fall",
+      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/oelpreis-warum-diesel-und-benzin-trotz-oelpreisverfall-teuer-bleiben-duerften/100273075.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-12-01T16:30:00Z",
+      "seenAt": "2026-12-01T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-0d8bc36cd82c49",
+      "title": "Diesel S-10 acumula alta de 18% em 2026 apesar de recuo de 0,8% em novembro, mostra pesquisa - Diário do Grande ABC",
+      "titleEnglish": "S-10 diesel accumulates 18% rise in 2026 despite 0.8% drop in November, survey shows - Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4371829/diesel-s-10-acumula-alta-de-18-em-2026-apesar-de-recuo-de-0-8-em-novembro-mostra-pesquisa",
+      "publisher": "Jornal Diário do Grande ABC",
+      "publisherDomain": "dgabc.com.br",
+      "publishedAt": "2026-12-01T16:38:00Z",
+      "seenAt": "2026-12-01T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-d55e2fce70606a",
+      "title": "¿La plata que le falta a la Ley de Rescate está en el diésel? Subsidios le cuestan casi $14 billones al año al país",
+      "titleEnglish": "Is the money missing from the Rescue Law in diesel? Subsidies cost the country almost $14 trillion a year",
+      "url": "https://www.elcolombiano.com/negocios/subsidio-diesel-ley-de-rescate-colombia-costo-fiscal-ED44300411",
+      "publisher": "El Colombiano",
+      "publisherDomain": "elcolombiano.com",
+      "publishedAt": "2026-12-01T20:19:05Z",
+      "seenAt": "2026-12-01T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-7b9ed3190a11c4",
+      "title": "« On se demande si on met de l’essence ou si on paie ses courses » : 250 manifestants à Périgueux contre la vie chère",
+      "titleEnglish": "« We wonder whether to buy petrol or pay for groceries »: 250 protesters in Périgueux against the high cost of living",
+      "url": "https://www.sudouest.fr/societe/greves-et-manifestations/on-se-demande-si-on-met-de-l-essence-ou-si-on-paie-ses-courses-250-manifestants-a-perigueux-contre-la-vie-chere-31741323.php",
+      "publisher": "SudOuest.fr",
+      "publisherDomain": "sudouest.fr",
+      "publishedAt": "2026-12-01T16:47:00Z",
+      "seenAt": "2026-12-01T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-27712d9008d3d1",
+      "title": "Houses of AL leaders set on fire in Narail after killing of two BNP men",
+      "titleEnglish": "Houses of AL leaders set on fire in Narail after killing of two BNP men",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/houses-al-leaders-set-fire-narail-after-killing-two-bnp-men-4329451",
+      "publisher": "The Daily Star",
+      "publisherDomain": "thedailystar.net",
+      "publishedAt": "2026-11-21T09:32:00Z",
+      "seenAt": "2026-11-21T09:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-a31954eebc5cc8",
+      "title": "Dozens of homes, shops torched amid tensions in Narail's Kalia",
+      "titleEnglish": "Dozens of homes, shops torched amid tensions in Narail's Kalia",
+      "url": "https://bdnews24.com/bangladesh/u1hpp02vxw",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2026-11-21T06:41:35Z",
+      "seenAt": "2026-11-21T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-4f31170d60de32",
+      "title": "What happened in Narail's Kalia? Here's what police say",
+      "titleEnglish": "What happened in Narail's Kalia? Here's what police say",
+      "url": "https://bdnews24.com/bangladesh/7k2e4f9ast",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2026-11-21T09:37:04Z",
+      "seenAt": "2026-11-21T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-2184238c86aa65",
+      "title": "যশোরে নির্মাণাধীন বিদ্যুৎ গ্রিডে পেট্রোল বোমা নিক্ষেপ, একটি বিস্ফোরিত",
+      "titleEnglish": "Petrol bomb thrown at under-construction power grid in Jashore; one exploded",
+      "url": "https://bangla.bdnews24.com/samagrabangladesh/hjkqfdknfo",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-11-30T06:44:59Z",
+      "seenAt": "2026-11-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-cda6284fb6a8e7",
+      "title": "গাইবান্ধায় পলাশবাড়ী থানার সামনে পেট্রোল বোমা সদৃশ বস্তু বিস্ফোরণ",
+      "titleEnglish": "Petrol Bomb-Like Object Explodes in Front of Palashbari Thana in Gaibandha",
+      "url": "https://bangla.bdnews24.com/samagrabangladesh/5klraf5htk",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-11-30T06:02:31Z",
+      "seenAt": "2026-11-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-6cd73806110911",
+      "title": "চট্টগ্রামে বাণিজ্য মেলায় ‘আগুন দেওয়ার চেষ্টা’, আটক ৩",
+      "titleEnglish": "'Attempt to set fire' at trade fair in Chattogram, 3 detained",
+      "url": "https://bangla.bdnews24.com/ctg/cvs4ar7mk6",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-11-30T06:30:34Z",
+      "seenAt": "2026-11-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-0701783a8f40b3",
+      "title": "‘राजनीतिक हिंसा की आग में’ फिर झुलसने लगा बंगलादेश!",
+      "titleEnglish": "\"Amid the Fire of Political Violence,\" Bangladesh Begins to Burn Again!",
+      "url": "https://www.punjabkesari.in/article/news/bangladesh-is-again-burning-in-the-fire-of-political-violence-2401556",
+      "publisher": "punjabkesari",
+      "publisherDomain": "punjabkesari.in",
+      "publishedAt": "2026-11-20T21:27:38Z",
+      "seenAt": "2026-11-20T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "hi"
+    },
+    {
+      "id": "n-3d4a63d3c46486",
+      "title": "BGB reinforces Benapole border security amid reports of AL leaders exploring Hasina’s return routes",
+      "titleEnglish": "BGB reinforces Benapole border security amid reports of AL leaders exploring Hasina’s return routes",
+      "url": "https://www.thedailystar.net/news/news/bgb-reinforces-benapole-border-security-amid-reports-al-leaders-exploring-hasinas-return-routes-4334031",
+      "publisher": "The Daily Star",
+      "publisherDomain": "thedailystar.net",
+      "publishedAt": "2026-11-26T15:17:00Z",
+      "seenAt": "2026-11-26T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-984be814ed9eb1",
+      "title": "BGB deployment rises to 120 platoons, nearly half stationed in Gopalganj",
+      "titleEnglish": "BGB deployment rises to 120 platoons, nearly half stationed in Gopalganj",
+      "url": "https://bdnews24.com/bangladesh/sgifoj7xk2",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2026-11-28T06:15:27Z",
+      "seenAt": "2026-11-28T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-4468f9843aa36e",
+      "title": "2027: Afenifere warns against rising political violence",
+      "titleEnglish": "2027: Afenifere warns against rising political violence",
+      "url": "https://punchng.com/2027-afenifere-warns-against-rising-political-violence/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-11-20T21:04:16Z",
+      "seenAt": "2026-11-20T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-013e5233914f61",
+      "title": "Don’t turn 2027 elections into battlefield, INEC chairman warns politicians",
+      "titleEnglish": "Don’t turn 2027 elections into battlefield, INEC chairman warns politicians",
+      "url": "https://punchng.com/dont-turn-2027-elections-into-battlefield-inec-chairman-warns-politicians/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-11-24T17:45:35Z",
+      "seenAt": "2026-11-24T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-1baa3b2b41a6ad",
+      "title": "2027: Ondo CP declares war on political thugs, issues stern warning to trouble makers",
+      "titleEnglish": "2027: Ondo CP declares war on political thugs, issues stern warning to trouble makers",
+      "url": "https://dailypost.ng/2026/11/27/2027-ondo-cp-declares-war-on-political-thugs-issues-stern-warning-to-trouble-makers/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-11-27T20:35:02Z",
+      "seenAt": "2026-11-27T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-38d34a73151db8",
+      "title": "Kebbi Govt raises alarm over alleged importation of armed thugs by ADC",
+      "titleEnglish": "Kebbi Govt raises alarm over alleged importation of armed thugs by ADC",
+      "url": "https://dailypost.ng/2026/11/27/kebbi-govt-raises-alarm-over-alleged-importation-of-armed-thugs-by-adc/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-11-27T11:28:08Z",
+      "seenAt": "2026-11-27T11:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-c4fe33a229d70e",
+      "title": "Kebbi police charge three over alleged violence at political gathering",
+      "titleEnglish": "Kebbi police charge three over alleged violence at political gathering",
+      "url": "https://dailypost.ng/2026/11/26/kebbi-police-charge-three-over-alleged-violence-at-political-gathering/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-11-26T08:57:50Z",
+      "seenAt": "2026-11-26T09:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-348721840792fa",
+      "title": "Delta killings: Obi demands justice for four NDC supporters",
+      "titleEnglish": "Delta killings: Obi demands justice for four NDC supporters",
+      "url": "https://punchng.com/delta-killings-obi-demands-justice-for-four-ndc-supporters/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-11-24T05:35:17Z",
+      "seenAt": "2026-11-24T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-34c32dbb182706",
+      "title": "Delta monarchs condemn political killings, demand justice",
+      "titleEnglish": "Delta monarchs condemn political killings, demand justice",
+      "url": "https://punchng.com/delta-monarchs-condemn-political-killings-demand-justice/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-11-25T20:22:25Z",
+      "seenAt": "2026-11-25T21:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-f7e68a3e43a76e",
+      "title": "Delta killings: NDC gov candidate suspends campaign for seven days",
+      "titleEnglish": "Delta killings: NDC gov candidate suspends campaign for seven days",
+      "url": "https://punchng.com/delta-killings-ndc-gov-candidate-suspends-campaign-for-seven-days/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-11-25T19:46:57Z",
+      "seenAt": "2026-11-25T21:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-9062b4be9b5b96",
+      "title": "2027 elections: Army, police warn personnel against voter intimidation, political interference",
+      "titleEnglish": "2027 elections: Army, police warn personnel against voter intimidation, political interference",
+      "url": "https://dailypost.ng/2026/12/01/2027-force-must-be-legal-army-warns-personnel-against-intimidation-of-voters/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-12-01T19:56:02Z",
+      "seenAt": "2026-12-01T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-6a0687551ec3d8",
+      "title": "Military vows to prevent terrorists from disrupting 2027 elections",
+      "titleEnglish": "Military vows to prevent terrorists from disrupting 2027 elections",
+      "url": "https://punchng.com/military-vows-to-prevent-terrorists-from-disrupting-2027-elections/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-01T12:59:51Z",
+      "seenAt": "2026-12-01T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-b5a37ca06bbbbf",
+      "title": "Nigeria’s president assures international community of violence-free 2027 elections",
+      "titleEnglish": "Nigeria’s president assures international community of violence-free 2027 elections",
+      "url": "https://aa.com.tr/en/africa/nigeria-s-president-assures-international-community-of-violence-free-2027-elections/4144731",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-02T05:28:52Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-a70ad5f3745e76",
+      "title": "ਚੜ੍ਹਦੀ ਸਵੇਰ ਕਾਂਗਰਸੀ ਆਗੂ ਦਾ ਗੋਲੀਆਂ ਮਾਰ ਕੇ ਕਤਲ, ਬਾਦਲੀ ਨੇੜੇ ਵਾਪਰੀ ਵਾਰਦਾਤ",
+      "titleEnglish": "Congress leader shot dead early morning, incident near Badli",
+      "url": "https://jagbani.punjabkesari.in/national/news/congress-leader--bijendra--police-1687418",
+      "publisher": "jagbani",
+      "publisherDomain": "jagbani.punjabkesari.in",
+      "publishedAt": "2026-12-02T04:25:34Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "pa"
+    },
+    {
+      "id": "n-f132017d9daba3",
+      "title": "ਆਮ ਆਦਮੀ ਪਾਰਟੀ ਵਲੋਂ 9 ਹੋਰ ਉਮੀਦਵਾਰਾਂ ਦਾ ਐਲਾਨ, ਜਾਰੀ ਕੀਤੀ ਚੌਥੀ LIST",
+      "titleEnglish": "Aam Aadmi Party announces 9 more candidates, releases fourth list",
+      "url": "https://jagbani.punjabkesari.in/punjab/news/aam-aadmi-party-announces-9-more-candidates-1687420",
+      "publisher": "jagbani",
+      "publisherDomain": "jagbani.punjabkesari.in",
+      "publishedAt": "2026-12-02T04:26:41Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "pa"
+    },
+    {
+      "id": "n-7954f6a7a0cee7",
+      "title": "„Każdy kraj ma prawo\". Zestrzeliwanie rosyjskich rakiet, Rubio zabrał głos ws. Polski",
+      "titleEnglish": "\"Every country has the right\". Shooting down Russian missiles, Rubio speaks on Poland",
+      "url": "https://wiadomosci.radiozet.pl/swiat/kazdy-kraj-ma-prawo-zestrzeliwanie-rosyjskich-rakiet-rubio-zabral-glos-ws-polski",
+      "publisher": "wiadomosci.radiozet.pl",
+      "publisherDomain": "wiadomosci.radiozet.pl",
+      "publishedAt": "2026-12-01T22:49:08Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-87b9080c98e9e1",
+      "title": "בצל האיום הרוסי: ההתחייבות הביטחונית החריגה של פולין | וואלה חדשות",
+      "titleEnglish": "In the shadow of the Russian threat: Poland's unusual security commitment | Walla News",
+      "url": "https://www.walla.co.il:443/news/world/383964088",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-12-02T04:47:00Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-4b410aa4eb4361",
+      "title": "Poolse jets onderscheppen Russisch vliegtuig boven Oostzee",
+      "titleEnglish": "Polish jets intercept Russian aircraft over the Baltic Sea",
+      "url": "https://nieuws.nl/buitenland/poolse-jets-onderscheppen-russisch-vliegtuig-boven-oostzee",
+      "publisher": "Nieuws.nl",
+      "publisherDomain": "nieuws.nl",
+      "publishedAt": "2026-12-02T02:55:53Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-2f80a5c6e1170d",
+      "title": "Estland schließt die Grenze zu Russland: Reiner Selbstschutz",
+      "titleEnglish": "Estonia closes border with Russia: pure self-protection",
+      "url": "https://taz.de/Estland-schliesst-die-Grenze-zu-Russland/!6234803/",
+      "publisher": "taz.de",
+      "publisherDomain": "taz.de",
+      "publishedAt": "2026-12-01T19:57:00Z",
+      "seenAt": "2026-12-01T19:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-de444e43acbca1",
+      "title": "Pistorius zu Besuch in Litauen: Testfeld mit Luxusausstattung",
+      "titleEnglish": "Pistorius visits Lithuania: test field with luxury equipment",
+      "url": "https://taz.de/Pistorius-zu-Besuch-in-Litauen/!6234857/",
+      "publisher": "taz.de",
+      "publisherDomain": "taz.de",
+      "publishedAt": "2026-12-01T19:56:00Z",
+      "seenAt": "2026-12-01T19:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-24104efd6c04a9",
+      "title": "UK sets up new command centre to boost homeland defence",
+      "titleEnglish": "UK sets up new command centre to boost homeland defence",
+      "url": "https://www.straitstimes.com/world/europe/uk-sets-up-new-command-centre-to-boost-homeland-defence",
+      "publisher": "The Straits Times",
+      "publisherDomain": "straitstimes.com",
+      "publishedAt": "2026-12-01T22:37:50Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-88601dfb2ed981",
+      "title": "США предложили Украине \"НАТО в облегченном формате\", но союзники против, - Politico",
+      "titleEnglish": "US offered Ukraine \"NATO in a light format\", but allies are opposed, Politico reports",
+      "url": "https://www.unian.net/world/ssha-predlozhili-ukraine-nato-v-oblegchennom-formate-no-soyuzniki-protiv-politico-13577742.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-02T04:47:00Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-e31f74edd56216",
+      "title": "Witkoff ve Kushner, Ukrayna'daki savaşın sona erdirilmesine yönelik çabalar hakkında Senato'ya bilgi verdi | Dış Haberler",
+      "titleEnglish": "Witkoff and Kushner brief Senate on efforts to end the war in Ukraine | Foreign News",
+      "url": "https://www.haberturk.com/dunya/witkoff-ve-kushner-ukrayna-daki-savasin-sona-erdirilmesine-yonelik-cabalar-hakkinda-senato-ya-bilgi-verdi-3931687",
+      "publisher": "Habertürk",
+      "publisherDomain": "haberturk.com",
+      "publishedAt": "2026-12-02T07:47:00Z",
+      "seenAt": "2026-12-02T07:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-184a113501591d",
+      "title": "Уиткофф и Кушнер заявили о продолжении обмена разведданными с Киевом",
+      "titleEnglish": "Witkoff and Kushner said intelligence sharing with Kyiv will continue",
+      "url": "https://iz.ru/2211860/uitkoff-i-kushner-zaiavili-o-prodolzhenii-obmena-razveddannymi-s-kievom-izi",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-02T06:16:59Z",
+      "seenAt": "2026-12-02T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-d113352670c0dc",
+      "title": "British ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+      "titleEnglish": "British ambassador’s residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+      "url": "https://www.straitstimes.com/world/europe/british-ambassadors-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles",
+      "publisher": "The Straits Times",
+      "publisherDomain": "straitstimes.com",
+      "publishedAt": "2026-12-01T22:40:00Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-7b7a27509013ad",
+      "title": "Russian day-time missile strikes on Kyiv kill at least five",
+      "titleEnglish": "Russian day-time missile strikes on Kyiv kill at least five",
+      "url": "https://www.channelnewsasia.com/world/russia-ukraine-missile-strikes-kill-five-zelenskyy-kyiv-6597116",
+      "publisher": "CNA",
+      "publisherDomain": "channelnewsasia.com",
+      "publishedAt": "2026-12-01T19:47:00Z",
+      "seenAt": "2026-12-01T19:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-37c4e8d85ffe09",
+      "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+      "titleEnglish": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+      "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-01T13:47:00Z",
+      "seenAt": "2026-12-01T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-d1afe79fd8b8f5",
+      "title": "Powerful storm hits Southern California, spawning widespread flash floods",
+      "titleEnglish": "Powerful storm hits Southern California, spawning widespread flash floods",
+      "url": "https://www.rnz.co.nz/news/world/2958393/powerful-storm-hits-southern-california-spawning-widespread-flash-floods",
+      "publisher": "RNZ",
+      "publisherDomain": "rnz.co.nz",
+      "publishedAt": "2026-12-02T06:47:00Z",
+      "seenAt": "2026-12-02T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-33f83fd8c84eff",
+      "title": "Los Angeles braces for flash flooding as torrential rainstorm hits",
+      "titleEnglish": "Los Angeles braces for flash flooding as torrential rainstorm hits",
+      "url": "https://www.bbc.co.uk/news/live/cx62plj5rl7vt",
+      "publisher": "BBC News",
+      "publisherDomain": "bbc.co.uk",
+      "publishedAt": "2026-12-01T19:47:00Z",
+      "seenAt": "2026-12-01T19:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-3b623c14e272ed",
+      "title": "Los Ángeles se prepara para una tormenta extrema con riesgo de inundaciones mortales y tornados | El Comercio: Diario de Asturias",
+      "titleEnglish": "Los Angeles prepares for extreme storm with risk of deadly flooding and tornadoes | El Comercio: Diario de Asturias",
+      "url": "https://www.elcomercio.es/internacional/eeuu/angeles-prepara-tormenta-extrema-riesgo-inundaciones-mortales-20261201200714-ntrc.html",
+      "publisher": "El Comercio: Diario de Asturias",
+      "publisherDomain": "elcomercio.es",
+      "publishedAt": "2026-12-01T19:07:14Z",
+      "seenAt": "2026-12-01T19:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-e93b8f82d987f5",
+      "title": "الفيضانات تحاصر 26 مليون أمريكي في أول أيام ديسمبر - الوطن",
+      "titleEnglish": "Floods trap 26 million Americans in the first days of December - Al Watan",
+      "url": "https://www.elwatannews.com/news/details/8408138",
+      "publisher": "الوطن",
+      "publisherDomain": "elwatannews.com",
+      "publishedAt": "2026-12-01T18:07:59Z",
+      "seenAt": "2026-12-01T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-02e407ffd06760",
+      "title": "Santa Fe mantiene la asistencia a 315 evacuados y refuerza el monitoreo por lluvias",
+      "titleEnglish": "Santa Fe keeps assistance for 315 evacuees and steps up rain monitoring",
+      "url": "https://www.ellitoral.com/area-metropolitana/santafe-rioparana-evacuados-protocolobase-altoverde-colastinesur-emergenciahidrica-puertodesantafe_0_dH7uAqwGB4.html",
+      "publisher": "El Litoral",
+      "publisherDomain": "ellitoral.com",
+      "publishedAt": "2026-12-01T22:21:48Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-419f6ea62f5bf0",
+      "title": "Más de 12 mil familias han recibido bonos para reparar viviendas dañadas por los temporales en la región de Valparaíso | Puranoticia.cl",
+      "titleEnglish": "More than 12 thousand families have received vouchers to repair homes damaged by storms in the Valparaíso region | Puranoticia.cl",
+      "url": "https://puranoticia.pnt.cl/region-valparaiso/mas-de-12-mil-familias-han-recibido-bonos-para-reparar-viviendas-danadas",
+      "publisher": "puranoticia.pnt.cl",
+      "publisherDomain": "puranoticia.pnt.cl",
+      "publishedAt": "2026-12-01T22:47:00Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-383ed3e1fa9770",
+      "title": "Activan plan preventivo de incendios para reducir riesgos en la región de Valparaíso | Puranoticia.cl",
+      "titleEnglish": "Preventive wildfire plan activated to reduce risks in the Valparaíso region | Puranoticia.cl",
+      "url": "https://puranoticia.pnt.cl/region-valparaiso/activan-plan-preventivo-de-incendios-para-reducir-riesgos-en-la-region-de",
+      "publisher": "puranoticia.pnt.cl",
+      "publisherDomain": "puranoticia.pnt.cl",
+      "publishedAt": "2026-12-01T22:47:00Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-8ac3d346dcc468",
+      "title": "Dezembro começa com alerta para a dengue no Distrito Federal - Jornal de Brasília",
+      "titleEnglish": "December begins with dengue alert in the Federal District - Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/brasilia/dezembro-comeca-com-alerta-para-a-dengue-no-distrito-federal/",
+      "publisher": "Jornal de Brasília",
+      "publisherDomain": "jornaldebrasilia.com.br",
+      "publishedAt": "2026-12-01T22:47:00Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-f8ac1689bf19ed",
+      "title": "BH tem alerta de chuvas, raios e ventos de 50 km/h até quarta-feira (2)",
+      "titleEnglish": "BH has alert for rain, lightning and winds of 50 km/h until Wednesday (2)",
+      "url": "https://www.em.com.br/gerais/2026/12/7547406-bh-tem-alerta-de-chuvas-raios-e-ventos-de-50-km-h-ate-quarta-feira-2.html",
+      "publisher": "Estado de Minas",
+      "publisherDomain": "em.com.br",
+      "publishedAt": "2026-12-01T16:29:00Z",
+      "seenAt": "2026-12-01T19:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-5a1f23073f9597",
+      "title": "'Don’t take coercive steps to recover farm loans in view of drought in Karnataka'",
+      "titleEnglish": "'Don’t take coercive steps to recover farm loans in view of drought in Karnataka'",
+      "url": "https://www.thehindu.com/news/national/karnataka/dont-take-coercive-steps-to-recover-farm-loans-in-view-of-drought-in-karnataka-banks-in-yadgir-told/article71765019.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-02T04:31:17Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-e48012b8b1553a",
+      "title": "Napier forecast to hit heat alert threshold three days in a row",
+      "titleEnglish": "Napier forecast to hit heat alert threshold three days in a row",
+      "url": "https://www.nzherald.co.nz/hawkes-bay-today/news/hawkes-bay-weather-napier-forecast-to-reach-32c-heat-alerts-loom/PGTYADZ5NVFEHB5ZTSOVH4I57Q/",
+      "publisher": "NZ Herald",
+      "publisherDomain": "nzherald.co.nz",
+      "publishedAt": "2026-12-02T04:47:00Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-4d55a7a2b7a39f",
+      "title": "MetService issues 52-hour strong wind watch for Canterbury High Country",
+      "titleEnglish": "MetService issues 52-hour strong wind watch for Canterbury High Country",
+      "url": "https://www.nzherald.co.nz/nz/canterbury-high-country-strong-wind-watch-issued-gales-may-approach-severe-strength/TFGYEIXEOVHJLA6GDNKVVWEMB4/",
+      "publisher": "NZ Herald",
+      "publisherDomain": "nzherald.co.nz",
+      "publishedAt": "2026-12-02T01:47:00Z",
+      "seenAt": "2026-12-02T01:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261102T013011-cost-of-paying-moves-to-payer-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261102T013011-budgets-protect-age-and-contract-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261102T013011-budgets-protect-age-and-contract-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261102T232930-ai-build-needs-lenders-and-hosts-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261102T232930-hacks-reach-fridges-and-wallets-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261102T232930-incumbents-act-before-polling-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261103T214619-hormuz-cost-to-buyers-gain-to-bypass-sellers-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261103T214619-breaches-start-with-suppliers-and-staff-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261103T214619-poland-cheap-threats-costly-answers-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261103T214619-chinese-goods-push-others-to-merge-or-tax-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261103T214619-chinese-goods-push-others-to-merge-or-tax-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261104T215151-war-price-reaches-ballot-and-rates-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261104T215151-electoral-bodies-become-the-contest-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261104T215151-ai-errors-fall-on-adopters-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261104T215151-ai-errors-fall-on-adopters-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261105T215902-ai-build-vote-sells-asia-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261105T215902-war-oil-splits-rate-setters-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261105T215902-war-oil-splits-rate-setters-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261105T215902-parliaments-refuse-budgets-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261105T215902-soldiers-do-police-work-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261107T201404-el-nino-first-weeks-bring-rain-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261110T214741-ukraine-talks-and-who-pays-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261111T224126-housing-fought-through-work-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261117T232955-chip-rules-fall-on-transit-states-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261117T232955-europe-weekly-protests-living-costs-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "blockade-leaks-fuel-costs",
+      "line": "The blockade has not stopped Iran's oil, which finds other routes. It has made shipping everyone else's fuel dearer.",
+      "kicker": "ENFORCEMENT / SHIPPING RISK / DIESEL",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A navy boards, seizes or turns back another tanker said to carry Iranian or sanctioned oil outside the Persian Gulf.",
+          "by": "2026-12-23",
+          "because": "If the blockade is now enforced ship by ship against routes that go around it, boardings should spread beyond the single EU action reported today.",
+          "id": "20261202T075857-blockade-leaks-fuel-costs-1"
+        },
+        {
+          "what": "A government in Latin America, Africa or Asia raises diesel prices or its diesel subsidy bill and names Gulf shipping, freight costs or the blockade.",
+          "by": "2026-12-30",
+          "because": "If the blockade's cost reaches bystanders through diesel, it should show in a price or budget decision outside Europe, not only in German and Brazilian price reports.",
+          "id": "20261202T075857-blockade-leaks-fuel-costs-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Britain's blockade of Iranian oil after Mossadegh nationalised the Anglo-Iranian Oil Company in 1951. The Royal Navy deterred buyers, the tanker Rose Mary was seized at Aden in 1953 with Iranian oil aboard, and exports almost stopped until the coup that August. It worked cheaply because Kuwait and Saudi Arabia replaced Iran's barrels. Today the blockaded oil still finds buyers and routes, there is no cheap replacement, and the cost lands on third countries.",
+        "paths": [
+          {
+            "name": "Leaky blockade, dear diesel",
+            "weight": "favoured",
+            "text": "Through the winter the blockade stays in force on paper while Iranian exports continue at a lower level by land, the Caspian and ship-to-ship transfers. Diesel stays well above pre-war levels in Europe and Latin America, and governments that fix pump prices, such as Colombia, carry larger subsidy bills into 2027 budgets. This follows from today's pattern: enforcement adds risk to every voyage without cutting the target off.",
+            "sign": "A shipping insurer or freight index reports higher war-risk premiums for tankers in the Arabian Sea."
+          },
+          {
+            "name": "Boardings widen into incidents",
+            "weight": "possible",
+            "text": "The US and EU board more tankers, including some bound for China or India, and one boarding leads to a protest by a buyer state or a stand-off with its navy. Prices jump again. Less likely in the next weeks because buyers have so far avoided open challenges to the blockade.",
+            "sign": "China or India formally protests the boarding of a tanker bound for its ports."
+          },
+          {
+            "name": "Talks lift the blockade",
+            "weight": "unlikely",
+            "text": "US-Iran talks produce an agreement by the spring that eases the blockade in return for nuclear limits, and diesel falls back. Unlikely soon because tankers are still exploding in Hormuz and the talks reported today run through a new Israeli government that is still being formed.",
+            "sign": "A dated round of US-Iran talks is announced with easing the blockade on the agenda."
+          }
+        ],
+        "decade": "Over ten years, if blockades of large exporters become routine, more oil will move on routes no navy watches and more refining will move near buyers, while bystanders pay a standing premium on diesel and freight whenever a blockade is in force."
+      },
+      "continues": "",
+      "change": "On 28 November this thread was about Washington choosing who may sell oil, pressing friendly producers to leave OPEC and reroute their exports. Since then the reports have turned to the target and the bystanders: Iran is said to have moved about a billion dollars of oil past the blockade, three tankers exploded in Hormuz, an EU force boarded a flagless tanker and oil rose about 5% in a day.",
+      "claim": "Lebanon's Al-Anba, relaying the Wall Street Journal, reports about a billion dollars of Iranian oil moving past the US blockade by sea and land; Al Jazeera reports three tankers exploding in Hormuz and Jordan's Ammon a 5% jump in oil; Lenta reports an EU military boarding of a flagless tanker in the Arabian Sea; and papers in Germany, Brazil, Colombia and France report diesel and petrol staying dear. The blockade is being enforced ship by ship and evaded route by route, and both raise the risk, and so the cost, of moving any oil near the Gulf. The country under blockade keeps selling, while drivers, hauliers and treasuries far away pay for the danger at sea through the price of diesel.",
+      "events": [
+        {
+          "label": "Iran's routes around the US blockade",
+          "articleIds": [
+            "n-becfe95f0cadd5",
+            "n-03414f45f3eaf0",
+            "n-2a4b61e261678d",
+            "n-588c64f7de20fd"
+          ]
+        },
+        {
+          "label": "Three tankers explode, oil jumps",
+          "articleIds": [
+            "n-17f4c4b82c561d",
+            "n-4144de9c822c44",
+            "n-c2a70de66b16df"
+          ]
+        },
+        {
+          "label": "EU force boards a flagless tanker",
+          "articleIds": [
+            "n-8e9e8cb33851d4"
+          ]
+        },
+        {
+          "label": "Diesel stays dear after crude falls",
+          "articleIds": [
+            "n-9010e0edd95478",
+            "n-0d8bc36cd82c49"
+          ]
+        },
+        {
+          "label": "Colombia's diesel subsidy bill",
+          "articleIds": [
+            "n-d55e2fce70606a"
+          ]
+        },
+        {
+          "label": "Périgueux protest over fuel and groceries",
+          "articleIds": [
+            "n-7b9ed3190a11c4"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "bl-obs-1",
+          "kind": "observation",
+          "label": "Oil moving and ships hit",
+          "fragments": [
+            {
+              "id": "bl-f1",
+              "label": "Routes around the blockade",
+              "text": "Lebanon's Al-Anba runs three items in one morning: Iranian oil worth $1 billion slipping through the US blockade, Iran's new methods to break it, and a Wall Street Journal report that Iran is moving oil and fuel by sea and land routes. Beijing's Jingbao reports an Iranian bulk carrier sinking at Anzali port with 15 missing. Anzali is on the Caspian, a sea the blockade does not reach, though the headline does not say what the ship carried.",
+              "articleIds": [
+                "n-becfe95f0cadd5",
+                "n-03414f45f3eaf0",
+                "n-2a4b61e261678d",
+                "n-588c64f7de20fd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "bl-f2",
+              "label": "Force at sea",
+              "text": "Al Jazeera reports three oil tankers exploding in Hormuz in the same item as talks between Trump and Eisenkot over Tehran. Ammon reports oil up about 5% as concern over navigation in the strait grows, and Al-Anba that oil continues to rise. Lenta reports Kaja Kallas announcing that EU forces boarded a flagless tanker in the Arabian Sea.",
+              "articleIds": [
+                "n-17f4c4b82c561d",
+                "n-4144de9c822c44",
+                "n-c2a70de66b16df",
+                "n-8e9e8cb33851d4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "bl-obs-2",
+          "kind": "observation",
+          "label": "Diesel far from the Gulf",
+          "fragments": [
+            {
+              "id": "bl-f3",
+              "label": "Prices that do not follow crude",
+              "text": "Handelsblatt explains why diesel and petrol in Germany are likely to stay expensive even though the oil price has fallen. Diário do Grande ABC reports that Brazil's S-10 diesel has risen 18% this year despite a 0.8% fall in November.",
+              "articleIds": [
+                "n-9010e0edd95478",
+                "n-0d8bc36cd82c49"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "bl-f4",
+              "label": "Who absorbs the cost",
+              "text": "El Colombiano asks whether the money for Colombia's Rescue Law is going on diesel, with fuel subsidies costing the country almost 14 trillion pesos a year. Sud Ouest reports 250 people protesting the cost of living in Périgueux, one of them saying people wonder whether to buy petrol or pay for groceries.",
+              "articleIds": [
+                "n-d55e2fce70606a",
+                "n-7b9ed3190a11c4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "bl-int-1",
+          "kind": "interpretation",
+          "label": "How a blockade reaches the pump",
+          "fragments": [
+            {
+              "id": "bl-f5",
+              "label": "Risk priced on every cargo",
+              "text": "A blockade enforced by boarding, and met by explosions, does more than remove the target's barrels. It makes every voyage near the Gulf more dangerous, so insurance, freight and the margin on refined fuel rise for all buyers. The reports that Iranian oil is still moving suggest the target loses less than the bystanders pay. Diesel shows it first because it moves lorries, farm machines and ships, and because Europe has had less of it since Russian supply was cut.",
+              "articleIds": [
+                "n-becfe95f0cadd5",
+                "n-4144de9c822c44",
+                "n-8e9e8cb33851d4",
+                "n-9010e0edd95478"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "bl-f6",
+              "label": "States and drivers split the bill",
+              "text": "Where the state fixes the pump price, as Colombia does for diesel, the cost appears as a subsidy bill in the budget. Where it does not, as in Brazil and France, it appears as a rise over the year and as a protest in a market town. The same risk at sea is being paid through different channels depending on how each country sets its fuel price.",
+              "articleIds": [
+                "n-d55e2fce70606a",
+                "n-0d8bc36cd82c49",
+                "n-7b9ed3190a11c4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "bl-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "bl-f7",
+              "label": "Domestic prices, separate causes",
+              "text": "Brazil's diesel follows Petrobras pricing and the real, Colombia's subsidy is years old, and German diesel margins have been high since 2022 because of refining capacity, so each price has a home-grown explanation. The tanker explosions are unattributed and may have nothing to do with breaking or enforcing the blockade, the billion-dollar figure comes from one Lebanese outlet relaying one American paper, and the Anzali sinking may be an accident. What the events do not share: one is a smuggling report, one is unexplained explosions, one is a European naval action, and the price stories are about each country's tax and subsidy rules.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "SANCTIONS / SHADOW FLEETS / DIESEL",
+          "text": "The tools in today's headlines were built in this decade. After Russia's full invasion of Ukraine in February 2022, the G7 capped the price of Russian crude from December 2022 and the EU banned Russian diesel imports from February 2023. Russia answered with a fleet of several hundred older tankers, many without Western insurance and some without a flag, and Europe's diesel became dearer because it had to come from farther away. Houthi attacks in the Red Sea from November 2023 showed that a few missiles and drones could raise freight costs for every shipper on a route. In June 2025 American bombers struck Fordow, and by these headlines the war with Iran has since become a US blockade. Lenta's report of an EU boarding of a flagless tanker in the Arabian Sea shows the shadow fleet's methods, and the boarding answer to them, moving from the Baltic to the approaches to the Gulf. Handelsblatt's explanation of why diesel stays expensive belongs to the same four years.",
+          "trajectoryIds": [
+            "fordow-2025",
+            "abqaiq-2019"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "EMBARGO / EVASION / PRICING",
+          "text": "The methods for selling Iranian oil under sanctions were learned between 2012 and 2018. The EU embargoed Iranian crude in 2012 and Iranian banks were cut off from SWIFT, which roughly halved exports. The nuclear agreement of July 2015 lifted those measures, and in May 2018 the United States left it and imposed what it called maximum pressure. Iranian oil then moved to China through ship-to-ship transfers and relabelled cargoes, often in waters off Malaysia, so that the blockade reported today by Al-Anba meets a decade of practice in evasion. Over the same years American shale made the United States an exporter, and Congress lifted the crude export ban in December 2015, which made Washington readier to take other producers' barrels off the market. Brazil's Petrobras adopted import-parity pricing in October 2016 and dropped it in May 2023, yet Diário do Grande ABC still reports diesel up 18% this year, a sign of how little a national pricing rule shields drivers from risk at sea.",
+          "trajectoryIds": [
+            "jcpoa-2015"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "SMUGGLING / CASPIAN / CONTAINMENT",
+          "text": "After Iraq invaded Kuwait, the UN embargo of August 1990 and the oil-for-food programme of 1996 to 2003 taught blockaders and blockaded alike how oil moves around sanctions: by lorry to Jordan and Turkey, by small tankers through the Gulf, and by kickbacks on approved sales. In the same years the Soviet collapse opened the Caspian to trade, and Iran arranged swaps in which it received Caspian crude at northern ports such as Neka and delivered the same volume from its Gulf terminals. The Wall Street Journal report relayed by Al-Anba, of oil and fuel moving by sea and land, describes routes that were mapped in those years, and Anzali, where Jingbao reports a carrier sinking, is a Caspian port. The invasion of Iraq in 2003 ended the one oil embargo that rested on a UN mandate. Since then, blockades of oil have depended on American naval power and on whether buyers are willing to defy it.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "OIL / CHOKEPOINTS / NATIONALISATION",
+          "text": "The postwar order treated Gulf oil as something an outside navy guaranteed. Roosevelt's meeting with Ibn Saud in February 1945 traded protection for access. When Iran nationalised its oil in 1951, Britain blockaded it, and the 1953 coup restored foreign control. Suez in 1956 moved the guarantee from London to Washington, and the Arab embargo of October 1973 showed that a regional war could become a world price within weeks. In the Tanker War of 1984 to 1988 Iran and Iraq attacked more than 400 ships, and it ended with American escorts under Operation Earnest Will. Daniel Yergin's The Prize tells this as the history of a fuel organising alliances and wars. The three tankers Al Jazeera reports exploding in Hormuz, and the 5% rise Ammon reports, repeat the lesson of the 1980s: attacks on ships move prices more than the barrels they actually remove.",
+          "trajectoryIds": [
+            "quincy-1945",
+            "persia-oil-1908",
+            "suez-1956",
+            "oil-embargo-1973"
+          ],
+          "bookIds": [
+            "the-prize"
+          ]
+        }
+      ],
+      "resumes": "20261128T000158/oil-sellers-chosen-by-blockade",
+      "builds": "",
+      "articleIds": [
+        "n-becfe95f0cadd5",
+        "n-03414f45f3eaf0",
+        "n-2a4b61e261678d",
+        "n-588c64f7de20fd",
+        "n-17f4c4b82c561d",
+        "n-4144de9c822c44",
+        "n-c2a70de66b16df",
+        "n-8e9e8cb33851d4",
+        "n-9010e0edd95478",
+        "n-0d8bc36cd82c49",
+        "n-d55e2fce70606a",
+        "n-7b9ed3190a11c4"
+      ]
+    },
+    {
+      "id": "pre-election-political-violence",
+      "line": "Two weeks of killings and arson before votes have moved the question from party thugs to whether soldiers and police stay neutral.",
+      "kicker": "ELECTIONS / ARMED FORCES / IMPARTIALITY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Bangladesh or Nigeria deploys the army, not only police or border guards, for election security in named districts or states.",
+          "by": "2026-12-23",
+          "because": "The fortnight shows protection of the vote moving to uniformed forces in both countries; if that is a shared course, the regular army should be the next step.",
+          "id": "20261202T075857-pre-election-political-violence-1"
+        },
+        {
+          "what": "An opposition party in Nigeria or Bangladesh accuses soldiers or police of acting for the ruling side in a named incident.",
+          "by": "2026-12-30",
+          "because": "Once the forces are the guarantee of the vote, their conduct becomes the contested point, which the join predicts and neither country's party violence alone does.",
+          "id": "20261202T075857-pre-election-political-violence-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Bangladesh's election of 5 January 2014 is the nearest case: the BNP-led opposition boycotted, petrol bombs hit buses for weeks beforehand, the army was deployed, and more than half the seats were uncontested. The result stood and the violence returned in early 2015. In Nigeria the April 2011 vote was followed by about 800 deaths in three days in the north. Today differs because in Bangladesh the party under attack is the one that ran those elections, and Nigeria's warnings come months before polling rather than after it.",
+        "paths": [
+          {
+            "name": "Votes held under heavy deployment",
+            "weight": "favoured",
+            "text": "Both countries hold their elections on schedule with soldiers deployed widely, and the violence stays concentrated in a few places such as Gopalganj, Narail, Delta, Rivers and Kebbi. Losing parties then dispute results by pointing at the conduct of the forces. This follows from the fortnight's shift from party gangs to uniformed protection, which both governments can afford and which keeps the calendar intact.",
+            "sign": "Bangladesh's election commission or Nigeria's INEC announces the number of soldiers to be deployed on polling day."
+          },
+          {
+            "name": "Polls moved in some areas",
+            "weight": "possible",
+            "text": "Violence in a handful of constituencies leads the election body to postpone or cancel voting there, as INEC did in parts of Nigeria in 2019 and 2023. More likely in Nigeria, where supplementary polls are routine, than in Bangladesh.",
+            "sign": "An election body postpones voting in a named district or state, citing security."
+          },
+          {
+            "name": "Violence fades before polling",
+            "weight": "unlikely",
+            "text": "Party leaders agree a code of conduct and the killings stop well before polling day. Unlikely because in Bangladesh one side is excluded from the contest and in Nigeria the campaign has barely begun.",
+            "sign": "Rival parties sign a peace accord and no political killing is reported for two weeks."
+          }
+        ],
+        "decade": "Over ten years, where votes are held under heavy armed deployment, the army's conduct on polling day will decide whether results are accepted, and armies in both countries will be drawn further into politics."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 20 November Bangladeshi papers have reported homes torched in Narail after two BNP men were killed, petrol bombs at a power grid site and outside a police station, and border guard deployment rising to 120 platoons; Nigerian papers have reported four opposition supporters killed in Delta, governors warning of imported thugs and, today, the army and police warning their own personnel against voter intimidation while the president assures foreign governments of a peaceful 2027 vote. The Punjabi paper Jagbani today reports a Congress leader shot dead near Badli on the morning the AAP publishes more candidates. Over the fortnight the warnings have moved from party gangs to the state's own forces, which are now both the main protection for the vote and the main thing being vouched for to outsiders.",
+      "events": [
+        {
+          "label": "Arson, killings and petrol bombs in Bangladesh",
+          "articleIds": [
+            "n-27712d9008d3d1",
+            "n-a31954eebc5cc8",
+            "n-4f31170d60de32",
+            "n-2184238c86aa65",
+            "n-cda6284fb6a8e7",
+            "n-6cd73806110911",
+            "n-0701783a8f40b3"
+          ]
+        },
+        {
+          "label": "Bangladesh border guard deployment grows",
+          "articleIds": [
+            "n-984be814ed9eb1",
+            "n-3d4a63d3c46486"
+          ]
+        },
+        {
+          "label": "Opposition supporters killed in Delta State",
+          "articleIds": [
+            "n-34c32dbb182706",
+            "n-f7e68a3e43a76e",
+            "n-348721840792fa"
+          ]
+        },
+        {
+          "label": "Nigerian officials warn against political thugs",
+          "articleIds": [
+            "n-1baa3b2b41a6ad",
+            "n-38d34a73151db8",
+            "n-c4fe33a229d70e",
+            "n-013e5233914f61",
+            "n-4468f9843aa36e"
+          ]
+        },
+        {
+          "label": "Nigeria's army and police told to stay neutral",
+          "articleIds": [
+            "n-9062b4be9b5b96",
+            "n-6a0687551ec3d8",
+            "n-b5a37ca06bbbbf"
+          ]
+        },
+        {
+          "label": "Congress leader shot dead in India",
+          "articleIds": [
+            "n-a70ad5f3745e76",
+            "n-f132017d9daba3"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "ev-obs-1",
+          "kind": "observation",
+          "label": "A fortnight in Bangladesh",
+          "fragments": [
+            {
+              "id": "ev-f1",
+              "label": "Narail and the petrol bombs",
+              "text": "On 21 November The Daily Star and bdnews24 reported houses of Awami League leaders and dozens of homes and shops set on fire in Narail's Kalia after two BNP men were killed. On 30 November bdnews24 reported a petrol bomb thrown at an unfinished power grid in Jashore, another exploding outside Palashbari police station in Gaibandha, and an attempt to set fire to a trade fair in Chattogram. On 20 November India's Punjab Kesari headlined that Bangladesh was beginning to burn again.",
+              "articleIds": [
+                "n-27712d9008d3d1",
+                "n-a31954eebc5cc8",
+                "n-4f31170d60de32",
+                "n-2184238c86aa65",
+                "n-cda6284fb6a8e7",
+                "n-6cd73806110911",
+                "n-0701783a8f40b3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "ev-f2",
+              "label": "Border guards in Gopalganj",
+              "text": "On 27 November The Daily Star reported the BGB reinforcing the Benapole border amid reports that Awami League leaders were exploring routes for Sheikh Hasina's return. On 28 November bdnews24 reported BGB deployment at 120 platoons, nearly half of them in Gopalganj.",
+              "articleIds": [
+                "n-3d4a63d3c46486",
+                "n-984be814ed9eb1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "ev-obs-2",
+          "kind": "observation",
+          "label": "Nigeria and India",
+          "fragments": [
+            {
+              "id": "ev-f3",
+              "label": "Warnings about thugs",
+              "text": "Between 20 and 28 November Nigerian papers carried Afenifere's warning of rising political violence, the INEC chairman telling politicians not to turn the 2027 vote into a battlefield, Ondo's police commissioner declaring war on political thugs, Kebbi's government accusing the ADC of importing armed thugs, and three people charged over violence at a Kebbi political gathering. On 25 and 26 November Punch reported four NDC supporters killed in Delta, Delta's monarchs demanding justice and the NDC governorship candidate suspending his campaign for seven days.",
+              "articleIds": [
+                "n-4468f9843aa36e",
+                "n-013e5233914f61",
+                "n-1baa3b2b41a6ad",
+                "n-38d34a73151db8",
+                "n-c4fe33a229d70e",
+                "n-348721840792fa",
+                "n-34c32dbb182706",
+                "n-f7e68a3e43a76e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "ev-f4",
+              "label": "Today's messages",
+              "text": "Today Daily Post reports the army and police warning their personnel against voter intimidation and political interference, Punch reports the military vowing to stop terrorists disrupting the elections, and Anadolu reports Nigeria's president assuring the international community of violence-free 2027 elections. In India, Jagbani reports a Congress leader shot dead early in the morning near Badli, beside its report of the AAP's fourth list of candidates; the headline gives no motive.",
+              "articleIds": [
+                "n-9062b4be9b5b96",
+                "n-6a0687551ec3d8",
+                "n-b5a37ca06bbbbf",
+                "n-a70ad5f3745e76",
+                "n-f132017d9daba3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "ev-int-1",
+          "kind": "interpretation",
+          "label": "What the fortnight shows",
+          "fragments": [
+            {
+              "id": "ev-f5",
+              "label": "The guarantee moves to the forces",
+              "text": "In both Bangladesh and Nigeria the first week's headlines were about party supporters attacking each other, and the second week's are about uniformed forces: platoons of border guards concentrated in one district, soldiers and police told not to intimidate voters. When a president addresses the promise of a peaceful vote to the international community, the audience is abroad and the thing being vouched for is the conduct of the state's own forces. That is now the question the vote turns on in both countries.",
+              "articleIds": [
+                "n-984be814ed9eb1",
+                "n-9062b4be9b5b96",
+                "n-b5a37ca06bbbbf"
+              ],
+              "bookIds": [
+                "how-democracies-die"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "ev-f6",
+              "label": "A long campaign",
+              "text": "No single day showed this: each day had one or two headlines, and only the run from 20 November to today shows the sequence from killings, to warnings, to deployments, to promises about neutrality. Nigeria's vote is months away and campaigns are already being suspended after killings, so the forces will be deployed for a long period. A long deployment costs money and gives commanders and local politicians time to come to arrangements.",
+              "articleIds": [
+                "n-f7e68a3e43a76e",
+                "n-1baa3b2b41a6ad",
+                "n-6a0687551ec3d8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "ev-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "ev-f7",
+              "label": "A revolution, a contest and a murder",
+              "text": "Bangladesh's violence is the aftermath of the 2024 uprising and the exclusion of the Awami League, a fight over one party's return rather than over a ballot, and the BGB deployment is as much about the Indian border and Hasina's possible routes home as about voting. Nigerian security chiefs have warned their personnel to stay neutral before every election since 1999, so today's statement may be routine. The Indian killing has no reported link to an election. What the events do not share: one country is settling a revolution, one is holding a scheduled contest between parties, and one is a single killing with no stated motive; the calendar may be the only thing they have in common.",
+              "articleIds": [
+                "n-3d4a63d3c46486",
+                "n-a70ad5f3745e76"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "UPRISING / EXCLUSION / DISPUTED COUNTS",
+          "text": "In July and August 2024 students protesting job quotas in Bangladesh brought down Sheikh Hasina after fifteen years in power; she left for India by helicopter on 5 August. The interim government of Muhammad Yunus later banned the Awami League's activities, so the party that had won the three previous elections became a party outside the contest. The petrol bombs and the Benapole border reports in these headlines belong to that exclusion. Nigeria's 2023 election, the first using BVAS voter verification and electronic upload of results, ended in court challenges by Peter Obi and Atiku Abubakar and left lasting doubt about INEC's results portal. The 2027 contest, by these headlines with a new NDC party in the field and four of its supporters killed in Delta, starts from that doubt. In both countries the decade began with the claim that a count could not be trusted, and it has moved on to the question of who guards the count. The 2021 storming of the Capitol made that claim familiar far beyond the United States.",
+          "trajectoryIds": [
+            "dhaka-2024",
+            "washington-2021"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CARETAKERS / BOYCOTTS / CONCESSION",
+          "text": "Bangladesh's December 2008 election was run by an army-backed caretaker government after two years of emergency rule, and it gave the Awami League a large majority. In 2011 that government abolished the caretaker system through the fifteenth amendment, which the BNP said made a fair election impossible; the boycott and petrol-bomb campaign of 2013 to 2015, and the disputed elections of 2014, 2018 and January 2024, followed. In Nigeria the April 2011 election was followed by riots in the north in which Human Rights Watch counted about 800 dead, and in 2015 Goodluck Jonathan's concession to Muhammadu Buhari gave the country its first peaceful change of party in power. Steven Levitsky and Daniel Ziblatt argue that unwritten rules, such as losers conceding and the state's forces standing aside, protect elections more than written ones. Nigeria's army telling its own personnel not to interfere, reported today by Daily Post, is a written statement of a rule that worked in 2015 without needing to be said.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "how-democracies-die"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "DEMOCRATISATION / CIVILIAN RULE / ELECTION BODIES",
+          "text": "Bangladesh's military ruler Hussain Muhammad Ershad fell to street protests in December 1990, and the 1991 election began three decades of alternation and rivalry between Sheikh Hasina and Khaleda Zia. Nigeria returned to civilian rule in May 1999 after sixteen years of generals, with Olusegun Obasanjo, himself a former military head of state, as president. In India the election commission under T. N. Seshan from 1990 made the model code of conduct enforceable and pressed for central police at polling stations. Samuel Huntington counted such countries in a wave that learned to vote from 1974 onwards. In all three the settlement depended on soldiers returning to barracks and on an election body strong enough to stand between parties. The INEC chairman's warning reported on 25 November and the army's statement today are both still about whether that settlement holds, and Bangladesh's caretaker arguments were a long quarrel about who could be trusted to run it.",
+          "trajectoryIds": [
+            "lisbon-1974"
+          ],
+          "bookIds": [
+            "third-wave"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "PARTITION / CIVIL WAR / THE BARRACKS",
+          "text": "Bangladesh came out of two partitions: of British India in 1947, and of Pakistan in the war of 1971, which began with an army crackdown in Dhaka. Its founding leader, Sheikh Mujibur Rahman, was killed in an army coup in August 1975, and soldiers ruled directly or behind civilians for most of the next fifteen years. Nigeria became independent in 1960 within borders drawn by Britain from colonies joined in 1914, had its first coup in January 1966, and fought a civil war over Biafra from 1967 to 1970 in which about a million people died. In both countries the army was the arbiter of politics before elections were. The concentration of border guards in Gopalganj, Sheikh Mujib's home district, and the Nigerian army's public promise of neutrality are two ways of managing a military that has ruled before and whose loyalty in a disputed vote matters more than any party's.",
+          "trajectoryIds": [
+            "berlin-conference-1884"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "pre-election-political-violence",
+      "built": {
+        "key": "pre-election-political-violence",
+        "subject": "Political violence rising in countries heading towards national elections",
+        "firstSeen": "2026-11-20",
+        "days": 8
+      },
+      "articleIds": [
+        "n-27712d9008d3d1",
+        "n-a31954eebc5cc8",
+        "n-4f31170d60de32",
+        "n-2184238c86aa65",
+        "n-cda6284fb6a8e7",
+        "n-6cd73806110911",
+        "n-0701783a8f40b3",
+        "n-3d4a63d3c46486",
+        "n-984be814ed9eb1",
+        "n-4468f9843aa36e",
+        "n-013e5233914f61",
+        "n-1baa3b2b41a6ad",
+        "n-38d34a73151db8",
+        "n-c4fe33a229d70e",
+        "n-348721840792fa",
+        "n-34c32dbb182706",
+        "n-f7e68a3e43a76e",
+        "n-9062b4be9b5b96",
+        "n-6a0687551ec3d8",
+        "n-b5a37ca06bbbbf",
+        "n-a70ad5f3745e76",
+        "n-f132017d9daba3"
+      ]
+    },
+    {
+      "id": "frontline-states-defend-themselves",
+      "line": "Countries near Russia are building their defence themselves, while the US offers them permission and promises.",
+      "kicker": "GUARANTEES / FRONTLINE STATES / SELF-RELIANCE",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Poland or a Baltic state shoots down a Russian missile, drone or aircraft over its own territory or waters.",
+          "by": "2026-12-30",
+          "because": "If US support now takes the form of permission, the states given it should act on it themselves rather than call in allied forces.",
+          "id": "20261202T075857-frontline-states-defend-themselves-1"
+        },
+        {
+          "what": "Poland, the Baltic states, Finland or the Nordic states announce a joint air-defence, border or procurement project without the United States.",
+          "by": "2026-12-30",
+          "because": "The join predicts frontline states organising among themselves while Washington's part stays verbal; a US-led project would count against it.",
+          "id": "20261202T075857-frontline-states-defend-themselves-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is the Nixon Doctrine announced on Guam in July 1969: the United States would keep its treaty promises and supply arms, but allies would provide the soldiers for their own defence. South Vietnam fell in 1975, and South Korea, unsure of the promise, built its own arms industry and began a secret nuclear programme that Washington stopped in 1976. Today's frontline states are richer and inside NATO's Article 5, and the war beside them is already being fought.",
+        "paths": [
+          {
+            "name": "Neighbours arm and close further",
+            "weight": "favoured",
+            "text": "Through the winter Poland, the Baltic states and Finland raise spending, add border restrictions and act more often against Russian aircraft and drones, while the US keeps up intelligence and arms sales but sends no new forces. Any Ukraine settlement leaves its guarantees mainly to European states. Today's headlines, with US statements beside European actions, point this way.",
+            "sign": "A Polish or Baltic government announces a further border closure or emergency defence spending."
+          },
+          {
+            "name": "A written US guarantee",
+            "weight": "possible",
+            "text": "The Witkoff and Kushner talks produce a text in which the US commits to a defined response if Russia attacks Ukraine again, and European allies accept the 'NATO light' format. Less likely because allies oppose it and the US has offered no forces of its own.",
+            "sign": "A draft settlement text with a US security guarantee clause is reported."
+          },
+          {
+            "name": "US withdraws eastern forces",
+            "weight": "unlikely",
+            "text": "The US announces a cut in its troops in Poland or the Baltic states as part of a deal with Moscow. Unlikely within months because Congress has resisted such cuts and the talks are still open.",
+            "sign": "The Pentagon announces a reduction of US troops stationed in Poland or the Baltic states."
+          }
+        ],
+        "decade": "Over ten years, defence on NATO's eastern edge will be paid for and decided mainly by the states that border Russia, with the United States as supplier and adviser rather than first defender."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Radio Zet reports Marco Rubio saying every country has the right to shoot down Russian missiles, speaking about Poland; Nieuws.nl reports Polish jets intercepting Russian aircraft over the Baltic; taz reports Estonia closing its border with Russia and Boris Pistorius at a test field in Lithuania; the Straits Times reports Britain setting up a command centre for homeland defence; and UNIAN, citing Politico, reports a US offer to Ukraine of 'NATO in a light format' that allies oppose, while Izvestia reports Witkoff and Kushner saying intelligence sharing with Kyiv will continue. Washington's contribution to European defence now arrives as statements of what others may do and what it will keep supplying. The shooting, closing and building is being done by the states nearest the war, at their own cost and on their own decision.",
+      "events": [
+        {
+          "label": "Rubio backs Poland shooting down missiles",
+          "articleIds": [
+            "n-7954f6a7a0cee7",
+            "n-87b9080c98e9e1"
+          ]
+        },
+        {
+          "label": "Polish jets intercept Russian aircraft",
+          "articleIds": [
+            "n-4b410aa4eb4361"
+          ]
+        },
+        {
+          "label": "Estonia closes its border with Russia",
+          "articleIds": [
+            "n-2f80a5c6e1170d"
+          ]
+        },
+        {
+          "label": "Britain and Germany build defences",
+          "articleIds": [
+            "n-24104efd6c04a9",
+            "n-de444e43acbca1"
+          ]
+        },
+        {
+          "label": "US offers Ukraine 'NATO light' and intelligence",
+          "articleIds": [
+            "n-88601dfb2ed981",
+            "n-184a113501591d",
+            "n-e31f74edd56216"
+          ]
+        },
+        {
+          "label": "Russian strikes hit Kyiv and British residence",
+          "articleIds": [
+            "n-d113352670c0dc",
+            "n-7b7a27509013ad",
+            "n-37c4e8d85ffe09"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "fs-obs-1",
+          "kind": "observation",
+          "label": "On NATO's eastern edge",
+          "fragments": [
+            {
+              "id": "fs-f1",
+              "label": "Poland",
+              "text": "Radio Zet reports Rubio saying 'every country has the right', on Poland shooting down Russian missiles. Walla describes Poland's 'unusual security commitment' in the shadow of the Russian threat. Nieuws.nl reports Polish jets intercepting Russian aircraft over the Baltic Sea.",
+              "articleIds": [
+                "n-7954f6a7a0cee7",
+                "n-87b9080c98e9e1",
+                "n-4b410aa4eb4361"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "fs-f2",
+              "label": "Estonia, Lithuania, Britain",
+              "text": "taz calls Estonia's closure of its border with Russia 'pure self-protection', and reports Pistorius visiting a test field in Lithuania, where Germany is stationing a brigade. The Straits Times reports the UK setting up a new command centre to strengthen homeland defence.",
+              "articleIds": [
+                "n-2f80a5c6e1170d",
+                "n-de444e43acbca1",
+                "n-24104efd6c04a9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fs-obs-2",
+          "kind": "observation",
+          "label": "What Washington offers",
+          "fragments": [
+            {
+              "id": "fs-f3",
+              "label": "Words and intelligence",
+              "text": "UNIAN, citing Politico, reports that the US offered Ukraine 'NATO in a light format' and that allies are opposed. Habertürk reports Witkoff and Kushner briefing the Senate on efforts to end the war, and Izvestia reports them saying intelligence sharing with Kyiv will continue. The same day the Straits Times, CNA and Al Jazeera report Russian daytime strikes killing at least five people in Kyiv and damaging the British ambassador's residence.",
+              "articleIds": [
+                "n-88601dfb2ed981",
+                "n-e31f74edd56216",
+                "n-184a113501591d",
+                "n-d113352670c0dc",
+                "n-7b7a27509013ad",
+                "n-37c4e8d85ffe09"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fs-int-1",
+          "kind": "interpretation",
+          "label": "Permission instead of protection",
+          "fragments": [
+            {
+              "id": "fs-f4",
+              "label": "The form of the US offer",
+              "text": "Every US contribution in these headlines is a statement about what others may do or what the US will continue to do: a right to shoot, a lighter form of membership, intelligence that will keep coming. None is a new US deployment or a new commitment of US forces. The actions in the same headlines, an interception, a border closure, a new command centre, a German brigade, are all taken by European states.",
+              "articleIds": [
+                "n-7954f6a7a0cee7",
+                "n-88601dfb2ed981",
+                "n-184a113501591d",
+                "n-2f80a5c6e1170d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "fs-f5",
+              "label": "Why the neighbours act now",
+              "text": "With talks to end the war run by two US envoys who brief the Senate rather than the allies, the states nearest Russia cannot know what a settlement will leave them, so they spend on what they control. Strikes on Kyiv that damage a British diplomatic residence show London that its own people are within range while the talks go on.",
+              "articleIds": [
+                "n-e31f74edd56216",
+                "n-d113352670c0dc",
+                "n-24104efd6c04a9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fs-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "fs-f6",
+              "label": "Old trends and a loyal ally",
+              "text": "Self-reliance on the eastern edge is not new: Poland has spent heavily since 2022, Estonia has narrowed crossings since 2023 and Germany agreed its Lithuania brigade in 2023. Rubio's remark can be read as US backing rather than distance, continued intelligence sharing is a large commitment, and the 'NATO light' report rests on one Politico story. What the events do not share: Estonia's closure answers pressure at a land crossing, Poland's interception is routine air policing, Britain's command centre concerns threats at home, and the Ukraine offer concerns a country outside NATO.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INVASION / ENLARGEMENT / DRONES",
+          "text": "The full invasion of Ukraine in February 2022 made the states nearest Russia the alliance's front line. Finland joined NATO in April 2023 and Sweden in March 2024. Poland raised defence spending towards 4% of output and bought tanks and howitzers from South Korea as well as the United States, and Estonia closed crossings at Narva and elsewhere in stages from 2023. In September 2025 Russian drones crossed into Polish airspace and several were shot down by Polish and allied jets. From January 2025 the Trump administration told European governments to pay for their own defence and put its own envoys in charge of talks with Moscow. Ukraine's Spiderweb attack in June 2025 showed how far cheap drones can reach, and why a homeland defence command, like the British one reported today, now looks necessary in countries not at war. Nieuws.nl's interception over the Baltic and taz's border closure belong to these four years, in which the neighbours stopped waiting for collective decisions.",
+          "trajectoryIds": [
+            "spiderweb-2025",
+            "karabakh-2020"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "GEORGIA / CRIMEA / TRIPWIRES",
+          "text": "The war in Georgia in August 2008 and the annexation of Crimea in March 2014 showed Poland and the Baltic states that Russia could attack a neighbour within days. NATO answered at its Wales summit in September 2014 with a target of 2% of output for defence, and from 2017 with multinational battalions in Estonia, Latvia, Lithuania and Poland, led by Britain, Canada, Germany and the United States. These were tripwires: small allied forces whose presence was meant to guarantee a larger response. In 2023 Germany agreed to station a full brigade in Lithuania, its largest permanent deployment abroad since 1945, and Pistorius's visit to a test field there, reported by taz, belongs to that decision. The 2014 answer relied on allied soldiers standing on eastern soil. Today's headlines show the weight moving from the allies who send soldiers to the host states that close borders, buy equipment and fly the intercepts.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INDEPENDENCE / ENLARGEMENT / RESTRAINT",
+          "text": "Poland held its first partly free elections in June 1989, and Estonia, Latvia and Lithuania regained independence in 1991. Their governments sought NATO membership as the one guarantee that would hold; Poland joined in 1999 and the Baltic states in 2004. In the NATO-Russia Founding Act of 1997 the alliance said it had no plan to station substantial combat forces permanently on new members' territory, which left the eastern members with membership but few allied troops for almost twenty years. Ivan Krastev and Stephen Holmes describe the decades after 1989 as a time when the new democracies modelled themselves on the West; for these states that included trusting the American guarantee above all others. Rubio's statement that every country has the right to shoot down Russian missiles, reported by Radio Zet, is a different kind of promise from the one they joined for: it confirms a right rather than offering a defender.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "light-that-failed"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "ALLIANCE / GUARANTEE / BURDEN",
+          "text": "The North Atlantic Treaty of April 1949 put an American guarantee at the centre of Western Europe's defence, with Article 5 promising that an attack on one would be treated as an attack on all. The promise was made believable by American soldiers in West Germany, more than 200,000 for most of the Cold War. Suez in 1956 showed Britain and France that Washington could overrule its allies, and France left NATO's military command in 1966 partly on the argument that no state would risk its own cities for another's. In 1969 Nixon told Asian allies to supply their own soldiers. Tony Judt's Postwar describes a western Europe rebuilt under this umbrella and used to it. Britain's new command centre for homeland defence and Poland's 'unusual security commitment', both in today's headlines, are what European states do when they stop assuming the umbrella is held over them.",
+          "trajectoryIds": [
+            "suez-1956"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-7954f6a7a0cee7",
+        "n-87b9080c98e9e1",
+        "n-4b410aa4eb4361",
+        "n-2f80a5c6e1170d",
+        "n-de444e43acbca1",
+        "n-24104efd6c04a9",
+        "n-88601dfb2ed981",
+        "n-e31f74edd56216",
+        "n-184a113501591d",
+        "n-d113352670c0dc",
+        "n-7b7a27509013ad",
+        "n-37c4e8d85ffe09"
+      ]
+    },
+    {
+      "id": "el-nino-season-arrives",
+      "line": "A warm Pacific brings floods, drought and heat in one week, and each government treats its share as a local emergency.",
+      "kicker": "OCEAN CYCLES / DISASTER RELIEF / ATTRIBUTION",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A government in southern Africa, Indonesia or Australia declares a drought or crop emergency, or its weather agency names El Niño.",
+          "by": "2026-12-30",
+          "because": "If today's events are El Niño's, its dry side should appear where El Niño usually cuts summer rain, not only in the places already in these headlines.",
+          "id": "20261202T075857-el-nino-season-arrives-1"
+        },
+        {
+          "what": "A national weather or disaster agency in the Americas or Asia names El Niño as a cause of current floods, drought or heat.",
+          "by": "2026-12-23",
+          "because": "The join claims a common cause that no headline names; a forecaster naming it would confirm the link the relief schemes leave out.",
+          "id": "20261202T075857-el-nino-season-arrives-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The 1997-98 El Niño is the clearest case. Forecast months ahead, it brought storms to California in February 1998, floods to northern Peru and north-east Argentina, and drought and forest fires to Indonesia that worsened its economic crisis; damage worldwide ran to tens of billions of dollars. The difference now is that, by these headlines, governments are already paying for an energy shock, and the reports do not name the cause at all.",
+        "paths": [
+          {
+            "name": "Pattern deepens through March",
+            "weight": "favoured",
+            "text": "El Niño events usually peak between December and February, so more storms in California and north-east Argentina, drought in southern Africa, Indonesia, Australia and southern India, and heat on New Zealand's east coast should follow. Maize prices in southern Africa and rice and palm oil prices in Southeast Asia rise by the spring. Favoured because today's places are the early, wet part of the usual map, with the dry part still to come.",
+            "sign": "A southern African government reports maize planting failing for lack of rain."
+          },
+          {
+            "name": "A weak event fades early",
+            "weight": "possible",
+            "text": "The ocean warming is weak and fades by February, and today's weather turns out to have been ordinary for the season. The join would then be an artefact of one week's collection.",
+            "sign": "NOAA or Australia's Bureau of Meteorology reports the Pacific returning to neutral conditions."
+          },
+          {
+            "name": "Relief planned for the season",
+            "weight": "unlikely",
+            "text": "Governments or development banks set up El Niño contingency funds that pay out across regions before damage arrives. Unlikely because budgets are stretched and each event in today's headlines is handled alone.",
+            "sign": "A government announces a fund or plan named for El Niño."
+          }
+        ],
+        "decade": "Over ten years, as a warmer ocean makes both El Niño and La Niña years harsher, governments that pay for each one district by district will spend more than those that budget for it as a recurring season."
+      },
+      "continues": "",
+      "change": "On 7 November the narrative noted that El Niño, expected to bring drought, had first brought storms and landslides to mountain cities and the Pacific coast. No edition carried it after that, and the test that Peru's or Colombia's forecasters would tie the rains to El Niño ran to 30 November without a headline in these collections. Today the pattern appears well beyond South America: floods in Southern California, rain in Santa Fe, drought relief in Karnataka and heat on New Zealand's east coast.",
+      "claim": "RNZ, BBC News, El Comercio and Al-Watan report a storm bringing flash floods to Southern California; El Litoral reports Santa Fe keeping 315 people evacuated and stepping up rain monitoring; Puranoticia reports 12,000 Valparaíso families given vouchers to repair storm-damaged homes as a wildfire plan begins; The Hindu reports a call to stop coercive recovery of farm loans because of drought in Karnataka; and NZ Herald reports a heat alert in Napier and a strong wind watch in Canterbury. These are the places and kinds of weather an El Niño season usually brings: wet on the American coasts and in north-east Argentina, dry in southern India, hot and windy on New Zealand's eastern side. None of the headlines names El Niño, and each government is answering with its own loans, vouchers or shelters, as if its weather were a local event.",
+      "events": [
+        {
+          "label": "Storm and flash floods in Southern California",
+          "articleIds": [
+            "n-d1afe79fd8b8f5",
+            "n-33f83fd8c84eff",
+            "n-3b623c14e272ed",
+            "n-e93b8f82d987f5"
+          ]
+        },
+        {
+          "label": "Santa Fe evacuees and rain watch",
+          "articleIds": [
+            "n-02e407ffd06760"
+          ]
+        },
+        {
+          "label": "Valparaíso storm repairs and wildfire plan",
+          "articleIds": [
+            "n-419f6ea62f5bf0",
+            "n-383ed3e1fa9770"
+          ]
+        },
+        {
+          "label": "Karnataka drought and farm loans",
+          "articleIds": [
+            "n-5a1f23073f9597"
+          ]
+        },
+        {
+          "label": "Heat and wind warnings in New Zealand",
+          "articleIds": [
+            "n-e48012b8b1553a",
+            "n-4d55a7a2b7a39f"
+          ]
+        },
+        {
+          "label": "Rain and dengue alerts in Brazil",
+          "articleIds": [
+            "n-8ac3d346dcc468",
+            "n-f8ac1689bf19ed"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "en-obs-1",
+          "kind": "observation",
+          "label": "Wet weather in the Americas",
+          "fragments": [
+            {
+              "id": "en-f1",
+              "label": "Southern California",
+              "text": "RNZ reports a powerful storm spawning widespread flash floods in Southern California, and BBC News reports Los Angeles bracing for flash flooding. El Comercio reports risk of deadly floods and tornadoes, and Egypt's Al-Watan puts the number of Americans caught by floods in the first days of December at 26 million.",
+              "articleIds": [
+                "n-d1afe79fd8b8f5",
+                "n-33f83fd8c84eff",
+                "n-3b623c14e272ed",
+                "n-e93b8f82d987f5"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "en-f2",
+              "label": "Argentina, Chile and Brazil",
+              "text": "El Litoral reports Santa Fe province keeping assistance for 315 evacuees and stepping up rain monitoring. Puranoticia reports more than 12,000 families in the Valparaíso region receiving vouchers to repair storm-damaged homes, and on the same day the start of a preventive wildfire plan. Jornal de Brasília reports December opening with a dengue alert in the Federal District, and Estado de Minas a rain, lightning and wind alert for Belo Horizonte.",
+              "articleIds": [
+                "n-02e407ffd06760",
+                "n-419f6ea62f5bf0",
+                "n-383ed3e1fa9770",
+                "n-8ac3d346dcc468",
+                "n-f8ac1689bf19ed"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "en-obs-2",
+          "kind": "observation",
+          "label": "Dry and hot elsewhere",
+          "fragments": [
+            {
+              "id": "en-f3",
+              "label": "Karnataka and New Zealand",
+              "text": "The Hindu reports a demand that lenders take no coercive steps to recover farm loans because of drought in Karnataka. NZ Herald reports Napier forecast to reach its heat alert threshold three days in a row, and a 52-hour strong wind watch for the Canterbury High Country.",
+              "articleIds": [
+                "n-5a1f23073f9597",
+                "n-e48012b8b1553a",
+                "n-4d55a7a2b7a39f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "en-int-1",
+          "kind": "interpretation",
+          "label": "One ocean, separate relief schemes",
+          "fragments": [
+            {
+              "id": "en-f4",
+              "label": "The usual El Niño map",
+              "text": "An El Niño season usually brings winter storms to Southern California, heavy rain to north-east Argentina, a weak monsoon and drought to southern India, and westerly winds that leave New Zealand's east coast hot and dry. Today's headlines fall on that map. That is the reason for joining them: one warming of the eastern Pacific, already reported in early November, appears as several emergencies that look unrelated.",
+              "articleIds": [
+                "n-d1afe79fd8b8f5",
+                "n-02e407ffd06760",
+                "n-5a1f23073f9597",
+                "n-e48012b8b1553a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "en-f5",
+              "label": "Answered locally",
+              "text": "Each response is local and specific: shelters in Santa Fe, repair vouchers in Valparaíso, a halt on loan recovery in Karnataka, heat alerts in Napier. None of the headlines mentions a common cause, so the relief is not being planned across the season, and the regions the dry side of El Niño usually reaches next are not warned alongside them.",
+              "articleIds": [
+                "n-02e407ffd06760",
+                "n-419f6ea62f5bf0",
+                "n-5a1f23073f9597"
+              ],
+              "bookIds": [
+                "risk-society"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "en-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "en-f6",
+              "label": "Ordinary seasons and a forecaster's map",
+              "text": "Most of this is ordinary seasonal weather: Southern California gets winter storms most years, Karnataka's drought follows a monsoon that ended months ago, Valparaíso's vouchers repair damage from the Chilean winter, and wildfire plans start every December. Not one headline names El Niño, so the join rests on climatology rather than on reporting, and weather that does not fit, such as Istanbul's snow and the rain in Jordan and Gaza, comes from Mediterranean winter storms. What the events do not share: some are floods, some drought and some heat, on different calendars, and only a forecaster's map connects them.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "LA NIÑA / RECORD HEAT / DISEASE",
+          "text": "The decade began with three La Niña years from 2020 to 2023, which brought floods to eastern Australia and drought to the Horn of Africa and to Argentina, where the 2022-23 soy harvest fell by about half. The El Niño of 2023-24 followed, and with it the hottest years on record. Karnataka declared most of its taluks drought-hit in 2023 after a failed monsoon, Brazil recorded more than six million dengue cases in 2024, and Rio Grande do Sul flooded in May 2024. Those episodes trained state governments to answer with loan relief, emergency funds and alerts, which is what The Hindu's report on farm loans and Jornal de Brasília's dengue alert describe now. Rob Nixon writes about harms too slow to make the news. El Niño is a slow change in the ocean that reaches the news only as dozens of fast, separate events, each reported as if it had no relation to the others.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "slow-violence"
+          ]
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "DROUGHT / INSURANCE / FORECASTS",
+          "text": "The El Niño of 2015-16 was among the strongest recorded and the first in which many governments acted on forecasts before damage arrived: Ethiopia, with donor money, fed millions through its drought, while southern Africa's maize harvest failed and Zimbabwe declared a national disaster. Central Chile's megadrought, running from 2010, changed how the Valparaíso region prepares for fire, and the fires there in February 2024 killed more than 130 people. California's drought of 2012 to 2016 ended in the wet winter of 2016-17. Over these years insurers and development banks built parametric schemes that pay out when rain falls below a set level, though few governments bought them. Ulrich Beck described societies that produce risks they cannot insure and then argue over who bears them. Puranoticia's report of repair vouchers for 12,000 families shows the Chilean state carrying the storm risk itself, house by house.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "risk-society"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "OBSERVATION / FORECASTING / CRISIS",
+          "text": "Reliable El Niño forecasts date from the 1990s. The TOGA research programme, from 1985 to 1994, built a line of moored buoys across the equatorial Pacific, and by the 1997-98 event forecasters gave warnings months ahead. That event showed what the warming costs: storms in California and Peru, floods on the Paraná in north-east Argentina, and drought and forest fires in Indonesia, where failed harvests and haze added to the Asian financial crisis in the months before Suharto resigned in May 1998. Since then each event has been forecast, and each time the warnings have reached ministries sooner than farmers or households. El Litoral's report that Santa Fe is stepping up rain monitoring is the provincial end of a global observing system built in that decade, and the absence of El Niño from today's headlines shows how little of the forecast reaches the public story.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "SCIENCE / FISHERIES / FARM CREDIT",
+          "text": "In 1969 the meteorologist Jacob Bjerknes showed that the warm current off Peru, El Niño, and the swing in air pressure across the Pacific that Gilbert Walker had called the Southern Oscillation were one system. The collapse of Peru's anchovy fishery in 1972-73, then the largest fishery in the world, showed its economic reach, and the 1982-83 event, which nobody forecast, brought floods and droughts on several continents and led to the observing programmes of the next decade. Over the same years India's Green Revolution, from the mid-1960s, tied southern Indian farming to seed, fertiliser and bank credit, so that a failed monsoon now shows up as unpaid loans rather than as famine. The Hindu's report of calls to stop coercive loan recovery in Karnataka is what drought looks like after that change: a dispute between farmers, banks and the state over who carries a bad season.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "longer",
+          "from": "1877",
+          "label": "Since 1877, the Indian famine",
+          "lens": "MONSOON / EMPIRE / FAMINE",
+          "text": "The link between the Pacific and India's rain was found because of famine. The drought of 1876-78 killed millions in southern India, including in the Madras Presidency and the princely state of Mysore, much of which is now Karnataka, and it coincided with drought in northern China and north-east Brazil. The British government of India asked Henry Blanford to forecast the monsoon, and in 1904 Gilbert Walker took over the work; in the 1920s he identified the Southern Oscillation from pressure records across the Pacific and Indian Oceans. Mike Davis, in Late Victorian Holocausts (2001), argues that the deaths of the 1870s and 1890s came as much from grain markets and colonial revenue policy as from the rain. Karnataka's drought in today's headlines falls within a forecasting system that began as an imperial response to famine, and within an argument, now about debt rather than grain, over who should carry a failed season.",
+          "trajectoryIds": [],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261107T201404/el-nino-first-weeks-bring-rain",
+      "builds": "",
+      "articleIds": [
+        "n-d1afe79fd8b8f5",
+        "n-33f83fd8c84eff",
+        "n-3b623c14e272ed",
+        "n-e93b8f82d987f5",
+        "n-02e407ffd06760",
+        "n-419f6ea62f5bf0",
+        "n-383ed3e1fa9770",
+        "n-8ac3d346dcc468",
+        "n-f8ac1689bf19ed",
+        "n-5a1f23073f9597",
+        "n-e48012b8b1553a",
+        "n-4d55a7a2b7a39f"
+      ]
+    }
+  ]
+}
