@@ -1,16 +1,7 @@
 {
- "day": "2026-12-02",
+ "day": "2026-12-03",
  "attempts": 1,
  "history": [
-  {
-   "at": "2026-11-17T13:26:47Z",
-   "note": "batch errored: {\"error\": {\"message\": \"The compiled grammar is too large, which would cause performance issues. Simplify your tool schemas or reduce the number of strict tools.\", \"type\": \"invalid_request_error\", \"details\": null}, \"request_id\": \"req_011Ch8aHxrAtXHBRjgzH9kh4\", \"type\": \"error\"}"
-  },
-  {
-   "at": "2026-11-18T00:00:49Z",
-   "note": "submitted",
-   "batchId": "msgbatch_01KiL1cmirzVH3pymUu1tCyd"
-  },
   {
    "at": "2026-11-18T00:11:23Z",
    "note": "ok",
@@ -226,6 +217,21 @@
    "usage": {
     "input": 97776,
     "output": 80828,
+    "tier": "batch"
+   }
+  },
+  {
+   "at": "2026-12-03T12:37:07Z",
+   "note": "submitted",
+   "batchId": "msgbatch_01TzqBYPwrkELK99s1dMi9ZY"
+  },
+  {
+   "at": "2026-12-03T12:45:24Z",
+   "note": "ok",
+   "batchId": "msgbatch_01TzqBYPwrkELK99s1dMi9ZY",
+   "usage": {
+    "input": 94913,
+    "output": 87530,
     "tier": "batch"
    }
   }

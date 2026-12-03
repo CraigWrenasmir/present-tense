@@ -1,0 +1,1980 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-03T12:45:24Z",
+  "newsGeneratedAt": "2026-12-03T12:35:25Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-02T07:58:57Z",
+  "usage": {
+    "input": 94913,
+    "output": 87530,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-e83fc46b2c76d2",
+      "title": "Bencinas bajan más de $33, pero el diésel no registrará variación - La Tercera",
+      "titleEnglish": "Gasoline prices drop by more than $33, but diesel will not change - La Tercera",
+      "url": "https://www.latercera.com/pulso/noticia/bencinas-bajan-mas-de-33-pero-el-diesel-no-registrara-variacion/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-02T20:57:22Z",
+      "seenAt": "2026-12-02T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-e95237fd7efdb9",
+      "title": "Bangladesh LPG price rises by Tk 75, 12kg cylinder now Tk 2,135",
+      "titleEnglish": "Bangladesh LPG price rises by Tk 75, 12kg cylinder now Tk 2,135",
+      "url": "https://www.thedailystar.net/news/power-and-energy/news/bangladesh-lpg-price-rises-tk-75-12kg-cylinder-now-tk-2135-4339331",
+      "publisher": "The Daily Star",
+      "publisherDomain": "thedailystar.net",
+      "publishedAt": "2026-12-03T11:17:00Z",
+      "seenAt": "2026-12-03T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-bea1942d4ceb3b",
+      "title": "LPG price rises again, 12kg cylinder now Tk 2,135",
+      "titleEnglish": "LPG price rises again, 12kg cylinder now Tk 2,135",
+      "url": "https://bdnews24.com/business/6q2nidy8xf",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2026-12-03T10:46:59Z",
+      "seenAt": "2026-12-03T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-82385520d5e15b",
+      "title": "Governo prepara medidas para beneficiar companhias aéreas; MPs serão assinadas nesta quinta | G1",
+      "titleEnglish": "Government prepares measures to benefit airlines; provisional measures to be signed this Thursday | G1",
+      "url": "https://g1.globo.com/politica/noticia/2026/12/03/governo-prepara-medidas-para-beneficiar-companhias-aereas.ghtml",
+      "publisher": "G1",
+      "publisherDomain": "g1.globo.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-8bb37bf8a4f14e",
+      "title": "Governo prepara nova linha de crédito de R$ 3 bilhões para companhias aéreas em 2027",
+      "titleEnglish": "Government prepares new 3 billion reais credit line for airlines in 2027",
+      "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/governo-prepara-nova-linha-de-credito-de-r-3-bilhoes-para-companhias-aereas-em-2027.ghtml",
+      "publisher": "O Globo",
+      "publisherDomain": "oglobo.globo.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-d2e520c6df357f",
+      "title": "ガソリン補助金の段階縮小始まる 「安いうちに」……鹿児島県内のスタンドに給油の列",
+      "titleEnglish": "Phased reduction of gasoline subsidies begins; \"buy while it's cheap\": queues at petrol stations in Kagoshima Prefecture",
+      "url": "https://373news.com/news/local/detail/243787/",
+      "publisher": "南日本新聞デジタル",
+      "publisherDomain": "373news.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-74626e1f413f4c",
+      "title": "Giá dầu thế giới tăng 2 ngày liên tiếp",
+      "titleEnglish": "World oil prices rise for 2 consecutive days",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-tang-2-ngay-lien-tiep-20261203065225128.htm",
+      "publisher": "Báo điện tử Dân trí",
+      "publisherDomain": "dantri.com.vn",
+      "publishedAt": "2026-12-03T00:17:00Z",
+      "seenAt": "2026-12-03T00:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-b7d53d5e3e3f39",
+      "title": "Russia's November oil and gas revenue rises 45%, but year-to-date receipts fall",
+      "titleEnglish": "Russia's November oil and gas revenue rises 45%, but year-to-date receipts fall",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/russias-november-oil-and-gas-revenue-rises-45-but-year-to-date-receipts-fall/articleshow/136414704.cms",
+      "publisher": "The Times of India",
+      "publisherDomain": "timesofindia.indiatimes.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-a7ae5a62da50e5",
+      "title": "三艘油轮全部改道，美俄柴油协议难落地",
+      "titleEnglish": "All three tankers diverted; US-Russia diesel agreement hard to implement",
+      "url": "https://news.bjd.com.cn/2026/12/03/12053504.shtml",
+      "publisher": "京报网",
+      "publisherDomain": "news.bjd.com.cn",
+      "publishedAt": "2026-12-03T10:58:21Z",
+      "seenAt": "2026-12-03T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-e4575090f8c9a9",
+      "title": "تشدید چشمگیر تنش و درگیری میان آمریکا و ایران در تنگه هرمز",
+      "titleEnglish": "Sharp escalation of tension and clashes between US and Iran in the Strait of Hormuz",
+      "url": "https://www.dw.com/fa-ir/%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%DA%86%D8%B4%D9%85%DA%AF%DB%8C%D8%B1-%D8%AA%D9%86%D8%B4-%D9%88-%D8%AF%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%DB%8C%D8%A7%D9%86-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2/live-80125185",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "fa"
+    },
+    {
+      "id": "n-023f019778077e",
+      "title": "Cari Selamat dari Sanksi AS, PM Irak Rela Ditekan Trump untuk Blokade Iran",
+      "titleEnglish": "Seeking safety from US sanctions, Iraqi PM willing to be pressed by Trump to blockade Iran",
+      "url": "https://news.republika.co.id/berita/tpgp7h451/cari-selamat-dari-sanksi-as-pm-irak-rela-ditekan-trump-untuk-blokade-iran",
+      "publisher": "Republika Online",
+      "publisherDomain": "news.republika.co.id",
+      "publishedAt": "2026-12-03T09:04:29Z",
+      "seenAt": "2026-12-03T09:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-8221eff6ad37c6",
+      "title": "El Banco de España advierte del deterioro de las cuentas públicas por la falta de ajustes fiscales | El Comercio: Diario de Asturias",
+      "titleEnglish": "Bank of Spain warns of deterioration in public accounts due to lack of fiscal adjustments | El Comercio: Diario de Asturias",
+      "url": "https://www.elcomercio.es/economia/banco-espana-advierte-deterioro-cuentas-publicas-falta-20261203130020-ntrc.html",
+      "publisher": "El Comercio: Diario de Asturias",
+      "publisherDomain": "elcomercio.es",
+      "publishedAt": "2026-12-03T12:00:20Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-dd5944ca9da828",
+      "title": "High government debts could hinder effective inflation management: DNB",
+      "titleEnglish": "High government debts could hinder effective inflation management: DNB",
+      "url": "https://nltimes.nl/2026/12/03/high-government-debts-hinder-effective-inflation-management-dnb",
+      "publisher": "NL Times",
+      "publisherDomain": "nltimes.nl",
+      "publishedAt": "2026-12-03T07:51:19Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "en"
+    },
+    {
+      "id": "n-a7a06d542b5738",
+      "title": "Livret A : la Banque de France s’oppose à la hausse du plafond voulue par le gouvernement",
+      "titleEnglish": "Livret A: Banque de France opposes the increase in the ceiling sought by the government",
+      "url": "https://www.sudouest.fr:443/economie/mon-argent/livret-a-la-banque-de-france-s-oppose-a-la-hausse-du-plafond-voulue-par-le-gouvernement-31766642.php",
+      "publisher": "SudOuest.fr",
+      "publisherDomain": "sudouest.fr",
+      "publishedAt": "2026-12-03T11:17:00Z",
+      "seenAt": "2026-12-03T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-d8662383497de4",
+      "title": "Sweeping cuts, lower tax collection in mid-year budget update",
+      "titleEnglish": "Sweeping cuts, lower tax collection in mid-year budget update",
+      "url": "https://www.abc.net.au/news/2026-12-03/lower-tax-collection-sweeping-cuts-in-mid-year-budget/107456538",
+      "publisher": "abc.net.au",
+      "publisherDomain": "abc.net.au",
+      "publishedAt": "2026-12-03T11:30:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-555ef928f99223",
+      "title": "Presidente Kast confirma revocación de 232 pensiones de gracia: se mantendrán las otorgadas por lesiones graves y permanentes | Puranoticia.cl",
+      "titleEnglish": "President Kast confirms revocation of 232 grace pensions: those granted for serious and permanent injuries will remain | Puranoticia.cl",
+      "url": "https://puranoticia.pnt.cl/nacional/presidente-kast-confirma-revocacion-de-232-pensiones-de-gracia-se",
+      "publisher": "puranoticia.pnt.cl",
+      "publisherDomain": "puranoticia.pnt.cl",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-5589255d0dc762",
+      "title": "Vammaispalvelulain tulkintaan kaivataan selkeämpiä ohjeita – vasemmistoliiton Pekonen: Säästölaki",
+      "titleEnglish": "Clearer guidelines sought for interpreting the Disability Services Act – Left Alliance's Pekonen: Savings law",
+      "url": "https://yle.fi/a/74-20260292",
+      "publisher": "Yle Uutiset",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-12-02T20:38:33Z",
+      "seenAt": "2026-12-02T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-d950dac87ad384",
+      "title": "PIB abaixo do esperado vira munição do PT contra ajuste fiscal, e partido apresenta proposta paralela - Jornal de Brasília",
+      "titleEnglish": "GDP below expectations becomes PT ammunition against fiscal adjustment, and party presents parallel proposal - Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/noticias/economia/pib-abaixo-do-esperado-vira-municao-do-pt-contra-ajuste-fiscal-e-partido-apresenta-proposta-paralela/",
+      "publisher": "Jornal de Brasília",
+      "publisherDomain": "jornaldebrasilia.com.br",
+      "publishedAt": "2026-12-02T21:17:00Z",
+      "seenAt": "2026-12-02T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-a7c03ecaa46ec5",
+      "title": "【速報】首相、介護報酬改定巡り「財務省なぎ倒す」",
+      "titleEnglish": "[Breaking] PM vows to \"flatten the Ministry of Finance\" over nursing care fee revision",
+      "url": "https://www.47news.jp/15326367.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-12-03T11:17:00Z",
+      "seenAt": "2026-12-03T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-fb2e924e095f21",
+      "title": "Contra el ajuste: la CGT se reúne hoy para definir un nuevo programa de cese de actividades a nivel nacional",
+      "titleEnglish": "Against the adjustment: CGT meets today to define a new national work stoppage programme",
+      "url": "https://www.minutouno.com/politica/contra-el-ajuste-la-cgt-se-reune-hoy-definir-un-nuevo-programa-cese-actividades-nivel-nacional-n6352007",
+      "publisher": "Minuto Uno",
+      "publisherDomain": "minutouno.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-3b612f99d17809",
+      "title": "Правительство России списало регионам две трети долгов по бюджетным кредитам",
+      "titleEnglish": "Russian government writes off two-thirds of regions' budget loan debts",
+      "url": "https://iz.ru/2212810/2026-12-03/pravitelstvo-rossii-spisalo-regionam-dve-treti-dolgov-po-biudzhetnym-kreditam",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-03T12:11:15Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-38b13c32fb98aa",
+      "title": "Himachal tops country in committed spending at 90% of revenue, capital outlay crashes 70% - The Tribune",
+      "titleEnglish": "Himachal tops country in committed spending at 90% of revenue, capital outlay crashes 70% - The Tribune",
+      "url": "https://www.tribuneindia.com/news/himachal/himachal-tops-country-in-committed-spending-at-90-of-revenue-capital-outlay-crashes-70/",
+      "publisher": "The Tribune",
+      "publisherDomain": "tribuneindia.com",
+      "publishedAt": "2026-11-24T14:53:52Z",
+      "seenAt": "2026-11-24T15:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-36140bce4ad242",
+      "title": "Hamburger Hochschulen protestieren gegen Kürzungen",
+      "titleEnglish": "Hamburg universities protest against cuts",
+      "url": "https://www.ndr.de/nachrichten/hamburg/hamburger-hochschulen-protestieren-gegen-sparpolitik,unihamburg-124.html",
+      "publisher": "ndr.de",
+      "publisherDomain": "ndr.de",
+      "publishedAt": "2026-11-26T18:17:00Z",
+      "seenAt": "2026-11-26T18:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-5c5250f2ff6e8e",
+      "title": "Rekordschulden setzen Kommunen in MV zunehmend unter Druck - WELT",
+      "titleEnglish": "Record debts put municipalities in Mecklenburg-Vorpommern under growing pressure - WELT",
+      "url": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b0f51d639eb86163fa32971/rekordschulden-setzen-kommunen-in-mv-zunehmend-unter-druck.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-01T23:17:00Z",
+      "seenAt": "2026-12-01T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-3d30ba17dfc62d",
+      "title": "Tinubu proposes N3.15tn cut in 2026 budget",
+      "titleEnglish": "Tinubu proposes N3.15tn cut in 2026 budget",
+      "url": "https://dailypost.ng/2026/11/24/tinubu-proposes-n3-15tn-cut-in-2026-budget/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-11-24T11:55:10Z",
+      "seenAt": "2026-11-24T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-d232b1c9175e36",
+      "title": "Ajuste fiscal: Lula sanciona lei para economizar R$ 50 bilhões | G1",
+      "titleEnglish": "Fiscal adjustment: Lula signs law to save R$ 50 billion | G1",
+      "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/24/projeto-de-lei-de-ajuste-fiscal-e-sancionado-sem-vetos-pelo-presidente-lula.ghtml",
+      "publisher": "G1",
+      "publisherDomain": "g1.globo.com",
+      "publishedAt": "2026-11-25T00:32:00Z",
+      "seenAt": "2026-11-25T00:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-3afc72cc60e7e2",
+      "title": "Ramaphosa seeks private capital to improve SME funding",
+      "titleEnglish": "Ramaphosa seeks private capital to improve SME funding",
+      "url": "https://sundayworld.co.za/business/ramaphosa-seeks-private-capital-to-improve-sme-funding/",
+      "publisher": "Sunday World",
+      "publisherDomain": "sundayworld.co.za",
+      "publishedAt": "2026-11-26T14:44:14Z",
+      "seenAt": "2026-11-26T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-54db5f7b753522",
+      "title": "El Gobierno aprobó un préstamo del BID por USD 900 millones para fortalecer la AUH y el empleo",
+      "titleEnglish": "The Government approved a USD 900 million loan from the IDB to strengthen the AUH and employment",
+      "url": "https://www.ellitoral.com/economia/javiermilei-bid-ministeriodecapitalhumano-asignacionuniversalporhijo-boletinoficial_0_QBf90HRTQv.html",
+      "publisher": "El Litoral",
+      "publisherDomain": "ellitoral.com",
+      "publishedAt": "2026-11-30T13:35:07Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-8200f8a834973e",
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "titleEnglish": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "publisher": "CNBC",
+      "publisherDomain": "cnbc.com",
+      "publishedAt": "2026-12-02T20:37:27Z",
+      "seenAt": "2026-12-02T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-5ac9a620ffee4b",
+      "title": "KI: NSA empfiehlt schnellen Wechsel zu neuer Verschlüsselung",
+      "titleEnglish": "AI: NSA recommends rapid switch to new encryption",
+      "url": "https://www.handelsblatt.com/technik/ki/ki-nsa-empfiehlt-schnellen-wechsel-zu-neuer-verschluesselung/100274576.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-12-02T19:34:17Z",
+      "seenAt": "2026-12-02T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-9c09052b66f902",
+      "title": "Allarme Ue su crittografia, 'sistemi critici da proteggere entro il 2030' - Altre news - Ansa.it",
+      "titleEnglish": "EU alarm on encryption, 'critical systems to be protected by 2030' - Other news - Ansa.it",
+      "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/03/allarme-ue-su-crittografia-sistemi-critici-da-proteggere-entro-il-2030_a5629a78-a401-4afc-876e-b944566b833b.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-03T11:56:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-31bcc33389fd4a",
+      "title": "'Do not ignore this': AI giants urge organizations to urgently adopt post-quantum cryptography | CBC News",
+      "titleEnglish": "'Do not ignore this': AI giants urge organizations to urgently adopt post-quantum cryptography | CBC News",
+      "url": "https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-f46958894115bb",
+      "title": "Bitcoin zakt naar laagste koers sinds 2024 door AI-zorgen",
+      "titleEnglish": "Bitcoin drops to lowest price since 2024 on AI concerns",
+      "url": "https://nieuws.nl/economie/bitcoin-zakt-naar-laagste-niveau-sinds-2024-door-zorgen-over-ai",
+      "publisher": "Nieuws.nl",
+      "publisherDomain": "nieuws.nl",
+      "publishedAt": "2026-12-03T11:20:45Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-3cd5dda072e4f2",
+      "title": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
+      "titleEnglish": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
+      "url": "https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html",
+      "publisher": "CNBC",
+      "publisherDomain": "cnbc.com",
+      "publishedAt": "2026-12-02T20:37:09Z",
+      "seenAt": "2026-12-02T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-7492b17ff8b6fd",
+      "title": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+      "titleEnglish": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+      "url": "https://www.aljazeera.com/news/2026/12/3/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-3b20e0763def20",
+      "title": "[속보] ‘인공지능 부정행위 혐의’ 세무사 시험 수석 합격자, 구속영장 기각",
+      "titleEnglish": "[Breaking] Top tax accountant exam graduate suspected of AI cheating: arrest warrant rejected",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1290465.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-03T11:12:00Z",
+      "seenAt": "2026-12-03T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-079dae5cfbd113",
+      "title": "[AI시대, 교육 대전환④] 30년 묵은 수능 체제…시험방식 대수술 필요한가",
+      "titleEnglish": "[AI Era, Education Transformation ④] Is a major overhaul of the 30-year-old CSAT system and its exam format needed?",
+      "url": "https://www.newspim.com/news/view/20261201001013",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-01T21:00:00Z",
+      "seenAt": "2026-12-03T00:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-6e5580ab56a5bd",
+      "title": "明查·资讯｜英格兰拟开展课改，AI与媒介素养教育“要从娃娃抓起”",
+      "titleEnglish": "Mingcha Information | England plans curriculum reform, AI and media literacy education \"must start from childhood\"",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-03/doc-inkawfaa9034874.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-03T12:10:06Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-77ccc50635bcee",
+      "title": "단추 없는 옷에 투명테 안경…‘AI 부정행위’에 긴장감 흐른 수능 시험장",
+      "titleEnglish": "Buttonless clothes and clear-framed glasses: tension at the college entrance exam venue over AI cheating",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1288244.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-11-19T13:51:00Z",
+      "seenAt": "2026-11-19T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-2c631aca40c70e",
+      "title": "AI cheating admission prompts scrutiny of other top scorers in Korea",
+      "titleEnglish": "AI cheating admission prompts scrutiny of other top scorers in Korea",
+      "url": "https://english.hani.co.kr/arti/english_edition/e_national/1288119.html",
+      "publisher": "Hankyoreh",
+      "publisherDomain": "english.hani.co.kr",
+      "publishedAt": "2026-11-19T10:47:00Z",
+      "seenAt": "2026-11-19T10:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "en"
+    },
+    {
+      "id": "n-d84eb540521df6",
+      "title": "South Korea’s Education Minister Resigns Amid AI‑Assisted Exam Cheating Crisis",
+      "titleEnglish": "South Korea’s Education Minister Resigns Amid AI‑Assisted Exam Cheating Crisis",
+      "url": "https://kenya-today.com/report-south-koreas-education-minister-resigns-amid-aiassisted-exam-cheating-crisis-31376/",
+      "publisher": "Kenya Today",
+      "publisherDomain": "kenya-today.com",
+      "publishedAt": "2026-11-22T17:44:37Z",
+      "seenAt": "2026-11-22T20:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Kenya",
+      "sourceCountryCode": "KE",
+      "sourceRegion": "Africa",
+      "sourceLat": 0.1,
+      "sourceLon": 38,
+      "language": "en"
+    },
+    {
+      "id": "n-50df97c309fa39",
+      "title": "“그 많은 가방 어디다 보관하란 거냐”…기말고사 AI커닝 대책에 학교 혼란",
+      "titleEnglish": "“Where are we supposed to store all those bags?”… Schools in chaos over AI cheating measures for final exams",
+      "url": "https://www.hani.co.kr/arti/society/schooling/1289154.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-11-25T20:01:00Z",
+      "seenAt": "2026-11-25T21:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-143fc78e19c33a",
+      "title": "AI 부정행위 잡으면 ‘로또’…‘신고 포상금 5억’ 놓고 우려도",
+      "titleEnglish": "Catching AI cheating is a 'lottery'; concerns over 500 million won reporting reward",
+      "url": "https://biz.heraldcorp.com/article/10952347",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-11-27T23:38:04Z",
+      "seenAt": "2026-11-27T23:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-a589e45282d112",
+      "title": "韩国严防AI作弊，金属探测器咨询量激增100倍",
+      "titleEnglish": "South Korea tightens AI cheating controls; inquiries about metal detectors surge 100-fold",
+      "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703ye6o.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-11-27T23:05:12Z",
+      "seenAt": "2026-11-27T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-1ab47ed7a08a89",
+      "title": "AI Flags Bag of Doritos as Gun, Sending Armed Police After Four Black Students as Officials Laugh in Texts",
+      "titleEnglish": "AI Flags Bag of Doritos as Gun, Sending Armed Police After Four Black Students as Officials Laugh in Texts",
+      "url": "https://www.ibtimes.co.uk/maryland-school-ai-flags-doritos-bag-gun-1833256",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2026-11-19T03:22:05Z",
+      "seenAt": "2026-11-19T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-dddf6370561656",
+      "title": "They were in high school when ChatGPT arrived and in college when their friends got accused of cheating. Now their AI software polices 40 colleges | Fortune",
+      "titleEnglish": "They were in high school when ChatGPT arrived and in college when their friends got accused of cheating. Now their AI software polices 40 colleges | Fortune",
+      "url": "https://fortune.com/2026/11/26/purdue-students-syntax-chatgpt-ai-cheating-writing-tracker-colleges/",
+      "publisher": "Fortune",
+      "publisherDomain": "fortune.com",
+      "publishedAt": "2026-11-26T09:17:00Z",
+      "seenAt": "2026-11-26T09:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-f6462bd3417dea",
+      "title": "“¿Cómo robar una Hilux?”: la consulta a la IA que delató a una banda de robacoches en Buenos Aires",
+      "titleEnglish": "\"How to steal a Hilux?\": the AI query that exposed a car theft gang in Buenos Aires",
+      "url": "https://www.ellitoral.com/sucesos/robodecamionetas-whatsapp-metaai-toyotahilux-buenosaires-villaurquiza-autopartes-prisionpreventiva_0_5v1eFvdKEx.html",
+      "publisher": "El Litoral",
+      "publisherDomain": "ellitoral.com",
+      "publishedAt": "2026-11-28T15:50:09Z",
+      "seenAt": "2026-11-28T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-9d5db8a120a5a3",
+      "title": "L’intelligence artificielle, la nouvelle arme des commerçants contre le vol",
+      "titleEnglish": "Artificial intelligence, the new weapon of shopkeepers against theft",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/l-intelligence-artificielle-la-nouvelle-arme-des-commercants-contre-le-vol_8310144.html",
+      "publisher": "franceinfo",
+      "publisherDomain": "franceinfo.fr",
+      "publishedAt": "2026-12-01T22:30:48Z",
+      "seenAt": "2026-12-02T01:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-ba1c943d4fc3cc",
+      "title": "커닝 걱정 없는 사고력 평가…교실부터 바꿔야[평가 시험대③]",
+      "titleEnglish": "Thinking-skills assessment with no cheating worries… classrooms must change first [Assessment on the Test Bench ③]",
+      "url": "https://www.fnnews.com/news/202611220603312310",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-11-21T21:03:32Z",
+      "seenAt": "2026-11-21T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261118T225647-interceptors-used-faster-than-made-2",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261104T215151-electoral-bodies-become-the-contest-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "fuel-relief-ends-distillates-dear",
+      "line": "Governments are ending help for petrol while diesel and cooking gas, the fuels that move goods and feed the poor, stay dear.",
+      "kicker": "DISTILLATES / RELIEF / THE BLOCKADE",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A government in Asia, Africa or Latin America raises its regulated diesel or cooking gas price while holding or cutting petrol.",
+          "by": "2026-12-24",
+          "because": "If the blockade's cost has moved from crude to diesel and bottled gas, the next official price changes will split by fuel rather than move together.",
+          "id": "20261203T123525-fuel-relief-ends-distillates-dear-1"
+        },
+        {
+          "what": "An airline or haulage association outside Brazil asks its government for fuel support or credit, naming jet fuel or diesel costs.",
+          "by": "2026-12-31",
+          "because": "Brazil's credit line is the first sign of the cost landing on transport firms, and the join predicts the same request wherever distillates stay dear.",
+          "id": "20261203T123525-fuel-relief-ends-distillates-dear-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the diesel squeeze of 2022 to 2023. After Russia invaded Ukraine and the EU banned Russian refined products from February 2023, diesel traded at record premiums over crude while petrol eased, and the gap closed by mid-2023 once Russian diesel was rerouted to Turkey, Brazil and Africa and Europe bought from the Gulf and India. The difference now is that the Gulf, which supplied much of that replacement diesel and most of South Asia's bottled gas, is itself the region under blockade, and the northern winter has only begun.",
+        "paths": [
+          {
+            "name": "Diesel and gas stay dear to spring",
+            "weight": "favoured",
+            "text": "Through the northern winter, importing countries raise diesel and liquefied gas prices at their weekly or monthly reviews while petrol relief stays or is withdrawn quietly. Governments keep the gap because petrol is the price voters watch, while the fuels used by lorries and kitchens are set by regulators. This is favoured because nothing in these headlines points to Hormuz opening soon, and Russia's higher November revenue shows the replacement supply is being paid for at a premium.",
+            "sign": "Bangladesh, Pakistan, Sri Lanka or Kenya raises its LPG or diesel price again at its next monthly review."
+          },
+          {
+            "name": "Hauliers force diesel subsidies back",
+            "weight": "possible",
+            "text": "Lorry drivers, bus operators or fishermen strike or block roads over diesel, as they did in many countries in 2022, and governments restore support they have just ended. This is possible in Latin America and South Asia within weeks, but most finance ministries, as this week's budgets show, have little room to pay.",
+            "sign": "A truckers' strike or road blockade over the diesel price is reported in a country that recently cut a fuel subsidy."
+          },
+          {
+            "name": "Hormuz reopens and the gap closes",
+            "weight": "unlikely",
+            "text": "A US-Iran settlement lets Gulf refineries ship freely, the premium on diesel and gas falls within a month and governments end support without protest. This is unlikely in the coming weeks because the headlines report clashes in the strait sharpening, and Iraq's prime minister talking of joining a blockade.",
+            "sign": "Tankers carrying Gulf diesel or LPG are reported passing Hormuz without naval escort."
+          }
+        ],
+        "decade": "Over the next decade cars will electrify faster than lorries, ships, aircraft and stoves, so oil shocks will increasingly be shocks to diesel, jet fuel and gas, landing on freight and on poorer households rather than on private drivers."
+      },
+      "continues": "blockade-leaks-fuel-costs",
+      "change": "Yesterday the join was the blockade making the shipping of everyone's fuel dearer. Today the cost shows up fuel by fuel: Chile's petrol falls but diesel is held, Bangladesh raises cooking gas again and Brazil readies credit for airlines, while Japan starts withdrawing its petrol subsidy. Oil rose for a second day and US-Iran clashes in Hormuz sharpened.",
+      "claim": "Chile's petrol prices fall by more than 33 pesos while diesel stays unchanged, Bangladesh raises the 12kg cooking gas cylinder by Tk 75 to Tk 2,135, Brazil prepares a 3 billion reais credit line and provisional measures for airlines, and Japan begins a phased cut to its petrol subsidy, with queues at Kagoshima pumps. On the same day oil rises for a second day, Russia's November oil and gas revenue jumps 45%, three tankers under a US-Russia diesel deal are diverted and US and Iranian forces clash in the Strait of Hormuz. The relief governments are now ending was mostly for petrol, while the fuels most exposed to Gulf supply, diesel, liquefied gas and jet fuel, are the ones still rising. That moves the war's cost from private drivers to lorries, airlines and households that cook with bottled gas.",
+      "events": [
+        {
+          "label": "Chile cuts petrol, holds diesel",
+          "articleIds": [
+            "n-e83fc46b2c76d2"
+          ]
+        },
+        {
+          "label": "Bangladesh raises cooking gas price again",
+          "articleIds": [
+            "n-e95237fd7efdb9",
+            "n-bea1942d4ceb3b"
+          ]
+        },
+        {
+          "label": "Brazil prepares credit for airlines",
+          "articleIds": [
+            "n-82385520d5e15b",
+            "n-8bb37bf8a4f14e"
+          ]
+        },
+        {
+          "label": "Japan starts cutting petrol subsidy",
+          "articleIds": [
+            "n-d2e520c6df357f"
+          ]
+        },
+        {
+          "label": "Oil up, Russian revenue up, diesel deal stalls",
+          "articleIds": [
+            "n-74626e1f413f4c",
+            "n-b7d53d5e3e3f39",
+            "n-a7ae5a62da50e5"
+          ]
+        },
+        {
+          "label": "US-Iran clashes in Hormuz sharpen",
+          "articleIds": [
+            "n-e4575090f8c9a9",
+            "n-023f019778077e"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Prices that moved this week",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Petrol down, diesel held in Chile",
+              "text": "La Tercera (Chile) reports petrol prices dropping by more than 33 pesos while diesel will not change. The two fuels are priced in the same weekly review and moved differently.",
+              "articleIds": [
+                "n-e83fc46b2c76d2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Cooking gas up again in Bangladesh",
+              "text": "The Daily Star and bdnews24 (Bangladesh) both report the LPG price rising by Tk 75, putting a 12kg cylinder at Tk 2,135. bdnews24's headline says it has risen again.",
+              "articleIds": [
+                "n-e95237fd7efdb9",
+                "n-bea1942d4ceb3b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f3",
+              "label": "Airlines helped, drivers weaned",
+              "text": "G1 and O Globo (Brazil) report the government preparing measures to benefit airlines, including a new 3 billion reais credit line for 2027. Minami-Nippon Shimbun (Japan) reports the phased reduction of petrol subsidies beginning, with drivers queuing in Kagoshima to buy while it is cheap.",
+              "articleIds": [
+                "n-82385520d5e15b",
+                "n-8bb37bf8a4f14e",
+                "n-d2e520c6df357f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Supply and the strait",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Oil up, Russia earns more",
+              "text": "Dan Tri (Vietnam) reports world oil prices rising for a second day. The Times of India reports Russia's November oil and gas revenue up 45%, though receipts for the year so far are lower.",
+              "articleIds": [
+                "n-74626e1f413f4c",
+                "n-b7d53d5e3e3f39"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Diesel deal and Hormuz",
+              "text": "Beijing Daily (China) reports all three tankers under a US-Russia diesel agreement diverted, making the deal hard to carry out. DW's Persian service reports a sharp escalation of clashes between the US and Iran in the Strait of Hormuz, and Republika (Indonesia) reports Iraq's prime minister willing to be pressed by Trump into blockading Iran.",
+              "articleIds": [
+                "n-a7ae5a62da50e5",
+                "n-e4575090f8c9a9",
+                "n-023f019778077e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Why the split runs by fuel",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "The Gulf sells the heavier fuels",
+              "text": "The Gulf exports not only crude but refined diesel, jet fuel and liquefied petroleum gas, and South Asia buys much of its cooking gas there. Trouble in Hormuz therefore presses harder on those products than on petrol, which more countries refine at home from crude that can be rerouted. Chile's split decision and Bangladesh's repeated LPG rises fit that reading, and Russia, a large diesel seller outside the blockade, is the side that gains.",
+              "articleIds": [
+                "n-e83fc46b2c76d2",
+                "n-bea1942d4ceb3b",
+                "n-b7d53d5e3e3f39"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Who is left holding the cost",
+              "text": "The relief designed in the first months of the war was built around the private car: Japan's petrol subsidy, Chile's petrol band. As it is withdrawn, the costs that remain fall on firms and households that use the heavier fuels. Brazil's credit line shows a state taking on airlines' costs as a loan, while Bangladeshi households pay the full LPG rise.",
+              "articleIds": [
+                "n-d2e520c6df357f",
+                "n-8bb37bf8a4f14e",
+                "n-e95237fd7efdb9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Separate formulas, separate reasons",
+              "text": "Each price here has its own rule. Chile's weekly prices follow a stabilisation mechanism that treats each fuel separately and can hold diesel for reasons unrelated to the Gulf; Bangladesh's regulator sets LPG monthly against Saudi contract prices that also rise every northern winter; Brazil's airlines have been short of money for years; Japan's subsidy exit is a budget decision long planned. What the events do not share is a stated cause: one is a price formula, one a seasonal import cost, one a corporate rescue and one a fiscal exit, and none of the headlines names the blockade.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Crude, not products",
+              "text": "The upstream headlines are about crude and gas, not diesel. Russia's 45% rise follows a weak year, and a second day of rising oil prices says nothing about the gap between fuels.",
+              "articleIds": [
+                "n-b7d53d5e3e3f39",
+                "n-74626e1f413f4c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "REFINING / SANCTIONS / WAR",
+          "text": "The years since 2020 changed where the world's diesel comes from. Lockdowns in 2020 cut fuel demand so sharply that refineries closed in Europe, the United States and Australia, and few reopened. When Russia invaded Ukraine in February 2022, diesel became the scarce product: its premium over crude reached records that autumn, and the EU's ban on Russian refined products from 5 February 2023 sent Russian diesel to Turkey, Brazil and Africa while Europe bought more from the Gulf and India. New export refineries in Kuwait and Saudi Arabia made the Gulf a larger supplier of diesel and jet fuel just as others came to rely on it. The strikes on Fordow in June 2025 began the cycle of attacks that, by these headlines, has US and Iranian forces clashing in Hormuz. Russia, outside the blockade and a large diesel seller, is shown by the Times of India earning 45% more from oil and gas in November.",
+          "trajectoryIds": [
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "ELECTRIFICATION / SHALE / COOKING GAS",
+          "text": "After 2008 the demand for petrol and the demand for heavier fuels began to part. Fuel-economy rules, hybrids and, from about 2015, electric cars slowed the growth of petrol use in Europe, China and North America, while lorries, ships, aircraft and cooking kept growing on oil products. Shale drilling made the United States a large exporter of refined products and of LPG. In South Asia governments moved households from firewood and kerosene to bottled gas: India's Ujjwala scheme from 2016 gave cylinders to tens of millions of poor households, and Bangladesh's LPG use grew several times over after new household connections to piped gas were halted around 2010. That is why a Tk 75 rise in the 12kg cylinder, reported by The Daily Star and bdnews24, reaches so many kitchens. In September 2019 drones and missiles halved Saudi output at Abqaiq for days, showing that Gulf supply could be hit without a declared war.",
+          "trajectoryIds": [
+            "abqaiq-2019"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "TRADE / PRICE BANDS / AVIATION",
+          "text": "From 1989 refined fuel became a product traded across oceans, and governments built devices to soften its price at home. Chile set up an oil price stabilisation fund in 1991 and has replaced it with successor mechanisms since, which is why La Tercera can report petrol falling while diesel is held: each fuel moves within its own band. Brazil freed airline fares and routes in the 1990s and early 2000s, and the collapse of Varig in 2005 and 2006 began a pattern in which carriers survive on state-backed credit, which the 3 billion reais line reported by O Globo continues. Japan, which imports nearly all its oil, has a long habit of paying wholesalers to hold down pump prices, and is only now unwinding the latest round. The invasion of Iraq in March 2003 showed how quickly a Gulf war reaches product prices and how long the instability after it can last.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "THE GULF / PROTECTION / STOCKS",
+          "text": "The order built after 1945 made the Gulf the world's fuel supply and the United States its guarantor. On 14 February 1945 Roosevelt and Ibn Saud agreed protection for oil without a written treaty, and the Strait of Hormuz has been kept open on that understanding for eighty years. The Arab embargo of October 1973 taught importers that a regional war becomes a world price, and led to the International Energy Agency in 1974 and to emergency stocks, which in the United States are held as crude rather than diesel or gas. Postwar development then spread lorries, aviation and bottled gas through economies in South Asia and Latin America that refine little of their own. When the guarantor itself clashes with Iran in the strait, as the DW Persian service reports, the arrangement that kept products moving is being tested by the state that set it up.",
+          "trajectoryIds": [
+            "quincy-1945",
+            "oil-embargo-1973"
+          ],
+          "bookIds": [
+            "the-prize"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-e83fc46b2c76d2",
+        "n-e95237fd7efdb9",
+        "n-bea1942d4ceb3b",
+        "n-82385520d5e15b",
+        "n-8bb37bf8a4f14e",
+        "n-d2e520c6df357f",
+        "n-74626e1f413f4c",
+        "n-b7d53d5e3e3f39",
+        "n-a7ae5a62da50e5",
+        "n-e4575090f8c9a9",
+        "n-023f019778077e"
+      ]
+    },
+    {
+      "id": "budgets-cut-investment-first",
+      "line": "With interest and pensions fixed by law, nine days of budgets have cut what is not fixed, from roads to disability help.",
+      "kicker": "FIXED COSTS / DISCRETION / CREDITORS",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A national or regional government delays or cancels a named road, rail, hospital or school building project to meet a deficit target.",
+          "by": "2026-12-31",
+          "because": "If cuts fall on what the law does not protect, building projects are the next line to go, whatever the country's particular trouble.",
+          "id": "20261203T123525-budgets-cut-investment-first-1"
+        },
+        {
+          "what": "A central bank outside Spain, the Netherlands and France publicly calls on its government to cut its deficit or debt.",
+          "by": "2026-12-24",
+          "because": "The join says the pressure to cut now comes in public from unelected institutions, so a single day of three central banks should not be the end of it.",
+          "id": "20261203T123525-budgets-cut-investment-first-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is the European squeeze of 2010 to 2014. After the Greek crisis, the European Central Bank under Jean-Claude Trichet wrote in August 2011 to the Italian and Spanish governments listing the measures it expected, and across the eurozone the cuts that followed fell hardest on public investment while pensions were mostly protected; investment took most of a decade to recover. The difference now is that interest rates are high rather than falling to zero, defence pledges compete for the same revenue, and no central bank is offering to buy bonds in return.",
+        "paths": [
+          {
+            "name": "Investment cut, transfers kept",
+            "weight": "favoured",
+            "text": "Through the 2027 budgets governments delay roads, rail, school and university building and squeeze grants made at discretion, while statutory pensions and debt interest are paid in full. Development banks and private investors fill some gaps on their own terms. This is favoured because the shape of the law makes it the line of least resistance, as Himachal Pradesh's numbers already show.",
+            "sign": "A government announces the postponement of a named infrastructure project to meet a deficit target."
+          },
+          {
+            "name": "Strikes force partial reversals",
+            "weight": "possible",
+            "text": "Argentina's CGT stoppage and pressure inside Brazil's and Japan's governing camps force some spending back into budgets during 2027. This is possible, but in 2010 to 2014 reversals won by strikes were small and late.",
+            "sign": "A government withdraws or softens a named cut within a week of a general strike."
+          },
+          {
+            "name": "Rate cuts ease the squeeze",
+            "weight": "unlikely",
+            "text": "Central banks cut rates quickly in early 2027, interest bills fall and governments restore investment. This is unlikely because the Dutch central bank is arguing the opposite, that high public debt makes cutting rates harder.",
+            "sign": "The ECB cuts rates and says public finances no longer stand in the way."
+          }
+        ],
+        "decade": "As interest bills and pensions take a growing share of revenue in ageing and indebted states, public investment will shrink as a share of spending through the decade and be replaced, where it is replaced at all, by private and development-bank money on their terms."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Australia's mid-year update announces sweeping cuts, the Bank of Spain and the Dutch central bank warn their governments about debt, the Banque de France opposes a higher Livret A ceiling, Chile revokes 232 grace pensions and Brazil's governing party turns weak growth against its own government's adjustment. They follow nine days, since 25 November, in which Himachal Pradesh reported capital spending down 70%, Nigeria proposed a N3.15tn cut, Hamburg's universities protested cuts and Mecklenburg's towns reported record debts. Across these budgets the line that gives way is the one the law does not protect: building, universities and help granted at discretion. The pressure to cut comes openly from central banks and lenders, and the resistance from inside governing camps and unions.",
+      "events": [
+        {
+          "label": "Central banks warn governments over debt",
+          "articleIds": [
+            "n-8221eff6ad37c6",
+            "n-dd5944ca9da828",
+            "n-a7a06d542b5738"
+          ]
+        },
+        {
+          "label": "National budgets cut",
+          "articleIds": [
+            "n-d8662383497de4",
+            "n-3d30ba17dfc62d",
+            "n-d232b1c9175e36"
+          ]
+        },
+        {
+          "label": "Investment, universities and towns squeezed",
+          "articleIds": [
+            "n-38b13c32fb98aa",
+            "n-36140bce4ad242",
+            "n-5c5250f2ff6e8e"
+          ]
+        },
+        {
+          "label": "Discretionary benefits withdrawn",
+          "articleIds": [
+            "n-555ef928f99223",
+            "n-5589255d0dc762"
+          ]
+        },
+        {
+          "label": "Resistance from governing camps and unions",
+          "articleIds": [
+            "n-d950dac87ad384",
+            "n-a7c03ecaa46ec5",
+            "n-fb2e924e095f21"
+          ]
+        },
+        {
+          "label": "Debts moved to lenders and the centre",
+          "articleIds": [
+            "n-54db5f7b753522",
+            "n-3afc72cc60e7e2",
+            "n-3b612f99d17809"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Budget decisions on 2 and 3 December",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Central banks speak to governments",
+              "text": "El Comercio (Spain) reports the Bank of Spain warning that public accounts are deteriorating for lack of fiscal adjustment. NL Times reports the Dutch central bank saying high government debts could hinder its management of inflation. Sud Ouest (France) reports the Banque de France opposing the government's wish to raise the ceiling on the Livret A savings account.",
+              "articleIds": [
+                "n-8221eff6ad37c6",
+                "n-dd5944ca9da828",
+                "n-a7a06d542b5738"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Cuts and withdrawals",
+              "text": "ABC (Australia) reports sweeping cuts and lower tax collection in the mid-year budget update. Puranoticia (Chile) reports President Kast confirming the revocation of 232 grace pensions, keeping those granted for serious and permanent injuries. Yle (Finland) reports a Left Alliance MP calling the Disability Services Act a savings law and asking for clearer guidance on how it is applied.",
+              "articleIds": [
+                "n-d8662383497de4",
+                "n-555ef928f99223",
+                "n-5589255d0dc762"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f3",
+              "label": "Pushback and transfers",
+              "text": "Jornal de Brasília reports the governing PT using GDP below expectations as an argument against the fiscal adjustment and presenting a parallel proposal. 47NEWS (Japan) reports the prime minister vowing to 'flatten' the Ministry of Finance over the revision of nursing care fees. Minuto Uno (Argentina) reports the CGT meeting to set a new national stoppage against the adjustment, and Izvestia reports Moscow writing off two-thirds of its regions' budget loan debts.",
+              "articleIds": [
+                "n-d950dac87ad384",
+                "n-a7c03ecaa46ec5",
+                "n-fb2e924e095f21",
+                "n-3b612f99d17809"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "The nine days before",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Investment and universities",
+              "text": "On 25 November The Tribune (India) reported Himachal Pradesh committing 90% of its revenue to fixed spending, with capital outlay down 70%. On 27 November NDR (Germany) reported Hamburg's universities protesting cuts, and on 2 December WELT reported record debts pressing the municipalities of Mecklenburg-Vorpommern.",
+              "articleIds": [
+                "n-38b13c32fb98aa",
+                "n-36140bce4ad242",
+                "n-5c5250f2ff6e8e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Cuts and borrowed help",
+              "text": "On 25 November Daily Post (Nigeria) reported Tinubu proposing a N3.15tn cut to the 2026 budget, and G1 (Brazil) reported Lula signing a law to save R$50bn. On 27 November Sunday World (South Africa) reported Ramaphosa seeking private capital for small-business funding, and on 30 November El Litoral (Argentina) reported a US$900m IDB loan for the child allowance and employment.",
+              "articleIds": [
+                "n-3d30ba17dfc62d",
+                "n-d232b1c9175e36",
+                "n-3afc72cc60e7e2",
+                "n-54db5f7b753522"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "What gives way, and who pushes",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "The line the law does not protect",
+              "text": "Himachal Pradesh states the mechanism plainly: when salaries, pensions and interest take 90% of revenue, building is what falls. Hamburg's universities, Mecklenburg's towns, Chile's grace pensions and Finland's disability services have one thing in common: each can be cut without changing a pension law or missing a payment to a bondholder. This fortnight's cuts have gone to those lines first, a choice made by the shape of the law as much as by any minister.",
+              "articleIds": [
+                "n-38b13c32fb98aa",
+                "n-36140bce4ad242",
+                "n-555ef928f99223",
+                "n-5589255d0dc762"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Pressure from outside, resistance from inside",
+              "text": "The push to cut comes in public from institutions that are not elected: three central banks in one day, and lenders such as the IDB deciding what a loan is for. The resistance comes from the governing side: Brazil's ruling party, Japan's prime minister against her own finance ministry, Argentina's main union federation. The budget argument of this fortnight runs less between government and opposition than between elected leaders and the institutions that lend to them or price their debt.",
+              "articleIds": [
+                "n-8221eff6ad37c6",
+                "n-54db5f7b753522",
+                "n-d950dac87ad384",
+                "n-a7c03ecaa46ec5",
+                "n-fb2e924e095f21"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Some are spending, not cutting",
+              "text": "Several of these headlines run the other way. Russia's write-off is the centre spending to relieve its regions; Japan's prime minister is pressing to spend more on care; the Livret A dispute is about how savings are split between banks and social housing, not about a deficit. Chile's revoked grace pensions are a clean-up of favours granted by earlier presidents, small next to any budget. What the events do not share is a direction: some are cuts, some are transfers, and some are fights over who controls the money.",
+              "articleIds": [
+                "n-3b612f99d17809",
+                "n-a7c03ecaa46ec5",
+                "n-a7a06d542b5738",
+                "n-555ef928f99223"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Budget season",
+              "text": "November and December are when most of these governments present, amend or pass budgets, so a fortnight of cuts and warnings appears every year. The notebook began on 25 November, inside that season, and investment falling first was already the normal result of fiscal squeezes in the 1980s and 2010s. Nothing here shows it happening faster or more widely than usual.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INTEREST / INFLATION / DEFENCE",
+          "text": "The pandemic left governments with the largest peacetime debts on record, borrowed when interest was close to zero. The inflation that followed changed the price of that debt: the European Central Bank raised its deposit rate from minus 0.5% in July 2022 to 4% by September 2023, and the Reserve Bank of Australia and others moved in step. Interest bills, which had fallen for a decade, rose again, and they now sit beside pensions as spending a government cannot simply stop. In June 2025 NATO members pledged to raise defence and related spending towards 5% of output by 2035, another claim on the same revenue. This is the arithmetic behind the Dutch central bank's warning, reported by NL Times, that high government debts could hinder its fight against inflation, and behind Australia's mid-year update pairing lower tax receipts with sweeping cuts.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / BOND MARKETS / RULES",
+          "text": "The financial crisis made governments borrow to rescue banks and then, from 2010, cut to reassure lenders. In August 2011 the European Central Bank wrote to the Italian and Spanish governments setting out the measures it expected, and Europe's cuts in the following years fell hardest on public investment while pensions were largely protected. Germany wrote a debt brake into its constitution in 2009; Brazil capped federal spending by constitutional amendment in December 2016, and Lula replaced the cap with a new fiscal framework in 2023, which his party is now, by these headlines, using weak growth to argue against. Adam Tooze describes how a mortgage crisis became a decade of politics about debt everywhere. The Bank of Spain's warning about missing adjustments, reported by El Comercio, belongs to the habit that decade formed: central banks speaking to elected governments about their budgets in public.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "ADJUSTMENT / FEDERALISM / UNIONS",
+          "text": "The 1990s wrote fiscal limits into treaties, laws and loan conditions. The Maastricht treaty of 1992 set Europe's ceilings of a 3% deficit and 60% debt; Chile adopted a structural balance rule in 2001; India passed its Fiscal Responsibility and Budget Management Act in 2003 and its states followed with their own, the rules under which Himachal Pradesh now reports 90% of revenue committed and capital spending down 70%. The IMF and development banks lent on condition of adjustment, and Argentina's default in December 2001 came after years of it; its unions answered with general strikes then, as the CGT plans another now. Russia's default of 1998 left Moscow wary of regional borrowing, and the write-off Izvestia reports is the centre again absorbing what its regions owe. The word adjustment, used this week in Argentina, Brazil and Spain, comes from this period.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "WELFARE / ENTITLEMENT / DISCRETION",
+          "text": "The welfare states built after 1945 turned help that had been charity or favour into entitlement written in law: pensions, health care, disability support. Karl Polanyi argued in 1944 that markets left alone would provoke society to protect itself, and the postwar settlement made that protection legal so that no single budget could easily undo it, a lesson drawn from the slump of the 1930s. That legal form explains where today's cuts fall. A pension set by statute is hard to cut; a pension granted by grace is not, which is why Chile's president can revoke 232 of them while keeping those for serious injuries. Investment in roads, universities and towns was never an entitlement, only a policy, and in every squeeze since 1945 it has gone first. Finland's dispute over its Disability Services Act shows the newer fight, over how a right is read rather than whether it exists.",
+          "trajectoryIds": [
+            "great-depression-1929"
+          ],
+          "bookIds": [
+            "great-transformation"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "budgets-cut-investment-first",
+      "built": {
+        "key": "budgets-cut-investment-first",
+        "subject": "Budgets squeezed by fixed costs and lenders' judgement, with investment cut or handed to private capital",
+        "firstSeen": "2026-11-25",
+        "days": 4
+      },
+      "articleIds": [
+        "n-8221eff6ad37c6",
+        "n-dd5944ca9da828",
+        "n-a7a06d542b5738",
+        "n-d8662383497de4",
+        "n-555ef928f99223",
+        "n-5589255d0dc762",
+        "n-d950dac87ad384",
+        "n-a7c03ecaa46ec5",
+        "n-fb2e924e095f21",
+        "n-3b612f99d17809",
+        "n-38b13c32fb98aa",
+        "n-36140bce4ad242",
+        "n-5c5250f2ff6e8e",
+        "n-3d30ba17dfc62d",
+        "n-d232b1c9175e36",
+        "n-3afc72cc60e7e2",
+        "n-54db5f7b753522"
+      ]
+    },
+    {
+      "id": "encryption-deadline-moves-to-ai",
+      "line": "Replacing encryption was planned for when quantum computers arrive. Now that AI finds flaws, governments want it done within years.",
+      "kicker": "CRYPTOGRAPHY / MIGRATION / DEADLINES",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A financial regulator or central bank in Europe or Asia sets a date for banks or payment firms to move to post-quantum encryption.",
+          "by": "2026-12-31",
+          "because": "If the deadline is now set by AI rather than by quantum computers, sector regulators will follow the NSA and EU with dates of their own.",
+          "id": "20261203T123525-encryption-deadline-moves-to-ai-1"
+        },
+        {
+          "what": "Bitcoin developers, an exchange or a custodian announce steps to move coins to quantum-safe signatures, citing AI.",
+          "by": "2026-12-31",
+          "because": "Bitcoin's fall on the same day as the encryption warnings only belongs to this join if holders treat its signatures as part of what must be replaced.",
+          "id": "20261203T123525-encryption-deadline-moves-to-ai-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is the year 2000 date problem. From about 1996 governments and companies spent heavily to inventory and replace old code against a fixed deadline, little failed on 1 January 2000, and the effort was then argued over as overdone. A closer technical case is SHA-1: weaknesses were shown in 2005, but browsers stopped accepting SHA-1 certificates only in 2017, after a public collision. The difference now is that there is no fixed date, only a warning that AI has brought the risk nearer, and the replacement algorithms were standardised only in 2024.",
+        "paths": [
+          {
+            "name": "Sector regulators set dates",
+            "weight": "favoured",
+            "text": "Over the next six to twelve months bank, payment, telecoms and energy regulators in the US, Europe and Asia follow the NSA and EU with their own deadlines, some earlier than 2030, and require inventories of where old encryption is used. Spending flows to security vendors and consultants. This is favoured because the SHA-1 case showed that organisations move only when a regulator or a dominant platform sets a date, and the NSA and EU have now supplied the reason.",
+            "sign": "A financial or telecoms regulator publishes a post-quantum migration deadline and names AI as part of the reason."
+          },
+          {
+            "name": "A public break forces emergency changes",
+            "weight": "possible",
+            "text": "A laboratory or researcher shows a practical attack on a widely used key size or implementation, and standards bodies and browsers withdraw it within weeks, as happened to SHA-1 in 2017. Old devices that cannot be updated are cut off. This is possible because the warnings follow an AI finding whose details these headlines do not give.",
+            "sign": "A standards body, browser maker or bank withdraws support for a common encryption method at short notice."
+          },
+          {
+            "name": "The alarm fades",
+            "weight": "unlikely",
+            "text": "The AI finding turns out to be narrow, agencies restate the 2030 and 2035 timetables and attention moves on. This is unlikely in the coming months because the NSA and the AI companies have said in public that the timetable should shorten.",
+            "sign": "NIST or the NSA states that its migration dates are unchanged."
+          }
+        ],
+        "decade": "Through the decade the cost of re-encrypting banks, grids, payment cards and old devices will fall on every organisation that holds data, and systems too old to upgrade, from industrial controls to early bitcoin wallets, will be left exposed or switched off."
+      },
+      "continues": "",
+      "change": "On 18 November the flaws found by AI were in software, and hurried fixes were taking systems down. Since then the warnings have reached encryption itself: the NSA and the EU now press for a faster switch to new cryptography, AI companies tell organisations not to ignore it, and bitcoin, whose ownership rests on the older kind, fell to its lowest price since 2024.",
+      "claim": "The US National Security Agency urges a faster switch to new encryption because an AI discovery raises security risks, AI companies tell organisations through Canada's CBC not to ignore post-quantum cryptography, the EU says critical systems must be protected by 2030, bitcoin falls to its lowest price since 2024 on AI concerns, US investors are told it is not too late to buy security shares and Trump's nominee for cyber chief is reported to have bought Oracle shares before a $7bn deal. The work of replacing the encryption under banking, government and payments had been scheduled against the arrival of quantum computers, a date nobody could fix. These headlines show it being rescheduled against AI, which is already in use, so the deadline and the bill now arrive together for every organisation that holds data.",
+      "events": [
+        {
+          "label": "NSA urges faster encryption switch",
+          "articleIds": [
+            "n-8200f8a834973e",
+            "n-5ac9a620ffee4b"
+          ]
+        },
+        {
+          "label": "AI firms urge post-quantum cryptography",
+          "articleIds": [
+            "n-31bcc33389fd4a"
+          ]
+        },
+        {
+          "label": "EU sets 2030 date for critical systems",
+          "articleIds": [
+            "n-9c09052b66f902"
+          ]
+        },
+        {
+          "label": "Bitcoin falls to lowest since 2024",
+          "articleIds": [
+            "n-f46958894115bb"
+          ]
+        },
+        {
+          "label": "Security stocks pitched to investors",
+          "articleIds": [
+            "n-3cd5dda072e4f2"
+          ]
+        },
+        {
+          "label": "Cyber chief nominee's Oracle share purchase",
+          "articleIds": [
+            "n-7492b17ff8b6fd"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Warnings issued this week",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "The NSA and the EU",
+              "text": "CNBC (United States) reports the NSA urging faster encryption upgrades because an AI discovery raises security risks, and Handelsblatt (Germany) reports the same advice as a recommendation for a rapid switch to new encryption. ANSA (Italy) reports an EU alarm on encryption, with critical systems to be protected by 2030.",
+              "articleIds": [
+                "n-8200f8a834973e",
+                "n-5ac9a620ffee4b",
+                "n-9c09052b66f902"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "The AI companies",
+              "text": "CBC (Canada) reports AI companies urging organisations to adopt post-quantum cryptography urgently, under the quotation 'Do not ignore this'. The warning comes from the firms whose systems make the discoveries. On Bluesky one of the day's trending subjects was Anthropic detailing an AI cryptography attack, which the headlines here do not name.",
+              "articleIds": [
+                "n-31bcc33389fd4a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Markets and officials",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Bitcoin and security shares",
+              "text": "Nieuws.nl (Netherlands) reports bitcoin falling to its lowest price since 2024 on AI concerns. CNBC tells investors it is not too late to buy CrowdStrike and Palo Alto, two security companies.",
+              "articleIds": [
+                "n-f46958894115bb",
+                "n-3cd5dda072e4f2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "The nominee for cyber chief",
+              "text": "Al Jazeera (Qatar) reports that Trump's pick to lead US cyber policy bought Oracle shares before a $7bn deal was announced. If confirmed, the nominee would oversee a migration from which large suppliers such as Oracle stand to earn.",
+              "articleIds": [
+                "n-7492b17ff8b6fd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "A deadline set by a different machine",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "From quantum to AI",
+              "text": "The case for new encryption was built on a future quantum computer able to break today's keys, and because nobody could date that machine, most organisations put the work off. The NSA's stated reason this week is an AI discovery, a capability already in use, so the deadline moves from an uncertain future to the present. Since 18 November the flaws AI finds have moved from ordinary software towards the cryptography beneath it.",
+              "articleIds": [
+                "n-8200f8a834973e",
+                "n-31bcc33389fd4a",
+                "n-9c09052b66f902"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Who pays for the switch",
+              "text": "Every organisation that stores or sends data must find where the old encryption is used and replace it. Security vendors and large suppliers gain, which is the logic of CNBC's share advice and the context of the nominee's Oracle stake. Holders of systems that cannot be upgraded lose, and bitcoin, whose coins are secured by the older signatures, fell on the same day.",
+              "articleIds": [
+                "n-3cd5dda072e4f2",
+                "n-7492b17ff8b6fd",
+                "n-f46958894115bb"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "AI concerns are not one concern",
+              "text": "The bitcoin headline does not mention cryptography; 'AI concerns' in markets usually means fear of an AI share bubble, and bitcoin has fallen with technology shares for weeks. The CrowdStrike piece is routine stock advice, and the EU's 2030 date was set in a roadmap agreed in 2025, before any AI finding, so it is not a response to one. The Oracle story is about a nominee's share trading, not encryption. What the events share is a word: one is a security standard, one a price move, one an investment tip and one a personal trade, and the NSA items may be a single announcement reported twice.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "STANDARDS / AI / NATIONAL SECURITY",
+          "text": "In September 2022 the NSA published a schedule for moving national security systems to quantum-resistant algorithms, with most of the change due between 2030 and 2033, and a White House memorandum of May 2022 aimed at 2035 for federal systems. In August 2024 the US standards body NIST published the first three post-quantum standards. The EU roadmap of June 2025 asked member states to protect high-risk systems by the end of 2030, the date ANSA reports today. All of these were set against the threat of a future quantum computer. In the same years AI systems began finding real software flaws, and in May 2023 the heads of the AI laboratories signed a statement treating their own technology as a serious risk. By these headlines the NSA now cites AI discovery as the reason to go faster, and the AI companies themselves tell Canadian organisations not to ignore the warning.",
+          "trajectoryIds": [
+            "extinction-statement-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "MONEY / SURVEILLANCE / DEFAULTS",
+          "text": "Bitcoin was described in a paper dated 31 October 2008, six weeks after Lehman failed, and began running in January 2009. Ownership of every coin rests on elliptic-curve signatures, a kind of public-key cryptography that a large quantum computer, or a mathematical shortcut, could break. In June 2013 Edward Snowden's documents showed the NSA had worked to weaken encryption standards, including a random-number generator it had promoted, and the reaction made strong encryption the default: WhatsApp switched on end-to-end encryption for all users in April 2016 and free web certificates spread from the same year. Shoshana Zuboff's account of the period shows how much of ordinary life came to depend on data held by companies under that encryption. The agency that once weakened standards now urges everyone to adopt stronger ones faster. Bitcoin's fall reported by Nieuws.nl is a market pricing the chance that the protection under the coin must be replaced.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / COMMERCE / MATHEMATICS",
+          "text": "The commercial internet ran on public-key cryptography from the start. Netscape built its secure connection protocol into the browser of the company floated in August 1995, and online shopping, banking and later the cloud have relied on RSA and elliptic-curve keys ever since. In 1994 the mathematician Peter Shor showed that a quantum computer could break both, so the threat the NSA and EU now treat as urgent has been known for more than thirty years. The United States eased its export controls on strong encryption in 2000, after a decade of argument known as the crypto wars. The closest experience of a forced migration in this period was the year 2000 date problem, which made every organisation inventory and fix old code against a fixed deadline, just as the dot-com listings peaked. CNBC's advice to buy CrowdStrike and Palo Alto shares assumes a similar wave of paid repair work.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "THE STATE / SECRECY / STANDARDS",
+          "text": "For thirty years after 1945 serious cryptography belonged to states. The codebreakers of Bletchley Park became Britain's GCHQ, and the United States founded the NSA in 1952 to make and break codes in secret. The first public encryption standard, DES, was adopted in 1977 with the NSA involved in its design. In 1976 Whitfield Diffie and Martin Hellman, and in 1977 Rivest, Shamir and Adleman, published public-key methods outside the state, which made private commerce in encryption possible. The Cold War pattern, in which governments commissioned and set the terms of the technologies that mattered, is partly back: the NSA and the EU are setting dates for everyone else, while the AI that prompted them belongs to companies. The Oracle shares bought by Trump's nominee for cyber chief, reported by Al Jazeera, show how closely state and supplier now sit.",
+          "trajectoryIds": [
+            "sputnik-1957",
+            "dartmouth-1956"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261118T225647/ai-found-flaws-patched-into-outages",
+      "builds": "",
+      "articleIds": [
+        "n-8200f8a834973e",
+        "n-5ac9a620ffee4b",
+        "n-9c09052b66f902",
+        "n-31bcc33389fd4a",
+        "n-f46958894115bb",
+        "n-3cd5dda072e4f2",
+        "n-7492b17ff8b6fd"
+      ]
+    },
+    {
+      "id": "ai-cheating-and-false-alarms",
+      "line": "For a fortnight, exams and schools have met AI by watching people more closely, and have accused more than they can prove.",
+      "kicker": "ASSESSMENT / SURVEILLANCE / PROOF",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "An exam authority outside South Korea announces new rules, devices or bans against AI cheating in a national or professional exam.",
+          "by": "2026-12-31",
+          "because": "If the fortnight shows a mechanism rather than a Korean scandal, exam bodies elsewhere will make the same first move of watching candidates more closely.",
+          "id": "20261203T123525-ai-cheating-and-false-alarms-1"
+        },
+        {
+          "what": "A Korean court or prosecutor drops or loses an AI cheating case against an exam candidate for lack of evidence.",
+          "by": "2026-12-31",
+          "because": "The join says accusations built on watching outrun what can be proved, so today's refused warrant should not be the last.",
+          "id": "20261203T123525-ai-cheating-and-false-alarms-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Korea's own college entrance exam of November 2004, when students in Gwangju were caught passing answers by mobile phone text messages; the results of those involved were cancelled and phones were barred from exam halls, with detectors following. That answer worked because the device could be found and its messages read. The difference now is that an AI aid can sit in glasses or an earpiece, or do coursework at home, and leaves no object or message that proves it was used.",
+        "paths": [
+          {
+            "name": "Tests move back into the room",
+            "weight": "favoured",
+            "text": "Over the coming year Korean and other exam authorities shift weight towards supervised, in-person and oral assessment, cut take-home work and redesign questions, keeping the detectors already bought. Universities do the same for essays. This is favoured because the fortnight shows detection producing suspicion that courts will not act on, which leaves changing the test as the answer that holds.",
+            "sign": "An exam board, ministry or university cuts the weight of take-home work or adds oral exams and names AI as the reason."
+          },
+          {
+            "name": "Wrongful accusations reach the courts",
+            "weight": "possible",
+            "text": "Candidates accused on the strength of high scores or detector flags sue, and a court rules that such evidence is not enough, making institutions slower to accuse. This is possible within months in Korea, where a warrant has already been refused.",
+            "sign": "A court annuls an exam result cancelled for suspected AI use, or awards damages to a wrongly accused student."
+          },
+          {
+            "name": "AI allowed in the exam",
+            "weight": "unlikely",
+            "text": "Exam authorities accept AI as a permitted tool and set questions that assume it, as calculators were eventually accepted. This is unlikely for high-stakes national exams soon, because their standing rests on everyone sitting the same test under the same conditions.",
+            "sign": "A national exam authority announces that candidates may use an AI tool in a named paper."
+          }
+        ],
+        "decade": "Over the decade high-stakes exams will move back towards supervised, in-person and oral formats, the systems that watch for AI will become a standing cost of every test, and disputes over wrongful accusation will move into courts."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "On 3 December a South Korean court refused an arrest warrant for the top graduate of the tax accountant exam, suspected of cheating with AI, while a Korean series asked whether the 30-year-old college entrance exam needs a major overhaul and England planned AI literacy from childhood. They close a fortnight that began on 19 November with buttonless clothes and clear-framed glasses at the Korean entrance exam and scrutiny of other top scorers, and went on through the education minister's resignation, reported from Kenya on 22 November, a hundredfold rise in inquiries about metal detectors, US students selling AI software that polices 40 colleges and a Texas school system that took a bag of Doritos for a gun. Each institution answered AI first by watching the people it judges more closely, and the result so far is more suspicion than proof. Only in the last days has the test itself been put in question.",
+      "events": [
+        {
+          "label": "Korea's entrance exam cheating crisis",
+          "articleIds": [
+            "n-77ccc50635bcee",
+            "n-2c631aca40c70e",
+            "n-d84eb540521df6",
+            "n-50df97c309fa39"
+          ]
+        },
+        {
+          "label": "Detectors and rewards for catching cheats",
+          "articleIds": [
+            "n-a589e45282d112",
+            "n-143fc78e19c33a"
+          ]
+        },
+        {
+          "label": "Tax exam suspect's arrest warrant rejected",
+          "articleIds": [
+            "n-3b20e0763def20"
+          ]
+        },
+        {
+          "label": "AI policing US schools and colleges",
+          "articleIds": [
+            "n-dddf6370561656",
+            "n-1ab47ed7a08a89"
+          ]
+        },
+        {
+          "label": "Calls to change the test itself",
+          "articleIds": [
+            "n-079dae5cfbd113",
+            "n-ba1c943d4fc3cc",
+            "n-6e5580ab56a5bd"
+          ]
+        },
+        {
+          "label": "AI watching shops and catching thieves",
+          "articleIds": [
+            "n-9d5db8a120a5a3",
+            "n-f6462bd3417dea"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "The cases reported today",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "A suspect released, a test questioned",
+              "text": "Hankyoreh (South Korea) reports that an arrest warrant was rejected for the top graduate of the tax accountant exam, suspected of AI cheating. Newspim, in a series on education in the AI era dated 1 December, asks whether the 30-year-old college entrance exam and its format need a major overhaul. Sina Finance (China) relays England's planned curriculum reform, under which AI and media literacy education must start from childhood.",
+              "articleIds": [
+                "n-3b20e0763def20",
+                "n-079dae5cfbd113",
+                "n-6e5580ab56a5bd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "The fortnight before",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Korea's exam halls",
+              "text": "On 19 November Hankyoreh reported buttonless clothes and clear-framed glasses at the entrance exam, and its English edition reported an AI cheating admission prompting scrutiny of other top scorers. On 22 November Kenya Today reported the education minister's resignation, and on 26 November Hankyoreh reported schools in chaos over where to store pupils' bags. On 28 November Herald Business called catching AI cheating a 'lottery' and questioned a 500 million won reporting reward, and Sina reported inquiries about metal detectors up a hundredfold.",
+              "articleIds": [
+                "n-77ccc50635bcee",
+                "n-2c631aca40c70e",
+                "n-d84eb540521df6",
+                "n-50df97c309fa39",
+                "n-143fc78e19c33a",
+                "n-a589e45282d112"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Beyond Korea",
+              "text": "On 19 November International Business Times UK reported an AI system flagging a bag of Doritos as a gun and sending armed police after four Black students in Texas. On 27 November Fortune reported young founders whose AI software now polices 40 colleges after their friends were accused of cheating. On 28 November El Litoral (Argentina) reported a gang exposed by the query 'How to steal a Hilux?', and on 2 December franceinfo reported AI as shopkeepers' new weapon against theft.",
+              "articleIds": [
+                "n-1ab47ed7a08a89",
+                "n-dddf6370561656",
+                "n-f6462bd3417dea",
+                "n-9d5db8a120a5a3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Watching first, redesigning later",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "The first answer is surveillance",
+              "text": "Every institution in this fortnight answered AI by watching more closely: clothing rules, bag bans, detectors, cash rewards for informers, software that monitors students. Those tools work against a phone in a pocket, not against a model in a pair of glasses or at home. The result is suspicion of whoever scores highest, detection that Korean commentators themselves call a lottery, and false alarms. Today's refused warrant is the point where that suspicion met a court's demand for proof.",
+              "articleIds": [
+                "n-3b20e0763def20",
+                "n-143fc78e19c33a",
+                "n-2c631aca40c70e",
+                "n-1ab47ed7a08a89"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "The second answer is the test",
+              "text": "Only after two weeks has the format of assessment itself come up: Financial News on 21 November on thinking-skills assessments that make cheating pointless, Newspim on overhauling the entrance exam, England on teaching AI literacy. That order, guards first and the test later, is what the fortnight shows that no single day did.",
+              "articleIds": [
+                "n-ba1c943d4fc3cc",
+                "n-079dae5cfbd113",
+                "n-6e5580ab56a5bd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "One country's scandal and unlike cases",
+              "text": "Most of these headlines are Korean or relay Korea, and the country has an exam-cheating scandal of some kind most Novembers, with its own politics, here a minister's resignation. The rest are different things: an exam candidate uses AI to gain, a shop uses AI to watch customers, and Argentine police used a suspect's AI query as evidence, which worked as intended. The Texas case is a weapons-detection error, not cheating at all. What the events do not share is a single use of AI, and the pattern may reflect which Korean and English stories travel rather than a change in how institutions behave.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "PROCTORING / CHATBOTS / DETECTION",
+          "text": "The pandemic moved exams into bedrooms in 2020, and universities bought remote proctoring software that watched students through webcams and flagged movements as suspicious. Complaints followed, and in August 2022 a US federal judge ruled that Cleveland State University's scan of a student's room before an online exam was an unreasonable search. ChatGPT arrived on 30 November 2022, and the next spring Turnitin added an AI-writing detector to software used by thousands of institutions; several universities switched it off within months over false accusations. The habit set in these years was to answer a new way of cheating with a new way of watching, and the Fortune report of 27 November, on students who now sell AI software that polices 40 colleges after their friends were accused, comes out of it. Korea's crisis, by these headlines, is the same response at the scale of a nation.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "SMARTPHONES / CRIMINAL LAW / EXAM SECURITY",
+          "text": "The smartphone, in general use from about 2008, put a communication device in every candidate's pocket, and exam security became a matter of finding objects. China amended its criminal law in 2015 to make organised cheating in national exams a crime punishable by up to seven years, and its university exam now uses signal blockers, face checks and metal detectors. India's Vyapam scandal, exposed in 2013, showed how a state entrance and recruitment exam could be bought wholesale. The Korean measures reported on 26 and 28 November, bags removed from classrooms and a hundredfold rise in inquiries about metal detectors, belong to this tradition, which works when there is a device to find. The rejected warrant reported by Hankyoreh on 3 December shows where it stops working: an unusually high score is not proof that a machine was used.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "DEMOCRATISATION / ENTRANCE EXAMS / TUTORING",
+          "text": "Korea's democratisation in 1987 was followed by a new national entrance exam, the College Scholastic Ability Test, first sat in 1993 and meant to test reasoning rather than memory. In thirty years it became a single day on which flights are held during the listening section and a score decides university, employer and much else, with a private tutoring industry built around it. In 2004 students in Gwangju were caught passing answers by mobile phone, results were cancelled and phones were barred from exam halls. The Newspim series asking on 1 December whether the 30-year-old exam needs a major overhaul is the first time in this fortnight that the format, rather than the hall, has been put in question. A test designed for an age when the only aid a candidate could hide was a note is now asked to survive a machine that can answer it.",
+          "trajectoryIds": [
+            "seoul-1987"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "MERITOCRACY / THE STATE / MEASUREMENT",
+          "text": "After 1945 the written examination became the main way new and rebuilt states chose who would enter universities, the civil service and the professions, and the main promise of fairness they made to families. Korea after liberation and war built one of the most exam-centred school systems anywhere; China restored its national university exam in 1977 after the Cultural Revolution. In 1958 Michael Young's satire The Rise of the Meritocracy warned that a society sorted by tests would treat the score as the person. The tax accountant exam at the centre of today's Korean case is one of these gates, a licence to a profession granted on a number. James C. Scott's account of how states see only what they can measure fits here: an exam is a measurement the state trusts, and a tool that produces the measured result without the ability breaks that trust before it breaks any rule.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "ai-cheating-and-false-alarms",
+      "built": {
+        "key": "ai-cheating-and-false-alarms",
+        "subject": "Exam halls, schools, shops and police adjusting to AI used to cheat, to watch or as evidence",
+        "firstSeen": "2026-11-19",
+        "days": 8
+      },
+      "articleIds": [
+        "n-3b20e0763def20",
+        "n-079dae5cfbd113",
+        "n-6e5580ab56a5bd",
+        "n-77ccc50635bcee",
+        "n-2c631aca40c70e",
+        "n-d84eb540521df6",
+        "n-50df97c309fa39",
+        "n-143fc78e19c33a",
+        "n-a589e45282d112",
+        "n-1ab47ed7a08a89",
+        "n-dddf6370561656",
+        "n-f6462bd3417dea",
+        "n-9d5db8a120a5a3",
+        "n-ba1c943d4fc3cc"
+      ]
+    }
+  ]
+}
