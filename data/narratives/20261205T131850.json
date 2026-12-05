@@ -1,0 +1,1585 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-05T13:26:08Z",
+  "newsGeneratedAt": "2026-12-05T13:18:50Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-04T08:56:29Z",
+  "usage": {
+    "input": 91081,
+    "output": 89036,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-efcdd62643680d",
+      "title": "Біткоїн впав до найнижчої позначки вартості за майже три роки",
+      "titleEnglish": "Bitcoin falls to lowest value in almost three years",
+      "url": "https://lb.ua/economics/2026/12/05/786061_bitkoyin_vpav_naynizhchoyi.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2026-12-05T01:32:00Z",
+      "seenAt": "2026-12-05T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    },
+    {
+      "id": "n-a4ebef5e12188a",
+      "title": "Bitcoin, allarme sicurezza trema la regina delle cripto",
+      "titleEnglish": "Bitcoin, security alarm shakes the queen of crypto",
+      "url": "https://www.ilmessaggero.it/economia/bitcoin_50000_dollari_sicurezza_crittografia_intelligenza_artificiale-9932023.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-05T00:10:04Z",
+      "seenAt": "2026-12-05T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-4ab2ded9110c89",
+      "title": "Gold price in Bangladesh jumps Tk 6,823 to Tk 209,427 per Bhori",
+      "titleEnglish": "Gold price in Bangladesh jumps Tk 6,823 to Tk 209,427 per Bhori",
+      "url": "https://bdnews24.com/business/ok1uwg5u44",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2026-12-05T09:03:45Z",
+      "seenAt": "2026-12-05T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-c02737f0a984ab",
+      "title": "Gandeng Ghea Indrawari, Layanan Transaksi Emas 24 Jam Hadir untuk Masyarakat dengan Mobilitas Tinggi",
+      "titleEnglish": "In Partnership with Ghea Indrawari, 24-Hour Gold Transaction Service Available for People with High Mobility",
+      "url": "https://olret.viva.co.id/news/32594-gandeng-ghea-indrawari-layanan-transaksi-emas-24-jam-hadir-untuk-masyarakat-dengan-mobilitas-tinggi",
+      "publisher": "olret.viva.co.id",
+      "publisherDomain": "olret.viva.co.id",
+      "publishedAt": "2026-12-05T01:49:25Z",
+      "seenAt": "2026-12-04T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-8cc8639c980df8",
+      "title": "Binance protege carteiras cripto de futuros ataques quânticos - Jornal de Brasília",
+      "titleEnglish": "Binance protects crypto wallets from future quantum attacks - Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/binance-protege-carteiras-cripto-de-futuros-ataques-quanticos/",
+      "publisher": "Jornal de Brasília",
+      "publisherDomain": "jornaldebrasilia.com.br",
+      "publishedAt": "2026-12-05T13:02:00Z",
+      "seenAt": "2026-12-05T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-de3316008a69c4",
+      "title": "中 연계 해커들, AI로 CIA·FBI 뚫었다…미국 ‘비상’",
+      "titleEnglish": "Hackers linked to China breached CIA and FBI using AI; US on alert",
+      "url": "https://biz.heraldcorp.com/article/10959954",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-05T00:57:50Z",
+      "seenAt": "2026-12-05T01:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-65fdaf8da47047",
+      "title": "New York Times: Χάκερ που συνδέονται με Κίνα πίσω από κυβερνοεπιθέσεις στις ΗΠΑ",
+      "titleEnglish": "New York Times: Hackers linked to China behind cyberattacks in the US",
+      "url": "https://www.efsyn.gr/kosmos/1524103/new-york-times-haker-poy-syndeontai-me-kina-piso-apo-kyvernoepitheseis-stis-ipa/",
+      "publisher": "Η Εφημερίδα των Συντακτών",
+      "publisherDomain": "efsyn.gr",
+      "publishedAt": "2026-12-04T21:38:59Z",
+      "seenAt": "2026-12-04T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-ade5e901f1c5fd",
+      "title": "Ουκρανία: «Βαλλιστικός τρόμος» από επίθεση μεγάλης κλίμακας της Ρωσίας με 4 νέκρους - «Χρειαζόμαστε άμεσα Patriot» λέει ο Ζελένσκι",
+      "titleEnglish": "Ukraine: \"Ballistic terror\" from large-scale Russian attack with 4 dead - \"We urgently need Patriots,\" says Zelensky",
+      "url": "https://www.enikos.gr/international/oukrania-vallistikos-tromos-apo-epithesi-megalis-klimakas-tis-rosias-me-4-nekrous-chreiazomaste-amesa-patriot-leei-o-zelenski/2687505/",
+      "publisher": "ENIKOS",
+      "publisherDomain": "enikos.gr",
+      "publishedAt": "2026-12-05T11:16:44Z",
+      "seenAt": "2026-12-05T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-e9f37e5e965cc1",
+      "title": "Зеленский выступил с заявлением после массированного ночного удара России",
+      "titleEnglish": "Zelensky makes statement after massive nighttime Russian strike",
+      "url": "https://lenta.ru/news/2026/12/05/zelenskiy-vystupil-s-zayavleniem-posle-massirovannogo-nochnogo-udara-rossii/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-05T10:02:00Z",
+      "seenAt": "2026-12-05T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-16b730714d4bed",
+      "title": "9h. Quatro mortos em ataque da Rússia que atingiu centro comercial em Kiev",
+      "titleEnglish": "9am. Four dead in Russian attack that hit shopping centre in Kyiv",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-9h-2550/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-04T22:02:00Z",
+      "seenAt": "2026-12-04T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-e25fba7907d1b6",
+      "title": "Глава Минобороны Британии поддержал идею перехвата ракет над Украиной",
+      "titleEnglish": "UK Defence Secretary backs idea of intercepting missiles over Ukraine",
+      "url": "https://www.kommersant.ru/doc/9164370",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-05T09:20:57Z",
+      "seenAt": "2026-12-05T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-ae128fb5876a9e",
+      "title": "La Cina verso la supremazia militare dello spazio: testato satellite Shiyan-33 capace di abbattere missili in orbita (e colpire obiettivi sulla Terra)",
+      "titleEnglish": "China towards military supremacy in space: Shiyan-33 satellite tested, capable of shooting down missiles in orbit (and striking targets on Earth)",
+      "url": "https://www.ilmessaggero.it/mondo/cina_arma_spaziale_abbattre_missili_terra-9932026.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-04T21:05:41Z",
+      "seenAt": "2026-12-04T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-d893e5683d5fa6",
+      "title": "Захарова раскритиковала военные испытания США в космосе",
+      "titleEnglish": "Zakharova criticises US military tests in space",
+      "url": "https://iz.ru/2213753/zakharova-raskritikovala-voennye-ispytaniia-ssha-v-kosmose-izi",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-04T18:47:39Z",
+      "seenAt": "2026-12-04T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-e5c4445a3489e6",
+      "title": "Политолог Леруа связал слова Макрона с отставанием Запада в гиперзвуковом оружии",
+      "titleEnglish": "Political scientist Leroy links Macron's words to the West's lag in hypersonic weapons",
+      "url": "https://iz.ru/2213749/politolog-lerua-sviazal-slova-makrona-s-otstavaniem-zapada-v-giperzvukovom-oruzhii-izi",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-04T18:44:33Z",
+      "seenAt": "2026-12-04T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-408f40689035ef",
+      "title": "Opa Iceye su Avio, sul tavolo l’ipotesi del Golden Power",
+      "titleEnglish": "Opa Iceye on Avio, Golden Power hypothesis on the table",
+      "url": "https://www.ilmessaggero.it/economia/opa_iceye_avio_urso_golden_power-9932013.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-05T00:55:03Z",
+      "seenAt": "2026-12-05T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-cfe444c08e8342",
+      "title": "What changes does delimitation package propose? | Explained",
+      "titleEnglish": "What changes does delimitation package propose? | Explained",
+      "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-04T18:52:00Z",
+      "seenAt": "2026-12-04T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-ce60db1d18665a",
+      "title": "Will future disqualification nullify the Delimitation Bill? | Explained",
+      "titleEnglish": "Will future disqualification nullify the Delimitation Bill? | Explained",
+      "url": "https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-05T06:52:30Z",
+      "seenAt": "2026-12-05T07:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-db8376f45cbcc8",
+      "title": "The political project behind an electoral restructuring",
+      "titleEnglish": "The political project behind an electoral restructuring",
+      "url": "https://www.thehindu.com/opinion/lead/the-political-project-behind-an-electoral-restructuring/article71778298.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-04T18:46:00Z",
+      "seenAt": "2026-12-04T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-957e5aecc3271b",
+      "title": "定数削減の節税効果は「国民1人=年20円」なのに…民意を削る自民党が血税でしこたま蓄財260億円｜日刊ゲンダイDIGITAL",
+      "titleEnglish": "Tax savings from cutting seats are \"20 yen per citizen per year\", yet the LDP, which cuts the public's voice, hoards 26 billion yen from taxpayers | Nikkan Gendai Digital",
+      "url": "https://www.nikkan-gendai.com/articles/view/news/396465",
+      "publisher": "日刊ゲンダイDIGITAL",
+      "publisherDomain": "nikkan-gendai.com",
+      "publishedAt": "2026-12-05T01:02:00Z",
+      "seenAt": "2026-12-05T01:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-96e7fdd03b0f2c",
+      "title": "2027: INEC assures results can't be altered, says e-EC8A will prevent manipulation",
+      "titleEnglish": "2027: INEC assures results can't be altered, says e-EC8A will prevent manipulation",
+      "url": "https://dailypost.ng/2026/12/05/2027-inec-assures-results-cant-be-altered-says-e-ec8a-will-prevent-manipulation/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-12-05T11:10:08Z",
+      "seenAt": "2026-12-05T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-ca2b502142ecb3",
+      "title": "Obasanjo is master rigger, I was one of his victims - Oshiomhole",
+      "titleEnglish": "Obasanjo is master rigger, I was one of his victims - Oshiomhole",
+      "url": "https://dailypost.ng/2026/12/05/obasanjo-is-master-rigger-i-was-one-of-his-victims-oshiomhole/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-12-05T09:52:12Z",
+      "seenAt": "2026-12-05T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-de62bdea0c88b4",
+      "title": "‘Obasanjo cannot decide for Nigerians’ – Mahdi Shehu",
+      "titleEnglish": "‘Obasanjo cannot decide for Nigerians’ – Mahdi Shehu",
+      "url": "https://dailypost.ng/2026/12/05/obasanjo-cannot-decide-for-nigerians-mahdi-shehu/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-12-05T09:51:50Z",
+      "seenAt": "2026-12-05T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-76fd02d093ce5b",
+      "title": "Gambians use marble voting system in presidential election, as Barrow seeks third term",
+      "titleEnglish": "Gambians use marble voting system in presidential election, as Barrow seeks third term",
+      "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambias-presidential-election/a-80147951",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-05T12:02:00Z",
+      "seenAt": "2026-12-05T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "en"
+    },
+    {
+      "id": "n-937ce1da302215",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "titleEnglish": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo",
+      "publisher": "BBC News",
+      "publisherDomain": "bbc.co.uk",
+      "publishedAt": "2026-12-04T22:02:00Z",
+      "seenAt": "2026-12-04T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-bf5393c8a82fe6",
+      "title": "Donald Trump pardons jazz legend Billie Holiday for 1947 narcotics conviction",
+      "titleEnglish": "Donald Trump pardons jazz legend Billie Holiday for 1947 narcotics conviction",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-pardons-billie-holiday-jazz-narcotics-b3097161.html",
+      "publisher": "The Independent",
+      "publisherDomain": "independent.co.uk",
+      "publishedAt": "2026-12-04T21:46:37Z",
+      "seenAt": "2026-12-05T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-d5277b5c40599e",
+      "title": "Трамп посмертно помилував джазову легенду Біллі Голідей",
+      "titleEnglish": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://lb.ua/world/2026/12/05/786059_tramp_posmertno_pomiluvav.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2026-12-05T01:32:00Z",
+      "seenAt": "2026-12-05T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    },
+    {
+      "id": "n-5d65f21e341cc5",
+      "title": "بعد إزالة اسمه من مطار بسبب \"العنصرية\".. ترامب يطلق اسم ممثل على غابة وطنية - اليوم السابع",
+      "titleEnglish": "After his name was removed from an airport over \"racism\", Trump names a national forest after an actor - Youm7",
+      "url": "https://www.youm7.com/story/2026/12/5/%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D8%B3%D9%85%D9%87-%D9%85%D9%86-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%B9%D9%86%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B7%D9%84%D9%82-%D8%A7%D8%B3%D9%85/7643929",
+      "publisher": "اليوم السابع",
+      "publisherDomain": "youm7.com",
+      "publishedAt": "2026-12-05T13:49:40Z",
+      "seenAt": "2026-12-05T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-7bdb91572cebf3",
+      "title": "Un diputado de Vox en La Rioja niega que Franco liderara un golpe de estado: \"Fue un levantamiento militar\"",
+      "titleEnglish": "A Vox deputy in La Rioja denies Franco led a coup d'état: \"It was a military uprising\"",
+      "url": "https://www.marca.com/tiramillas/politica/2026/12/05/diputado-vox-rioja-niega-franco-liderara-golpe-levantamiento-militar.html",
+      "publisher": "MARCA",
+      "publisherDomain": "marca.com",
+      "publishedAt": "2026-12-05T10:46:02Z",
+      "seenAt": "2026-12-05T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-a2594932fa5294",
+      "title": "Quién es Francina Armengol, nombrada por el Comité Federal del PSOE para guiar al partido hasta elegir al sucesor de Pedro Sánchez",
+      "titleEnglish": "Who is Francina Armengol, named by the PSOE Federal Committee to guide the party until it chooses Pedro Sánchez's successor",
+      "url": "https://www.marca.com/tiramillas/politica/2026/12/05/francina-armengol-nombrada-comite-federal-psoe-guiar-partido-elegir-sucesor-pedro-sanchez.html",
+      "publisher": "MARCA",
+      "publisherDomain": "marca.com",
+      "publishedAt": "2026-12-05T11:05:19Z",
+      "seenAt": "2026-12-05T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-504a2757eaec56",
+      "title": "El primer mensaje de Francina Armengol como lideresa provisional del PSOE: \"Escuchar y poner en común\"",
+      "titleEnglish": "Francina Armengol's first message as interim PSOE leader: \"Listen and find common ground\"",
+      "url": "https://www.marca.com/tiramillas/politica/2026/12/05/primer-mensaje-francina-armengol-lideresa-provisional-psoe-escuchar-poner-comun.html",
+      "publisher": "MARCA",
+      "publisherDomain": "marca.com",
+      "publishedAt": "2026-12-05T11:31:59Z",
+      "seenAt": "2026-12-05T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-b6d070856fa557",
+      "title": "내란 사과 안 한 장동혁, 여권에 “광인들의 진짜 내란”",
+      "titleEnglish": "Jang Dong-hyuk, who has not apologised for martial law, tells the ruling party: \"The real martial law of madmen\"",
+      "url": "https://www.hani.co.kr/arti/politics/assembly/1290447.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-03T09:54:00Z",
+      "seenAt": "2026-12-05T01:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261106T212911-energy-shock-becomes-equipment-orders-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261106T212911-the-feed-becomes-the-regulated-product-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261106T212911-the-feed-becomes-the-regulated-product-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261106T212911-failed-banks-reach-the-top-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261106T212911-failed-banks-reach-the-top-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261106T212911-homes-priced-by-money-from-elsewhere-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261106T212911-homes-priced-by-money-from-elsewhere-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261113T215832-one-system-no-fallback-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261125T004245-favour-follows-the-president-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "key-security-doubted",
+      "line": "If spy agencies can be breached with AI, an exchange's promise of quantum safety later does not stop holders selling now.",
+      "kicker": "CUSTODY / CONFIDENCE / CODE-BREAKING",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A second large crypto exchange or custodian, besides Binance, announces quantum-safe or AI-resistant protection for customer wallets.",
+          "by": "2026-12-26",
+          "because": "If the selling is driven by doubt about keys, rival firms must offer the same assurance to keep customers; if rates alone were the cause they would not bother.",
+          "id": "20261205T131850-key-security-doubted-1"
+        },
+        {
+          "what": "Bitcoin and gold are reported moving in opposite directions in the same week, with security or code-breaking fears named as a reason.",
+          "by": "2026-12-19",
+          "because": "The join says money is leaving key-held assets for metal on one fear, whereas a fortnight ago both fell together on rates.",
+          "id": "20261205T131850-key-security-doubted-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the collapse of the Mt. Gox exchange in Tokyo in February 2014, after which bitcoin fell from about $1,000 to about $200 over a year while gold held steady. The difference is the kind of doubt. In 2014 the fault lay in one exchange's custody, and holders could move their coins elsewhere; now the doubt is about the cryptography every holder shares, and moving coins does not escape it.",
+        "paths": [
+          {
+            "name": "Exchanges sell protection, coins stay low",
+            "weight": "favoured",
+            "text": "Over the next three to six months more exchanges and custodians follow Binance with quantum-safe or AI-audited storage, but the price stays low, because the bitcoin protocol itself can change only through slow agreement among developers and miners. Gold keeps its place as the asset bought on the same fear. This is favoured because what firms can offer is a product, while the fear is about the shared code.",
+            "sign": "A second major exchange or custodian announces quantum-safe storage for customer coins."
+          },
+          {
+            "name": "A theft makes the fear concrete",
+            "weight": "possible",
+            "text": "Within months a large theft from wallets or an exchange is attributed to a flaw found with AI, prices fall sharply and regulators in Asia or Europe order exchanges to report on key security. It is less likely within weeks because such attacks take time to prepare and attribution is slow.",
+            "sign": "An exchange reports a loss that it attributes to a flaw found with AI."
+          },
+          {
+            "name": "Rate cuts lift everything together",
+            "weight": "unlikely",
+            "text": "A Federal Reserve cut in December or January lifts coins, gold and tech shares together and the security story fades. It is unlikely because today's fall came with a security cause named, not a rate one.",
+            "sign": "Bitcoin and gold are both reported rising on the day of a Fed rate cut."
+          }
+        ],
+        "decade": "Over ten years, assets held only as a key will be priced partly on audits of the code that guards them, and custody will move to firms and states that can show those audits, much as deposits moved to insured banks after the 1930s."
+      },
+      "continues": "encryption-fear-moves-money",
+      "change": "Yesterday's edition joined gold buying and security-firm shares to the fear that AI can break encryption. Today bitcoin reached its lowest in almost three years with a security alarm named as the cause, Binance answered with a promise of quantum protection, and the fear gained a present case in an AI-assisted breach of the CIA and FBI.",
+      "claim": "Bitcoin fell to its lowest value in almost three years, reported by LB.ua in Ukraine, and Il Messaggero in Italy put the fall down to a security alarm; Binance announced protection for wallets against future quantum attacks, reported in Brazil; gold jumped by Tk 6,823 a bhori in Bangladesh and an Indonesian dealer launched round-the-clock gold trading; and Korean and Greek papers reported that hackers linked to China used AI to breach the CIA and FBI. Together they show the fear that keys can be broken has moved from forecast to price. The exchanges answer with protection against future machines, while the breach that feeds the fear was done with tools available now.",
+      "events": [
+        {
+          "label": "Bitcoin at near three-year low",
+          "articleIds": [
+            "n-efcdd62643680d",
+            "n-a4ebef5e12188a"
+          ]
+        },
+        {
+          "label": "Binance promises quantum-safe wallets",
+          "articleIds": [
+            "n-8cc8639c980df8"
+          ]
+        },
+        {
+          "label": "Gold price jumps in Bangladesh",
+          "articleIds": [
+            "n-4ab2ded9110c89"
+          ]
+        },
+        {
+          "label": "Round-the-clock gold trading in Indonesia",
+          "articleIds": [
+            "n-c02737f0a984ab"
+          ]
+        },
+        {
+          "label": "AI-assisted breach of CIA and FBI",
+          "articleIds": [
+            "n-de3316008a69c4",
+            "n-65fdaf8da47047"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-r1",
+          "kind": "observation",
+          "label": "Coins down, gold up",
+          "fragments": [
+            {
+              "id": "a-f1",
+              "label": "Bitcoin at a three-year low",
+              "text": "LB.ua in Ukraine reports that bitcoin has fallen to its lowest value in almost three years. Il Messaggero in Italy says a security alarm has shaken what it calls the queen of crypto. Neither headline names interest rates or tech shares as the reason.",
+              "articleIds": [
+                "n-efcdd62643680d",
+                "n-a4ebef5e12188a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-f2",
+              "label": "Gold bought in Asia",
+              "text": "bdnews24 in Bangladesh reports the gold price jumping by Tk 6,823 to Tk 209,427 a bhori in one move. Viva in Indonesia reports a gold service open 24 hours a day for people who move around a lot. One is a price and one is a product, and both show demand for value held outside any code.",
+              "articleIds": [
+                "n-4ab2ded9110c89",
+                "n-c02737f0a984ab"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r2",
+          "kind": "observation",
+          "label": "An exchange's answer and a breach",
+          "fragments": [
+            {
+              "id": "a-f3",
+              "label": "Binance promises protection",
+              "text": "Jornal de Brasília reports that Binance is protecting crypto wallets against future quantum attacks. The promise concerns machines that do not yet work at the scale needed to break today's keys.",
+              "articleIds": [
+                "n-8cc8639c980df8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-f4",
+              "label": "AI used against US agencies",
+              "text": "The Korea Herald reports that hackers linked to China breached the CIA and FBI using AI, and that the US is on alert. Greece's Efimerida ton Syntakton carries the New York Times report naming China-linked hackers behind attacks in the US. The breach is reported as done, not forecast.",
+              "articleIds": [
+                "n-de3316008a69c4",
+                "n-65fdaf8da47047"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r3",
+          "kind": "interpretation",
+          "label": "Fear now, fix later",
+          "fragments": [
+            {
+              "id": "a-f5",
+              "label": "Why the promise does not hold the price",
+              "text": "A coin is worth what its holders believe about the safety of the key that controls it. This week gives them a present case, AI tools used to get into two of the best-defended agencies in the world, and an answer timed for the future, protection from quantum computers. Holders who doubt the present sell, and some of the money goes to metal, which needs no key.",
+              "articleIds": [
+                "n-a4ebef5e12188a",
+                "n-8cc8639c980df8",
+                "n-de3316008a69c4",
+                "n-4ab2ded9110c89"
+              ],
+              "bookIds": [
+                "risk-society"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-f6",
+              "label": "Rates and currencies, not keys",
+              "text": "Bitcoin had been falling for weeks alongside tech shares as high rates made borrowed positions costly, and a security alarm may be a reason given after the fact. Gold in Bangladesh follows the world price and the taka, and the Indonesian service is a marketing launch. The CIA and FBI breach used AI to get into networks, not to break the cryptography that protects coins. What the events do not share is a target: one is a market price, one a product launch and one an espionage case.",
+              "articleIds": [
+                "n-efcdd62643680d",
+                "n-4ab2ded9110c89",
+                "n-de3316008a69c4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "AI / CRYPTOGRAPHY / CUSTODY",
+          "text": "The conditions this fear lives in were set in the 2020s. Cheap money in 2020 and 2021 carried bitcoin above $60,000 and filled exchanges with first-time holders; the collapse of FTX in November 2022 taught them that a coin held by an exchange is a promise, not a possession. The same month ChatGPT reached the public, and within two years AI tools were being used to find flaws in software faster than people could patch them. In August 2024 the US standards body NIST published its first post-quantum encryption standards, which set a public end for today's keys without saying when the machines that break them will arrive. The Binance announcement reported in Brazil belongs to that timetable, a promise against a future machine. The breach of the CIA and FBI reported from Korea belongs to another one, the present use of AI against defended systems. The two timetables now run side by side, and holders are reacting to the nearer one.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CRISIS / TRUST / ESPIONAGE",
+          "text": "Bitcoin was described in a paper by Satoshi Nakamoto on 31 October 2008, six weeks after Lehman Brothers failed, and its first block in January 2009 carried a Times headline about a second bank bailout. It was offered as money that needed no trusted bank, only a key and the mathematics behind it, which made trust in the mathematics the whole of its value. In 2013 Edward Snowden's documents showed that the US National Security Agency had worked to weaken a published encryption standard, teaching a generation that the state could be inside the code. In 2014 the Mt. Gox exchange lost about 850,000 bitcoins and the price fell for a year. The Il Messaggero headline about a security alarm shaking the queen of crypto describes the oldest weakness of the 2008 design: there is no lender of last resort for a lost or stolen key, so doubt about keys moves the price directly.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / CODE / THE STATE",
+          "text": "The idea that ordinary people could hold strong encryption belongs to the 1990s. Phil Zimmermann released PGP in 1991 and was investigated for exporting a weapon; the US Clipper chip plan of 1993, which would have given the government a copy of every key, was abandoned within three years. Netscape's listing in 1995 rested partly on the SSL protocol that let strangers pay each other online. In 1994 the mathematician Peter Shor showed that a quantum computer could break the public-key systems all of this relied on, which put an unknown but real end date on them. Every coin in the LB.ua headline is protected by a descendant of those systems, and the Binance promise is the answer to Shor's paper arriving three decades later. The gold that Bangladeshi buyers paid Tk 209,427 a bhori for has no such end date, which is part of why it is bought on the same days.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "GOLD / CODEBREAKING / MONEY",
+          "text": "Codebreaking and the money system were both rebuilt after 1945, and both rested on the state. The Bretton Woods system tied the dollar to gold at $35 an ounce until Richard Nixon closed the gold window in August 1971; since then gold has been what people buy when they doubt the institutions that issue money. Codebreaking became a permanent state function, with the National Security Agency founded in 1952, and public-key cryptography, published by Whitfield Diffie and Martin Hellman in 1976 and made practical by RSA in 1977, was for two decades a field states tried to keep to themselves. This join puts the two postwar inheritances side by side: an AI-assisted breach of US agencies reported from Seoul and Athens, and a jump in gold in Dhaka. One is the state's own code under attack, the other the oldest refuge for people who doubt it.",
+          "trajectoryIds": [
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-efcdd62643680d",
+        "n-a4ebef5e12188a",
+        "n-4ab2ded9110c89",
+        "n-c02737f0a984ab",
+        "n-8cc8639c980df8",
+        "n-de3316008a69c4",
+        "n-65fdaf8da47047"
+      ]
+    },
+    {
+      "id": "interception-beyond-borders",
+      "line": "Missile defence no longer stops at the border. States now propose shooting missiles down over another country and from orbit.",
+      "kicker": "AIRSPACE / SOVEREIGNTY / ESCALATION",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A second NATO government besides Britain publicly backs shooting down Russian missiles or drones over Ukraine.",
+          "by": "2026-12-26",
+          "because": "If interception is moving off home soil as a policy rather than as one minister's view, other governments near the war will say so while the strikes continue.",
+          "id": "20261205T131850-interception-beyond-borders-1"
+        },
+        {
+          "what": "Russia warns that any state intercepting missiles over Ukraine would become a party to the war, naming Britain.",
+          "by": "2026-12-19",
+          "because": "Moving the point of interception into another country's sky moves the risk of retaliation onto the interceptor, and Moscow will say so if it takes the idea seriously.",
+          "id": "20261205T131850-interception-beyond-borders-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is the night of 13 to 14 April 2024, when US, British, French and Jordanian aircraft shot down Iranian drones and missiles over Jordan, Iraq and Syria on their way to Israel. It was a single night, Iran was not at war with the interceptors, and the war did not widen. Over Ukraine the attacker is a nuclear power already at war, the strikes come most nights, and Moscow has said that Western aircraft in Ukraine's sky would make their states parties to the war.",
+        "paths": [
+          {
+            "name": "Neighbours guard western Ukraine's sky",
+            "weight": "favoured",
+            "text": "Within six months Poland, Romania or Britain authorise aircraft or batteries to engage missiles and drones over western Ukraine near NATO borders, presented as protecting their own airspace. This is favoured because the strikes continue, Patriot stocks stay short and the border states already scramble jets for each large attack.",
+            "sign": "A NATO government says its air-defence forces may engage targets over Ukraine near its border."
+          },
+          {
+            "name": "Talks shelve the idea",
+            "weight": "possible",
+            "text": "Negotiations on Ukraine, where Kyiv, Washington and European capitals say they have agreed a position, lead governments to drop the proposal so as not to give Moscow a reason to leave the table. This would hold through the winter if talks produce a date for a ceasefire.",
+            "sign": "The British government says no decision on interception over Ukraine will be taken while talks continue."
+          },
+          {
+            "name": "A Western aircraft is fired on",
+            "weight": "unlikely",
+            "text": "Russia fires on a Western aircraft or battery engaged over Ukraine and the war widens to a NATO state. It is unlikely within a year because both sides have avoided direct clashes for nearly five years and the interceptors would stay close to their own borders.",
+            "sign": "A NATO government reports one of its aircraft attacked over Ukraine."
+          }
+        ],
+        "decade": "Over ten years, air defence will be run by coalitions from neighbouring territory and from orbit, so a country's border will stop marking where a war's defence begins and ends."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "On the day a Russian strike killed four people in Kyiv and Zelensky asked urgently for Patriots, Kommersant reported Britain's defence secretary backing the idea of intercepting missiles over Ukraine; Il Messaggero reported a Chinese satellite, Shiyan-33, tested as able to destroy missiles in orbit; Izvestia carried Moscow's complaint about US military tests in space; and Italy weighed a veto on a takeover of its rocket maker Avio. Missile defence is being moved off the defender's own soil, into the sky of a country at war and into space. That moves the decision to fire, and the risk of being fired at, onto governments and machines that are not party to the war.",
+      "events": [
+        {
+          "label": "Russian mass strike and plea for Patriots",
+          "articleIds": [
+            "n-ade5e901f1c5fd",
+            "n-e9f37e5e965cc1",
+            "n-16b730714d4bed"
+          ]
+        },
+        {
+          "label": "Britain backs interception over Ukraine",
+          "articleIds": [
+            "n-e25fba7907d1b6"
+          ]
+        },
+        {
+          "label": "China tests missile-killing satellite",
+          "articleIds": [
+            "n-ae128fb5876a9e"
+          ]
+        },
+        {
+          "label": "Moscow objects to US space tests",
+          "articleIds": [
+            "n-d893e5683d5fa6"
+          ]
+        },
+        {
+          "label": "Russian talk of Western hypersonic lag",
+          "articleIds": [
+            "n-e5c4445a3489e6"
+          ]
+        },
+        {
+          "label": "Italy weighs veto on Avio takeover",
+          "articleIds": [
+            "n-408f40689035ef"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-r1",
+          "kind": "observation",
+          "label": "A strike the defences missed",
+          "fragments": [
+            {
+              "id": "b-f1",
+              "label": "Kyiv after the night",
+              "text": "ENIKOS in Greece reports a large Russian attack with four dead and Zelensky saying Ukraine urgently needs Patriots. Lenta in Russia reports his statement after the night strike, and Observador in Portugal reports four dead when a shopping centre in Kyiv was hit. The plea is for more of the ground-based interceptors Ukraine already has and cannot get enough of.",
+              "articleIds": [
+                "n-ade5e901f1c5fd",
+                "n-e9f37e5e965cc1",
+                "n-16b730714d4bed"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r2",
+          "kind": "observation",
+          "label": "Interception moved elsewhere",
+          "fragments": [
+            {
+              "id": "b-f2",
+              "label": "Over Ukraine, from Britain",
+              "text": "Kommersant reports that Britain's defence secretary backs the idea of intercepting missiles over Ukraine. That would mean aircraft or systems of a country not at war firing in Ukraine's sky.",
+              "articleIds": [
+                "n-e25fba7907d1b6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f3",
+              "label": "In orbit",
+              "text": "Il Messaggero reports that China has tested a satellite, Shiyan-33, described as able to shoot down missiles in orbit and strike targets on Earth. Izvestia reports Maria Zakharova criticising US military tests in space, and a Russian political scientist linking Macron's remarks to a Western lag in hypersonic weapons, the kind least easily stopped from the ground.",
+              "articleIds": [
+                "n-ae128fb5876a9e",
+                "n-d893e5683d5fa6",
+                "n-e5c4445a3489e6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f4",
+              "label": "A launcher maker under review",
+              "text": "Il Messaggero reports a takeover bid by Iceye for the Italian rocket maker Avio, and that the government's Golden Power veto is under consideration. A company that puts objects in orbit is being treated as defence industry.",
+              "articleIds": [
+                "n-408f40689035ef"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r3",
+          "kind": "interpretation",
+          "label": "Defence moved off home soil",
+          "fragments": [
+            {
+              "id": "b-f5",
+              "label": "Why the interception point moves",
+              "text": "The ground interceptors Ukraine asks for are scarce and protect only what is near them. The answers reported this week move the point of interception outward: into Ukraine's sky by a country not at war, and into orbit by China and, on Moscow's account, the United States. Each move makes the companies that build launchers matters of state, as Italy's review of Avio shows.",
+              "articleIds": [
+                "n-e25fba7907d1b6",
+                "n-ae128fb5876a9e",
+                "n-d893e5683d5fa6",
+                "n-408f40689035ef"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f6",
+              "label": "What it means for bystanders",
+              "text": "For countries near the war the change is practical. If the British idea is taken up, the decision to fire at Russian missiles would be made by states not at war with Russia, and Russia would decide whether to treat that as joining it. The hypersonic weapons named in Izvestia are the argument for going further out, since they fly too fast for most ground systems.",
+              "articleIds": [
+                "n-e25fba7907d1b6",
+                "n-e5c4445a3489e6"
+              ],
+              "bookIds": [
+                "theory-of-the-drone"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-f7",
+              "label": "Ideas, tests and complaints",
+              "text": "Only one of these is an act of war, the Russian strike. The British support is for an idea, not a deployment; the Chinese satellite's abilities are as described by an Italian paper; the complaint about US space tests is Russian diplomacy with an audience; and the Avio bid is a commercial takeover Italy would review for many reasons. Shooting missiles down over other countries is not new either: American, British, French and Jordanian forces did it during Iran's attack on Israel in April 2024. What the events do not share is a decision: one is a strike, one a proposal, one a test and one a merger.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "AIR DEFENCE / SCARCITY / ORBIT",
+          "text": "The arithmetic behind this join was set after February 2022. Russia began striking Ukraine's power grid in October 2022, and Ukraine's defence came to depend on Western interceptors, Patriots from 2023, that are made in hundreds a year and fired in far greater numbers. In April 2024 a coalition shot down Iran's drones over third countries on Israel's behalf, and in September 2025 Polish and allied jets shot down Russian drones over Poland, the first time NATO aircraft fired in that war. In May 2025 the United States announced Golden Dome, a shield that would include interceptors in orbit, and in June 2025 the twelve-day war between Israel and Iran used a large share of American high-altitude interceptor stocks. Zelensky's plea for Patriots reported in Greece and the British support for interception over Ukraine reported by Kommersant both come from that arithmetic: ground stocks are short, so the interception point is moved to where more can be done.",
+          "trajectoryIds": [
+            "fordow-2025",
+            "spiderweb-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "DRONES / CHEAP STRIKES / NEIGHBOURS",
+          "text": "The years after 2008 made the attacker cheap and the neighbour's sky dangerous. Russia's war in Georgia in August 2008 and its seizure of Crimea in 2014 showed a state willing to fight its neighbours, and in July 2014 a Russian-made Buk missile destroyed the airliner MH17 over eastern Ukraine, killing 298 people from countries far from the fighting. Israel's Iron Dome entered service in 2011 and made one small country's interception of rockets routine. In September 2019 drones and missiles struck the Saudi oil plant at Abqaiq, past defences built for aircraft. The lesson was that a weapon costing a fraction of its interceptor could be launched in numbers, and that defence on home soil alone would always be outspent. That is the setting for the shopping centre strike in Kyiv reported by Observador and for the Izvestia argument about hypersonic weapons, which fly too fast and too low for most systems on the ground.",
+          "trajectoryIds": [
+            "abqaiq-2019"
+          ],
+          "bookIds": [
+            "theory-of-the-drone"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "TREATIES / MISSILE DEFENCE / GULF WAR",
+          "text": "The end of the Cold War let missile defence out of its treaty. In the 1991 Gulf War American Patriot batteries were sent to defend Saudi Arabia and Israel against Iraqi Scuds, one state's interceptors defending another's cities, with results that are still disputed. In June 2002 the United States left the 1972 Anti-Ballistic Missile Treaty, which had limited both superpowers to token defences, and went on to build interceptor sites in Alaska and California and later in Romania and Poland, which Russia has called a threat ever since. In January 2007 China destroyed one of its own weather satellites with a missile, leaving debris that still circles the Earth. Each step took defence beyond what the Cold War treaties had allowed. The Chinese satellite described by Il Messaggero and the US space tests Zakharova criticises continue a line that began when the ABM limits were dropped; the library has no entry for that moment, so it is named here.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "SPACE / DETERRENCE / LAW",
+          "text": "The order this join lives inside began with the first weapon that flew itself, the German V-1 of June 1944, and with the decision after 1945 that missiles were best met by the threat of retaliation rather than by stopping them. Sputnik in October 1957 made orbit a military place. The Outer Space Treaty of 1967 banned nuclear weapons in orbit but not other weapons, and the ABM Treaty of 1972 wrote mutual vulnerability into law. Ronald Reagan's Strategic Defense Initiative of March 1983 proposed interceptors in space and was never built, partly because each interceptor cost more than the missile it was meant to stop. Shiyan-33, as reported, and the British idea of firing over Ukraine both test the postwar settlement in which states defended their own skies and deterred everyone else's. Italy's review of the Avio takeover shows the rocket industry being drawn back toward the state, as it was after Sputnik.",
+          "trajectoryIds": [
+            "v1-1944",
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-ade5e901f1c5fd",
+        "n-e9f37e5e965cc1",
+        "n-16b730714d4bed",
+        "n-e25fba7907d1b6",
+        "n-ae128fb5876a9e",
+        "n-d893e5683d5fa6",
+        "n-e5c4445a3489e6",
+        "n-408f40689035ef"
+      ]
+    },
+    {
+      "id": "seat-rules-rewritten-before-votes",
+      "line": "The rules that turn votes into seats are being rewritten before the next elections, by the parties that will compete under them.",
+      "kicker": "REPRESENTATION / INCUMBENCY / THE COUNT",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A southern Indian state or party files a Supreme Court challenge, or passes an assembly resolution, against the delimitation package.",
+          "by": "2026-12-31",
+          "because": "If seat rules are now set by the governing side ahead of the next contest, those who stand to lose seats will fight them as part of that contest, in court and in assemblies.",
+          "id": "20261205T131850-seat-rules-rewritten-before-votes-1"
+        },
+        {
+          "what": "The Gambia's main opposition rejects or challenges the presidential result and names the count as the reason.",
+          "by": "2026-12-19",
+          "because": "The join holds that the contest has moved to how votes become results; a dispute over even a marble count would show how far it has moved.",
+          "id": "20261205T131850-seat-rules-rewritten-before-votes-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest recent case is Texas in August 2025, when the governing Republicans redrew congressional districts in the middle of the decade to gain seats, and California answered with its own map approved by voters in November 2025. Both sides then campaigned partly under maps written for that election. India differs because its change follows a constitutional freeze dating from 1976 and moves seats between northern and southern states, not only between parties, and Japan's change removes seats rather than redrawing them.",
+        "paths": [
+          {
+            "name": "Rules pass, the fight moves to court",
+            "weight": "favoured",
+            "text": "India's delimitation, which cleared the Lok Sabha on 2 December, and Japan's seat cut are enacted during 2027, and opponents take them to the Supreme Court in Delhi and to the Japanese courts that rule on unequal vote weight. The next elections in both countries are held under the new rules. Favoured because both governments have the votes, and courts in both countries have usually ruled on seat rules after elections, not before them.",
+            "sign": "A state government or opposition party in India files a Supreme Court petition against the delimitation law."
+          },
+          {
+            "name": "Japan's seat cut stalls",
+            "weight": "possible",
+            "text": "The LDP and its coalition partner disagree over which seats to cut, and the bill slips past the next election, leaving India as the main case. Possible because Japan's earlier seat reductions took years of cross-party talks.",
+            "sign": "The LDP says the seat-reduction bill will not be voted on in the current Diet session."
+          },
+          {
+            "name": "India freezes seat shares again",
+            "weight": "unlikely",
+            "text": "Under pressure from southern states the government extends the freeze on each state's share of seats, as it did in 2001. Unlikely because the package has already passed the lower house and the census is set for 2027.",
+            "sign": "The Union government announces that seat shares between states will stay at present levels."
+          }
+        ],
+        "decade": "Over ten years, more democracies will change seat numbers and boundaries close to elections, and courts will become the main place where voters contest the rules their votes are counted under."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "The Hindu ran three explainers on India's delimitation package, which redraws constituencies and changes each state's seats, asking whether a future disqualification could undo it; Nikkan Gendai attacked Japan's LDP for cutting Diet seats to save 20 yen per citizen a year while keeping 26 billion yen of public party money; Nigeria's electoral commission said electronic result forms would stop 2027 results being altered, as Adams Oshiomhole called Obasanjo a master rigger; and DW reported Gambians voting with marbles as President Barrow sought a third term. In each country the contest before the vote is over how votes become seats and whether the count can be trusted. In India and Japan the governing party is setting the number of seats under which it will next be elected, which makes a technical rule part of the campaign.",
+      "events": [
+        {
+          "label": "India's delimitation redraws seats",
+          "articleIds": [
+            "n-cfe444c08e8342",
+            "n-ce60db1d18665a",
+            "n-db8376f45cbcc8"
+          ]
+        },
+        {
+          "label": "Japan's LDP cuts Diet seats",
+          "articleIds": [
+            "n-957e5aecc3271b"
+          ]
+        },
+        {
+          "label": "Nigeria's electronic result forms and rigging claims",
+          "articleIds": [
+            "n-96e7fdd03b0f2c",
+            "n-ca2b502142ecb3",
+            "n-de62bdea0c88b4"
+          ]
+        },
+        {
+          "label": "Gambia votes with marbles",
+          "articleIds": [
+            "n-76fd02d093ce5b"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-r1",
+          "kind": "observation",
+          "label": "Seats added and seats cut",
+          "fragments": [
+            {
+              "id": "c-f1",
+              "label": "India's delimitation",
+              "text": "The Hindu explains what the delimitation package proposes, asks whether a future disqualification would nullify the Delimitation Bill, and publishes an analysis titled the political project behind an electoral restructuring. The package redraws constituencies and changes how many seats each state holds.",
+              "articleIds": [
+                "n-cfe444c08e8342",
+                "n-ce60db1d18665a",
+                "n-db8376f45cbcc8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-f2",
+              "label": "Japan's seat cut",
+              "text": "Nikkan Gendai reports that cutting Diet seats would save 20 yen per citizen per year, while the LDP keeps 26 billion yen of taxpayer-funded party subsidies. The paper presents the cut as reducing the public's voice rather than its costs.",
+              "articleIds": [
+                "n-957e5aecc3271b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r2",
+          "kind": "observation",
+          "label": "Trust in the count",
+          "fragments": [
+            {
+              "id": "c-f3",
+              "label": "Nigeria's result forms",
+              "text": "Daily Post reports Nigeria's electoral commission assuring voters that 2027 results cannot be altered because the electronic e-EC8A form will prevent manipulation. In the same paper Adams Oshiomhole calls former president Obasanjo a master rigger whose victim he was, and Mahdi Shehu says Obasanjo cannot decide for Nigerians.",
+              "articleIds": [
+                "n-96e7fdd03b0f2c",
+                "n-ca2b502142ecb3",
+                "n-de62bdea0c88b4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-f4",
+              "label": "Marbles in the Gambia",
+              "text": "DW reports that Gambians are voting in a presidential election by dropping marbles into drums, as Adama Barrow seeks a third term. The method leaves no paper to alter, which is the reason it is kept.",
+              "articleIds": [
+                "n-76fd02d093ce5b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r3",
+          "kind": "interpretation",
+          "label": "Rules set by the competitors",
+          "fragments": [
+            {
+              "id": "c-f5",
+              "label": "The governing side writes the rule",
+              "text": "In India and Japan the number and placing of seats is being changed by governments that will fight the next election under the result. Each change has a public reason, representation by population in India and saving money in Japan, and critics in both countries argue it as partisan advantage. Nigeria and the Gambia show the other half of the question: once the seats are set, whether the count can be trusted is itself contested, by technology in one case and by an old physical method in the other.",
+              "articleIds": [
+                "n-db8376f45cbcc8",
+                "n-957e5aecc3271b",
+                "n-96e7fdd03b0f2c",
+                "n-76fd02d093ce5b"
+              ],
+              "bookIds": [
+                "how-democracies-die"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-f6",
+              "label": "Different hands on different rules",
+              "text": "India's delimitation is a constitutional requirement, frozen in 1976 and always due after the first census after 2026, so it is a schedule as much as a choice. Japan's seat cut was demanded by the LDP's coalition partner and removes seats the LDP itself holds. Nigeria's change comes from an electoral commission, not a party, and the Gambia's marbles are decades old. What the events do not share: two change the number of seats, one changes counting technology and one changes nothing at all.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "CENSUS / COALITIONS / RESULTS",
+          "text": "The pandemic postponed India's 2021 census, and with it the moment when the freeze on each state's share of seats could end; in 2025 the government set the census for 2027. The Women's Reservation Act of September 2023 had already tied a one-third quota for women to the delimitation that follows that census, so seats, boundaries and gender were bound into one package. In Japan the LDP lost its lower-house majority in October 2024 and its upper-house majority in July 2025, and the coalition it formed in October 2025 with Nippon Ishin included a promise to cut lower-house seats by about a tenth. In Nigeria the 2023 presidential count was delayed when results failed to upload to the commission's portal, and the losers went to court. The Hindu's question about disqualification, Nikkan Gendai's 20 yen per citizen and INEC's promise about the e-EC8A form each come out of these years, and each follows elections whose results were disputed, as in Washington in 2021 and Brasília in 2023.",
+          "trajectoryIds": [
+            "washington-2021",
+            "brasilia-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "COURTS / VOTE WEIGHT / TECHNOLOGY",
+          "text": "After 2008 courts and machines became the referees of seat rules. Japan's Supreme Court ruled in 2011 that the 2009 lower-house election was held in a state of unconstitutionality because some rural votes weighed more than twice as much as urban ones, which forced a series of seat reallocations that the parties argued over for a decade and that frame the present cut. Nigeria brought in card readers for the 2015 election, the first in which a sitting president lost and conceded, which made technology part of the country's case that its results could be trusted. In the United States the Supreme Court decided in Rucho v. Common Cause in 2019 that federal courts would not police partisan gerrymanders, leaving maps to whoever held state power. The e-EC8A form in the Daily Post headline is Nigeria's latest step on the 2015 path, and the LDP seat cut is the latest move in Japan's argument over vote weight.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "DEMOCRATISATION / ELECTORAL REFORM / TRUST",
+          "text": "The 1990s set up the electoral systems these headlines amend. Japan rebuilt its lower house in 1994, after the LDP's first loss of power in 1993, replacing multi-member districts with a mix of single-member seats and party lists; the size of that chamber has been argued over ever since. Nigeria returned to civilian rule in 1999 under a constitution drafted while the army still governed, with an electoral commission appointed by the president, which is why each election since has turned on whether the commission is trusted. Samuel Huntington described the countries that learned to vote from 1974 onward as a wave, and warned that waves recede. The Gambia kept its marble ballot through Yahya Jammeh's rule from 1994 and used it in the 2016 vote that removed him, which helps explain why DW reports it with respect. Oshiomhole's charge against Obasanjo, president from 1999 to 2007, reaches back to the first elections of that civilian order.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "third-wave"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CENSUS / CONSTITUTIONS / FEDERALISM",
+          "text": "India's constitution of 1950 required seats to follow population, and delimitation commissions redrew them after the censuses of 1951, 1961 and 1971. In 1976, during the Emergency, the 42nd Amendment froze each state's share of seats until after the 2001 census, partly so that states which slowed their population growth would not lose seats; in 2001 the freeze was extended until after the first census taken after 2026. The southern states that brought their birth rates down now stand to lose relative weight, which is the political project The Hindu analyses. Japan's 1947 constitution left the number of seats to ordinary law, so each majority can change it, and the Gambia has counted votes with marbles since the 1960s, a method chosen for voters who could not read. James Scott's account of states making their people legible by counting them fits the Indian case closely: the count of people is about to decide the count of power.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-cfe444c08e8342",
+        "n-ce60db1d18665a",
+        "n-db8376f45cbcc8",
+        "n-957e5aecc3271b",
+        "n-96e7fdd03b0f2c",
+        "n-ca2b502142ecb3",
+        "n-de62bdea0c88b4",
+        "n-76fd02d093ce5b"
+      ]
+    },
+    {
+      "id": "verdicts-on-the-past-reissued",
+      "line": "A verdict on the past now lasts only as long as the majority behind it, whether it clears a singer or renames a coup.",
+      "kicker": "MEMORY / MAJORITIES / THE RECORD",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "Trump issues another posthumous pardon, or orders a federal site named after a figure whose name was removed elsewhere.",
+          "by": "2026-12-31",
+          "because": "If verdicts on the past now follow office, the president will keep using the same powers while he holds it; a single case would suggest the pardon and the forest were unrelated.",
+          "id": "20261205T131850-verdicts-on-the-past-reissued-1"
+        },
+        {
+          "what": "A PP or Vox leader in Spain calls for repealing or replacing the Democratic Memory Law.",
+          "by": "2026-12-26",
+          "because": "If a verdict lasts only as long as its majority, the parties positioned to form the next government will say they will change it while the PSOE changes leader.",
+          "id": "20261205T131850-verdicts-on-the-past-reissued-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Spain in 2024, when regional governments of the PP and Vox in Aragon, Valencia and Castilla y León passed concord laws to replace regional memory laws, and UN rapporteurs warned that they would blur the record of Franco's repression. The laws were then challenged in court. The present differs in that the same kind of revision is now done at the top of the US federal government, by pardon and naming order, where no court reviews it.",
+        "paths": [
+          {
+            "name": "Each majority rewrites its record",
+            "weight": "favoured",
+            "text": "Over the coming year Spain's next government revises or suspends parts of the Democratic Memory Law if the PP and Vox take office, the US president issues more pardons and namings about the past, and Korea's parties keep using martial law as a charge against each other. Favoured because these tools are cheap, need no court and please the side that uses them.",
+            "sign": "A Spanish party leader announces a plan to repeal or replace the Democratic Memory Law."
+          },
+          {
+            "name": "Courts set limits",
+            "weight": "possible",
+            "text": "Spain's Constitutional Court or a US court limits what a memory law or a renaming can do, so that the record is fixed in law rather than by each majority. Possible because the regional concord laws were already taken to court.",
+            "sign": "A Spanish court suspends a regional or national change to a memory law."
+          },
+          {
+            "name": "A cross-party settlement",
+            "weight": "unlikely",
+            "text": "Parties agree to hand the record to an independent historical commission, as South Africa did in the 1990s. Unlikely in a year of leadership change in Spain and a divided Washington.",
+            "sign": "A government announces an independent commission on a disputed past event with opposition support."
+          }
+        ],
+        "decade": "Over ten years, official memory in democracies will change with each government, so place names, memorials and pardons will be reversed as often as tax rates, and citizens will treat them as party positions."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Donald Trump posthumously pardoned Billie Holiday for her 1947 narcotics conviction, reported by the BBC, The Independent and LB.ua, and named a national forest after an actor whose name had been taken off an airport over racism, reported by Youm7 in Egypt; a Vox deputy in La Rioja said Franco led a military uprising, not a coup, as Spain's PSOE named an interim leader to replace Pedro Sánchez; and South Korea's opposition leader Jang Dong-hyuk, who has not apologised for martial law, turned the term on the ruling party. In each case the standing of a past event is being set by a politician's act or word rather than left with a court or with historians. Because the people acting hold office or are competing for it, the next majority can reverse them, as the forest reverses the airport.",
+      "events": [
+        {
+          "label": "Posthumous pardon for Billie Holiday",
+          "articleIds": [
+            "n-937ce1da302215",
+            "n-bf5393c8a82fe6",
+            "n-d5277b5c40599e"
+          ]
+        },
+        {
+          "label": "Forest named after actor removed from airport",
+          "articleIds": [
+            "n-5d65f21e341cc5"
+          ]
+        },
+        {
+          "label": "Vox deputy denies Franco's coup",
+          "articleIds": [
+            "n-7bdb91572cebf3"
+          ]
+        },
+        {
+          "label": "PSOE names interim leader after Sánchez",
+          "articleIds": [
+            "n-a2594932fa5294",
+            "n-504a2757eaec56"
+          ]
+        },
+        {
+          "label": "Korean opposition leader refuses martial law apology",
+          "articleIds": [
+            "n-b6d070856fa557"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "d-r1",
+          "kind": "observation",
+          "label": "Two acts by the president",
+          "fragments": [
+            {
+              "id": "d-f1",
+              "label": "A pardon for Billie Holiday",
+              "text": "BBC News, The Independent and LB.ua in Ukraine report that Trump has posthumously pardoned the jazz singer Billie Holiday for her 1947 narcotics conviction. The pardon changes the legal record of a woman who died in 1959.",
+              "articleIds": [
+                "n-937ce1da302215",
+                "n-bf5393c8a82fe6",
+                "n-d5277b5c40599e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-f2",
+              "label": "A forest for the actor",
+              "text": "Youm7 in Egypt reports that after an actor's name was removed from an airport over racism, Trump named a national forest after him; Bluesky's trending topics named the actor as John Wayne. A local decision about one name is answered by a federal decision about another.",
+              "articleIds": [
+                "n-5d65f21e341cc5"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r2",
+          "kind": "observation",
+          "label": "Coups and martial law",
+          "fragments": [
+            {
+              "id": "d-f3",
+              "label": "A coup called an uprising",
+              "text": "MARCA reports a Vox deputy in La Rioja denying that Franco led a coup d'état and calling 1936 a military uprising. The same paper reports that the PSOE's Federal Committee has named Francina Armengol to guide the party until it chooses Pedro Sánchez's successor, and her first message calls for finding common ground.",
+              "articleIds": [
+                "n-7bdb91572cebf3",
+                "n-a2594932fa5294",
+                "n-504a2757eaec56"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-f4",
+              "label": "Martial law without apology",
+              "text": "Hankyoreh reports that Jang Dong-hyuk, who has not apologised for martial law, told the ruling party that its conduct was the real martial law of madmen. The term is used against opponents while the event it names stays unacknowledged by his own side.",
+              "articleIds": [
+                "n-b6d070856fa557"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r3",
+          "kind": "interpretation",
+          "label": "Who rules on the past",
+          "fragments": [
+            {
+              "id": "d-f5",
+              "label": "Office decides the record",
+              "text": "In each case a politician acts on the meaning of an event others thought settled: a conviction, a name, a coup, a decree. The tools differ, a pardon, a naming order, a speech and a refusal, but each is used by people who hold office or are competing for it, and each can be undone in the same way. The airport and the forest show the whole cycle inside one country.",
+              "articleIds": [
+                "n-bf5393c8a82fe6",
+                "n-5d65f21e341cc5",
+                "n-7bdb91572cebf3",
+                "n-b6d070856fa557"
+              ],
+              "bookIds": [
+                "memory-history-forgetting"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-f6",
+              "label": "Spain's change of leader",
+              "text": "Spain's Democratic Memory Law of 2022, passed by the government Sánchez led, treats 1936 as a coup. With the PSOE now choosing his successor, the Vox deputy's words are about which majority will write the next law, not about the archive.",
+              "articleIds": [
+                "n-7bdb91572cebf3",
+                "n-a2594932fa5294"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "d-f7",
+              "label": "Old habits, opposite directions",
+              "text": "Posthumous pardons are not new: Trump pardoned the boxer Jack Johnson in 2018 and Susan B. Anthony in 2020, and Britain pardoned Alan Turing in 2013. Vox has disputed the word coup for years, and Korean parties have traded the language of martial law since December 2024. The events also point in opposite directions: the Holiday pardon corrects what most now see as persecution, while the Vox remark contests a settled judgement. What they do not share is a motive: one is restitution, one a culture-war gesture, one denial and one an insult between parties.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "STATUES / RENAMING / DECREES",
+          "text": "The summer of 2020 began this decade's argument over names. After George Floyd's killing, Edward Colston's statue went into Bristol harbour in June, and the US Congress set up a Naming Commission that by 2023 had renamed nine army bases named after Confederate officers. In 2025 the new administration restored several of those names by choosing different men with the same surnames, the same technique the forest reported by Youm7 uses against the airport. Spain passed its Democratic Memory Law in October 2022, three years after moving Franco's remains from the Valley of the Fallen. In South Korea President Yoon Suk Yeol declared martial law on 3 December 2024 and was removed by the Constitutional Court in April 2025; Jang Dong-hyuk's refusal to apologise, reported by Hankyoreh, is a position taken inside an event barely two years old. The feature of these years is speed: verdicts on the past are now revised within a single term of office.",
+          "trajectoryIds": [
+            "colston-2020"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PARDONS / ARCHIVES / TESTIMONY",
+          "text": "After 2008 the past was mostly reopened from below. In Spain the judge Baltasar Garzón tried in 2008 to investigate disappearances under Franco and was himself prosecuted, which showed that the 1977 amnesty still held in the courts. Britain gave Alan Turing a posthumous pardon in 2013, and a 2017 law extended it to thousands of men convicted for homosexuality. Trump pardoned the boxer Jack Johnson in 2018. The #MeToo cases from 2017 reopened old verdicts through testimony before courts caught up. The Holiday pardon reported by the BBC fits this line: her 1947 conviction followed a campaign against her by the Federal Bureau of Narcotics, and its reversal is the kind of correction public pressure won in this period. What differs now is who does the reversing, a president who uses the same power to honour some figures and to answer his opponents over others.",
+          "trajectoryIds": [
+            "metoo-2017"
+          ],
+          "bookIds": [
+            "memory-history-forgetting"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "TRANSITIONS / TRIALS / AMNESTY",
+          "text": "The end of the Cold War made reckoning with dictatorships a normal part of politics. South Korea sentenced its former presidents Chun Doo-hwan and Roh Tae-woo in 1996 for the 1979 coup and the 1980 Gwangju killings, and pardoned them the following year, which taught Korean parties that a verdict on a coup can be issued and then softened by those in power. Augusto Pinochet's arrest in London in 1998 showed that a former ruler's past could be reopened abroad. South Africa's Truth and Reconciliation Commission, from 1996, offered a third way, testimony in exchange for amnesty, with a record set by a commission rather than a majority. Spain kept the silence of its 1977 amnesty through the 1990s. The Vox remark reported by MARCA and Jang's phrase reported by Hankyoreh both come from countries where the 1990s answer was a trial followed by pardon, or silence, rather than a commission whose record parties could not rewrite.",
+          "trajectoryIds": [
+            "chun-1996",
+            "pinochet-1998",
+            "trc-1996"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "FASCISM / AMNESTY / JUSTICE",
+          "text": "The postwar order rested on judgements about the past delivered by courts. Nuremberg tried the leaders of a defeated state in 1945 and 1946, and West Germany tried its own citizens at Frankfurt from 1963. Italy's 1948 constitution banned the re-formation of the Fascist party, while Spain, under Franco until 1975, wrote its own settlement in the 1977 Amnesty Law, which closed the courts to the crimes of both sides. Argentina tried its juntas in 1985. Billie Holiday was convicted in 1947, two years into this order, under drug laws enforced with particular force against Black musicians. Tony Judt described postwar Europe as rebuilt on an agreed forgetting that later came apart. The headlines in this narrative show what has taken the courts' place since that forgetting ended: verdicts issued by elected politicians, the Vox deputy and the US president among them, which hold only as long as the majority behind them.",
+          "trajectoryIds": [
+            "frankfurt-1963",
+            "juntas-1985"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-937ce1da302215",
+        "n-bf5393c8a82fe6",
+        "n-d5277b5c40599e",
+        "n-5d65f21e341cc5",
+        "n-7bdb91572cebf3",
+        "n-a2594932fa5294",
+        "n-504a2757eaec56",
+        "n-b6d070856fa557"
+      ]
+    }
+  ]
+}

@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "editionStamp": "20261204T085629",
-  "asOf": "2026-12-04T08:56:29Z",
-  "generatedAt": "2026-12-04T09:10:17Z",
+  "editionStamp": "20261205T131850",
+  "asOf": "2026-12-05T13:18:50Z",
+  "generatedAt": "2026-12-05T13:30:31Z",
   "model": "claude-opus-5-5",
   "promptVersion": "chronicle-2",
   "usage": {
-    "input": 58288,
-    "output": 34085,
+    "input": 58521,
+    "output": 35529,
     "tier": "standard"
   },
-  "previousVersion": "20261203T123525",
+  "previousVersion": "20261204T085629",
   "notes": [
     "A running account of where things stand by these headlines, revised after each edition rather than added to. Every version is kept.",
     "Written by the model from the narratives, not from the headlines. It is a reading, not a record."
   ],
-  "standing": "On 4 December gold rose 2% while bitcoin slid and shares in CrowdStrike and Palo Alto jumped on what CNBC called an encryption panic, a day after the NSA urged a faster move to new encryption, and Sina reported US and European regulators pressing banks over the AI threat. Izvestia reported the US acknowledging a shortage of interceptor missiles, Germany said it would urgently send more IRIS-T missiles to Ukraine, Denmark signed a declaration of intent with France on nuclear deterrence and the Kremlin threatened 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine. Syria confirmed that its navy commander died in Saudi Arabia during joint training, in a strike the Jerusalem Post attributes to the Houthis, as Damascus refuses Assad-era debts to Russia and Iran. South Korea's ruling party still weighs impeaching Chief Justice Cho Hee-dae, Chile's Libertarians will push accusations against judges over sentence reductions and Norway denied the Nobel committee's chair a second term. Fuel prices, budgets and the Hormuz clashes of 3 December had no narrative today, and no report of Jensen Huang's 1 December hearing has appeared in three editions.",
+  "standing": "On 5 December bitcoin reached its lowest in almost three years, put down by Il Messaggero to a security alarm, Binance promised wallets safe from future quantum attacks, gold jumped Tk 6,823 a bhori in Bangladesh, and Korean and Greek papers reported China-linked hackers using AI to breach the CIA and FBI. A Russian strike killed four people in Kyiv as Zelensky asked urgently for Patriots, Kommersant reported Britain's defence secretary backing the interception of missiles over Ukraine and Il Messaggero reported China testing the Shiyan-33 satellite against missiles in orbit. India's delimitation package, which cleared the Lok Sabha on 2 December, redraws constituencies, Japan's LDP is cutting Diet seats, Nigeria's electoral commission promised electronic result forms for 2027 and Gambians voted with marbles as President Barrow sought a third term. Trump posthumously pardoned Billie Holiday, a Vox deputy in La Rioja denied that Franco led a coup and Spain's PSOE named an interim leader to replace Pedro Sánchez. Fuel prices, the Hormuz blockade, budgets, Syria and Korea's judges had no narrative today, and no report of Jensen Huang's 1 December hearing has appeared in four editions.",
   "moved": [
-    "The shared systems thread reached prices on 4 December, marked firm: gold rose 2% as bitcoin slid on what CNBC called an encryption panic, cyber security shares jumped and US and European regulators were reported pressing banks. Its own case against says bitcoin had been falling with tech shares for weeks.",
-    "The frontline thread was resumed after one edition and moved from states near Russia arming themselves to Europe supplying its own missiles and looking to France for deterrence, with the Kremlin warning Poland by name. The report of a US interceptor shortage comes from Izvestia and Lenta, and sits beside the silent interceptor thread's expectation kept on 3 December.",
-    "The courts thread was revived after two editions by a narrative built from the site's notebook since 26 November: removal votes turned on judges in Korea and Chile and Norway's refusal to reappoint the Nobel committee's chair.",
-    "A thread was begun on Syria moving from Russia and Iran to the Gulf, from Syrian officers killed in Saudi Arabia and Damascus refusing its old patrons' debts."
+    "The shared systems thread was carried on for a third day: bitcoin reached its lowest in almost three years with a security alarm named as the cause, Binance answered with quantum-safe wallets, and an AI-assisted breach of the CIA and FBI gave the fear a present case. Its own case against says that breach got into networks without breaking any cryptography.",
+    "A thread was begun on missile defence moved beyond the defender's borders, from Britain's reported backing for interception over Ukraine and China's Shiyan-33 satellite. It sits close to the frontline thread, where the Kremlin warned Poland on 4 December against shooting down missiles over Ukraine.",
+    "Two threads were begun from narratives that continue nothing: governing parties rewriting seat and counting rules before votes in India, Japan, Nigeria and the Gambia, and politicians resetting verdicts on past events in the United States, Spain and South Korea.",
+    "The Nvidia thread's second expectation on Huang's 1 December hearing failed on 5 December: no report said lawmakers asked about Trump's gain from Nvidia shares."
   ],
   "silent": [
-    "The threads on strikes outside the wars, on power bills staying high and on housing help through owners' tax, each last carried on 30 November, have had no narrative on 2, 3 or 4 December and are now silent. The first looks like the Chronicle's division, since the Kremlin's warning to Poland came in the frontline thread and a Houthi strike in Saudi Arabia in the Syria thread; the other two look more like the editions' choice.",
-    "The Nvidia thread has had no narrative since 26 November, and on 4 December the expectation that reports of Huang's 1 December hearing would show lawmakers pressing on Southeast Asian routes failed. Three editions without a word on a scheduled hearing may mean the collection did not carry it or the hearing did not take place as planned; the headlines do not say which.",
-    "The safe havens thread, silent since 21 November, had its join contradicted on 4 December when gold rose while bitcoin slid, reported in the shared systems thread."
+    "The threads on killings before votes and on El Niño weather, each last carried on 2 December, had no narrative on 3, 4 or 5 December and are now silent. Nigeria's count came back on 5 December in the new seat rules thread, so the first looks partly like the Chronicle's division; the second looks like the editions' choice, since no headline has named El Niño.",
+    "The Nvidia thread has had no narrative since 26 November, and four editions have carried nothing from Huang's scheduled hearing. That may be the collection's sample or a hearing that did not take place as planned; the headlines do not say which.",
+    "The breaches thread, silent since 26 November, had a possible new case on 5 December when a China-linked breach of the CIA and FBI came in the shared systems thread; whether it is the FBI breach of 21 November is not reported."
   ],
   "threads": [
     {
@@ -112,7 +112,7 @@
       "label": "Shared systems failing, from outages to encryption fears",
       "status": "live",
       "since": "20261029T045403",
-      "lastSeen": "20261204T085629",
+      "lastSeen": "20261205T131850",
       "narratives": [
         {
           "stamp": "20261029T045403",
@@ -173,10 +173,14 @@
         {
           "stamp": "20261204T085629",
           "id": "encryption-fear-moves-money"
+        },
+        {
+          "stamp": "20261205T131850",
+          "id": "key-security-doubted"
         }
       ],
-      "text": "Begun on 29 October with Samsung and CHPT profits on data centre demand, it ran through AI-led growth, borrowing and the Nvidia case to 12 November, then followed shared systems stopping, from the Microsoft outage and the FAA's halt to patches for AI-found flaws on 18 November. Resumed on 3 December after twelve editions: the NSA urged a faster switch to new encryption citing an AI discovery and the EU set 2030 for critical systems. On 4 December, marked firm, the fear reached prices: gold rose 2% as bitcoin slid on what CNBC called an encryption panic, CrowdStrike and Palo Alto shares jumped and Sina reported US and European regulators pressing banks. Its case against says bitcoin had been falling with tech shares for weeks and gold in Qatar was waiting on the Federal Reserve. Most of its earlier market and outage expectations have failed.",
-      "direction": "It has moved from profit and borrowing to public services stopping when one system fails, to encryption rescheduled against AI, and by 4 December to money moving out of bitcoin and into gold and security firms on that fear."
+      "text": "Begun on 29 October with data centre profits, it ran through AI growth, borrowing and the Nvidia case to 12 November, then followed shared systems stopping, from the Microsoft outage to patches for AI-found flaws on 18 November. Resumed on 3 December when the NSA urged a faster switch to new encryption. On 4 December, marked firm, gold rose 2% as bitcoin slid on what CNBC called an encryption panic. On 5 December, marked plausible, bitcoin reached its lowest in almost three years with Il Messaggero naming a security alarm, Binance promised quantum-safe wallets and Korean and Greek papers reported China-linked hackers using AI to breach the CIA and FBI. Its case against says that breach got into networks without breaking cryptography. A 13 November expectation of an order to keep public backups outside Microsoft failed on 5 December.",
+      "direction": "It has moved from profit and borrowing to public services stopping when one system fails, to encryption rescheduled against AI, and by 5 December to money leaving bitcoin while exchanges sell protection against machines not yet built."
     },
     {
       "key": "chip-suppliers-fund-ai-labs",
@@ -206,25 +210,6 @@
       "direction": "It has moved from chip suppliers funding the AI labs, to the labs selling shares to the public at record prices, to the listing's own fall and the claim that its size draws money from other risky assets."
     },
     {
-      "key": "soldiers-do-police-work",
-      "label": "Soldiers sent against disorder, gangs and smugglers",
-      "status": "silent",
-      "since": "20261105T215902",
-      "lastSeen": "20261119T230231",
-      "narratives": [
-        {
-          "stamp": "20261105T215902",
-          "id": "soldiers-do-police-work"
-        },
-        {
-          "stamp": "20261119T230231",
-          "id": "crime-fought-as-war"
-        }
-      ],
-      "text": "Begun on 5 November, marked tentative: Indonesia's troops in Jakarta, Pakistan's army for Punjab by-elections, a Bangladeshi soldier killed raiding traffickers at Teknaf and a French bill widening when police may fire. After eleven editions without a narrative it was resumed on 19 November as crime fought as war: Haiti's forces fought gangs with Salvadoran troops, Colombia's president counted a tenth bombing and weighed asking Congress for US troops, and the OAS called a session on organised crime. France's police weapons law, adopted on 20 November, kept one expectation; on 2 December the one that Indonesia would extend its Jakarta deployment failed with nothing reported. No narrative has carried it since 19 November. On 2 December the neutrality of soldiers and police before votes in Bangladesh and Nigeria came in a new thread.",
-      "direction": "It has moved from soldiers keeping order on home streets to armies, aircraft and foreign troops fighting gangs and smugglers, with results counted as deaths and strikes."
-    },
-    {
       "key": "nvidia-chips-reaching-china",
       "label": "Nvidia case: trade controls and the president's favour",
       "status": "silent",
@@ -252,7 +237,7 @@
           "id": "trade-controls-by-nationality"
         }
       ],
-      "text": "Begun on 13 November, marked firm, as Bessent blamed Lutnick for Megaspeed not being blacklisted. On 17 November Washington proposed extending chip controls to Southeast Asia. On 24 November the board reinstated Huang with Trump claiming the deal, and Megaspeed was blacklisted. On 25 November the attorney general called Nvidia a good corporate citizen. On 26 November, marked plausible, the BBC reported Trump's accounts traded Nvidia shares 44 times this year, Observador that he would pardon Huang 'if necessary', and Democrats opened an inquiry. Its case against says Nvidia has not been charged. Huang's hearing was due on 1 December; nothing from it is in the editions of 2, 3 or 4 December, and on 4 December the expectation that lawmakers pressed Nvidia on sales routed through Southeast Asian hubs failed with nothing reported.",
+      "text": "Begun on 13 November, marked firm, as Bessent blamed Lutnick for Megaspeed not being blacklisted. On 17 November Washington proposed extending chip controls to Southeast Asia. On 24 November the board reinstated Huang with Trump claiming the deal, and Megaspeed was blacklisted. On 26 November, marked plausible, the BBC reported Trump's accounts traded Nvidia shares 44 times this year, Observador that he would pardon Huang 'if necessary', and Democrats opened an inquiry. Its case against says Nvidia has not been charged. Huang's hearing was due on 1 December; nothing from it appears in the editions of 2 to 5 December. Both expectations on it have failed with nothing reported: on 4 December that lawmakers pressed Nvidia on Southeast Asian routes, and on 5 December that they asked about Trump's gain from Nvidia shares.",
       "direction": "It has moved from a dispute between US departments over chips reaching China, to penalties on firms abroad, to the firm's treatment set beside its chief's closeness to the president, and by 26 November to the president's own trades and an offered pardon."
     },
     {
@@ -318,21 +303,6 @@
       "direction": "It has moved from deals made beside a three-power meeting to deals read as the answer to US tariffs, though no government is reported naming the tariffs as its reason."
     },
     {
-      "key": "pay-owed-strikes-outside-europe",
-      "label": "Strikes outside Europe over pay already owed",
-      "status": "silent",
-      "since": "20261119T230231",
-      "lastSeen": "20261119T230231",
-      "narratives": [
-        {
-          "stamp": "20261119T230231",
-          "id": "pay-strikes-outside-europe"
-        }
-      ],
-      "text": "Begun on 19 November with a narrative marked tentative, built from a subject the site's notebook had kept for some days before any narrative, so the story is older than its first narrative. It counts strikes and protests outside Europe since 5 November in Nigeria, Egypt, Bangladesh, Canada, Chile, Mexico and South Korea: on 19 November Nigeria's lecturers demanded withheld salaries, Zamalek's players complained of late dues, Bangladeshi garment workers clashed with police and Niagara's paramedics neared a strike, while the World Bank said Bangladesh is short of revenue. The join is pay already earned or promised and not paid, often by a state short of money. Its case against says the sample leans on three Nigerian papers. No narrative has carried it since 19 November; on 24 November Kashmir doctors' strike over stipends came in the new health payments thread.",
-      "direction": ""
-    },
-    {
       "key": "data-centres-public-underwriting",
       "label": "States offering money and sites to AI as shares fall",
       "status": "silent",
@@ -390,7 +360,7 @@
           "id": "id-stores-breached"
         }
       ],
-      "text": "Begun on 21 November, marked firm and built from a subject the site's notebook had kept for four days, so the story is older than its first narrative: attackers reached Transport for London's photocard records, the European Commission, the FBI's crime database and the US Agriculture Department, joined as records people must give the state. After three editions without a narrative it was resumed on 26 November, marked plausible: Bithumb says hackers sat unseen for more than two weeks and took resident registration numbers and transaction records, FinCEN is investigating unauthorised access and extended filing deadlines, and a hacker reached 1Password client data. The join moved to stores that anti-money-laundering rules require. Its case against says only two of six events fit. None of the 21 November breaches has been attributed in these headlines. No narrative carried it on 27 or 28 November, so it is silent; 1Password's report came again in the spying thread.",
+      "text": "Begun on 21 November, marked firm and built from a subject the site's notebook had kept for four days, so the story is older than its first narrative: attackers reached Transport for London's photocard records, the European Commission and the FBI's crime database, joined as records people must give the state. Resumed on 26 November, marked plausible: Bithumb says hackers sat unseen for more than two weeks and took resident registration numbers, FinCEN is investigating unauthorised access and a hacker reached 1Password client data. The join moved to stores that anti-money-laundering rules require. Its case against says only two of six events fit. No narrative has carried it since 26 November, so it is silent. On 5 December a China-linked, AI-assisted breach of the CIA and FBI came in the shared systems thread; whether it is the FBI breach of 21 November is not reported.",
       "direction": "It has moved from breaches of records the state requires to breaches of identity stores that anti-fraud rules oblige firms and regulators to keep."
     },
     {
@@ -405,7 +375,7 @@
           "id": "hedges-fall-with-shares"
         }
       ],
-      "text": "Begun on 21 November with a narrative marked plausible that continues nothing. On 20 and 21 November the Nasdaq erased its gains for the year, gold fell more than $2,000 an ounce from its peak, bitcoin dropped below $55,000 for the first time since September 2024 and foreign investors pulled more than 3 trillion from Taiwan's market, as Trump attacked the Federal Reserve over rates. The join is the cost of borrowed money. On 22 November the AI financing thread read bitcoin's low as money drawn into AI listings. No narrative has carried it since 21 November. On 3 December bitcoin's fall to its lowest since 2024 came in the shared systems thread, and on 4 December gold rose 2% while bitcoin slid, read there as an encryption panic, so gold and bitcoin no longer fall together in these headlines.",
+      "text": "Begun on 21 November with a narrative marked plausible that continues nothing. On 20 and 21 November the Nasdaq erased its gains for the year, gold fell more than $2,000 an ounce from its peak, bitcoin dropped below $55,000 for the first time since September 2024 and foreign investors pulled more than 3 trillion from Taiwan's market, as Trump attacked the Federal Reserve over rates. The join is the cost of borrowed money. On 22 November the AI financing thread read bitcoin's low as money drawn into AI listings. No narrative has carried it since 21 November. On 3 December bitcoin's fall to its lowest since 2024 came in the shared systems thread, and on 4 and 5 December gold rose while bitcoin fell, read there as fear for encryption, so gold and bitcoin no longer fall together in these headlines.",
       "direction": ""
     },
     {
@@ -526,7 +496,7 @@
           "id": "fuel-relief-ends-distillates-dear"
         }
       ],
-      "text": "Begun on 27 November with blockades left in place by truces: Iranian drones were reported killing two Italians in Kuwait, the Houthis struck the Jazan refinery and Iraq closed its crossings with Iran. On 28 November Reuters reported Washington urging Iraq and Venezuela to leave OPEC. Resumed on 2 December: about a billion dollars of Iranian oil was reported moving past the blockade, three tankers exploded in Hormuz and oil rose about 5% in a day. On 3 December, marked tentative, the cost came fuel by fuel: Chile cut petrol but held diesel, Bangladesh raised the 12kg cooking gas cylinder by Tk 75, Brazil readied 3 billion reais for airlines and Japan began cutting its petrol subsidy, as US and Iranian forces clashed in Hormuz. Its case against says each price has its own rule and no headline names the blockade. No narrative carried it on 4 December.",
+      "text": "Begun on 27 November with blockades left in place by truces: Iranian drones were reported killing two Italians in Kuwait, the Houthis struck the Jazan refinery and Iraq closed its crossings with Iran. On 28 November Reuters reported Washington urging Iraq and Venezuela to leave OPEC. Resumed on 2 December: about a billion dollars of Iranian oil was reported moving past the blockade, three tankers exploded in Hormuz and oil rose about 5% in a day. On 3 December, marked tentative, the cost came fuel by fuel: Chile cut petrol but held diesel, Bangladesh raised the 12kg cooking gas cylinder by Tk 75, Brazil readied 3 billion reais for airlines and Japan began cutting its petrol subsidy, as US and Iranian forces clashed in Hormuz. Its case against says each price has its own rule and no headline names the blockade. No narrative carried it on 4 or 5 December.",
       "direction": "It has moved from blockades left in place by truces, to Washington choosing which producers sell oil, to a blockade that Iran's oil gets past, and by 3 December to petrol relief ending while diesel and bottled gas stay dear."
     },
     {
@@ -643,7 +613,7 @@
           "id": "removal-powers-contested"
         }
       ],
-      "text": "Begun on 30 November, marked plausible: a Paris appeal court upheld Nicolas Sarkozy's five-year sentence, Rodrigo Duterte pleaded not guilty at the ICC, the court's president again criticised US sanctions and Korea's judges opposed the ruling party's move to impeach Chief Justice Cho Hee-dae. After two editions without a narrative it was revived on 4 December by a narrative marked tentative that continues nothing but was built from a subject the site's notebook had kept since 26 November, so the story is older than that narrative: Korean judges issued collective statements against the impeachment plan, Chile's Libertarians will push constitutional accusations against judges over sentence reductions and Norway denied the Nobel committee's chair a second term, which Trump called proof the prize is political. Its case against says only two of six events concern judges and Chile's accusation has been used often since 1990.",
+      "text": "Begun on 30 November, marked plausible: a Paris appeal court upheld Nicolas Sarkozy's five-year sentence, Rodrigo Duterte pleaded not guilty at the ICC, the court's president again criticised US sanctions and Korea's judges opposed the ruling party's move to impeach Chief Justice Cho Hee-dae. After two editions without a narrative it was revived on 4 December by a narrative marked tentative that continues nothing but was built from a subject the site's notebook had kept since 26 November, so the story is older than that narrative: Korean judges issued collective statements against the impeachment plan, Chile's Libertarians will push constitutional accusations against judges over sentence reductions and Norway denied the Nobel committee's chair a second term. Its case against says only two of six events concern judges. No narrative carried it on 5 December; Korea's martial law dispute came that day in the new thread on verdicts about the past.",
       "direction": "It has moved from trials of former rulers to legislatures turning removal powers on judges and others meant to sit beyond a majority, with no removal yet completed."
     },
     {
@@ -679,7 +649,7 @@
     {
       "key": "pre-election-violence-and-forces",
       "label": "Killings before votes, and the forces' neutrality",
-      "status": "live",
+      "status": "silent",
       "since": "20261202T075857",
       "lastSeen": "20261202T075857",
       "narratives": [
@@ -688,7 +658,7 @@
           "id": "pre-election-political-violence"
         }
       ],
-      "text": "Begun on 2 December with a narrative marked plausible, built from a subject the site's notebook had kept since about 20 November, so the story is older than its first narrative. Bangladeshi papers report homes torched in Narail after two BNP men were killed, petrol bombs and border guard deployment rising to 120 platoons; Nigerian papers report four opposition supporters killed in Delta State and the army and police warning their own personnel against voter intimidation; Jagbani reports a Congress leader shot dead in Punjab. The join is that the warnings have moved from party gangs to whether soldiers and police stay neutral. Its case against says Nigerian chiefs give such warnings before every election. No narrative carried it on 3 or 4 December; on 3 December a 4 November expectation that Nigeria's INEC would reverse or be sued over its Warri ward changes failed with nothing reported.",
+      "text": "Begun on 2 December with a narrative marked plausible, built from a subject the site's notebook had kept since about 20 November, so the story is older than its first narrative. Bangladeshi papers report homes torched in Narail after two BNP men were killed, petrol bombs and border guard deployment rising to 120 platoons; Nigerian papers report four opposition supporters killed in Delta State and the army and police warning their own personnel against voter intimidation; Jagbani reports a Congress leader shot dead in Punjab. The join is that the warnings have moved from party gangs to whether soldiers and police stay neutral. Its case against says Nigerian chiefs give such warnings before every election. On 3 December an expectation that Nigeria's INEC would reverse or be sued over its Warri ward changes failed. No narrative carried it on 3, 4 or 5 December, so it is silent; on 5 December INEC's electronic result forms came in the new seat rules thread.",
       "direction": ""
     },
     {
@@ -707,13 +677,13 @@
           "id": "europe-supplies-its-own-defence"
         }
       ],
-      "text": "Begun on 2 December, marked plausible: Radio Zet reported Marco Rubio saying every country may shoot down Russian missiles, Polish jets intercepted Russian aircraft over the Baltic, Estonia closed its border with Russia and Britain set up a homeland defence command. Resumed on 4 December after one edition, marked plausible: Izvestia reported the US acknowledging a shortage of interceptors, Germany said it would urgently send more IRIS-T missiles to Ukraine, Denmark signed a declaration of intent with France on nuclear deterrence and the Kremlin threatened 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine. The join moved to Europe supplying what American stocks were expected to, with Russia naming European capitals. Its case against says the shortage claim comes from Russian outlets and Germany has sent IRIS-T since 2022. Neither 2 December expectation has been met; both run to 30 December.",
+      "text": "Begun on 2 December, marked plausible: Radio Zet reported Marco Rubio saying every country may shoot down Russian missiles, Polish jets intercepted Russian aircraft over the Baltic, Estonia closed its border with Russia and Britain set up a homeland defence command. Resumed on 4 December after one edition, marked plausible: Izvestia reported the US acknowledging a shortage of interceptors, Germany said it would urgently send more IRIS-T missiles to Ukraine, Denmark signed a declaration of intent with France on nuclear deterrence and the Kremlin threatened 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine. The join moved to Europe supplying what American stocks were expected to. Its case against says the shortage claim comes from Russian outlets. No narrative carried it on 5 December, when Britain's reported backing for interception over Ukraine came in a new thread on interception beyond borders.",
       "direction": "It has moved from states near Russia shooting, closing and building with Washington's permission to Europe supplying its own missiles and looking to a French deterrent, with Russia's threats addressed to Warsaw rather than Washington."
     },
     {
       "key": "el-nino-weather",
       "label": "El Niño weather met as local emergencies",
-      "status": "live",
+      "status": "silent",
       "since": "20261107T201404",
       "lastSeen": "20261202T075857",
       "narratives": [
@@ -726,7 +696,7 @@
           "id": "el-nino-season-arrives"
         }
       ],
-      "text": "Begun on 7 November with a narrative the Chronicle had not given a thread: El Niño, expected to bring drought, had first brought storms and landslides to mountain cities and the Pacific coast. Its expectation that Peru's ENFEN or Colombia's IDEAM would tie the rains to El Niño failed with nothing reported. After twenty editions without a narrative it was resumed on 2 December, marked tentative: flash floods in Southern California, 315 people kept evacuated in Santa Fe, repair vouchers for 12,000 Valparaíso families, a call to stop farm loan recovery in drought-hit Karnataka, and heat and wind warnings in Napier and Canterbury. The join is the usual El Niño map, with each government answering locally. Its case against says no headline names El Niño; Bogotá's 18 November rationing warning did. No narrative carried it on 3 or 4 December.",
+      "text": "Begun on 7 November with a narrative the Chronicle had not given a thread: El Niño, expected to bring drought, had first brought storms and landslides to mountain cities and the Pacific coast. Its expectation that Peru's ENFEN or Colombia's IDEAM would tie the rains to El Niño failed with nothing reported. After twenty editions without a narrative it was resumed on 2 December, marked tentative: flash floods in Southern California, 315 people kept evacuated in Santa Fe, repair vouchers for 12,000 Valparaíso families, a call to stop farm loan recovery in drought-hit Karnataka, and heat and wind warnings in Napier and Canterbury. The join is the usual El Niño map, with each government answering locally. Its case against says no headline names El Niño; Bogotá's 18 November rationing warning did. No narrative carried it on 3, 4 or 5 December, so it is silent.",
       "direction": "It has moved from early rain in South America where drought was expected to wet, dry and hot weather on several continents read against the usual El Niño map, with no headline naming El Niño."
     },
     {
@@ -741,7 +711,7 @@
           "id": "budgets-cut-investment-first"
         }
       ],
-      "text": "Begun on 3 December with a narrative marked plausible, built from a subject the site's notebook had kept since 25 November, so the story is older than its first narrative. Australia's mid-year update announced sweeping cuts, the Bank of Spain and the Dutch central bank warned their governments about debt, Chile revoked 232 grace pensions and Brazil's governing party turned weak growth against its own adjustment, after Himachal Pradesh reported capital spending down 70% and Nigeria proposed a N3.15tn cut. The join is that cuts fall on building, universities and discretionary help, which the law does not protect. Its case against says this is budget season every year. On 4 December an expectation from a 5 November narrative on parliaments refusing budgets, never given a thread, failed: no parliament outside France and Senegal was reported voting down a budget. No narrative carried this thread on 4 December.",
+      "text": "Begun on 3 December with a narrative marked plausible, built from a subject the site's notebook had kept since 25 November, so the story is older than its first narrative. Australia's mid-year update announced sweeping cuts, the Bank of Spain and the Dutch central bank warned their governments about debt, Chile revoked 232 grace pensions and Brazil's governing party turned weak growth against its own adjustment, after Himachal Pradesh reported capital spending down 70% and Nigeria proposed a N3.15tn cut. The join is that cuts fall on building, universities and discretionary help, which the law does not protect. Its case against says this is budget season every year. On 4 December an expectation from a 5 November narrative on parliaments refusing budgets, never given a thread, failed: no parliament outside France and Senegal was reported voting down a budget. No narrative carried this thread on 4 or 5 December.",
       "direction": ""
     },
     {
@@ -756,7 +726,7 @@
           "id": "ai-cheating-and-false-alarms"
         }
       ],
-      "text": "Begun on 3 December with a narrative marked plausible, built from a subject the site's notebook had kept since 19 November, so the story is older than its first narrative. On 3 December a South Korean court refused an arrest warrant for the top graduate of the tax accountant exam, suspected of cheating with AI, and a Korean series asked whether the college entrance exam needs an overhaul. The fortnight ran from buttonless clothes and clear-framed glasses at the entrance exam on 19 November through the education minister's resignation, a hundredfold rise in inquiries about metal detectors, AI software policing 40 US colleges and a Texas school system that took a bag of Doritos for a gun. The join is institutions answering AI by watching people more closely, with more suspicion than proof. Its case against says most of it is Korean. No narrative carried it on 4 December.",
+      "text": "Begun on 3 December with a narrative marked plausible, built from a subject the site's notebook had kept since 19 November, so the story is older than its first narrative. On 3 December a South Korean court refused an arrest warrant for the top graduate of the tax accountant exam, suspected of cheating with AI, and a Korean series asked whether the college entrance exam needs an overhaul. The fortnight ran from buttonless clothes and clear-framed glasses at the entrance exam on 19 November through the education minister's resignation, a hundredfold rise in inquiries about metal detectors, AI software policing 40 US colleges and a Texas school system that took a bag of Doritos for a gun. The join is institutions answering AI by watching people more closely, with more suspicion than proof. Its case against says most of it is Korean. No narrative carried it on 4 or 5 December.",
       "direction": ""
     },
     {
@@ -771,7 +741,52 @@
           "id": "syria-changes-sides"
         }
       ],
-      "text": "Begun on 4 December with a narrative marked plausible that continues nothing. On 3 December Syria confirmed that its navy commander and other officers died in Saudi Arabia during a joint training programme, in a strike the Jerusalem Post attributes to the Houthis; the same paper reported Damascus refusing to repay Assad-era debts to Russia and Iran and US military assistance to Syria enabled by Trump. Italy and Syria agreed a joint committee, Turkey brought a fugitive crime boss back from Syria, and Armenia's Russian border guards are to leave by 2029. The join is a state that changes sides taking on its new partners' enemies while treating its old partners' claims as void. Its case against says Masrawy asked whether the deaths were an accident, and poor new governments often refuse a predecessor's debts.",
+      "text": "Begun on 4 December with a narrative marked plausible that continues nothing. On 3 December Syria confirmed that its navy commander and other officers died in Saudi Arabia during a joint training programme, in a strike the Jerusalem Post attributes to the Houthis; the same paper reported Damascus refusing to repay Assad-era debts to Russia and Iran and US military assistance to Syria enabled by Trump. Italy and Syria agreed a joint committee, Turkey brought a fugitive crime boss back from Syria, and Armenia's Russian border guards are to leave by 2029. The join is a state that changes sides taking on its new partners' enemies while treating its old partners' claims as void. Its case against says Masrawy asked whether the deaths were an accident, and poor new governments often refuse a predecessor's debts. No narrative carried it on 5 December.",
+      "direction": ""
+    },
+    {
+      "key": "interception-beyond-borders",
+      "label": "Shooting missiles down beyond one's own borders",
+      "status": "live",
+      "since": "20261205T131850",
+      "lastSeen": "20261205T131850",
+      "narratives": [
+        {
+          "stamp": "20261205T131850",
+          "id": "interception-beyond-borders"
+        }
+      ],
+      "text": "Begun on 5 December with a narrative marked plausible that continues nothing. On the day a Russian strike killed four people in Kyiv and Zelensky asked urgently for Patriots, Kommersant reported Britain's defence secretary backing the interception of missiles over Ukraine, Il Messaggero reported China's Shiyan-33 satellite tested as able to destroy missiles in orbit, Izvestia carried Moscow's complaint about US military tests in space and Italy weighed a veto on a takeover of its rocket maker Avio. The join is missile defence moved off the defender's soil, into a warring country's sky and into space. It sits close to the frontline thread, where Rubio was reported on 2 December saying every country may shoot down Russian missiles and the Kremlin warned Poland on 4 December. Its case against says Britain backed an idea, not a deployment, and recalls the interceptions over Israel in April 2024.",
+      "direction": ""
+    },
+    {
+      "key": "seat-rules-before-votes",
+      "label": "Seat and counting rules rewritten before votes",
+      "status": "live",
+      "since": "20261205T131850",
+      "lastSeen": "20261205T131850",
+      "narratives": [
+        {
+          "stamp": "20261205T131850",
+          "id": "seat-rules-rewritten-before-votes"
+        }
+      ],
+      "text": "Begun on 5 December with a narrative marked plausible that continues nothing. The Hindu explained India's delimitation package, which cleared the Lok Sabha on 2 December and changes each state's seats; Nikkan Gendai attacked Japan's LDP for cutting Diet seats while keeping 26 billion yen of public party money; Nigeria's electoral commission said electronic result forms would stop 2027 results being altered, as Adams Oshiomhole called Obasanjo a master rigger; and Gambians voted with marbles as President Barrow sought a third term. The join is governing parties setting the rules under which they will next be elected. It resembles the editions of 2 and 4 November on incumbents and electoral bodies, whose thread is no longer kept. Its case against says India's delimitation is constitutionally scheduled and Japan's cut removes seats the LDP itself holds.",
+      "direction": ""
+    },
+    {
+      "key": "verdicts-on-the-past",
+      "label": "Politicians resetting verdicts on past events",
+      "status": "live",
+      "since": "20261205T131850",
+      "lastSeen": "20261205T131850",
+      "narratives": [
+        {
+          "stamp": "20261205T131850",
+          "id": "verdicts-on-the-past-reissued"
+        }
+      ],
+      "text": "Begun on 5 December with a narrative marked tentative that continues nothing. Trump posthumously pardoned Billie Holiday for her 1947 narcotics conviction and named a national forest after an actor whose name had been taken off an airport over racism; a Vox deputy in La Rioja said Franco led an uprising, not a coup, as the PSOE named an interim leader to replace Pedro Sánchez; and South Korea's opposition leader Jang Dong-hyuk, who has not apologised for martial law, turned the term on the ruling party. The join is the standing of past events set by people in or seeking office, which the next majority can reverse. Its case against cites Trump's pardons of Jack Johnson in 2018 and Susan B. Anthony in 2020 and Britain's of Alan Turing in 2013, and says the motives differ, from restitution to insult.",
       "direction": ""
     }
   ],
@@ -952,7 +967,7 @@
       "stamp": "20261204T085629"
     }
   ],
-  "caseAgainst": "This Chronicle rests on the editions since 26 October, with none stamped 28 October, 9 November, 15 and 16 November, 23 November, 29 November or 1 December, two stamped 28 November and today's taken in the morning, drawn from whichever publishers the collection reads and capped in how many headlines each may supply. Of today's four narratives, one continues and one resumes a thread, and one was built from the notebook and placed by me, not by its writer, in the thread on former rulers and judges because both carry Korea's impeachment move; that placement is the pull of my own earlier version, and the narrative's own case against says only two of its six events concern judges. Continuity is partly what the brief asks the writer for. The encryption narrative is marked firm, yet its case against says 'encryption panic' may be the name traders gave a move with other causes; the European defence narrative rests its US shortage on Izvestia and Lenta; and the Syrian deaths in Saudi Arabia may have been an accident. Three expectations failed today from narratives the Chronicle never gave a thread, on parliaments refusing budgets, Gibran's certificate and Huang's hearing, which shows how much of the editions sits outside these threads, and the hearing's absence for three editions may be the sample's.",
-  "line": "On 4 December 2026 gold rose and bitcoin slid on fears that AI can break encryption, and Denmark signed a declaration with France on nuclear deterrence.",
-  "revision": "The shared systems thread was carried on to prices, the frontline thread was resumed and relabelled for Europe supplying its own defence, the courts thread was revived and relabelled for removal powers turned on judges, and a thread was begun on Syria changing sides. The threads on strikes outside the wars, power bills and housing tax fell silent, the standing was rewritten, and one reading was withdrawn: that bitcoin's fall continued the safe havens thread's market story."
+  "caseAgainst": "This Chronicle rests on the editions since 26 October, with none stamped 28 October, 9 November, 15 and 16 November, 23 November, 29 November or 1 December, two stamped 28 November, and today's taken in the early afternoon, all drawn from whichever publishers the collection reads and capped in how many headlines each may supply. Three of today's four narratives continue nothing, and I chose to keep the interception narrative apart from the frontline thread even though the Kremlin's warning to Poland on 4 December was about the same act; that is a judgement about where one thread ends, and the opposite choice would have been as easy to defend. The encryption thread now has three days behind it, but continuity is partly what the brief asks the writer for, and the pull of my own earlier versions makes a third day look like confirmation: today's link rests on Il Messaggero naming a security alarm, bitcoin had been falling with tech shares for weeks, and the CIA and FBI breach did not break any cryptography. Britain's backing for interception and China's satellite test come through Kommersant and Il Messaggero, not from the governments. Expectations failed today from five narratives the Chronicle never gave a thread, on energy equipment orders, platform feeds, failed banks and foreign home buyers among them, which shows how much of the editions sits outside these threads; and four editions without word of Huang's hearing may say more about the sample than about the hearing.",
+  "line": "On 5 December 2026 bitcoin hit a near three-year low amid fears AI can break encryption, and Britain was reported backing interception over Ukraine.",
+  "revision": "Three threads were begun, on interception beyond borders, seat rules rewritten before votes and verdicts on the past, and the shared systems thread was carried on for a third day. The threads on killings before votes and on El Niño weather fell silent, the standing was rewritten, and nothing was withdrawn."
 }
