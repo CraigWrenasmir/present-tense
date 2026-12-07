@@ -1,0 +1,1651 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-07T15:27:03Z",
+  "newsGeneratedAt": "2026-12-07T15:17:17Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-06T13:27:53Z",
+  "usage": {
+    "input": 92145,
+    "output": 75695,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-b6ceccf275c10d",
+      "title": "Corruption watchdog charges roads boss with fraud",
+      "titleEnglish": "Corruption watchdog charges roads boss with fraud",
+      "url": "https://www.westernadvocate.com.au/story/9404881/corruption-watchdog-charges-roads-boss-with-fraud/",
+      "publisher": "westernadvocate.com.au",
+      "publisherDomain": "westernadvocate.com.au",
+      "publishedAt": "2026-12-07T08:10:18Z",
+      "seenAt": "2026-12-07T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-1ca2b34c43f91a",
+      "title": "Detienen a tres funcionarias de Gendarmería y a dos civiles en investigación por presuntos delitos de corrupción y asociación criminal | Puranoticia.cl",
+      "titleEnglish": "Three Gendarmerie officials and two civilians detained in investigation of alleged corruption and criminal association offences | Puranoticia.cl",
+      "url": "https://puranoticia.pnt.cl/nacional/detienen-a-tres-funcionarias-de-gendarmeria-y-a-dos-civiles-en",
+      "publisher": "puranoticia.pnt.cl",
+      "publisherDomain": "puranoticia.pnt.cl",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-fcdadd5759b9eb",
+      "title": "জমি অধিগ্রহণের অর্থ আত্মসাৎ: কক্সবাজারের সাবেক ডিসির ১৫ বছর কারাদণ্ড",
+      "titleEnglish": "Embezzling Land Acquisition Funds: Former Cox's Bazar DC Sentenced to 15 Years in Prison",
+      "url": "https://bangla.bdnews24.com/bangladesh/12m14plyld",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-11-30T06:19:46Z",
+      "seenAt": "2026-11-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-d04dc875d1849a",
+      "title": "Xử lý 12 cán bộ, công chức ở Phú Thọ có hành vi tham nhũng, tiêu cực",
+      "titleEnglish": "12 officials in Phu Tho handled for corruption and wrongdoing",
+      "url": "https://dantri.com.vn/thoi-su/xu-ly-12-can-bo-cong-chuc-o-phu-tho-co-hanh-vi-tham-nhung-tieu-cuc-20261202113325365.htm",
+      "publisher": "Báo điện tử Dân trí",
+      "publisherDomain": "dantri.com.vn",
+      "publishedAt": "2026-12-02T04:47:00Z",
+      "seenAt": "2026-12-02T04:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-c4311748efd588",
+      "title": "नूंह पंचायत मुआवजा घोटाला: ED का बड़ा एक्शन, सरपंचों और आरोपियों की 8.21 करोड़ की 24 प्रॉपर्टी अटैच",
+      "titleEnglish": "Nuh panchayat compensation scam: ED takes major action, attaches 24 properties worth 8.21 crore of sarpanchs and accused",
+      "url": "https://haryana.punjabkesari.in/haryana/news/nuh-panchayat-compensation-scam-major-action-by-ed-24-properties-worth-8-21-c-2405464",
+      "publisher": "punjabkesari",
+      "publisherDomain": "haryana.punjabkesari.in",
+      "publishedAt": "2026-12-03T10:29:19Z",
+      "seenAt": "2026-12-03T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "hi"
+    },
+    {
+      "id": "n-f32689ed01c2b3",
+      "title": "陸證監會出手整治上市公司治理 37家大股東歸還占款近千億 | 聯合新聞網",
+      "titleEnglish": "China's securities regulator cracks down on listed company governance; 37 major shareholders return nearly 100 billion in occupied funds | UDN",
+      "url": "https://udn.com/news/story/7333/9923703",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-06T12:49:26Z",
+      "seenAt": "2026-12-06T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-c33cb91b7410a4",
+      "title": "风险警示再叠加！ST中路1024万元占用款未清，股价年内跌近三成",
+      "titleEnglish": "Risk warning stacked on again! ST Zhonglu's 10.24 million yuan of occupied funds not yet cleared, share price down nearly 30% this year",
+      "url": "https://www.nbd.com.cn/articles/2026-12-07/4672085.html",
+      "publisher": "nbd.com.cn",
+      "publisherDomain": "nbd.com.cn",
+      "publishedAt": "2026-12-07T15:02:00Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-0426068301c16c",
+      "title": "신세계면세점 ‘총수 친척 업체 부당지원’ 의혹…공정위 현장조사",
+      "titleEnglish": "Shinsegae Duty Free accused of improper support to company run by chairman's relative; Fair Trade Commission conducts on-site inspection",
+      "url": "https://biz.heraldcorp.com/article/10961752",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-07T11:53:33Z",
+      "seenAt": "2026-12-07T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-bd6f9ce13f7c6a",
+      "title": "Presiden Prabowo di Hadapan Dubes Asing: Indonesia Terlalu Banyak Korupsi",
+      "titleEnglish": "President Prabowo before foreign ambassadors: Indonesia has too much corruption",
+      "url": "https://www.viva.co.id/berita/nasional/1946919-presiden-prabowo-di-hadapan-dubes-asing-indonesia-terlalu-banyak-korupsi",
+      "publisher": "viva.co.id",
+      "publisherDomain": "viva.co.id",
+      "publishedAt": "2026-11-27T15:00:00Z",
+      "seenAt": "2026-11-27T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-560e7e8336a49b",
+      "title": "Баабар: Бид дотроосоо ялзарч байна",
+      "titleEnglish": "Baabar: We are rotting from within",
+      "url": "https://www.sonin.mn/newsDetail/20343",
+      "publisher": "sonin.mn",
+      "publisherDomain": "sonin.mn",
+      "publishedAt": "2026-12-05T19:17:00Z",
+      "seenAt": "2026-12-05T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Mongolia",
+      "sourceCountryCode": "MN",
+      "sourceRegion": "Asia",
+      "sourceLat": 46,
+      "sourceLon": 104,
+      "language": "mn"
+    },
+    {
+      "id": "n-0e9f43a68e5e5c",
+      "title": "البطريرك الراعي في عظة الأحد: نريد دولة يكون فيها القانون أقوى من النفوذ والقضاء أقوى من الضغط - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Patriarch Rai in Sunday sermon: we want a state where law is stronger than influence and the judiciary is stronger than pressure - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/351417",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-06T08:47:05Z",
+      "seenAt": "2026-12-06T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-2a1bf0783d1e4c",
+      "title": "No habrá impunidad para autoridades coludidas con el crimen: Ramírez",
+      "titleEnglish": "There will be no impunity for authorities colluding with crime: Ramírez",
+      "url": "https://www.excelsior.com.mx/nacional/no-habra-impunidad-autoridades-coludidas-con-crimen-ramirez",
+      "publisher": "Excélsior",
+      "publisherDomain": "excelsior.com.mx",
+      "publishedAt": "2026-12-07T04:51:02Z",
+      "seenAt": "2026-12-07T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Mexico",
+      "sourceCountryCode": "MX",
+      "sourceRegion": "Latin America",
+      "sourceLat": 23,
+      "sourceLon": -102,
+      "language": "es"
+    },
+    {
+      "id": "n-bf8d7013bf0655",
+      "title": "Rinconada y Viña bajo la lupa por fondos de casinos: Consejo para la Transparencia detecta cientos de millones sin destino claro | Puranoticia.cl",
+      "titleEnglish": "Rinconada and Viña under scrutiny over casino funds: Transparency Council finds hundreds of millions without clear destination | Puranoticia.cl",
+      "url": "https://puranoticia.pnt.cl/region-valparaiso/rinconada-y-vina-bajo-la-lupa-por-fondos-de-casinos-consejo-para-la",
+      "publisher": "puranoticia.pnt.cl",
+      "publisherDomain": "puranoticia.pnt.cl",
+      "publishedAt": "2026-12-01T22:47:00Z",
+      "seenAt": "2026-12-01T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-d7ffbce6467646",
+      "title": "【まとめてわかる】福岡県議会の海外視察で不正 何が問題？今後は？：朝日新聞",
+      "titleEnglish": "[Easy to understand] Misuse in Fukuoka Prefectural Assembly overseas trip: What is the problem? What's next? : Asahi Shimbun",
+      "url": "https://www.asahi.com/articles/ASVD64D43VD6TIPE00GM.html",
+      "publisher": "朝日新聞",
+      "publisherDomain": "asahi.com",
+      "publishedAt": "2026-12-07T03:00:00Z",
+      "seenAt": "2026-12-07T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-fe4c77ad81d9e1",
+      "title": "Video: En plena emergencia sanitaria: hallan ayuda humanitaria sin repartir en almacén municipal por Buenos Días Perú",
+      "titleEnglish": "Video: Amid health emergency: undistributed humanitarian aid found in municipal warehouse on Buenos Días Perú",
+      "url": "https://www.deperu.com/tv/jmFrfHl_wOA.en-plena-emergencia-sanitaria-hallan-ayuda-humanitaria-sin-repartir-en-almacen-municipal.UCFnOwPrJ-Skrzk_GPNBV5tg.html",
+      "publisher": "deperu.com",
+      "publisherDomain": "deperu.com",
+      "publishedAt": "2026-12-07T06:32:00Z",
+      "seenAt": "2026-12-07T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Peru",
+      "sourceCountryCode": "PE",
+      "sourceRegion": "Latin America",
+      "sourceLat": -10,
+      "sourceLon": -76,
+      "language": "es"
+    },
+    {
+      "id": "n-66590048ea25e5",
+      "title": "Procurador Eljach se planta frente a reforma fiscal: “Para tocar los órganos de control hay que cambiar la Constitución”",
+      "titleEnglish": "Prosecutor Eljach stands firm against tax reform: \"To touch the oversight bodies, the Constitution must be changed\"",
+      "url": "https://www.elcolombiano.com/inicio/procurador-gregorio-eljach-recortes-organismos-control-ley-rescate-fiscal-EB44541410",
+      "publisher": "El Colombiano",
+      "publisherDomain": "elcolombiano.com",
+      "publishedAt": "2026-12-07T15:04:10Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-125d292812b98f",
+      "title": "Монгол Улсын Сайд, ЗГХЭГ-ийн даргаар Бат-Өлзийн Бат-Эрдэнийг томиллоо",
+      "titleEnglish": "Minister of Mongolia, Bat-Erdene Bat-Ölzii appointed as head of the Independent Authority Against Corruption",
+      "url": "https://sonin.mn/newsDetail/20208",
+      "publisher": "sonin.mn",
+      "publisherDomain": "sonin.mn",
+      "publishedAt": "2026-11-27T12:17:00Z",
+      "seenAt": "2026-11-27T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Mongolia",
+      "sourceCountryCode": "MN",
+      "sourceRegion": "Asia",
+      "sourceLat": 46,
+      "sourceLon": 104,
+      "language": "mn"
+    },
+    {
+      "id": "n-14bcfb79a2b68b",
+      "title": "Mauvais classement dans l’IPC : l’OFNAC et le Forum Civil passent à l’offensive - Le Soleil",
+      "titleEnglish": "Poor ranking in the CPI: OFNAC and Forum Civil go on the offensive - Le Soleil",
+      "url": "https://lesoleil.sn/regions/actualites-regionales-quotidiennes/mauvais-classement-dans-lipc-lofnac-et-le-forum-civil-passent-a-loffensive/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-11-27T15:29:57Z",
+      "seenAt": "2026-11-27T17:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    },
+    {
+      "id": "n-99251c19c02f01",
+      "title": "Thanh tra Chính phủ lập Tổ công tác cơ động, có cán bộ công an biệt phái",
+      "titleEnglish": "Government Inspectorate sets up mobile working group with seconded police officers",
+      "url": "https://dantri.com.vn/thoi-su/thanh-tra-chinh-phu-lap-to-cong-tac-co-dong-co-can-bo-cong-an-biet-phai-20261130204949300.htm",
+      "publisher": "Báo điện tử Dân trí",
+      "publisherDomain": "dantri.com.vn",
+      "publishedAt": "2026-11-30T15:17:00Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-9a55e8dab85290",
+      "title": "Vincent Bolloré giflé au tribunal de Paris à l'ouverture de son procès pour corruption au Togo",
+      "titleEnglish": "Vincent Bolloré slapped in Paris court at opening of his corruption trial over Togo",
+      "url": "https://www.franceinfo.fr/economie/vincent-bollore/vincent-bollore-gifle-au-tribunal-de-paris-a-l-ouverture-de-son-proces-pour-corruption-au-togo_8318481.html",
+      "publisher": "franceinfo",
+      "publisherDomain": "franceinfo.fr",
+      "publishedAt": "2026-12-07T14:36:48Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-17049284b5b7ec",
+      "title": "Los audios que salpican a Yahir Acuña y revelan un supuesto pacto con exparamilitares: “un cacique político en la Costa”",
+      "titleEnglish": "Audio recordings implicate Yahir Acuña and reveal an alleged pact with former paramilitaries: \"a political strongman on the Coast\"",
+      "url": "https://www.elcolombiano.com/inicio/yahir-acuna-y-los-senalamientos-en-su-contra-por-presuntos-nexos-con-paramilitares-HB44544065",
+      "publisher": "El Colombiano",
+      "publisherDomain": "elcolombiano.com",
+      "publishedAt": "2026-12-07T15:04:10Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-13597ed8a0a784",
+      "title": "경찰, 강유정 '정치후원금 전별금 지급' 고발 사건 수사 착수",
+      "titleEnglish": "Police begin investigation into complaint against Kang Yoo-jung over 'political donations as farewell payment'",
+      "url": "https://www.newspim.com/news/view/20261207000898",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-07T06:19:00Z",
+      "seenAt": "2026-12-07T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-b27caca8fd5263",
+      "title": "美媒：美国回绝日本增产“爱国者”导弹请求",
+      "titleEnglish": "US media: US rejects Japan's request to increase production of Patriot missiles",
+      "url": "https://news.bjd.com.cn/2026/12/07/12058468.shtml",
+      "publisher": "京报网",
+      "publisherDomain": "news.bjd.com.cn",
+      "publishedAt": "2026-12-07T10:52:53Z",
+      "seenAt": "2026-12-07T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-e66ef1bd7b5b44",
+      "title": "遏止俄軍在頓巴斯挺進、烏克蘭已耗損1/4兵力！總司令點出挑戰：SpaceX星盾與愛國者飛彈均有不足 | 中央社 | 新聞",
+      "titleEnglish": "To halt Russian advance in Donbas, Ukraine has lost 1/4 of its forces! Commander points to challenges: SpaceX Starshield and Patriot missiles both insufficient | Central News Agency | News",
+      "url": "https://www.storm.mg/article/11188357",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-07T06:27:00Z",
+      "seenAt": "2026-12-07T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-d2f65295a15364",
+      "title": "סעודיה: יורט כטב\"ם ששיגרו החות'ים מתימן | וואלה חדשות",
+      "titleEnglish": "Saudi Arabia: Drone launched by the Houthis from Yemen intercepted | Walla News",
+      "url": "https://www.walla.co.il:443/news/breaking-news/383964965",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-12-07T15:02:00Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-15db4e899f0a7e",
+      "title": "حوثیوں کا ریاض میں الفیصلیہ ٹاور پر حملہ، سعودی عرب نے ’معمولی نقصان‘ کی تصدیق کر دی - BBC News اردو",
+      "titleEnglish": "Houthis attack Al-Faisaliah Tower in Riyadh, Saudi Arabia confirms 'minor damage' - BBC News Urdu",
+      "url": "https://www.bbc.com/urdu/live/c8y5x9g5kz20t",
+      "publisher": "BBC News اردو",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-07T12:02:00Z",
+      "seenAt": "2026-12-07T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "ur"
+    },
+    {
+      "id": "n-64a46b580c525b",
+      "title": "25年世界の軍需販売額最高更新 上位100社、日本23％増",
+      "titleEnglish": "World arms sales hit record high in 2025; top 100 companies, Japan up 23%",
+      "url": "https://www.47news.jp/15342202.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-12-07T06:32:00Z",
+      "seenAt": "2026-12-07T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-747b6e43f81d03",
+      "title": "한화오션, 칠레에 맞춤형 호위함·잠수함 제안…남미 방산 시장 공략",
+      "titleEnglish": "Hanwha Ocean proposes tailored frigates and submarines to Chile, targeting South American defence market",
+      "url": "https://www.ddaily.co.kr:443/page/view/2026120717112175956",
+      "publisher": "디지털데일리",
+      "publisherDomain": "ddaily.co.kr",
+      "publishedAt": "2026-12-07T14:02:00Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-98314552cf8a25",
+      "title": "مقاتلات شبحية ومسيرات.. الصين تستعرض قوتها العسكرية في معرض جوي - الوطن",
+      "titleEnglish": "Stealth fighters and drones: China displays its military strength at an air show - Al Watan",
+      "url": "https://www.elwatannews.com/news/details/8411959",
+      "publisher": "الوطن",
+      "publisherDomain": "elwatannews.com",
+      "publishedAt": "2026-12-07T16:45:35Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-56946b638e7a38",
+      "title": "新华时评丨中国航展映照强军足迹-新华网",
+      "titleEnglish": "Xinhua commentary: China's air show reflects the footprint of a strong military - Xinhua",
+      "url": "https://www.news.cn/politics/20261207/f31ec32b5116455c906a555011760cc2/c.html",
+      "publisher": "news.cn",
+      "publisherDomain": "news.cn",
+      "publishedAt": "2026-12-07T15:02:00Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-59be2a0763c691",
+      "title": "中国、新型ステルス戦闘機を公開 航空ショー、海空戦力アピール",
+      "titleEnglish": "China unveils new stealth fighter jet at air show, showcasing air and sea power",
+      "url": "https://373news.com/news/national/detail/2026120701000451/",
+      "publisher": "南日本新聞デジタル",
+      "publisherDomain": "373news.com",
+      "publishedAt": "2026-12-07T03:32:00Z",
+      "seenAt": "2026-12-07T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-41120de5d4db0f",
+      "title": "中国航展30年风华正茂：空间站送来祝福，国产大飞机斩获大单",
+      "titleEnglish": "China Airshow at 30: space station sends blessings, domestic large aircraft wins major orders",
+      "url": "https://www.yicai.com/news/103471697.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-07T14:02:00Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-3dd3deb1e7c9bf",
+      "title": "英国将向乌克兰提供新一批\"风暴之影\"巡航导弹",
+      "titleEnglish": "Britain to supply Ukraine with a new batch of \"Storm Shadow\" cruise missiles",
+      "url": "https://www.yicai.com/brief/103471728.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-07T14:02:00Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-7895eb3584e153",
+      "title": "Drohnenangriffe: Abwehrtruppe der Bundeswehr in Lüneburg aufgestellt",
+      "titleEnglish": "Drone attacks: Bundeswehr defence unit set up in Lüneburg",
+      "url": "https://www.ndr.de/nachrichten/niedersachsen/gegen-luftangriffe-neue-abwehrtruppe-in-lueneburg-aufgestellt,bundeswehr-1288.html",
+      "publisher": "ndr.de",
+      "publisherDomain": "ndr.de",
+      "publishedAt": "2026-12-07T12:02:00Z",
+      "seenAt": "2026-12-07T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-18263f2b32948a",
+      "title": "Un milliard d’euros par jour : le déséquilibre commercial avec la Chine « intenable » pour l’Europe",
+      "titleEnglish": "One billion euros a day: trade imbalance with China \"untenable\" for Europe",
+      "url": "https://www.sudouest.fr:443/international/chine/un-milliard-d-euros-par-jour-le-desequilibre-commercial-avec-la-chine-intenable-pour-l-europe-31825208.php",
+      "publisher": "SudOuest.fr",
+      "publisherDomain": "sudouest.fr",
+      "publishedAt": "2026-12-07T15:02:00Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-36c72d947c2d97",
+      "title": "China já concentra 30% da indústria mundial e ameaça fábricas europeias | Jornal Económico",
+      "titleEnglish": "China already accounts for 30% of world industry and threatens European factories | Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/china-ja-concentra-30-da-industria-mundial-e-ameaca-fabricas-europeias/",
+      "publisher": "Jornal Económico",
+      "publisherDomain": "jornaleconomico.sapo.pt",
+      "publishedAt": "2026-12-07T14:33:49Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-e48ed99a7db779",
+      "title": "Lexus lao đao tại Trung Quốc, nhiều đại lý rút lui, xe giảm giá sâu",
+      "titleEnglish": "Lexus struggles in China, many dealers withdraw, cars heavily discounted",
+      "url": "https://dantri.com.vn/o-to-xe-may/lexus-lao-dao-tai-trung-quoc-nhieu-dai-ly-rut-lui-xe-giam-gia-sau-20261206130944451.htm",
+      "publisher": "Báo điện tử Dân trí",
+      "publisherDomain": "dantri.com.vn",
+      "publishedAt": "2026-12-07T12:02:00Z",
+      "seenAt": "2026-12-07T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-0624accb9fd6d2",
+      "title": "נתון של פעם בעשור: הרכבים היפנים נעלמים מהכבישים. מי מחליף אותם?",
+      "titleEnglish": "Once-a-decade figure: Japanese cars are disappearing from the roads. Who is replacing them?",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001566246",
+      "publisher": "גלובס",
+      "publisherDomain": "globes.co.il",
+      "publishedAt": "2026-12-06T08:14:00Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-6ecec7ac7e8362",
+      "title": "Mercedes‑Benz commits €7 bn to German plants, swaps 35‑hour week for 37.5‑hour schedule",
+      "titleEnglish": "Mercedes‑Benz commits €7 bn to German plants, swaps 35‑hour week for 37.5‑hour schedule",
+      "url": "https://kenya-today.com/report-mercedesbenz-commits-7-bn-to-german-plants-swaps-35hour-week-for-375hour-schedule-39299/",
+      "publisher": "Kenya Today",
+      "publisherDomain": "kenya-today.com",
+      "publishedAt": "2026-12-07T11:58:28Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Kenya",
+      "sourceCountryCode": "KE",
+      "sourceRegion": "Africa",
+      "sourceLat": 0.1,
+      "sourceLon": 38,
+      "language": "en"
+    },
+    {
+      "id": "n-d9fc759c322ae3",
+      "title": "من القمة إلى التراجع.. أزمة شركات السيارات الألمانية تتفاقم عالمياً",
+      "titleEnglish": "From summit to decline: German car makers' crisis deepens globally",
+      "url": "https://www.dw.com/ar/%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%A3%D8%B2%D9%82-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B3%D8%AA%D9%85%D8%B1-%D9%8A%D9%87%D8%AF%D8%AF-%D8%B9%D8%B1%D8%B4%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A/a-80158910",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-07T14:02:00Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "ar"
+    },
+    {
+      "id": "n-78445f9e169f4f",
+      "title": "„Ich empfinde das als Schande. Eine Schande für Europa“: Die Abrechnung des Renault-Chefs mit der EU - WELT",
+      "titleEnglish": "\"I see this as a disgrace. A disgrace for Europe\": Renault chief's reckoning with the EU - WELT",
+      "url": "https://www.welt.de/wirtschaft/plus6b12cd5bd08af517bfabde03/ich-empfinde-das-als-schande-eine-schande-fuer-europa-die-abrechnung-des-renault-chefs-mit-der-eu.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-07T14:02:00Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-208c2a4d74bbda",
+      "title": "No ‘instant fix’ for Whyalla steelworks with more taxpayer support coming",
+      "titleEnglish": "No ‘instant fix’ for Whyalla steelworks with more taxpayer support coming",
+      "url": "https://www.abc.net.au/news/2026-12-07/no-instant-fix-for-whyalla-steelworks-following-budget-update/107470618",
+      "publisher": "abc.net.au",
+      "publisherDomain": "abc.net.au",
+      "publishedAt": "2026-12-07T06:22:25Z",
+      "seenAt": "2026-12-07T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261108T202834-presidents-pursued-through-assets-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261108T202834-presidents-pursued-through-assets-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261108T202834-work-abroad-rationed-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261108T202834-work-abroad-rationed-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261108T202834-chinese-makers-sell-at-both-ends-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261108T202834-chinese-makers-sell-at-both-ends-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261110T001511-gas-sought-in-the-hottest-years-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261112T221414-entry-traded-in-wartime-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261122T214457-war-lands-on-third-countries-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "anti-corruption-bodies-and-rankings",
+      "line": "For ten days, standing watchdogs have caught the middle ranks of the state, and the fight has moved to who runs and funds them.",
+      "kicker": "OVERSIGHT / INDEPENDENCE / IMPUNITY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A parliament or government cuts the budget or powers of an anti-corruption body or audit office, or removes its head before term ends.",
+          "by": "2027-01-04",
+          "because": "If the contest has moved from the cases to control of the bodies, the next headlines should be about their heads and budgets, as Colombia's and Mongolia's already are.",
+          "id": "20261207T151717-anti-corruption-bodies-and-rankings-1"
+        },
+        {
+          "what": "A government appoints a serving minister, party official or ruling-party lawmaker to head an anti-corruption body or audit office.",
+          "by": "2027-01-04",
+          "because": "The join predicts that governments keep the bodies, whose cases against the middle ranks are useful, while bringing their leadership closer, which is what Mongolia did on 28 November.",
+          "id": "20261207T151717-anti-corruption-bodies-and-rankings-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Indonesia's Corruption Eradication Commission, the KPK, set up in 2002, which for over a decade jailed ministers, governors and in 2013 the chief justice of the constitutional court. In 2019 parliament revised its law, put it under a supervisory board and made its investigators civil servants; it was not abolished, and its cases against the powerful fell away within two years. The present differs in that a dozen countries' bodies are contested in the same fortnight, and with the index, lenders and the 2003 UN convention watching, abolishing a body costs more than capturing it.",
+        "paths": [
+          {
+            "name": "Bodies kept, heads replaced",
+            "weight": "favoured",
+            "text": "Over the next six months governments keep their watchdogs, which go on charging officials below the top, while appointing allies to lead them and routing their budgets through finance ministries. Colombia's tax reform and Mongolia's appointment of a minister are early cases. This is favoured because cases against the middle ranks suit leaders who speak against corruption, and closing a body costs ratings and loans.",
+            "sign": "A government names a minister or party figure to head an anti-corruption agency or audit office."
+          },
+          {
+            "name": "Courts protect the bodies",
+            "weight": "possible",
+            "text": "Constitutional courts or entrenched clauses block budget cuts and changes to powers, as Colombia's procurator general argues they must, and the bodies keep their funding through 2027. This is possible where constitutions name the bodies, as Colombia's 1991 charter does, but not where they were created by ordinary law and can be changed by it.",
+            "sign": "A constitutional court strikes down a budget cut or a law reducing an oversight body's powers."
+          },
+          {
+            "name": "Cases reach sitting rulers",
+            "weight": "unlikely",
+            "text": "A standing body charges a sitting head of government or a serving senior minister within the year. This is unlikely because this fortnight's cases stop below the top and the bodies' heads are appointed by the people who would be charged.",
+            "sign": "An anti-corruption agency charges a sitting minister or head of government."
+          }
+        ],
+        "decade": "Over ten years nearly every country will keep an anti-corruption body, with its independence settled case by case through appointments and budgets, so the existence of a watchdog will say less about clean government than who chose its head."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 28 November, standing bodies in a dozen countries have charged or sanctioned people below the top: an Australian corruption watchdog has charged a roads chief with fraud, Chilean investigators have detained prison officials, a Bangladeshi court has jailed a former district commissioner, Vietnam has disciplined 12 officials in Phu Tho, and China's securities regulator and Korea's Fair Trade Commission have gone after company insiders. Over the same days Indonesia's president, a Mongolian writer, Lebanon's patriarch and a Mexican official have described corruption as a condition of the whole state, while Colombia's procurator general fights a tax reform that would reach the oversight bodies and Mongolia has put a minister in charge of its anti-corruption authority. The fortnight shows corruption handled as routine work by permanent agencies that produce a steady flow of cases against officials and shareholders, and the political contest moving to who appoints and pays those agencies.",
+      "events": [
+        {
+          "label": "Watchdogs charge mid-ranking officials",
+          "articleIds": [
+            "n-b6ceccf275c10d",
+            "n-1ca2b34c43f91a",
+            "n-fcdadd5759b9eb",
+            "n-d04dc875d1849a",
+            "n-c4311748efd588"
+          ]
+        },
+        {
+          "label": "Regulators pursue company insiders",
+          "articleIds": [
+            "n-f32689ed01c2b3",
+            "n-c33cb91b7410a4",
+            "n-0426068301c16c"
+          ]
+        },
+        {
+          "label": "Auditors find public money unaccounted for",
+          "articleIds": [
+            "n-bf8d7013bf0655",
+            "n-d7ffbce6467646",
+            "n-fe4c77ad81d9e1"
+          ]
+        },
+        {
+          "label": "Leaders call the state corrupt",
+          "articleIds": [
+            "n-bd6f9ce13f7c6a",
+            "n-560e7e8336a49b",
+            "n-0e9f43a68e5e5c",
+            "n-2a1bf0783d1e4c"
+          ]
+        },
+        {
+          "label": "Control of oversight bodies contested",
+          "articleIds": [
+            "n-66590048ea25e5",
+            "n-125d292812b98f",
+            "n-99251c19c02f01",
+            "n-14bcfb79a2b68b"
+          ]
+        },
+        {
+          "label": "Prominent figures in court or on tape",
+          "articleIds": [
+            "n-9a55e8dab85290",
+            "n-17049284b5b7ec",
+            "n-13597ed8a0a784"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-r1",
+          "kind": "observation",
+          "label": "Cases below the top",
+          "fragments": [
+            {
+              "id": "a-r1-f1",
+              "label": "Officials and guards",
+              "text": "On 7 December Australia's Western Advocate reported that a corruption watchdog had charged a roads boss with fraud. Earlier, Chile's Puranoticia reported three Gendarmerie officials and two civilians detained on 3 December, bdnews24 reported a former Cox's Bazar deputy commissioner sentenced to 15 years for embezzling land acquisition funds on 30 November, Dân trí reported 12 officials in Phu Tho handled for corruption on 2 December, and Punjab Kesari reported India's Enforcement Directorate attaching 24 properties of village heads in Nuh on 3 December.",
+              "articleIds": [
+                "n-b6ceccf275c10d",
+                "n-1ca2b34c43f91a",
+                "n-fcdadd5759b9eb",
+                "n-d04dc875d1849a",
+                "n-c4311748efd588"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r1-f2",
+              "label": "Company insiders made to repay",
+              "text": "On 6 December Taiwan's United Daily News reported that China's securities regulator had made 37 major shareholders return nearly 100 billion in funds taken from listed companies. On 7 December nbd.com.cn reported a further risk warning on ST Zhonglu, whose 10.24 million yuan of occupied funds has still not been returned. Herald Economy in Seoul reported the Fair Trade Commission inspecting Shinsegae Duty Free over support to a firm run by the chairman's relative.",
+              "articleIds": [
+                "n-f32689ed01c2b3",
+                "n-c33cb91b7410a4",
+                "n-0426068301c16c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r2",
+          "kind": "observation",
+          "label": "Leaders, audits and the bodies",
+          "fragments": [
+            {
+              "id": "a-r2-f1",
+              "label": "The state described as corrupt",
+              "text": "On 28 November viva.co.id reported Prabowo telling foreign ambassadors that Indonesia has too much corruption. On 6 December sonin.mn carried the writer Baabar saying Mongolia is rotting from within, and Lebanon's Al-Anbaa reported Patriarch Rai asking for a state where law is stronger than influence. On 7 December Excélsior reported a Mexican official, Ramírez, promising no impunity for authorities who collude with crime.",
+              "articleIds": [
+                "n-bd6f9ce13f7c6a",
+                "n-560e7e8336a49b",
+                "n-0e9f43a68e5e5c",
+                "n-2a1bf0783d1e4c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r2-f2",
+              "label": "Money without a destination",
+              "text": "On 2 December Chile's Transparency Council found hundreds of millions of pesos in casino funds in Rinconada and Viña without a clear destination. On 7 December the Asahi Shimbun explained the misuse of public money on a Fukuoka Prefectural Assembly trip abroad, and Peru's Buenos Días Perú reported humanitarian aid found undistributed in a municipal warehouse during a health emergency.",
+              "articleIds": [
+                "n-bf8d7013bf0655",
+                "n-d7ffbce6467646",
+                "n-fe4c77ad81d9e1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r2-f3",
+              "label": "Who controls the watchdogs",
+              "text": "On 7 December El Colombiano reported procurator general Gregorio Eljach standing against the tax reform, saying that to touch the oversight bodies the Constitution must be changed. On 28 November sonin.mn reported a serving minister appointed head of Mongolia's Independent Authority Against Corruption, and Le Soleil reported Senegal's OFNAC going on the offensive after a poor Corruption Perceptions Index ranking. On 30 November Dân trí reported Vietnam's Government Inspectorate setting up a mobile group with seconded police officers.",
+              "articleIds": [
+                "n-66590048ea25e5",
+                "n-125d292812b98f",
+                "n-14bcfb79a2b68b",
+                "n-99251c19c02f01"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r3",
+          "kind": "interpretation",
+          "label": "Corruption as standing administration",
+          "fragments": [
+            {
+              "id": "a-r3-f1",
+              "label": "A steady output from permanent bodies",
+              "text": "What joins these cases is the kind of institution doing the work. A watchdog, an inspectorate, a transparency council or a market regulator has standing powers to inspect, attach assets and charge, and it produces cases at a steady rate whatever else is in the news. Its targets are the people within its reach: a roads chief, prison officials, a district commissioner, controlling shareholders. No single day showed this; ten days of three or four such headlines from different countries do.",
+              "articleIds": [
+                "n-b6ceccf275c10d",
+                "n-f32689ed01c2b3",
+                "n-bf8d7013bf0655",
+                "n-1ca2b34c43f91a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r3-f2",
+              "label": "The contest moves to control",
+              "text": "Because the bodies keep producing cases, the argument is now about who controls them. Colombia's procurator says the oversight bodies cannot be touched without a constitutional change, Mongolia has put a minister at the head of its anti-corruption authority, and Vietnam's inspectorate now works with seconded police. The leaders who call the state corrupt in speeches are the same people who appoint and fund these bodies, which is why the speeches and the appointments belong to one story.",
+              "articleIds": [
+                "n-66590048ea25e5",
+                "n-125d292812b98f",
+                "n-99251c19c02f01",
+                "n-bd6f9ce13f7c6a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-r4-f1",
+              "label": "A genre, not a development",
+              "text": "Corruption cases appear in almost any day's news from almost any country. A fortnight of them may only show that the collection holds many national papers with court and crime pages, and that the notebook found them because it was looking for them.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r4-f2",
+              "label": "The top is in court too",
+              "text": "On 7 December franceinfo reported Vincent Bolloré, one of France's richest men, going on trial in Paris over Togo, El Colombiano published recordings implicating Yahir Acuña in a pact with former paramilitaries, and Newspim reported Korean police investigating Kang Yoo-jung over political donations. These are not middle ranks, and they weaken the claim that standing bodies stop below the top.",
+              "articleIds": [
+                "n-9a55e8dab85290",
+                "n-17049284b5b7ec",
+                "n-13597ed8a0a784"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r4-f3",
+              "label": "Where the cases part",
+              "text": "The events share neither a cause nor a kind of wrongdoing. China's case is controlling shareholders draining listed firms under a party-state regulator, Chile's is prison officials letting inmates out, Japan's is a misused assembly trip, and Prabowo's remark was made to ambassadors for reasons of his own. Calling all of it one development may only mean that every state now has some office with corruption in its name.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "PROCUREMENT / PROTEST / CONTROL",
+          "text": "The pandemic put emergency contracts outside normal tendering in almost every country in 2020, and the audits and inquiries that followed, from British protective equipment contracts to procurement cases across Latin America, gave watchdogs years of work. The protests of the decade then made corruption a reason to remove governments: students in Dhaka in 2024 and young crowds in Kathmandu in September 2025 forced leaders out, and the interim governments that followed set out to prosecute the old order's officials, the setting of the Cox's Bazar sentence reported on 30 November. In July 2025 Ukraine's parliament passed a law placing its anti-corruption bureau under the prosecutor general and reversed it within days after street protests and objections from Brussels. That episode is the clearest recent fight over a watchdog's control rather than its existence, which is the shape Colombia's procurator and Mongolia's appointment show in these headlines.",
+          "trajectoryIds": [
+            "dhaka-2024",
+            "kathmandu-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / PARTY DISCIPLINE / BACKLASH",
+          "text": "After 2008 corruption became part of the politics of austerity. The Arab uprisings began with a Tunisian street vendor in December 2010 and carried the charge of a self-enriching elite into Tahrir Square. In China, Xi Jinping's campaign from late 2012 used the party's discipline commission to punish more than a million officials, and the securities regulator's order to 37 shareholders, reported on 6 December, comes from the same view of graft as a matter of administrative order. Brazil's Lava Jato inquiry from 2014 reached a former president and then collapsed when the Supreme Court annulled Lula's convictions in 2021, a lesson to prosecutors elsewhere about cases that reach the top. In 2019 Indonesia's parliament curbed the KPK, the agency against which Prabowo's remark to ambassadors on 28 November is measured. The decade taught governments that a watchdog which reaches the summit invites a backlash, and one that stays below it survives.",
+          "trajectoryIds": [
+            "tahrir-2011"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INDICES / CONVENTIONS / LENDERS",
+          "text": "The end of the Cold War turned corruption from a private matter between allies into a measured global problem. Transparency International was founded in Berlin in 1993 and published its first Corruption Perceptions Index in 1995; in 1996 the World Bank's president James Wolfensohn called corruption a cancer, and lenders began tying money to governance. The OECD Anti-Bribery Convention of 1997 made bribing foreign officials a crime at home, the kind of charge under which a French court now tries Vincent Bolloré over Togo. The UN Convention against Corruption, adopted in 2003, required each party to keep a body to prevent corruption, which is why nearly every country in these headlines has one. Senegal's OFNAC going on the offensive after a poor index ranking, reported on 28 November, shows the index doing what it was built for: making a country's standing something its own institutions must answer to.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "AUDIT / DECOLONISATION / CONSTITUTIONS",
+          "text": "The states built after 1945 spent far more than any before them, on welfare, roads and procurement, and they built offices to check the spending. Newly independent countries inherited the Westminster auditor-general and the colonial district officer together, which is why a deputy commissioner in Cox's Bazar handled land acquisition money. Singapore created its Corrupt Practices Investigation Bureau in 1952 and Hong Kong its Independent Commission Against Corruption in 1974, the models for the standing agency later copied across Asia and Africa. Latin American constitutions went further and made control bodies a branch of their own: Colombia's 1991 constitution gave the procurator general and the comptroller autonomy, the ground on which Gregorio Eljach now says touching them means changing the constitution. The postwar state produced both the money that goes missing and the bodies meant to find it, and since then the question has been which of the two a government controls.",
+          "trajectoryIds": [],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "anti-corruption-bodies-and-rankings",
+      "built": {
+        "key": "anti-corruption-bodies-and-rankings",
+        "subject": "Governments answering corruption findings through inspectorates, transparency councils and lenders",
+        "firstSeen": "2026-11-28",
+        "days": 6
+      },
+      "articleIds": [
+        "n-b6ceccf275c10d",
+        "n-1ca2b34c43f91a",
+        "n-fcdadd5759b9eb",
+        "n-d04dc875d1849a",
+        "n-c4311748efd588",
+        "n-f32689ed01c2b3",
+        "n-c33cb91b7410a4",
+        "n-0426068301c16c",
+        "n-bd6f9ce13f7c6a",
+        "n-560e7e8336a49b",
+        "n-0e9f43a68e5e5c",
+        "n-2a1bf0783d1e4c",
+        "n-bf8d7013bf0655",
+        "n-d7ffbce6467646",
+        "n-fe4c77ad81d9e1",
+        "n-66590048ea25e5",
+        "n-125d292812b98f",
+        "n-14bcfb79a2b68b",
+        "n-99251c19c02f01",
+        "n-9a55e8dab85290",
+        "n-17049284b5b7ec",
+        "n-13597ed8a0a784"
+      ]
+    },
+    {
+      "id": "interceptor-output-decided-in-washington",
+      "line": "Arms sales are at a record, but how many interceptors exist is still decided in Washington, not by those under attack.",
+      "kicker": "AIR DEFENCE / PERMISSION / SCARCITY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Japan, South Korea or a Gulf state orders or announces a non-American air-defence interceptor, naming Patriot supply or delays.",
+          "by": "2027-01-04",
+          "because": "If Washington sets Patriot output, buyers who are refused should turn to systems it does not control, which none of the single events predicts on its own.",
+          "id": "20261207T151717-interceptor-output-decided-in-washington-1"
+        },
+        {
+          "what": "A NATO government orders cheap drone interceptors in bulk and presents them as a substitute for scarce Patriot missiles.",
+          "by": "2026-12-31",
+          "because": "A gated supply of Patriots and Germany's new drone defence unit together point to European buyers spending on answers they can make themselves.",
+          "id": "20261207T151717-interceptor-output-decided-in-washington-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is France's arms embargo on Israel in June 1967, which cut Israel off from Mirage aircraft and parts it had paid for. Within a decade Israel built its own fighter, the Kfir, and an arms industry that now exports air defence. The difference now is that the gatekeeper is an ally rationing a scarce product among friends rather than punishing one, and that the buyer refused, Japan, already has a factory and could follow the Israeli course faster.",
+        "paths": [
+          {
+            "name": "Buyers turn to non-US systems",
+            "weight": "favoured",
+            "text": "Through 2027 Japan, Korea, the Gulf states and European governments order more air-defence missiles made outside the US, Korean, European and Israeli systems, and Japan pushes its own designs. This is favoured because the refusal to Japan shows that money and a factory do not buy Patriot output, and Saudi Arabia already signed for Korea's KM-SAM in 2024.",
+            "sign": "A Gulf or Asian government signs for Korean or European air-defence missiles and cites delivery times."
+          },
+          {
+            "name": "Washington licenses more output",
+            "weight": "possible",
+            "text": "The US lets Japan raise Patriot output on condition that the extra missiles go to American stocks or to Ukraine, as Japan's 2023 export rule change already allows. This is possible because Washington needs the missiles too, but it would keep the decision over numbers in Washington.",
+            "sign": "Japan and the US announce a deal to raise PAC-3 output for export to the US."
+          },
+          {
+            "name": "Ceasefires ease the shortage",
+            "weight": "unlikely",
+            "text": "Settlements in Ukraine and Yemen stop the drone and missile attacks and demand for interceptors falls within the year. This is unlikely because recent talks have not stopped strikes on cities, and Houthi drones reached Riyadh this week.",
+            "sign": "A ceasefire in Ukraine holds for a month with no strikes on cities."
+          }
+        ],
+        "decade": "Over ten years air-defence missiles will be made in several places, Korea, Europe, Japan and Israel among them, and buyers will choose suppliers by who can deliver during a war rather than by alliance alone."
+      },
+      "continues": "",
+      "change": "On 18 November the shortage was about stocks running down faster than factories refill them. Editions on 4 and 6 December followed Europe and the Gulf states supplying their own defence. Today the question is who may make more: Washington is reported to have refused Japan's request to raise Patriot output, while a Ukrainian commander says Patriots are insufficient and Houthi drones keep reaching Saudi Arabia.",
+      "claim": "Beijing's 京报网, citing US media, reports that Washington has turned down Japan's request to make more Patriot missiles, in the same week a Ukrainian commander said Patriots and SpaceX's Starshield are both insufficient, Saudi Arabia intercepted a Houthi drone and confirmed minor damage to a Riyadh tower, and 47NEWS reported world arms sales at a record in 2025 with Japan's companies up 23 per cent. Around them Hanwha offers Chile frigates and submarines, China shows a new stealth fighter and Germany sets up a drone defence unit. Money for weapons is plentiful; what is scarce is the interceptor, and how many are made is decided by the American licence holder rather than by the countries that need them.",
+      "events": [
+        {
+          "label": "US refuses Japan more Patriot output",
+          "articleIds": [
+            "n-b27caca8fd5263"
+          ]
+        },
+        {
+          "label": "Ukraine short of Patriots, sent British missiles",
+          "articleIds": [
+            "n-e66ef1bd7b5b44",
+            "n-3dd3deb1e7c9bf"
+          ]
+        },
+        {
+          "label": "Houthi drones reach Saudi Arabia",
+          "articleIds": [
+            "n-d2f65295a15364",
+            "n-15db4e899f0a7e"
+          ]
+        },
+        {
+          "label": "Record arms sales and export pitches",
+          "articleIds": [
+            "n-64a46b580c525b",
+            "n-747b6e43f81d03"
+          ]
+        },
+        {
+          "label": "China shows a new stealth fighter",
+          "articleIds": [
+            "n-98314552cf8a25",
+            "n-56946b638e7a38",
+            "n-59be2a0763c691",
+            "n-41120de5d4db0f"
+          ]
+        },
+        {
+          "label": "Germany forms a drone defence unit",
+          "articleIds": [
+            "n-7895eb3584e153"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-r1",
+          "kind": "observation",
+          "label": "Where interceptors run short",
+          "fragments": [
+            {
+              "id": "b-r1-f1",
+              "label": "Japan refused",
+              "text": "Beijing's 京报网 reports, citing US media, that the US has rejected Japan's request to increase production of Patriot missiles. Japan's Mitsubishi Heavy Industries already builds the PAC-3 under American licence, so the refusal concerns a factory that exists and a buyer that wants more. The headline gives no reason.",
+              "articleIds": [
+                "n-b27caca8fd5263"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-r1-f2",
+              "label": "Ukraine and Saudi Arabia",
+              "text": "Storm Media in Taiwan, citing the Central News Agency, reports a Ukrainian commander saying Ukraine lost a quarter of its forces halting Russia's advance in Donbas and that Starshield and Patriot missiles are both insufficient. Walla in Israel reports Saudi Arabia intercepting a drone launched by the Houthis from Yemen, and BBC Urdu reports a Houthi attack on the Al-Faisaliah Tower in Riyadh with minor damage confirmed.",
+              "articleIds": [
+                "n-e66ef1bd7b5b44",
+                "n-d2f65295a15364",
+                "n-15db4e899f0a7e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r2",
+          "kind": "observation",
+          "label": "Where the money goes",
+          "fragments": [
+            {
+              "id": "b-r2-f1",
+              "label": "Record sales of other things",
+              "text": "47NEWS reports world arms sales at a record in 2025, with the Japanese firms among the top 100 up 23 per cent. Digital Daily in Seoul reports Hanwha Ocean offering Chile frigates and submarines built to order. Al Watan in Egypt, Xinhua, Minami-Nippon Shimbun and Yicai report China's air show: a new stealth fighter, drones and large orders for a domestic airliner.",
+              "articleIds": [
+                "n-64a46b580c525b",
+                "n-747b6e43f81d03",
+                "n-98314552cf8a25",
+                "n-56946b638e7a38",
+                "n-59be2a0763c691",
+                "n-41120de5d4db0f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-r2-f2",
+              "label": "Substitutes",
+              "text": "Yicai reports Britain sending Ukraine a new batch of Storm Shadow cruise missiles, a European-made weapon. NDR reports the Bundeswehr setting up a drone defence unit in Lüneburg, an answer to cheap attackers that does not draw on Patriot stocks.",
+              "articleIds": [
+                "n-3dd3deb1e7c9bf",
+                "n-7895eb3584e153"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r3",
+          "kind": "interpretation",
+          "label": "Output set by the licence holder",
+          "fragments": [
+            {
+              "id": "b-r3-f1",
+              "label": "The scarce item is gated",
+              "text": "Together the headlines show plenty of money and a shortage of one product. Fighters, frigates and cruise missiles are made in Korea, China and Europe and sold to whoever pays. The Patriot interceptor that Ukraine and Saudi Arabia use against missiles and drones is made in the US and, under licence, in Japan, and the US decides whether the licensed line grows. A record year of sales does not reach the item most in demand.",
+              "articleIds": [
+                "n-b27caca8fd5263",
+                "n-e66ef1bd7b5b44",
+                "n-64a46b580c525b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-r3-f2",
+              "label": "Who waits on the decision",
+              "text": "For people in Kyiv or Riyadh, protection depends on how many interceptors exist, and that number is set by a government that also needs them for itself. Japan asking and being refused shows that even a rich ally with its own factory cannot buy its way past that decision.",
+              "articleIds": [
+                "n-b27caca8fd5263",
+                "n-15db4e899f0a7e"
+              ],
+              "bookIds": [
+                "theory-of-the-drone"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-r4-f1",
+              "label": "Parts, not permission",
+              "text": "The refusal may be about parts rather than policy. The missile's seeker is made in the US, and Washington may be keeping scarce components for its own line, which would make this a supply shortage rather than a decision about who may make more. The report is second-hand, a Chinese paper citing US media, and gives no reason.",
+              "articleIds": [
+                "n-b27caca8fd5263"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-r4-f2",
+              "label": "Different wants",
+              "text": "The events part on what each buyer is after. China's air show is about prestige and exports, Hanwha's pitch to Chile concerns warships nobody is short of, and the record sales are a 2025 figure from before many of this autumn's attacks. Only Japan, Ukraine and Saudi Arabia concern interceptors, so the central claim rests on three headlines.",
+              "articleIds": [
+                "n-64a46b580c525b",
+                "n-747b6e43f81d03",
+                "n-98314552cf8a25"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "DRONES / ATTRITION / STOCKPILES",
+          "text": "The Karabakh war of autumn 2020 showed that cheap drones could decide a war in weeks, and Russia's invasion of Ukraine in 2022 turned that into a contest of numbers in which each attacking drone costs a fraction of the missile fired at it. Ukraine received its first Patriot batteries in 2023, and from then on the interceptor became the item every ally asked for at once. In December 2023 Japan changed its export rules so that it could send licensed Patriot missiles to the US to refill American stocks. Ukraine's strike on Russian bombers from parked lorries in June 2025 showed the cheap attacker reaching far from any front, and by these headlines Houthi drones reach a Riyadh tower. The Ukrainian commander's complaint that Patriots are insufficient, and Washington's reported refusal to let Japan make more, mark the end of five years in which demand rose faster than production.",
+          "trajectoryIds": [
+            "karabakh-2020",
+            "spiderweb-2025"
+          ],
+          "bookIds": [
+            "theory-of-the-drone"
+          ]
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "MISSILE DEFENCE / EXPORT RULES / THE GULF",
+          "text": "After 2008 missile defence became a product sold to many buyers rather than a system kept by a few. Israel's Iron Dome entered service in 2011 and made intercepting cheap rockets a routine task. Japan lifted its general ban on arms exports in April 2014, the first step towards the licensed Patriot line it now wants to expand. Saudi Arabia's war in Yemen from 2015 brought Houthi missiles and drones over Saudi cities, and in September 2019 drones and missiles hit Abqaiq and halved Saudi oil output for days. The Gulf states learned then that Patriot batteries bought from Washington did not cover every target, which is part of why Saudi Arabia signed for Korea's KM-SAM in 2024. The Houthi drone intercepted over Saudi Arabia this week, reported by Walla, and the strike on the Al-Faisaliah Tower reported by BBC Urdu continue that sequence.",
+          "trajectoryIds": [
+            "abqaiq-2019"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "CONSOLIDATION / GULF WAR / PEACE DIVIDEND",
+          "text": "The Patriot became famous in the Gulf War of 1991, sent against Iraqi Scuds over Israel and Saudi Arabia; its success rate was later disputed by the MIT physicist Theodore Postol and others. After the Cold War Western governments cut stocks and orders, and in 1993 the deputy defence secretary William Perry told industry chiefs at a dinner later called the Last Supper that they should merge. They did, and by the end of the decade a few American firms made nearly all of the West's guided missiles, on lines sized for peacetime. That is why the shortage reported from Ukraine and Japan cannot be closed quickly: the capacity was deliberately reduced for thirty years. In 2000 Washington also opened accurate GPS to civilians, which later let cheap drones navigate, so attackers became cheaper in the same years that defenders' production lines became fewer.",
+          "trajectoryIds": [
+            "gps-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "LICENCES / ALLIANCES / SOVEREIGNTY",
+          "text": "The postwar American alliance was also a production arrangement. From the 1950s Japan, West Germany and Italy built American aircraft and missiles under licence, Mitsubishi Heavy Industries among the builders, which tied allied industry to American designs and American permission. The US Arms Export Control Act of 1976 put transfers of those weapons and their technology under federal licence and congressional review, and Japan's own export principles of 1967, tightened in 1976, kept what it built at home. Defending cities against weapons without pilots began with the V-1 in June 1944, which Britain shot down with its own guns and fighters; for most allies after 1945 the means came from Washington instead. The arrangement worked while demand was steady and the threat was a Soviet air force. It strains when every ally needs the same interceptor in the same year, and Japan's refused request, reported on 7 December, is that strain inside the arrangement itself.",
+          "trajectoryIds": [
+            "v1-1944"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261118T225647/interceptors-used-faster-than-made",
+      "builds": "",
+      "articleIds": [
+        "n-b27caca8fd5263",
+        "n-e66ef1bd7b5b44",
+        "n-d2f65295a15364",
+        "n-15db4e899f0a7e",
+        "n-64a46b580c525b",
+        "n-747b6e43f81d03",
+        "n-98314552cf8a25",
+        "n-56946b638e7a38",
+        "n-59be2a0763c691",
+        "n-41120de5d4db0f",
+        "n-3dd3deb1e7c9bf",
+        "n-7895eb3584e153"
+      ]
+    },
+    {
+      "id": "chinese-competition-paid-by-workers",
+      "line": "Competing with Chinese factories is now paid for by workers in longer weeks and by taxpayers keeping plants open.",
+      "kicker": "OVERCAPACITY / WORKING TIME / SUBSIDY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Another European carmaker or supplier agrees longer hours, a pay freeze or a plant closure with unions, naming Chinese competition.",
+          "by": "2027-01-04",
+          "because": "If competition with Chinese industry is being paid for in working time, the Mercedes agreement should not stay alone, which its own report cannot predict.",
+          "id": "20261207T151717-chinese-competition-paid-by-workers-1"
+        },
+        {
+          "what": "A government in Europe, Australia, Japan or Canada puts new public money into a named steel, car or battery plant facing Asian imports.",
+          "by": "2026-12-28",
+          "because": "The join says the second place the cost lands is the public budget, so Whyalla should have company.",
+          "id": "20261207T151717-chinese-competition-paid-by-workers-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the American answer to Japanese cars after 1979: in January 1980 Congress guaranteed $1.5 billion of Chrysler's loans on condition that the United Auto Workers accepted wage cuts, and in 1981 Japan agreed to limit car exports to the US to 1.68 million a year. Within a decade Honda, Toyota and Nissan built plants in America and the competition moved inside the country. The difference now is that China is also a large market the established makers are losing, that its exports span steel, batteries and machines rather than one industry, and that Beijing can answer quotas with controls on rare earths.",
+        "paths": [
+          {
+            "name": "More works deals and rescues",
+            "weight": "favoured",
+            "text": "Through 2027 more European plants sign agreements trading hours or pay for investment pledges, and more governments put money into named plants, while the EU studies quotas and local-content rules. This is favoured because both routes are already in use, need no agreement with Beijing, and were the first answers in the Japanese case.",
+            "sign": "A German or French carmaker and its works council agree longer hours or pay restraint in return for a plant guarantee."
+          },
+          {
+            "name": "Chinese makers build in Europe",
+            "weight": "possible",
+            "text": "Following the Japanese route, Chinese carmakers open more European plants and governments court them with conditions on local parts and jobs. This is possible because Hungary and Spain already host such plans, but EU subsidy inquiries and political resistance slow it.",
+            "sign": "A Chinese carmaker announces a new assembly plant in an EU country."
+          },
+          {
+            "name": "An export limit agreed with Beijing",
+            "weight": "unlikely",
+            "text": "The EU and China agree minimum prices or volume limits on Chinese cars or steel, as Japan agreed with the US in 1981. This is unlikely within a year because talks on minimum prices for Chinese electric cars have run since 2024 without closing, and China can retaliate.",
+            "sign": "The EU and China announce a minimum price or volume undertaking on Chinese electric cars."
+          }
+        ],
+        "decade": "Over ten years the established makers of Europe and Japan will shrink to what their home governments will pay for or protect, and their workers' hours and pay will be set with Chinese prices in mind."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Mercedes-Benz has committed €7 billion to its German plants in return for moving from a 35-hour to a 37.5-hour week, Australia's Whyalla steelworks is getting more taxpayer support with no quick fix, Renault's chief calls Europe's handling of the industry a disgrace, and Deutsche Welle reports the German carmakers' crisis deepening worldwide. In the same days French and Portuguese papers report a trade deficit with China of a billion euros a day and China making 30 per cent of the world's industrial goods, while Lexus dealers withdraw from China and Japanese cars lose ground on Israeli roads. The pressure is the same in each case, and the cost of meeting it is landing in two places, the working week and the public budget, while governments describe the deficit and argue over what to do about it.",
+      "events": [
+        {
+          "label": "Europe counts its deficit with China",
+          "articleIds": [
+            "n-18263f2b32948a",
+            "n-36c72d947c2d97"
+          ]
+        },
+        {
+          "label": "German and French carmakers in crisis",
+          "articleIds": [
+            "n-d9fc759c322ae3",
+            "n-78445f9e169f4f"
+          ]
+        },
+        {
+          "label": "Mercedes trades longer hours for investment",
+          "articleIds": [
+            "n-6ecec7ac7e8362"
+          ]
+        },
+        {
+          "label": "Japanese brands lose China and Israel",
+          "articleIds": [
+            "n-e48ed99a7db779",
+            "n-0624accb9fd6d2"
+          ]
+        },
+        {
+          "label": "Whyalla steelworks kept by taxpayers",
+          "articleIds": [
+            "n-208c2a4d74bbda"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-r1",
+          "kind": "observation",
+          "label": "The deficit and lost markets",
+          "fragments": [
+            {
+              "id": "c-r1-f1",
+              "label": "A billion euros a day",
+              "text": "SudOuest in France reports that the trade imbalance with China, a billion euros a day, is called untenable for Europe. Jornal Económico in Portugal reports that China already accounts for 30 per cent of world industry and threatens European factories.",
+              "articleIds": [
+                "n-18263f2b32948a",
+                "n-36c72d947c2d97"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-r1-f2",
+              "label": "Japanese cars losing ground",
+              "text": "Dân trí in Vietnam reports Lexus struggling in China, with many dealers withdrawing and cars heavily discounted. On 6 December Globes in Israel reported a once-a-decade figure: Japanese cars disappearing from Israeli roads, and asked who is replacing them. The headline withholds the answer; Chinese brands are the obvious candidates.",
+              "articleIds": [
+                "n-e48ed99a7db779",
+                "n-0624accb9fd6d2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r2",
+          "kind": "observation",
+          "label": "Who is paying",
+          "fragments": [
+            {
+              "id": "c-r2-f1",
+              "label": "Hours at Mercedes, blame at Renault",
+              "text": "Kenya Today reports Mercedes-Benz committing €7 billion to its German plants while swapping a 35-hour week for 37.5 hours. Deutsche Welle's Arabic service reports the German carmakers' crisis deepening worldwide, and Die Welt carries Renault's chief calling the situation a disgrace for Europe in a reckoning with the EU.",
+              "articleIds": [
+                "n-6ecec7ac7e8362",
+                "n-d9fc759c322ae3",
+                "n-78445f9e169f4f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-r2-f2",
+              "label": "Whyalla on public money",
+              "text": "Australia's ABC reports there is no instant fix for the Whyalla steelworks, with more taxpayer support coming.",
+              "articleIds": [
+                "n-208c2a4d74bbda"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r3",
+          "kind": "interpretation",
+          "label": "Hours and budgets absorb the gap",
+          "fragments": [
+            {
+              "id": "c-r3-f1",
+              "label": "Two places the cost lands",
+              "text": "When a rival makes goods for less, an established maker can cut its costs, ask for protection or close. These headlines show the first two being done through workers and governments: Mercedes workers give two and a half hours a week for a promise of investment, and Australian taxpayers keep a steelworks running. Renault's attack on the EU is a demand for the second.",
+              "articleIds": [
+                "n-6ecec7ac7e8362",
+                "n-208c2a4d74bbda",
+                "n-78445f9e169f4f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-r3-f2",
+              "label": "Losing abroad as well as at home",
+              "text": "What differs from earlier rounds of competition is that the established makers are also losing in the rival's own market and in third countries. Lexus dealers leaving China and Japanese cars fading in Israel show foreign brands cannot make up abroad what they lose at home, which leaves the home workforce and the home budget as the places savings are found.",
+              "articleIds": [
+                "n-e48ed99a7db779",
+                "n-0624accb9fd6d2",
+                "n-36c72d947c2d97"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-r4-f1",
+              "label": "Different causes",
+              "text": "Whyalla's troubles came largely from the collapse of its owner's finances, which put the works into administration in 2025, not only from Chinese steel. Mercedes's longer week may owe as much to German energy costs and weak demand at home, and the Kenya Today headline does not mention China. Lexus's trouble in China is a price war among many makers, not only Chinese ones.",
+              "articleIds": [
+                "n-208c2a4d74bbda",
+                "n-6ecec7ac7e8362",
+                "n-e48ed99a7db779"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-r4-f2",
+              "label": "Old answers, different decisions",
+              "text": "Western makers have met cheaper rivals with wage concessions and public rescues before, as Chrysler did in 1979, so the mechanism is not new. Shareholders are not spared either: the €7 billion is the company's money. And the events are not one decision: one is a works agreement, one a state rescue, one a speech and one a trade statistic.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "ENERGY PRICES / ELECTRIC CARS / TARIFFS",
+          "text": "Since 2020 two changes reset the arithmetic for European and Japanese factories. Gas prices jumped after Russia's invasion of Ukraine in 2022 and raised German industry's energy costs above its rivals', and Chinese electric cars became cheap and good at the same time. China overtook Japan as the world's largest car exporter in 2023, and the EU answered in October 2024 with extra duties of up to 35 per cent on Chinese electric cars. In December 2024 Volkswagen agreed with IG Metall to cut 35,000 jobs in Germany by 2030 without closing plants, a template the Mercedes deal reported by Kenya Today follows by asking for hours rather than heads. In Australia, Whyalla's owner failed and the steelworks went into administration in February 2025 with public money behind it. By these headlines the trade gap with China has reached a billion euros a day.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "STIMULUS / INDUSTRIAL POLICY / RESCUE",
+          "text": "The crisis of 2008 set the scale of what is now arriving. China answered it with a four-trillion-yuan stimulus that built steel mills and factories, and later battery plants, faster than demand at home could absorb, and in 2015 its Made in China 2025 plan named the industries, cars and batteries among them, where it meant to lead. The West answered the same crisis by rescuing its own carmakers: the US took General Motors and Chrysler through bankruptcy in 2009, and Germany paid owners to scrap old cars. Both answers taught governments that a carmaker or steelworks in trouble is rescued rather than left to fail, which is why the ABC report on Whyalla treats more taxpayer support as a given. The 30 per cent share of world industry reported by Jornal Económico is the result of fifteen years of Chinese investment that outlasted the crisis it was meant to answer.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "WTO / SUPPLY CHAINS / CHINA SHOCK",
+          "text": "China's accession to the WTO in December 2001 put its factories inside rules Western firms had helped write. For twenty years the arrangement suited the established makers: Volkswagen, General Motors and Mercedes earned some of their best profits in China through joint ventures, and Japanese brands sold well there. The economists David Autor, David Dorn and Gordon Hanson later measured the China shock to American manufacturing jobs in the 2000s, but cars were largely spared because Chinese brands were not yet competitive. That shelter has now gone in both directions at once: Lexus dealers leaving China, reported by Dân trí, and Japanese cars fading from Israeli roads, reported by Globes, show the old exporters losing both their largest foreign market and their customers in third countries. The French complaint that the deficit is untenable is a complaint about an order that France and its partners signed.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "EXPORT MODELS / WORKING TIME / WELFARE",
+          "text": "Postwar West Germany and Japan rebuilt themselves as exporters of machines and cars, and their governments and unions shared the gains. German metalworkers won the 35-hour week in stages after the IG Metall strike of 1984, reaching it in 1995, and Japan's large makers offered lifetime employment. Shorter hours and secure jobs were the welfare state's return on winning export markets. Karl Polanyi argued in 1944 that when markets press hard on a society, society pushes back through the state, and these headlines show both halves of that: Mercedes asking workers to give back two and a half of those hours, and Australian taxpayers keeping Whyalla open. The 37.5-hour week reported by Kenya Today reverses a gain that took a generation of bargaining to win, and the reason given is the same export competition that once paid for it.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "great-transformation"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-18263f2b32948a",
+        "n-36c72d947c2d97",
+        "n-e48ed99a7db779",
+        "n-0624accb9fd6d2",
+        "n-6ecec7ac7e8362",
+        "n-d9fc759c322ae3",
+        "n-78445f9e169f4f",
+        "n-208c2a4d74bbda"
+      ]
+    }
+  ]
+}
