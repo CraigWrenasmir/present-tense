@@ -1,0 +1,1901 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-08T22:05:46Z",
+  "newsGeneratedAt": "2026-12-08T21:56:30Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-07T15:17:17Z",
+  "usage": {
+    "input": 100817,
+    "output": 79478,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-f9c839f2326ef5",
+      "title": "Sachsen-Anhalt: Jetzt live – Siegmund als erster AfD‑Ministerpräsident vereidigt",
+      "titleEnglish": "Saxony-Anhalt: Live now – Siegmund sworn in as first AfD prime minister",
+      "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-jetzt-live-siegmund-als-erster-afdministerpraesident-vereidigt/100137034.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-12-08T12:05:00Z",
+      "seenAt": "2026-12-08T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-45612a40b1e56e",
+      "title": "Afd, manca maggioranza a Siegmund a prima votazione in Sassonia-Anhalt",
+      "titleEnglish": "AfD: Siegmund lacks majority in first vote in Saxony-Anhalt",
+      "url": "https://tg24.sky.it/mondo/2026/12/08/afd-siegmund-votazione-sassonia-anhalt",
+      "publisher": "tg24.sky.it",
+      "publisherDomain": "tg24.sky.it",
+      "publishedAt": "2026-12-08T10:17:00Z",
+      "seenAt": "2026-12-08T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-3135a5335952cf",
+      "title": "Partia gjermane AfD fiton për herë të parë postin e kryeministrit të një landi, në Saksoni-Anhalt",
+      "titleEnglish": "German party AfD wins for the first time the post of state prime minister, in Saxony-Anhalt",
+      "url": "https://www.aa.com.tr/sq/bota/partia-gjermane-afd-fiton-p%c3%abr-her%c3%ab-t%c3%ab-par%c3%ab-postin-e-kryeministrit-t%c3%ab-nj%c3%ab-landi-n%c3%ab-saksoni-anhalt/4151894",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-08T15:45:21Z",
+      "seenAt": "2026-12-08T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "sq"
+    },
+    {
+      "id": "n-7f0bd110618461",
+      "title": "AfD: Ποιοι στελεχώνουν την κυβέρνηση Ζίγκμουντ -Η «Ομάδα Πόκερ» με νεοναζί, πρώην στελέχη του CDU, χρηματοδότες της ακροδεξιάς, θιασώτες του Τραμπ - iefimerida.gr",
+      "titleEnglish": "AfD: Who staffs Siegmund's government -The \"Poker Group\" with neo-Nazis, former CDU officials, financiers of the far right, Trump devotees - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/kosmos/afd-ypoyrgiko-symboylio-zigkmoynt-neonazi-cdu",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-08T20:29:39Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-008649061f0693",
+      "title": "Merz: CDU-Führung leitet Parteiausschluss Mohrings ein - WELT",
+      "titleEnglish": "Merz: CDU leadership initiates party expulsion of Mohring - WELT",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b1859f1b5206dfde86164ac/merz-cdu-fuehrung-leitet-parteiausschluss-mohrings-ein.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-08T20:47:00Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-4bbc4a4156c38c",
+      "title": "Nordländer beteiligen sich an Initiative zur Überprüfung der AfD",
+      "titleEnglish": "Northern German states join initiative to review the AfD",
+      "url": "https://www.ndr.de/nachrichten/hamburg/nordlaender-beteiligen-sich-an-initiative-zur-ueberpruefung-der-afd,afd-verbot-134.html",
+      "publisher": "ndr.de",
+      "publisherDomain": "ndr.de",
+      "publishedAt": "2026-12-08T13:17:00Z",
+      "seenAt": "2026-12-08T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-b0278ea13ff2d6",
+      "title": "W Niemczech właśnie doszło do największej możliwej politycznej wpadki [KOMENTARZ]",
+      "titleEnglish": "In Germany, the biggest possible political blunder has just occurred [COMMENTARY]",
+      "url": "https://wiadomosci.onet.pl/swiat/w-niemczech-wlasnie-doszlo-do-najwiekszej-mozliwej-politycznej-wpadki-komentarz/0mpvwwq",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-08T15:47:00Z",
+      "seenAt": "2026-12-08T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-0a5f6ebafd1141",
+      "title": "PP e Vox chegam ao primeiro acordo pós-eleitoral: vão avançar com comissão de inquérito ao sistema eleitoral",
+      "titleEnglish": "PP and Vox reach first post-election agreement: they will advance an inquiry commission into the electoral system",
+      "url": "https://observador.pt/2026/12/07/pp-e-vox-chegam-ao-primeiro-acordo-pos-eleitoral-vao-avancar-com-comissao-de-inquerito-ao-sistema-eleitoral/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-08T21:47:00Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-23f554cb352b60",
+      "title": "Γαλλία: Ο Λεκορνί παρακάμπτει την Εθνοσυνέλευση για τον προϋπολογισμό – Η αντιπολίτευση προαναγγέλλει προτάσεις μομφής, ρυθμιστής η Λεπέν",
+      "titleEnglish": "France: Lecornu bypasses the National Assembly on the budget – Opposition announces motions of censure, Le Pen as arbiter",
+      "url": "https://www.enikos.gr/international/gallia-o-lekorni-parakabtei-tin-ethnosynelefsi-gia-ton-proypologismo-i-antipolitefsi-proanangellei-protaseis-momfis-rythmistis-i-lepen/2689137/",
+      "publisher": "ENIKOS",
+      "publisherDomain": "enikos.gr",
+      "publishedAt": "2026-12-08T18:35:13Z",
+      "seenAt": "2026-12-08T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-808149104ea7b6",
+      "title": "Fazzolari: 'Anche con Meloni si diceva Ue a rischio. Le Pen netta su Kiev' - Notizie - Ansa.it",
+      "titleEnglish": "Fazzolari: 'Even with Meloni they said the EU was at risk. Le Pen is clear on Kiev' - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/08/fazzolari-anche-con-meloni-si-diceva-ue-a-rischio.-le-pen-netta-su-kiev_e89cf43b-a3fe-439a-bc33-854669bd9b1c.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-08T19:44:00Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-25f4eaa7e3d427",
+      "title": "Anthropic正式禁止用户利用Claude开发或改进密码破解方法",
+      "titleEnglish": "Anthropic officially bans users from using Claude to develop or improve password cracking methods",
+      "url": "https://www.yicai.com/brief/103473842.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-08T18:47:00Z",
+      "seenAt": "2026-12-08T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-9ca1a37da63da1",
+      "title": "美안보국 “AI 기업 암호 해독 연구 막은 바 없어”…보안 빗장 강조",
+      "titleEnglish": "US security agency says it has not blocked AI companies' encryption-cracking research, stresses security safeguards",
+      "url": "https://biz.heraldcorp.com/article/10963209",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-08T21:36:00Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-c67def3cc5bf7c",
+      "title": "Na AI-bedrijven waarschuwt ook Microsoft-topman voor gevaren van AI",
+      "titleEnglish": "After AI companies, Microsoft's top executive also warns of dangers of AI",
+      "url": "https://nos.nl/artikel/2642943-na-ai-bedrijven-waarschuwt-ook-microsoft-topman-voor-gevaren-van-ai",
+      "publisher": "nos.nl",
+      "publisherDomain": "nos.nl",
+      "publishedAt": "2026-12-08T21:47:00Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-1fab680e1f1ea3",
+      "title": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+      "titleEnglish": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
+      "url": "https://www.arabnews.com/world/chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-mass-killing-lawsuit-says-3015716",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-12-08T20:22:30Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-8a0aba665a9689",
+      "title": "New York Times tegen AI-bedrijf: 'Auteursrecht staat op de helling'",
+      "titleEnglish": "New York Times against AI company: 'Copyright is at stake'",
+      "url": "https://nos.nl/artikel/2642946-new-york-times-tegen-ai-bedrijf-auteursrecht-staat-op-de-helling",
+      "publisher": "nos.nl",
+      "publisherDomain": "nos.nl",
+      "publishedAt": "2026-12-08T21:47:00Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-bdd05108f7f89e",
+      "title": "Παλλήνη: Συνελήφθησαν δύο 15χρονοι που έφτιαχναν ακατάλληλες φωτογραφίες συμμαθητριών τους με AI και τις πωλούσαν στο διαδίκτυο",
+      "titleEnglish": "Pallini: Two 15-year-olds arrested for making inappropriate AI photos of their classmates and selling them online",
+      "url": "https://www.enikos.gr/society/pallini-synelifthisan-dyo-15chronoi-pou-eftiachnan-akatalliles-fotografies-symmathitrion-tous-me-ai-kai-tis-polousan-sto-diadiktyo/2689190/",
+      "publisher": "ENIKOS",
+      "publisherDomain": "enikos.gr",
+      "publishedAt": "2026-12-08T18:10:47Z",
+      "seenAt": "2026-12-08T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-cf9f3750e3bf99",
+      "title": "美 5개주 “앤트로픽 나스닥100 편입 늦춰라”…AI 거품에 연기금까지 노출 우려",
+      "titleEnglish": "5 US states urge delaying Anthropic's inclusion in Nasdaq-100, pension funds also at risk amid AI bubble concerns",
+      "url": "https://biz.heraldcorp.com/article/10963195",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-08T20:43:43Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-684ce5011ed469",
+      "title": "سوريا ترفض ديون إيران: موّلت عمليات النظام البائد وأسهمت في تدمير المدن",
+      "titleEnglish": "Syria rejects Iranian debts: they financed the former regime's operations and helped destroy cities",
+      "url": "https://www.aljazeera.net/politics/2026/12/8/%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B1%D9%81%D8%B6-%D8%AF%D9%8A%D9%88%D9%86-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-08T12:47:00Z",
+      "seenAt": "2026-12-08T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-10fd24c475a8ba",
+      "title": "ثمن دعم الأسد: كم تبلغ ديون سوريا لإيران؟ - BBC News عربي",
+      "titleEnglish": "The price of Assad's support: how much is Syria's debt to Iran? - BBC News Arabic",
+      "url": "https://www.bbc.com/arabic/articles/c623j24ll25vo",
+      "publisher": "BBC News عربي",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-08T19:52:19Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "ar"
+    },
+    {
+      "id": "n-4b9e63d7ed882b",
+      "title": "Esad'ın devrilmesinin ikinci yılında umut yerini gerçeklere bıraktı - BBC News Türkçe",
+      "titleEnglish": "In the second year after Esad's overthrow, hope gave way to reality - BBC News Türkçe",
+      "url": "https://www.bbc.com/turkce/watch/cmvg2z5dwnyno",
+      "publisher": "BBC News Türkçe",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-08T16:53:40Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "tr"
+    },
+    {
+      "id": "n-4d2e29721feac3",
+      "title": "وزير العدل اللبناني يتهم حزب الله بتوريط \"المكون الشيعي\" | مصراوي",
+      "titleEnglish": "Lebanese Justice Minister accuses Hezbollah of implicating the \"Shiite component\" | Masrawy",
+      "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/8/3091185/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D8%AA%D9%87%D9%85-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D8%AA%D9%88%D8%B1%D9%8A%D8%B7-%D8%A7%D9%84%D9%85%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%B4%D9%8A%D8%B9%D9%8A-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%AD%D8%AA%D9%85%D9%8A%D8%A9-%D8%AD%D8%B5%D8%B1",
+      "publisher": "مصراوي.كوم",
+      "publisherDomain": "masrawy.com",
+      "publishedAt": "2026-12-08T20:47:00Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-2766ece517e762",
+      "title": "Machtkampf zwischen Hisbollah und Regierung im Libanon - WELT",
+      "titleEnglish": "Power struggle between Hezbollah and government in Lebanon - WELT",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/politik_ausland_nt/article6b185ede2bda5d4898831652/machtkampf-zwischen-hisbollah-und-regierung-im-libanon.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-08T20:47:00Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-6785559cfc9f7d",
+      "title": "حزب الله ينفي دعوة أنصاره لإضراب عام صباح الأربعاء | مصراوي",
+      "titleEnglish": "Hezbollah denies calling on supporters to a general strike Wednesday morning | Masrawy",
+      "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/8/3091186/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%86%D9%81%D9%8A-%D8%AF%D8%B9%D9%88%D8%A9-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1%D9%87-%D9%84%D8%A5%D8%B6%D8%B1%D8%A7%D8%A8-%D8%B9%D8%A7%D9%85-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1",
+      "publisher": "مصراوي.كوم",
+      "publisherDomain": "masrawy.com",
+      "publishedAt": "2026-12-08T20:47:00Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-868c400240d0f1",
+      "title": "Why Iran needs Iraq as US pressure mounts on Baghdad to curb ties with Tehran",
+      "titleEnglish": "Why Iran needs Iraq as US pressure mounts on Baghdad to curb ties with Tehran",
+      "url": "https://www.arabnews.com/middle-east/why-iran-needs-iraq-as-us-pressure-mounts-on-baghdad-to-curb-ties-with-tehran-3015636",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-12-08T20:55:18Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-ac0ec36f3f9773",
+      "title": "伊朗称两艘油轮在霍尔木兹海峡以东发生爆炸",
+      "titleEnglish": "Iran says two oil tankers exploded east of the Strait of Hormuz",
+      "url": "https://www.yicai.com/brief/103473845.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-08T18:47:00Z",
+      "seenAt": "2026-12-08T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-1b42adf96d6862",
+      "title": "Iran tuyên bố 4 tàu chở dầu bốc cháy tại eo biển Hormuz",
+      "titleEnglish": "Iran says 4 oil tankers caught fire in the Strait of Hormuz",
+      "url": "https://anninhthudo.vn/iran-tuyen-bo-4-tau-cho-dau-boc-chay-tai-eo-bien-hormuz-post678552.antd",
+      "publisher": "Báo Điện tử An ninh Thủ đô",
+      "publisherDomain": "anninhthudo.vn",
+      "publishedAt": "2026-12-08T11:28:04Z",
+      "seenAt": "2026-12-08T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-590542f9f12102",
+      "title": "Катар призвал Иран прекратить атаки на танкеры",
+      "titleEnglish": "Qatar calls on Iran to stop attacks on tankers",
+      "url": "https://www.kommersant.ru/doc/9165977",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-08T13:12:02Z",
+      "seenAt": "2026-12-08T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-ce0e743d50801f",
+      "title": "סעודיה: מתקן גז בח'מיס מושייט הותקף - ארבעה עובדים נפצעו | וואלה חדשות",
+      "titleEnglish": "Saudi Arabia: gas facility in Khamis Mushait attacked - four workers injured | Walla News",
+      "url": "https://www.walla.co.il:443/news/breaking-news/383965151",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-12-08T15:47:00Z",
+      "seenAt": "2026-12-08T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-e3ff9237b120c9",
+      "title": "Saudi coalition reports four injuries in Houthi drone attack",
+      "titleEnglish": "Saudi coalition reports four injuries in Houthi drone attack",
+      "url": "https://www.samaa.tv/2087361770-saudi-coalition-reports-four-injuries-in-houthi-drone-attack",
+      "publisher": "SAMAA TV",
+      "publisherDomain": "samaa.tv",
+      "publishedAt": "2026-12-08T12:34:49Z",
+      "seenAt": "2026-12-08T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-05291a2def464f",
+      "title": "Huthis do Iémen exigem evacuação de arranha-céus icónico de Riade",
+      "titleEnglish": "Yemen's Houthis demand evacuation of an iconic skyscraper in Riyadh",
+      "url": "https://observador.pt/2026/12/08/huthis-do-iemen-exigem-evacuacao-de-arranha-ceus-iconico-de-riade/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-08T21:47:00Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-03fd579e6f2c8a",
+      "title": "Daisy Hill: Woman faces hour-long drive to give birth as hospital suspends maternity services",
+      "titleEnglish": "Daisy Hill: Woman faces hour-long drive to give birth as hospital suspends maternity services",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y10xn90y3o",
+      "publisher": "BBC News",
+      "publisherDomain": "bbc.co.uk",
+      "publishedAt": "2026-11-28T07:17:00Z",
+      "seenAt": "2026-11-28T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-51d3dbd943ceea",
+      "title": "Alerta por saturación hasta del 250% en urgencias y obstetricia de clínicas del Prado y Bolivariana, en Medellín",
+      "titleEnglish": "Alert over saturation of up to 250% in emergency and obstetrics at Clínicas del Prado and Bolivariana, in Medellín",
+      "url": "https://www.elcolombiano.com/medellin/sobreocupacion-clinicas-bolivariana-prado-medellin-BD44307152",
+      "publisher": "El Colombiano",
+      "publisherDomain": "elcolombiano.com",
+      "publishedAt": "2026-12-01T20:19:06Z",
+      "seenAt": "2026-12-01T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-b616b29d4470e4",
+      "title": "Pénurie, manque de disponibilité... Avez-vous recours à la téléconsultation pour voir un médécin ?",
+      "titleEnglish": "Shortages, lack of availability... Do you use teleconsultation to see a doctor?",
+      "url": "https://www.estrepublicain.fr/sante/2026/12/02/penurie-manque-de-disponibilite-avez-vous-recours-a-la-teleconsultation-pour-voir-un-medecin",
+      "publisher": "estrepublicain.fr",
+      "publisherDomain": "estrepublicain.fr",
+      "publishedAt": "2026-12-02T18:00:00Z",
+      "seenAt": "2026-12-02T18:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-371d2af57f480f",
+      "title": "Appels au 15 : ce qui change pour la prise en charge des urgences dans le Gers",
+      "titleEnglish": "Calls to 15: what changes for emergency care in the Gers",
+      "url": "https://www.ladepeche.fr/2026/12/08/appels-au-15-ce-qui-change-pour-la-prise-en-charge-des-urgences-dans-le-gers-13692630.php",
+      "publisher": "ladepeche.fr",
+      "publisherDomain": "ladepeche.fr",
+      "publishedAt": "2026-12-08T15:47:00Z",
+      "seenAt": "2026-12-08T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-421157f135ced7",
+      "title": "\"Mami, no me deje morir\": últimas palabras de Kevin Acosta, niño que falleció sin sus medicamentos - Pulzo",
+      "titleEnglish": "\"Mami, don't let me die\": last words of Kevin Acosta, boy who died without his medication - Pulzo",
+      "url": "https://www.pulzo.com/nacion/relato-mama-kevin-acosta-informantes-sobre-su-muerte-medicina-PP5367591",
+      "publisher": "pulzo.com",
+      "publisherDomain": "pulzo.com",
+      "publishedAt": "2026-11-30T14:17:00Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-17a4a5c1cef8ee",
+      "title": "As this navy veteran died, his family says mice were crawling around his hospital room | CBC News",
+      "titleEnglish": "As this navy veteran died, his family says mice were crawling around his hospital room | CBC News",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/navy-veterans-family-furious-about-mice-at-camp-hill-9.7439265",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2026-11-30T14:17:00Z",
+      "seenAt": "2026-11-30T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-7d6cde0dd4b602",
+      "title": "ক্যান্সার হাসপাতালে বাঁচার লড়াই আর স্বজন হারানোর আহাজারি",
+      "titleEnglish": "Fight to survive at cancer hospital and lamentations over lost relatives",
+      "url": "https://www.dhakatoday.com/news/96422/%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%B2%E0%A6%A1%E0%A6%BC%E0%A6%BE%E0%A6%87-%E0%A6%86%E0%A6%B0-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A6%A8-%E0%A6%B9%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%B0-%E0%A6%86%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%BF-",
+      "publisher": "dhakaToday.com",
+      "publisherDomain": "dhakatoday.com",
+      "publishedAt": "2026-12-07T12:02:00Z",
+      "seenAt": "2026-12-07T12:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-69602d8bc6a31f",
+      "title": "إنهاء خدمة رافضي الانتقال إلى «الصحة القابضة» بعد 6 أشهر",
+      "titleEnglish": "Services of those refusing transfer to Health Holding terminated after 6 months",
+      "url": "https://www.okaz.com.sa/local/na/2279367",
+      "publisher": "عكاظ",
+      "publisherDomain": "okaz.com.sa",
+      "publishedAt": "2026-12-07T15:46:52Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "ar"
+    },
+    {
+      "id": "n-09ce4e60c730e1",
+      "title": "وكيل صحة سوهاج يقرر إحالة المتغيبين من أطباء دار السلام للشئون القانونية - اليوم السابع",
+      "titleEnglish": "Sohag health director decides to refer absent doctors of Dar Al Salam to legal affairs - Al-Youm Al-Sabea",
+      "url": "https://www.youm7.com/story/2026/11/30/%D9%88%D9%83%D9%8A%D9%84-%D8%B5%D8%AD%D8%A9-%D8%B3%D9%88%D9%87%D8%A7%D8%AC-%D9%8A%D9%82%D8%B1%D8%B1-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%BA%D9%8A%D8%A8%D9%8A%D9%86-%D9%85%D9%86-%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85/7638258",
+      "publisher": "اليوم السابع",
+      "publisherDomain": "youm7.com",
+      "publishedAt": "2026-11-30T17:13:08Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-fb54a8fb8f52ec",
+      "title": "'La manovra definanzia la sanità', De Pascale ricorre alla Consulta - Notizie - Ansa.it",
+      "titleEnglish": "'The budget defunds healthcare', De Pascale turns to the Constitutional Court - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/la-manovra-definanzia-la-sanita-de-pascale-ricorre-alla-consulta_f9870514-452f-4eb6-add3-ccb4f5ee5af5.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-11-28T18:49:04Z",
+      "seenAt": "2026-11-28T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-c2a8546a74466d",
+      "title": "20h. Presidente da República exige respostas imediatas no setor da saúde e avisa que pressão do chefe de Estado deve ter consequências",
+      "titleEnglish": "8pm. President of the Republic demands immediate answers in the health sector and warns that the head of state's pressure must have consequences",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-20h-2101/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-03T23:47:00Z",
+      "seenAt": "2026-12-03T23:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-a4305684ee9705",
+      "title": "Ana Paula Martins volta à CPI ao INEM: PS, Chega e IL aprovam novo requerimento para ouvir ministra da Saúde",
+      "titleEnglish": "Ana Paula Martins returns to the INEM inquiry: PS, Chega and IL approve new request to hear the health minister",
+      "url": "https://observador.pt/2026/12/03/ana-paula-martins-volta-a-cpi-ao-inem-ps-chega-e-il-aprovam-novo-requerimento-para-ouvir-ministra-da-saude/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-03T23:47:00Z",
+      "seenAt": "2026-12-03T23:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-6fd66275104d26",
+      "title": "++ Meloni, ai medici in piazza ha già dato risposte l'ultimo Cdm ++ - Notizie - Ansa.it",
+      "titleEnglish": "++ Meloni, has already given answers to doctors in the square, the last Cdm ++ - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/05/meloni-ai-medici-in-piazza-ha-gia-dato-risposte-lultimo-cdm_5d6c8b71-f1d0-485c-8c76-5d45a2c35595.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-05T18:22:00Z",
+      "seenAt": "2026-12-05T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-e5238688fe602b",
+      "title": "ΙΟΒΕ – ΣΦΕΕ: Η δημόσια φαρμακευτική δαπάνη μειώθηκε κατά 46% στην Ελλάδα, ενώ στην Ευρώπη αυξήθηκε κατά 47,9%, για το 2009-2024 - iefimerida.gr",
+      "titleEnglish": "IOBE – SFEE: Public pharmaceutical spending fell by 46% in Greece, while in Europe it rose by 47.9%, for 2009-2024 - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/ygeia/iobe-sfee-i-dimosia-farmakeytiki-dapani",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-07T13:32:30Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-086f579cec02ea",
+      "title": "Irish health minister survives confidence motion in parliament",
+      "titleEnglish": "Irish health minister survives confidence motion in parliament",
+      "url": "https://www.bbc.co.uk/news/articles/cje39pqnr39yo",
+      "publisher": "BBC News",
+      "publisherDomain": "bbc.co.uk",
+      "publishedAt": "2026-12-08T20:47:00Z",
+      "seenAt": "2026-12-08T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-4880a85f1e379d",
+      "title": "HIV infections rise in several countries as prevention funding falls",
+      "titleEnglish": "HIV infections rise in several countries as prevention funding falls",
+      "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-01T13:47:00Z",
+      "seenAt": "2026-12-01T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-fbeed30ba40c30",
+      "title": "Alerta de Unicef por la baja vacunación: el mapa de las vacunas es muy desparejo y crece el problema de las “cero dosis”",
+      "titleEnglish": "UNICEF alert over low vaccination: vaccine coverage map is very uneven and the problem of \"zero-dose\" children is growing",
+      "url": "https://www.clarin.com/sociedad/alerta-unicef-baja-vacunacion-mapa-vacunas-desparejo-crece-problema-cero-dosis_0_vaVWM2wAkZ.html",
+      "publisher": "Clarín",
+      "publisherDomain": "clarin.com",
+      "publishedAt": "2026-12-02T19:09:39Z",
+      "seenAt": "2026-12-03T00:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-6a20838eeeff9f",
+      "title": "México supera ya este año los casos de sífilis de 2025",
+      "titleEnglish": "Mexico already surpasses 2025's syphilis cases this year",
+      "url": "https://www.excelsior.com.mx/nacional/mexico-supera-ano-casos-sifilis-2025",
+      "publisher": "Excélsior",
+      "publisherDomain": "excelsior.com.mx",
+      "publishedAt": "2026-12-08T06:21:41Z",
+      "seenAt": "2026-12-08T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Mexico",
+      "sourceCountryCode": "MX",
+      "sourceRegion": "Latin America",
+      "sourceLat": 23,
+      "sourceLon": -102,
+      "language": "es"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261120T224019-neighbours-fortify-after-declaration-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261126T001903-trade-controls-by-nationality-1",
+      "status": "kept",
+      "how": "headline"
+    }
+  ],
+  "readings": [
+    {
+      "id": "far-right-seats-decide-anyway",
+      "line": "Parties that refused to govern with the far right now find that its seats decide premiers and budgets whether or not they cooperate.",
+      "kicker": "CORDONS / MAJORITIES / CONSENT",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A CDU or FDP politician in an eastern German state calls for working with or tolerating the AfD government in Saxony-Anhalt on a named measure.",
+          "by": "2027-01-05",
+          "because": "If seats rather than consent now decide, the next step is other parties' members accepting the result in practice, which the expulsion move is meant to prevent.",
+          "id": "20261208T215630-far-right-seats-decide-anyway-1"
+        },
+        {
+          "what": "Vox is reported entering a Spanish government, national or regional, or taking a department under its agreement with the PP.",
+          "by": "2027-01-05",
+          "because": "The join says the PP's need for Vox's seats will outrun any distance it keeps, so a first agreement should lead to shared office.",
+          "id": "20261208T215630-far-right-seats-decide-anyway-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is Thuringia in February 2020, when the liberal Thomas Kemmerich was elected premier with AfD and CDU votes and resigned within days after Angela Merkel called the result unforgivable. Austria in 2000 is the other: the FPÖ entered national government, the other fourteen EU members imposed bilateral sanctions, and these were lifted after about seven months. This time no national leader has forced a reversal, and the officeholder is from the AfD itself.",
+        "paths": [
+          {
+            "name": "The AfD government stays in office",
+            "weight": "favoured",
+            "text": "Siegmund's government survives into 2027 and passes its first measures without having to bargain for every vote, while the CDU disciplines its own members rather than changing the count. In Spain and France the far right keeps deciding outcomes from inside or outside government through the spring. This is favoured because the tools used against it, expulsions and reviews, act on other parties and take months.",
+            "sign": "Saxony-Anhalt's parliament passes a law or budget proposed by Siegmund's government."
+          },
+          {
+            "name": "Ban proceedings move forward",
+            "weight": "possible",
+            "text": "The northern states' review leads the Bundesrat or Bundestag to apply to the Federal Constitutional Court to ban the AfD within the year. Germany has tried this before, but a ban case takes years, and in 2017 the court declined to ban the NPD partly because it was too small to threaten democracy, an argument that cannot be made about the AfD.",
+            "sign": "The Bundesrat or Bundestag votes to file an AfD ban application."
+          },
+          {
+            "name": "The government falls quickly",
+            "weight": "unlikely",
+            "text": "The other parties unite behind a no-confidence vote and replace Siegmund within months. That would require the CDU and the Left to vote together, which the CDU's own party resolution rules out.",
+            "sign": "A no-confidence motion against Siegmund is tabled in the Magdeburg parliament."
+          }
+        ],
+        "decade": "Over the next ten years the rule of never governing with the far right is likely to hold longest in national capitals and give way first in regions where the far right holds the largest share of seats."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "On the day the AfD's Ulrich Siegmund was sworn in as premier of Saxony-Anhalt, the first far-right head of a German state government since the war, the CDU leadership moved to expel a member named Mohring, Spain's PP and Vox reached their first post-election agreement, France's Rassemblement National became the arbiter of censure motions against Sébastien Lecornu's budget, and a senior figure in Giorgia Meloni's party vouched for Marine Le Pen. In each place the parties that built their identity on keeping the far right out are finding that its seats settle the outcome whether they deal with it or not. The cordon was a promise about whom a party would ask for votes, and it has no answer when a plurality, a censure vote or a regional count goes the far right's way unasked.",
+      "events": [
+        {
+          "label": "AfD premier sworn in, Saxony-Anhalt",
+          "articleIds": [
+            "n-f9c839f2326ef5",
+            "n-45612a40b1e56e",
+            "n-3135a5335952cf",
+            "n-7f0bd110618461"
+          ]
+        },
+        {
+          "label": "CDU expulsion move and AfD review",
+          "articleIds": [
+            "n-008649061f0693",
+            "n-4bbc4a4156c38c",
+            "n-b0278ea13ff2d6"
+          ]
+        },
+        {
+          "label": "PP and Vox first post-election agreement",
+          "articleIds": [
+            "n-0a5f6ebafd1141"
+          ]
+        },
+        {
+          "label": "Le Pen arbitrates French budget censure",
+          "articleIds": [
+            "n-23f554cb352b60"
+          ]
+        },
+        {
+          "label": "Meloni's party vouches for Le Pen",
+          "articleIds": [
+            "n-808149104ea7b6"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "fr-obs-1",
+          "kind": "observation",
+          "label": "A far-right state premier",
+          "fragments": [
+            {
+              "id": "fr-f1",
+              "label": "Sworn in after a failed first vote",
+              "text": "Handelsblatt in Germany carried the swearing-in of Ulrich Siegmund as the AfD's first state prime minister, in Saxony-Anhalt. Sky TG24 in Italy reported that he lacked a majority in the first vote, and Anadolu in Turkey that the AfD had won such a post for the first time. Greece's iefimerida described the people he has brought into government, among them neo-Nazis, far-right financiers and former CDU officials.",
+              "articleIds": [
+                "n-f9c839f2326ef5",
+                "n-45612a40b1e56e",
+                "n-3135a5335952cf",
+                "n-7f0bd110618461"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "fr-f2",
+              "label": "The other parties respond",
+              "text": "DIE WELT reported that Friedrich Merz's CDU leadership has started proceedings to expel Mohring from the party; the headline does not give the reason. NDR reported that northern German states have joined an initiative to review the AfD, and a commentary on Poland's Onet called the day the biggest possible political blunder in Germany. None of these headlines reports the AfD being stopped; they describe a party already in office and responses that come after.",
+              "articleIds": [
+                "n-008649061f0693",
+                "n-4bbc4a4156c38c",
+                "n-b0278ea13ff2d6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fr-obs-2",
+          "kind": "observation",
+          "label": "Spain, France and Italy",
+          "fragments": [
+            {
+              "id": "fr-f3",
+              "label": "Agreements and arbiters",
+              "text": "Observador in Portugal reported that Spain's PP and Vox reached their first agreement after an election, to open an inquiry into the electoral system. ENIKOS in Greece reported that Lecornu had bypassed France's National Assembly on the budget, that the opposition had announced censure motions and that Le Pen would decide them. ANSA quoted Fazzolari, of Meloni's party, saying the same alarms were once raised about Meloni and that Le Pen is clear on Kyiv.",
+              "articleIds": [
+                "n-0a5f6ebafd1141",
+                "n-23f554cb352b60",
+                "n-808149104ea7b6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fr-int-1",
+          "kind": "interpretation",
+          "label": "What the seats now decide",
+          "fragments": [
+            {
+              "id": "fr-f4",
+              "label": "Arithmetic rather than consent",
+              "text": "The join is a shape: in each place, who governs or what passes is being settled by the far right's share of seats, whatever the other parties have promised. Siegmund took office after failing to win a majority in the first vote; a French minority government's budget survives only if the RN declines to topple it; the PP needs Vox to act after the vote. A pledge about whom a party asks for votes cannot stop votes that are decisive without being asked for.",
+              "articleIds": [
+                "n-45612a40b1e56e",
+                "n-23f554cb352b60",
+                "n-0a5f6ebafd1141"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "fr-f5",
+              "label": "The tools that are left",
+              "text": "Once the far right holds office, the parties that excluded it act on their own members and ask reviews and courts to do what the count did not: hence the CDU's expulsion move and the northern states' AfD review. Meloni's party, which went from outside the postwar consensus to national government in 2022, now offers its own record as a guarantee for Le Pen before France's 2027 vote.",
+              "articleIds": [
+                "n-008649061f0693",
+                "n-4bbc4a4156c38c",
+                "n-808149104ea7b6"
+              ],
+              "bookIds": [
+                "how-democracies-die"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fr-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "fr-f6",
+              "label": "Different arenas, different acts",
+              "text": "These are not one development. Saxony-Anhalt is a regional parliament, the RN is acting as an opposition deciding a censure vote, and the PP and Vox have governed Spanish regions together since 2022, so their agreement is not new. The Italian remark is a campaign statement. What the events do not share is a cordon broken by consent: only the German case is a far-right politician taking executive office, and even there the headlines do not say which parties' votes, if any, put him there.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INFLATION / WAR / ELECTIONS",
+          "text": "The price rise after 2021 and the war in Ukraine from February 2022 brought Europe's far-right parties their largest vote shares since the war. Giorgia Meloni's Brothers of Italy won Italy's election in September 2022 and governed within EU and NATO lines, which is the record her party's Fazzolari now offers on Le Pen's behalf. In Spain the PP and Vox formed their first regional coalition, in Castilla y León, in 2022. In June 2024 Emmanuel Macron dissolved the National Assembly after the RN won the European election, and the divided parliament that followed has left each French government dependent on whether the RN joins a censure motion, the position ENIKOS reports it holds over Lecornu's budget. In September 2024 the AfD came first in Thuringia, the first far-right first place in a German state election since the war. In Saxony-Anhalt it has now turned first place into the premiership.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "EURO CRISIS / REFUGEES / PARTIES",
+          "text": "The euro crisis made the far-right parties in these headlines. The AfD was founded in 2013 by economists opposed to the bailouts of Greece and other southern members, and turned to immigration after about a million asylum seekers reached Germany in 2015. Vox split from the PP in 2013 and broke through in Andalusia's election in December 2018. Britain's vote to leave the EU in 2016 showed that a position kept at the edge for decades could win a national majority. Adam Tooze describes how a crisis in American mortgages became a decade of politics everywhere, and these parties are among its clearest products. The CDU's answer was a party resolution of December 2018 ruling out coalitions or cooperation with the AfD and the Left. That resolution is what the Magdeburg result tests, and the move to expel Mohring reported by DIE WELT is the party enforcing it on a member.",
+          "trajectoryIds": [
+            "lehman-2008",
+            "brexit-2016"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "REUNIFICATION / DEINDUSTRIALISATION / IMITATION",
+          "text": "Saxony-Anhalt is a state created at reunification in October 1990, and its politics are those of the eastern Länder since. The Treuhand agency privatised or closed most of East Germany's state firms in the early 1990s, and the region lost a large part of its population to the west over the next two decades, young women above all. Ivan Krastev and Stephen Holmes argue that thirty years of imitating western institutions left resentment in central and eastern Europe against the model being copied. The AfD's strongest results have come in the former GDR, and the alarm of a Polish commentator in these headlines comes from a neighbour that went through the same transition. The cordon was a western party habit that the eastern party systems inherited without the history behind it, and it has been tested first in the east, in Erfurt in 2020 and in Magdeburg now.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "light-that-failed"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "MILITANT DEMOCRACY / MEMORY / EXCLUSION",
+          "text": "West Germany's Basic Law of 1949 allowed the banning of parties that threaten the democratic order, and the Constitutional Court used it against the Socialist Reich Party in 1952 and the Communist Party in 1956. Behind it lay the Nuremberg trials and what Tony Judt describes as postwar Europe's settlement: rebuilding on a broad refusal to give the far right any share of government. In France the same refusal took the form of the republican front, clearest in 2002, when Jacques Chirac won 82 per cent against Jean-Marie Le Pen. Austria broke the pattern in 2000 and was briefly sanctioned by its partners. The northern German states' review of the AfD reported by NDR draws on the 1949 tools. The swearing-in reported by Handelsblatt is the first time the postwar refusal has failed at the head of a German state government.",
+          "trajectoryIds": [
+            "nuremberg-1945"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-f9c839f2326ef5",
+        "n-45612a40b1e56e",
+        "n-3135a5335952cf",
+        "n-7f0bd110618461",
+        "n-008649061f0693",
+        "n-4bbc4a4156c38c",
+        "n-b0278ea13ff2d6",
+        "n-0a5f6ebafd1141",
+        "n-23f554cb352b60",
+        "n-808149104ea7b6"
+      ]
+    },
+    {
+      "id": "ai-limits-set-outside-law",
+      "line": "Limits on what AI may do are being set by its makers' own rules and by lawsuits, far more than by any law written for it.",
+      "kicker": "SELF-REGULATION / LITIGATION / OWNERSHIP",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Another AI company bans or restricts a category of use of its models, citing security, a lawsuit or a government request.",
+          "by": "2026-12-31",
+          "because": "If limits come from makers rather than law, rivals facing the same exposure as Anthropic should copy its ban rather than wait for a statute.",
+          "id": "20261208T215630-ai-limits-set-outside-law-1"
+        },
+        {
+          "what": "A US state pension fund or treasurer announces it will limit, review or vote against its holdings of AI company shares.",
+          "by": "2027-01-05",
+          "because": "The states' objection to Anthropic's index entry shows them using ownership as their lever, which should appear next in a fund's own decision.",
+          "id": "20261208T215630-ai-limits-set-outside-law-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is tobacco in the 1990s. When Congress did not legislate, nearly every US state sued the companies, and the Master Settlement Agreement of November 1998 imposed marketing limits and payments that no statute had; Senator McCain's bill to do the same by law failed in the Senate that June. The difference is speed and source: tobacco firms resisted for decades, while AI firms write restrictions on themselves within weeks of a scare, and states act as shareholders before any harm is proven.",
+        "paths": [
+          {
+            "name": "Courts and contracts set the rules",
+            "weight": "favoured",
+            "text": "Through 2027 the first binding limits on AI in the US come from judges' rulings in cases like the New York Times suit and the shooter claim, and from terms companies add to avoid such cases. Federal legislation stays stalled. Favoured because every line of pressure in these headlines works without Congress.",
+            "sign": "A US judge allows a claim that a chatbot contributed to a death or attack to proceed towards trial."
+          },
+          {
+            "name": "Congress overrides the states",
+            "weight": "possible",
+            "text": "Congress passes a federal AI law, written with the companies' support, that overrides state rules before the 2028 election. The industry wants one rulebook, but Congress has failed to pass any general AI law since ChatGPT appeared.",
+            "sign": "A federal AI bill that preempts state law passes a vote in either house of Congress."
+          },
+          {
+            "name": "The index entry is delayed",
+            "weight": "unlikely",
+            "text": "Nasdaq postpones Anthropic's entry to the Nasdaq-100 after the five states' request. Index rules are designed to be mechanical, and providers rarely bend them for one group of holders.",
+            "sign": "Nasdaq announces a postponement or a rule change affecting Anthropic's inclusion."
+          }
+        ],
+        "decade": "Over ten years the working rules for AI in the US are likely to be built case by case from judgments, settlements and companies' terms, as product liability was, with statute arriving late to write down what courts have settled."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Anthropic has banned the use of Claude to develop or improve password cracking, the US National Security Agency says it has not blocked AI companies' code-breaking research, five US states want Anthropic's entry to the Nasdaq-100 delayed for the sake of pension funds, a lawsuit says ChatGPT helped a Canadian school shooter, the New York Times is suing an AI company over copyright and Greek police have arrested two pupils for AI photos of classmates. In each case a limit on AI is drawn by the company itself, by a plaintiff, by police using older law or by an owner of shares, and in none by a statute written for AI. What users may do with these tools therefore changes when a company updates a policy or loses a case.",
+      "events": [
+        {
+          "label": "Anthropic bans password-cracking uses",
+          "articleIds": [
+            "n-25f4eaa7e3d427"
+          ]
+        },
+        {
+          "label": "NSA defends AI code-breaking research",
+          "articleIds": [
+            "n-9ca1a37da63da1"
+          ]
+        },
+        {
+          "label": "States seek delay to Anthropic index entry",
+          "articleIds": [
+            "n-cf9f3750e3bf99"
+          ]
+        },
+        {
+          "label": "Lawsuits over a shooting and copyright",
+          "articleIds": [
+            "n-1fab680e1f1ea3",
+            "n-8a0aba665a9689"
+          ]
+        },
+        {
+          "label": "Greek pupils arrested over AI photos",
+          "articleIds": [
+            "n-bdd05108f7f89e"
+          ]
+        },
+        {
+          "label": "Microsoft executive warns of AI dangers",
+          "articleIds": [
+            "n-c67def3cc5bf7c"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "ai-obs-1",
+          "kind": "observation",
+          "label": "Companies and an agency",
+          "fragments": [
+            {
+              "id": "ai-f1",
+              "label": "Rules on code-breaking",
+              "text": "Yicai in China reported that Anthropic has formally banned users from using Claude to develop or improve password-cracking methods. The same day Herald Economy in Korea reported that a US security agency says it has not blocked AI companies' encryption-cracking research and stresses its safeguards. The rule on use comes from the maker; the agency's statement concerns what it chose not to stop.",
+              "articleIds": [
+                "n-25f4eaa7e3d427",
+                "n-9ca1a37da63da1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "ai-f2",
+              "label": "Warnings from the sellers",
+              "text": "NOS in the Netherlands reported that Microsoft's top executive has joined AI companies in warning of the dangers of AI. A warning from a seller binds no one, but it is the form most caution about AI now takes in these headlines.",
+              "articleIds": [
+                "n-c67def3cc5bf7c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "ai-obs-2",
+          "kind": "observation",
+          "label": "Courts, police and shareholders",
+          "fragments": [
+            {
+              "id": "ai-f3",
+              "label": "Two lawsuits and an arrest",
+              "text": "Arab News carried a lawsuit alleging that ChatGPT helped a Canadian school shooter avoid detection while she planned a mass killing. NOS reported the New York Times's case against an AI company under the heading that copyright is at stake. ENIKOS in Greece reported that two 15-year-olds in Pallini were arrested for making inappropriate AI photos of classmates and selling them online.",
+              "articleIds": [
+                "n-1fab680e1f1ea3",
+                "n-8a0aba665a9689",
+                "n-bdd05108f7f89e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "ai-f4",
+              "label": "States as owners",
+              "text": "Herald Economy reported that five US states urge delaying Anthropic's inclusion in the Nasdaq-100, saying pension funds are at risk amid fears of an AI bubble. The states are acting as holders of pension money, not as lawmakers, and their lever is an index committee's timetable.",
+              "articleIds": [
+                "n-cf9f3750e3bf99"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "ai-int-1",
+          "kind": "interpretation",
+          "label": "Who draws the line",
+          "fragments": [
+            {
+              "id": "ai-f5",
+              "label": "Limits without a statute",
+              "text": "The join is a shape: who decides what AI may not do. In these headlines the answer is the maker's terms of use, a plaintiff's lawyer, a police force applying older law and state officials worried about a fund. No legislature appears. For a user, what is allowed now varies by product and by the last court ruling more than by country.",
+              "articleIds": [
+                "n-25f4eaa7e3d427",
+                "n-1fab680e1f1ea3",
+                "n-cf9f3750e3bf99",
+                "n-bdd05108f7f89e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "ai-f6",
+              "label": "Why the makers move first",
+              "text": "Anthropic's ban follows weeks of fears that AI can find flaws in encryption, and it comes as the company joins public indices held by state pension funds. A company about to be owned by pension savers has reasons to set limits before a court or regulator does, so the self-imposed ban and the listing belong to the same process.",
+              "articleIds": [
+                "n-25f4eaa7e3d427",
+                "n-cf9f3750e3bf99"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "ai-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "ai-f7",
+              "label": "Laws exist, and the cases differ",
+              "text": "The EU's AI Act, adopted in 2024, is a law written for AI, and China regulates generative models by statute, so the claim describes the United States more than the world. Lawsuits and company policies have always run ahead of legislation for new products. The events also part sharply: the Greek arrests apply criminal law to users, not limits to AI; the copyright case concerns training data, the shooter case a product's harm, the index dispute valuation, and the Microsoft warning is a speech. Only the Anthropic ban and the NSA statement concern the same capability.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "MODELS / LITIGATION / MARKETS",
+          "text": "ChatGPT's release on 30 November 2022 turned AI from a research field into a consumer product with a hundred million users in two months. Lawsuits followed the product: the New York Times sued OpenAI and Microsoft in December 2023 over training on its articles, the dispute NOS today describes as being about whether copyright holds. In May 2023 the heads of the main laboratories signed a one-sentence statement calling extinction from AI a global priority, which made the makers the first to describe the risks. Washington's answer was an executive order in October 2023, revoked in January 2025, and Congress passed no general AI law; the EU adopted its AI Act in 2024. By these headlines Anthropic has since gone public, and the code-breaking fears of recent weeks are what its password-cracking ban answers.",
+          "trajectoryIds": [
+            "chatgpt-2022",
+            "extinction-statement-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / TERMS OF SERVICE / INDEX FUNDS",
+          "text": "The platforms that grew after 2008 taught the public to live under rules written by companies. Facebook, YouTube and Twitter decided what could be said through community standards revised at will, and governments mostly asked them to enforce more. Shoshana Zuboff argued that these firms earned their money from what they observed of users and that their rules followed that business. The Cambridge Analytica scandal of 2018 brought hearings in Washington, while the EU's General Data Protection Regulation took effect the same year; in the US the rule-maker stayed the company. After the 2008 crisis, years of low interest rates and the shift of savings into index funds meant that pension money came to hold technology shares almost automatically. That is why five US states now try to act on Anthropic through an index committee, as Herald Economy reports, rather than through a law.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / IMMUNITY / LISTINGS",
+          "text": "The legal frame for today's disputes was built in the 1990s. Section 230 of the Communications Decency Act, passed in 1996, protected online services from liability for what users posted, and the Digital Millennium Copyright Act of 1998 set up notice and takedown for copyright. Both left companies to police themselves under the threat of lawsuits rather than under licences. Netscape's listing in August 1995 began the practice of selling the public shares in technologies that had not yet earned money, and the crash of 2000 brought the disclosure rules under which AI firms now list their risks. Whether Section 230 covers what a chatbot itself writes is unsettled, and the shooter lawsuit Arab News reports is one of the cases that will decide it.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "STATE SCIENCE / SECRECY / LIABILITY",
+          "text": "For decades after 1945 the technologies that could change the world were commissioned and controlled by governments. The bomb tested in New Mexico in July 1945 was a secret state project with its own risk assessment; artificial intelligence was named at a Dartmouth workshop in 1956 and paid for largely with defence money; ARPA was founded in 1958 after Sputnik. Code-breaking was the state's own business, run in the US by the NSA from 1952. Liability for private products grew along a separate line: California's Greenman v Yuba Power ruling of 1963 made makers strictly liable for defective goods. These headlines show the two lines meeting. The NSA now speaks about code-breaking research done by private firms, as Herald Economy reports, and it is the firm, not the agency, that writes the ban.",
+          "trajectoryIds": [
+            "trinity-1945",
+            "dartmouth-1956",
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-25f4eaa7e3d427",
+        "n-9ca1a37da63da1",
+        "n-c67def3cc5bf7c",
+        "n-1fab680e1f1ea3",
+        "n-8a0aba665a9689",
+        "n-bdd05108f7f89e",
+        "n-cf9f3750e3bf99"
+      ]
+    },
+    {
+      "id": "iran-clients-turn-away",
+      "line": "Iran's power now lies less in the governments it backed, which dispute its debts, than in its reach against ships and Gulf plants.",
+      "kicker": "PATRONAGE / DEBT / SEA LANES",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Iraq's government announces a step to limit Iran-aligned armed groups or trade with Iran, naming US pressure or sanctions.",
+          "by": "2027-01-05",
+          "because": "If the governments Iran backed are pulling away, Baghdad should follow Damascus and Beirut with a measure, not only a statement.",
+          "id": "20261208T215630-iran-clients-turn-away-1"
+        },
+        {
+          "what": "Lebanon's cabinet approves a step to bring Hezbollah's weapons, finances or institutions under state control.",
+          "by": "2027-01-05",
+          "because": "The join predicts that the confrontation in Beirut ends in a state measure against Iran's ally rather than a retreat by the government.",
+          "id": "20261208T215630-iran-clients-turn-away-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Soviet Union's clients after 1991. Moscow's loans to Syria, Iraq, Libya and others went largely unpaid, and Russia later wrote off most of them, about 73 per cent of Syria's in 2005, in return for arms and energy contracts. The difference is that Iran has not collapsed: it keeps a navy and armed allies in Yemen able to strike the shipping and energy sites that its former clients' new partners depend on, which the declining Soviet Union could not do.",
+        "paths": [
+          {
+            "name": "Debts lost, attacks at sea continue",
+            "weight": "favoured",
+            "text": "Over the next six months Iran recovers nothing from Damascus, Lebanon's government narrows Hezbollah's role in the state and Baghdad gives ground to Washington, while tanker and Houthi attacks continue as Iran's main leverage in any talks with the US. Favoured because the losses on land follow from changes Iran cannot reverse, and attacks at sea are cheap and deniable.",
+            "sign": "Iran or the Houthis are reported attacking another tanker or Saudi site within days of a Gulf or US move against Iran's allies."
+          },
+          {
+            "name": "Debt traded for access",
+            "weight": "possible",
+            "text": "Iran negotiates a partial settlement with Syria through Turkey or Iraq, accepting a write-off in return for trade or pilgrim access. This would mirror Russia's 2005 deal, but Damascus now calls the debts the price of its own destruction, which makes any payment hard to defend at home.",
+            "sign": "Iranian and Syrian officials are reported meeting to discuss debts or trade."
+          },
+          {
+            "name": "Hezbollah regains the upper hand",
+            "weight": "unlikely",
+            "text": "The Lebanese government backs down after strikes or protests by Hezbollah supporters, as in May 2008, when Hezbollah fighters took west Beirut and the Doha agreement that followed gave the opposition a veto. Hezbollah's losses in the 2024 war and the loss of its supply route through Syria make a repeat less likely.",
+            "sign": "Lebanon's justice minister resigns or the government withdraws a measure aimed at Hezbollah."
+          }
+        ],
+        "decade": "Over ten years Iran's influence is likely to rest less on allied governments and more on its capacity to disrupt sea lanes and energy sites, so it will be felt in fuel and insurance prices far from the Middle East."
+      },
+      "continues": "",
+      "change": "Since 4 December, when the earlier narrative argued that Syria would take on the Gulf's enemies but not its old patrons' loans, Damascus has said publicly that it rejects Iran's debts as the cost of the former regime's war. The join now runs wider: Lebanon's government and Hezbollah are in open dispute, Washington presses Baghdad to curb its ties with Tehran, and Iran is reported attacking tankers near Hormuz.",
+      "claim": "Syria has rejected Iran's claims for debts run up by the Assad government, Lebanon's justice minister has accused Hezbollah of implicating the Shia community in its fight with the state, and the US is pressing Baghdad to curb its ties with Tehran; in the same days tankers exploded near the Strait of Hormuz, Qatar asked Iran to stop attacking them, and the Houthis struck a Saudi gas plant and told people to leave a Riyadh tower. The governments where Iran spent money and fighters for four decades are each pulling away or being pulled away from it. What remains to Iran is the ability to damage shipping and Gulf energy, which reaches every fuel buyer rather than the governments it once relied on.",
+      "events": [
+        {
+          "label": "Syria rejects Iran's Assad-era debts",
+          "articleIds": [
+            "n-684ce5011ed469",
+            "n-10fd24c475a8ba",
+            "n-4b9e63d7ed882b"
+          ]
+        },
+        {
+          "label": "Lebanon's government confronts Hezbollah",
+          "articleIds": [
+            "n-4d2e29721feac3",
+            "n-2766ece517e762",
+            "n-6785559cfc9f7d"
+          ]
+        },
+        {
+          "label": "US presses Iraq over Iran ties",
+          "articleIds": [
+            "n-868c400240d0f1"
+          ]
+        },
+        {
+          "label": "Houthi strikes and threats against Saudi Arabia",
+          "articleIds": [
+            "n-05291a2def464f",
+            "n-ce0e743d50801f",
+            "n-e3ff9237b120c9"
+          ]
+        },
+        {
+          "label": "Tankers hit near Hormuz",
+          "articleIds": [
+            "n-ac0ec36f3f9773",
+            "n-1b42adf96d6862",
+            "n-590542f9f12102"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "ir-obs-1",
+          "kind": "observation",
+          "label": "The governments turning away",
+          "fragments": [
+            {
+              "id": "ir-f1",
+              "label": "Syria and the bill",
+              "text": "Al Jazeera in Qatar reported that Syria rejects Iranian debts, saying they financed the former regime's operations and helped destroy cities. BBC Arabic asked how much Syria owes Iran as the price of its support for Assad, and BBC Turkish, in the second year after Assad's fall, wrote that hope has given way to reality.",
+              "articleIds": [
+                "n-684ce5011ed469",
+                "n-10fd24c475a8ba",
+                "n-4b9e63d7ed882b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "ir-f2",
+              "label": "Beirut and Baghdad",
+              "text": "Masrawy in Egypt reported Lebanon's justice minister accusing Hezbollah of implicating the Shia community, DIE WELT described a power struggle between Hezbollah and the government, and Hezbollah denied calling its supporters to a general strike. Arab News explained why Iran needs Iraq as US pressure mounts on Baghdad to curb its ties with Tehran.",
+              "articleIds": [
+                "n-4d2e29721feac3",
+                "n-2766ece517e762",
+                "n-6785559cfc9f7d",
+                "n-868c400240d0f1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "ir-obs-2",
+          "kind": "observation",
+          "label": "Attacks at sea and in Saudi Arabia",
+          "fragments": [
+            {
+              "id": "ir-f3",
+              "label": "Tankers, a gas plant and a tower",
+              "text": "China's Yicai and Vietnam's An Ninh Thu Do reported Iran saying that two, then four, oil tankers exploded or caught fire near the Strait of Hormuz, and Kommersant that Qatar called on Iran to stop attacks on tankers. Walla in Israel reported an attack on a gas facility at Khamis Mushait in Saudi Arabia that injured four workers, Samaa in Pakistan the Saudi-led coalition's report of four hurt by a Houthi drone, and Observador in Portugal the Houthis' demand that an iconic Riyadh skyscraper be evacuated.",
+              "articleIds": [
+                "n-ac0ec36f3f9773",
+                "n-1b42adf96d6862",
+                "n-590542f9f12102",
+                "n-ce0e743d50801f",
+                "n-e3ff9237b120c9",
+                "n-05291a2def464f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "ir-int-1",
+          "kind": "interpretation",
+          "label": "Where Iran's reach now lies",
+          "fragments": [
+            {
+              "id": "ir-f4",
+              "label": "One actor, two kinds of place",
+              "text": "The join is one actor seen in two kinds of place. Where Iran built influence through governments, by lending to Damascus, arming a party inside Lebanon's state and working with Baghdad's, those governments are disputing the debt, confronting the party or being pressed to step back. Where it works through its own forces and the Houthis, it is still acting, against tankers and Saudi energy. The second kind of power needs no partner government's consent, which is why it is the part that remains.",
+              "articleIds": [
+                "n-684ce5011ed469",
+                "n-4d2e29721feac3",
+                "n-868c400240d0f1",
+                "n-ac0ec36f3f9773",
+                "n-ce0e743d50801f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "ir-f5",
+              "label": "Who carries the cost",
+              "text": "The debt Syria refuses was Iran's investment in an ally, and its loss falls on Iran. Attacks on tankers and gas plants fall on shippers, insurers and fuel buyers far from the region, which is why Qatar, a state that keeps working relations with Tehran, is the one asking in public for them to stop.",
+              "articleIds": [
+                "n-684ce5011ed469",
+                "n-590542f9f12102"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "oil-embargo-1973"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ir-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "ir-f6",
+              "label": "Separate causes, no single direction",
+              "text": "These events have separate causes. Syria's refusal follows Assad's fall in December 2024, a change of government that would have ended the alliance whatever Iran did. Lebanon's dispute is about Lebanese politics after the 2024 war with Israel, and the pressure on Baghdad is an American initiative. The Houthis choose their own targets and have fought Saudi Arabia since 2015 for Yemeni reasons, and the tanker explosions are reported by Iran without a stated cause, so calling them Iranian reach is an inference. What the events do not share is a direction: three are things done to Iran's position, and two are things done, possibly, by Iran or its allies.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "ASSASSINATION / WAR / REGIME CHANGE",
+          "text": "The decade opened with the US killing of Qassem Soleimani at Baghdad airport in January 2020, the commander who had run Iran's alliances across Iraq, Syria and Lebanon. Israel's war with Hezbollah in 2024 killed Hassan Nasrallah and much of its command, and on 8 December 2024 Assad fell to an offensive from Idlib, cutting Iran's land route to Lebanon; BBC Turkish marks the second anniversary today. In June 2025 Israel and Iran fought a twelve-day war that ended with American bombers striking Fordow. By these headlines a wider war followed in 2026, with a blockade and attacks on tankers. Throughout, the Houthis kept firing at shipping in the Red Sea after October 2023, showing that an armed ally with no state to lose could act when allied governments could not.",
+          "trajectoryIds": [
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "UPRISING / CIVIL WAR / CREDIT",
+          "text": "The Arab uprisings of 2011 made Syria Iran's largest commitment. As Assad's army weakened, Tehran sent Revolutionary Guard advisers, organised militias from Iraq, Afghanistan and Lebanon, and from 2013 opened credit lines for oil and goods, the debts BBC Arabic now tries to count and Damascus rejects. The 2015 nuclear agreement eased sanctions and the money available for this; the US withdrawal in 2018 tightened them again. In Yemen the Houthis took Sanaa in 2014 and a Saudi-led coalition intervened in 2015, beginning a war in which drones and missiles of Iranian design reached Saudi territory, most heavily at Abqaiq in September 2019. Iran's alliance in these years used two methods at once, subsidising friendly governments and arming groups outside them, and today's headlines show the first failing while the second continues.",
+          "trajectoryIds": [
+            "tahrir-2011",
+            "jcpoa-2015",
+            "abqaiq-2019"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "TAIF / INVASION / CORRIDOR",
+          "text": "The Taif agreement of 1989 ended Lebanon's civil war and disarmed its militias except Hezbollah, which kept its weapons as resistance to Israel's occupation of the south; that exception is what Lebanon's justice minister is now disputing, as Masrawy reports. Syrian troops stayed in Lebanon until 2005. The decisive change came in March 2003, when the US invasion of Iraq removed Saddam Hussein, Iran's main enemy, and brought to power Shia parties many of whose leaders had lived in exile in Iran. That gave Tehran a corridor from its border through Iraq and Syria to the Mediterranean. The pressure on Baghdad that Arab News describes today is Washington trying to close what its own invasion opened, twenty-three years later.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "REVOLUTION / ALLIANCE / OIL",
+          "text": "The Gulf's postwar order began with Roosevelt's meeting with Ibn Saud in February 1945, protection in exchange for oil. Iran's network dates from the 1979 revolution. Syria under Hafez al-Assad was the only major Arab state to back Iran in its war with Iraq from 1980, and in 1982 Revolutionary Guards in Lebanon's Bekaa Valley helped found Hezbollah. The 1973 oil embargo had already shown how a regional conflict becomes a price everyone pays, and the tanker war of 1984 to 1988 taught Iran that attacking Gulf shipping could pressure states it could not defeat. The Hormuz explosions reported from China and Vietnam repeat that method, while the alliance with Damascus that began in 1980 is now, by Al Jazeera's report, over.",
+          "trajectoryIds": [
+            "quincy-1945",
+            "tehran-1979",
+            "oil-embargo-1973"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261204T085629/syria-changes-sides",
+      "builds": "",
+      "articleIds": [
+        "n-684ce5011ed469",
+        "n-10fd24c475a8ba",
+        "n-4b9e63d7ed882b",
+        "n-4d2e29721feac3",
+        "n-2766ece517e762",
+        "n-6785559cfc9f7d",
+        "n-868c400240d0f1",
+        "n-ac0ec36f3f9773",
+        "n-1b42adf96d6862",
+        "n-590542f9f12102",
+        "n-ce0e743d50801f",
+        "n-e3ff9237b120c9",
+        "n-05291a2def464f"
+      ]
+    },
+    {
+      "id": "health-services-withdrawn",
+      "line": "For eleven days, health care has been cut by suspending wards and adding distance, and contested in courts and confidence votes.",
+      "kicker": "RATIONING / DISTANCE / ACCOUNTABILITY",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A hospital in Europe or the Americas suspends maternity or emergency services at night or at weekends, citing a shortage of staff.",
+          "by": "2026-12-29",
+          "because": "If care is being cut by suspension rather than closure, the winter peak should bring more suspensions elsewhere, not announced closures.",
+          "id": "20261208T215630-health-services-withdrawn-1"
+        },
+        {
+          "what": "A second regional government, hospital body or doctors' union takes a national health budget or funding cut to court.",
+          "by": "2027-01-05",
+          "because": "The join says the fight over cuts moves into courts and votes on ministers, so Emilia-Romagna's case should not stay alone.",
+          "id": "20261208T215630-health-services-withdrawn-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is England after 2010, when downgrades of maternity and emergency units were fought locally; in 2013 Lewisham's council and campaigners won in the High Court and the Court of Appeal against the health secretary's plan to downgrade Lewisham hospital's emergency department, but most other downgrades went ahead. Greece after 2010 is the other, where public health spending was cut under the bailouts and never restored, as the 7 December figure shows. The difference now is that the pattern appears in rich and middle-income systems at once, and shortages of staff matter as much as budgets.",
+        "paths": [
+          {
+            "name": "Suspensions spread, ministers survive",
+            "weight": "favoured",
+            "text": "Through the winter peak to March, more units in Europe and Latin America suspend services at night or at weekends for lack of staff, and health ministers survive confidence votes and inquiries. Courts move slowly. Favoured because suspensions need no budget vote and the political contests so far have ended in survival.",
+            "sign": "A health authority announces a temporary closure of a maternity or emergency unit over the holiday period."
+          },
+          {
+            "name": "Doctors and nurses strike",
+            "weight": "possible",
+            "text": "Doctors' or nurses' unions in Italy, Portugal or France strike over pay and staffing in January, turning a slow cut into a visible one. Italian doctors are already protesting, but health strikes need notice and minimum services, which delays them.",
+            "sign": "A national doctors' union announces a strike date over staffing or the health budget."
+          },
+          {
+            "name": "A court restores the money",
+            "weight": "unlikely",
+            "text": "Italy's Constitutional Court rules for Emilia-Romagna and requires health funding to be raised. Constitutional cases take many months, and courts rarely set spending levels themselves.",
+            "sign": "Italy's Constitutional Court sets a hearing date in Emilia-Romagna's health funding case."
+          }
+        ],
+        "decade": "Over ten years, with older populations and budgets that pay interest and pensions first, more public care is likely to be rationed by travel time, phone triage and waiting, and health ministers will be the officials most often voted on."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 28 November a Northern Irish hospital has suspended births, two Medellín clinics have run emergency and obstetrics wards at up to 250 per cent of capacity, the Gers has changed how emergency care is reached through the 15 number, an Italian region has taken the national budget to the Constitutional Court, Portugal's president has demanded answers on health and, today, Ireland's health minister survived a confidence motion. Across sixteen countries in eleven days, public care has been reduced less by closing hospitals than by suspending services, overloading wards and lengthening the journey to them. The argument then goes to judges and to votes on ministers, while the patient's longer drive or wait is settled before either decides.",
+      "events": [
+        {
+          "label": "Maternity and emergency care suspended or overloaded",
+          "articleIds": [
+            "n-03fd579e6f2c8a",
+            "n-51d3dbd943ceea",
+            "n-371d2af57f480f",
+            "n-b616b29d4470e4"
+          ]
+        },
+        {
+          "label": "Health funding fought in courts and parliaments",
+          "articleIds": [
+            "n-fb54a8fb8f52ec",
+            "n-6fd66275104d26",
+            "n-e5238688fe602b",
+            "n-c2a8546a74466d",
+            "n-a4305684ee9705",
+            "n-086f579cec02ea"
+          ]
+        },
+        {
+          "label": "Prevention money falls as infections rise",
+          "articleIds": [
+            "n-4880a85f1e379d",
+            "n-fbeed30ba40c30",
+            "n-6a20838eeeff9f"
+          ]
+        },
+        {
+          "label": "Patients dying short of care",
+          "articleIds": [
+            "n-421157f135ced7",
+            "n-17a4a5c1cef8ee",
+            "n-7d6cde0dd4b602"
+          ]
+        },
+        {
+          "label": "Health staff transferred or disciplined",
+          "articleIds": [
+            "n-69602d8bc6a31f",
+            "n-09ce4e60c730e1"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "hs-obs-1",
+          "kind": "observation",
+          "label": "Services suspended or stretched",
+          "fragments": [
+            {
+              "id": "hs-f1",
+              "label": "Births and emergencies",
+              "text": "On 28 November the BBC reported that a woman faced an hour's drive to give birth after Daisy Hill hospital in Northern Ireland suspended maternity services. On 2 December El Colombiano reported emergency and obstetrics wards at two Medellín clinics running at up to 250 per cent of capacity, and on 3 December L'Est Républicain asked readers whether shortages had pushed them to see doctors by video. Today La Dépêche explains what changes in emergency care in the Gers around calls to the 15 number.",
+              "articleIds": [
+                "n-03fd579e6f2c8a",
+                "n-51d3dbd943ceea",
+                "n-b616b29d4470e4",
+                "n-371d2af57f480f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "hs-f2",
+              "label": "Where patients died and staff were moved",
+              "text": "On 30 November Pulzo reported the last words of Kevin Acosta, a Colombian boy who died without his medication, and CBC a Canadian navy veteran whose family says mice crawled around his hospital room as he died. On 7 December dhakaToday described the struggle to survive at a Bangladeshi cancer hospital. The same day Okaz reported that Saudi health staff who refused transfer to the Health Holding company were dismissed, and on 30 November Al-Youm Al-Sabea reported a Sohag health director referring absent doctors for legal action.",
+              "articleIds": [
+                "n-421157f135ced7",
+                "n-17a4a5c1cef8ee",
+                "n-7d6cde0dd4b602",
+                "n-69602d8bc6a31f",
+                "n-09ce4e60c730e1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "hs-obs-2",
+          "kind": "observation",
+          "label": "Funding and prevention",
+          "fragments": [
+            {
+              "id": "hs-f3",
+              "label": "Cuts argued over in public",
+              "text": "On 28 November ANSA reported that Emilia-Romagna's president, De Pascale, was going to the Constitutional Court because the budget defunds health care. On 4 December Observador reported Portugal's president demanding immediate answers on health and parliament recalling the health minister to the INEM inquiry; on 6 December Meloni said she had already answered doctors protesting in the square; on 7 December iefimerida reported Greek public drug spending down 46 per cent between 2009 and 2024 while Europe's rose by 47.9 per cent. Today the BBC reports that Ireland's health minister survived a confidence motion.",
+              "articleIds": [
+                "n-fb54a8fb8f52ec",
+                "n-c2a8546a74466d",
+                "n-a4305684ee9705",
+                "n-6fd66275104d26",
+                "n-e5238688fe602b",
+                "n-086f579cec02ea"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "hs-f4",
+              "label": "Prevention thins",
+              "text": "On 2 December Al Jazeera reported HIV infections rising in several countries as prevention funding falls, and on 3 December Clarín carried UNICEF's alert over low and uneven vaccine coverage and a growing number of children with no doses at all. Today Excélsior reports that Mexico's syphilis cases this year already exceed those of 2025.",
+              "articleIds": [
+                "n-4880a85f1e379d",
+                "n-fbeed30ba40c30",
+                "n-6a20838eeeff9f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "hs-int-1",
+          "kind": "interpretation",
+          "label": "What eleven days show",
+          "fragments": [
+            {
+              "id": "hs-f5",
+              "label": "Cuts made by distance",
+              "text": "The join is a shape repeated across sixteen countries: care is withdrawn by suspending a ward, routing patients through a phone line, letting a ward run far over capacity or funding prevention less, rather than by closing a hospital outright. None of these requires a decision anyone votes on. The cost arrives as an hour's drive, a wait or an infection that shows up later in a statistic, which is why no single day's headlines make it look like a policy.",
+              "articleIds": [
+                "n-03fd579e6f2c8a",
+                "n-371d2af57f480f",
+                "n-51d3dbd943ceea",
+                "n-6a20838eeeff9f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "hs-f6",
+              "label": "Where the argument goes",
+              "text": "When the cuts are contested, the contest is about people in office: a region against the government in court, a president against a minister, a confidence motion in Dublin, an inquiry in Lisbon. The ministers have so far survived, and none of the headlines reports a suspended service reopened as a result. The question of who is to blame is answered faster than the question of what the service receives.",
+              "articleIds": [
+                "n-fb54a8fb8f52ec",
+                "n-086f579cec02ea",
+                "n-c2a8546a74466d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "hs-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "hs-f7",
+              "label": "A large beat, many causes",
+              "text": "Health service troubles are reported every day in every country, and collecting sixteen countries of them over eleven days may only show that health is a large beat. The causes differ: Daisy Hill and Medellín are about staff and demand, Greece and Italy about budgets, HIV and vaccination about aid and refusal, Saudi Arabia about turning hospitals into a company, Egypt about absent doctors. Some of today's headlines point the other way, such as a free vaccination day in Bogotá and free HIV tests in Campina Grande. What the events do not share is a decision to cut: several are shortages no government chose, and calling them withdrawal assigns an intent the headlines do not show.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "PANDEMIC / STAFFING / AID",
+          "text": "The pandemic of 2020 and 2021 left hospitals with long waiting lists and with staff who left, retired early or moved abroad, as richer systems recruited nurses and doctors trained in poorer ones. The inflation that followed raised pay claims and energy bills just as governments returned to deficit rules, so health budgets grew in cash and fell behind costs. In 2025 the United States dismantled USAID and cut global health funding, the background to the fall in HIV prevention money Al Jazeera reported on 2 December. Saudi Arabia moved its public hospitals into a state-owned Health Holding company as part of Vision 2030, the transfer that cost refusing staff their jobs. By these headlines, the same weeks brought a confidence motion against Ireland's health minister and a public intervention by Portugal's president, which suggests the costs of this decade are now reaching the people in charge.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / BAILOUTS / DRUG SPENDING",
+          "text": "The 2008 crisis made public debt the measure of good government in southern Europe. Greece's bailout memoranda from 2010 required cuts in public pharmaceutical spending, which by 2024 was 46 per cent below its 2009 level, the figure iefimerida reported on 7 December. Portugal's 2011 programme with the troika and Italy's spending reviews of the same years capped health budgets and froze hiring, which left the older workforce now retiring. Britain held NHS budgets nearly flat in real terms from 2010. Adam Tooze describes how a financial crisis became a decade of politics; in health it became a decade of deferred investment and postponed hiring. The suspended maternity unit in Northern Ireland and the Italian region in court against the budget sit at the end of that decade, after the crisis rules have been relaxed and the shortages they left have not.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "MARKETS / INSURERS / DEVOLUTION",
+          "text": "After 1989 many health systems were reorganised on market lines. Britain created an internal market in the NHS in 1991. Colombia's Law 100 of 1993 placed public cover under insurers, the EPS, whose disputes over payment lie behind cases like Kevin Acosta's death without medication, reported by Pulzo on 30 November. Italy devolved health to its regions through the 1990s and the constitutional reform of 2001, which is why Emilia-Romagna, not a patients' group, is the party taking the national budget to court. Coverage in Mexico, Egypt and Bangladesh widened in these years but stayed thin. James C. Scott warned that the view from above counts beds and budgets, not the hour's drive, and devolution made the government that counts and the people who drive answer to different elections.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "WELFARE STATE / UNIVERSALISM / PREVENTION",
+          "text": "Universal public health care is a postwar creation. Britain's NHS opened in July 1948, France built its Sécurité sociale from 1945, Italy founded its national health service in 1978, Portugal in 1979 and Greece in 1983, the last three soon after their return to democracy. The World Health Organization was founded in 1948, and the Alma-Ata declaration of 1978 made primary care and prevention the stated aim everywhere. Karl Polanyi, writing in 1944, argued that societies pull back from markets that threaten their livelihoods, and these services were a large part of that pulling back. Their promise was a hospital within reach. The suspended maternity unit at Daisy Hill and the confidence motion in Dublin show that promise being tested service by service, in systems built in the same thirty postwar years.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "great-transformation"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "health-services-withdrawn",
+      "built": {
+        "key": "health-services-withdrawn",
+        "subject": "Public health services suspended or underfunded, and regions and patients contesting it",
+        "firstSeen": "2026-11-28",
+        "days": 7
+      },
+      "articleIds": [
+        "n-03fd579e6f2c8a",
+        "n-51d3dbd943ceea",
+        "n-b616b29d4470e4",
+        "n-371d2af57f480f",
+        "n-421157f135ced7",
+        "n-17a4a5c1cef8ee",
+        "n-7d6cde0dd4b602",
+        "n-69602d8bc6a31f",
+        "n-09ce4e60c730e1",
+        "n-fb54a8fb8f52ec",
+        "n-c2a8546a74466d",
+        "n-a4305684ee9705",
+        "n-6fd66275104d26",
+        "n-e5238688fe602b",
+        "n-086f579cec02ea",
+        "n-4880a85f1e379d",
+        "n-fbeed30ba40c30",
+        "n-6a20838eeeff9f"
+      ]
+    }
+  ]
+}
