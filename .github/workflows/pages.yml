@@ -41,7 +41,7 @@ jobs:
     timeout-minutes: 40
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.first_deploy.outputs.page_url }}
     env:
       REFRESH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh) }}
       WANT_READINGS: ${{ (github.event_name == 'schedule' && vars.GENERATE_READINGS == 'true') || (github.event_name == 'workflow_dispatch' && inputs.readings) }}
@@ -146,8 +146,21 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # deploy-pages can miss an artifact finalised a moment earlier in the same
+      # job (actions/deploy-pages#451, fix #455 not yet released). Wait first.
+      - name: Let the artifact settle
+        run: sleep 20
       - name: Deploy
+        id: first_deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # if the first attempt still could not see the artifact, wait longer and try once more
+      - name: Wait before a second attempt
+        if: steps.first_deploy.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy (second attempt)
         id: deployment
+        if: steps.first_deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Summary
         if: always()
