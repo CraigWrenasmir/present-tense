@@ -1,14 +1,14 @@
 {
   "schemaVersion": 6,
-  "generatedAt": "2026-12-10T19:48:59Z",
-  "newsGeneratedAt": "2026-12-10T19:39:47Z",
+  "generatedAt": "2026-12-12T08:21:08Z",
+  "newsGeneratedAt": "2026-12-12T08:12:53Z",
   "method": "claude-api-batch",
   "model": "claude-opus-5-5",
   "promptVersion": "narrative-10",
-  "previousNewsGeneratedAt": "2026-12-08T21:56:30Z",
+  "previousNewsGeneratedAt": "2026-12-10T19:39:47Z",
   "usage": {
-    "input": 103062,
-    "output": 82483,
+    "input": 95987,
+    "output": 83856,
     "tier": "batch"
   },
   "notes": [
@@ -20,171 +20,19 @@
     "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
     "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
     "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
-    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+    "Books and trajectories appear only where they change how a fragment or a horizon reads.",
+    "One or more narratives in this edition were refused by the site's own rules (a tile line that listed its evidence or named a publisher, no stated firmness, no usable expectation or no favoured path ahead) and are not shown; the ids and reasons are kept in this file under 'refused'."
   ],
   "sourceArticles": [
     {
-      "id": "n-a72f89a5672d31",
-      "title": "Claims in Deceased People's Names Surge in US as AI Attacks Hit 17 State Unemployment Insurance Systems",
-      "titleEnglish": "Claims in Deceased People's Names Surge in US as AI Attacks Hit 17 State Unemployment Insurance Systems",
-      "url": "https://www.ibtimes.co.uk/ai-attacks-unemployment-systems-us-states-1837946",
-      "publisher": "International Business Times UK",
-      "publisherDomain": "ibtimes.co.uk",
-      "publishedAt": "2026-12-10T13:22:47Z",
-      "seenAt": "2026-12-10T13:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "United Kingdom",
-      "sourceCountryCode": "GB",
-      "sourceRegion": "Europe",
-      "sourceLat": 54,
-      "sourceLon": -2,
-      "language": "en"
-    },
-    {
-      "id": "n-65811d41149807",
-      "title": "Singapore's Changi Airport says data of 1.7 million passengers stolen in cyberattack",
-      "titleEnglish": "Singapore's Changi Airport says data of 1.7 million passengers stolen in cyberattack",
-      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/singapore039s-changi-airport-says-data-of-17-million-passengers-stolen-in-cyberattack",
-      "publisher": "The Star",
-      "publisherDomain": "thestar.com.my",
-      "publishedAt": "2026-12-10T18:17:00Z",
-      "seenAt": "2026-12-10T11:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Malaysia",
-      "sourceCountryCode": "MY",
-      "sourceRegion": "Asia",
-      "sourceLat": 4,
-      "sourceLon": 109,
-      "language": "en"
-    },
-    {
-      "id": "n-16d579dcd7425a",
-      "title": "Nestlé gehackt: gegevens van medewerkers en klanten",
-      "titleEnglish": "Nestlé Hacked: Data of Employees and Customers Leaked",
-      "url": "https://nieuws.nl/economie/nestle-bevestigt-dat-het-voedingsmiddelenbedrijf-is-gehackt",
-      "publisher": "Nieuws.nl",
-      "publisherDomain": "nieuws.nl",
-      "publishedAt": "2026-12-10T10:18:28Z",
-      "seenAt": "2026-12-10T11:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Netherlands",
-      "sourceCountryCode": "NL",
-      "sourceRegion": "Europe",
-      "sourceLat": 52,
-      "sourceLon": 5,
-      "language": "nl"
-    },
-    {
-      "id": "n-a4dd302be71fdd",
-      "title": "Binance-Hack: Wie Anleger ihre Bitcoin sicher aufbewahren",
-      "titleEnglish": "Binance hack: how investors can keep their Bitcoin safe",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/binance-hack-wie-anleger-ihre-bitcoin-sicher-aufbewahren/27541296.html",
-      "publisher": "handelsblatt.com",
-      "publisherDomain": "handelsblatt.com",
-      "publishedAt": "2026-12-10T16:13:00Z",
-      "seenAt": "2026-12-10T16:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Germany",
-      "sourceCountryCode": "DE",
-      "sourceRegion": "Europe",
-      "sourceLat": 51,
-      "sourceLon": 10,
-      "language": "de"
-    },
-    {
-      "id": "n-d185a1a61ae067",
-      "title": "UK Businesses Told To Act Immediately Over Critical Microsoft Website Software Flaw in ASP.NET",
-      "titleEnglish": "UK Businesses Told To Act Immediately Over Critical Microsoft Website Software Flaw in ASP.NET",
-      "url": "https://www.ibtimes.co.uk/ncsc-warns-uk-microsoft-web-server-flaw-1837959",
-      "publisher": "International Business Times UK",
-      "publisherDomain": "ibtimes.co.uk",
-      "publishedAt": "2026-12-10T13:29:56Z",
-      "seenAt": "2026-12-10T13:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "United Kingdom",
-      "sourceCountryCode": "GB",
-      "sourceRegion": "Europe",
-      "sourceLat": 54,
-      "sourceLon": -2,
-      "language": "en"
-    },
-    {
-      "id": "n-9828d6459da3c2",
-      "title": "Australian PM to meet with AI CEOs amid wave of cyberattacks",
-      "titleEnglish": "Australian PM to meet with AI CEOs amid wave of cyberattacks",
-      "url": "https://english.news.cn/asiapacific/20261210/62dab38ccd11403fad95dabc06fedb22/c.html",
-      "publisher": "english.news.cn",
-      "publisherDomain": "english.news.cn",
-      "publishedAt": "2026-12-10T04:32:00Z",
-      "seenAt": "2026-12-10T04:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "China",
-      "sourceCountryCode": "CN",
-      "sourceRegion": "Asia",
-      "sourceLat": 35,
-      "sourceLon": 104,
-      "language": "en"
-    },
-    {
-      "id": "n-5aeb40e77559cb",
-      "title": "'Godfather' of AI issues stark warning after swathe of cyber attacks",
-      "titleEnglish": "'Godfather' of AI issues stark warning after swathe of cyber attacks",
-      "url": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
-      "publisher": "abc.net.au",
-      "publisherDomain": "abc.net.au",
-      "publishedAt": "2026-12-10T07:02:33Z",
-      "seenAt": "2026-12-10T08:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Australia",
-      "sourceCountryCode": "AU",
-      "sourceRegion": "Oceania",
-      "sourceLat": -25,
-      "sourceLon": 134,
-      "language": "en"
-    },
-    {
-      "id": "n-ada3dd4d0ef1e7",
-      "title": "Cybersafety expert breaks down what wave of hacks means for you",
-      "titleEnglish": "Cybersafety expert breaks down what wave of hacks means for you",
-      "url": "https://www.smh.com.au/national/cybersafety-expert-breaks-down-what-wave-of-hacks-means-for-you-20261210-p61ljo.html",
-      "publisher": "The Sydney Morning Herald",
-      "publisherDomain": "smh.com.au",
-      "publishedAt": "2026-12-10T11:02:00Z",
-      "seenAt": "2026-12-10T11:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Australia",
-      "sourceCountryCode": "AU",
-      "sourceRegion": "Oceania",
-      "sourceLat": -25,
-      "sourceLon": 134,
-      "language": "en"
-    },
-    {
-      "id": "n-f980b7dee2cf13",
-      "title": "As cyber threats accelerate, are Australian businesses ready? - ABC listen",
-      "titleEnglish": "As cyber threats accelerate, are Australian businesses ready? - ABC listen",
-      "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/are-companies-doing-enough-to-prevent-cyber-attacks/107486982",
-      "publisher": "ABC listen",
-      "publisherDomain": "abc.net.au",
-      "publishedAt": "2026-12-10T09:30:00Z",
-      "seenAt": "2026-12-10T13:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Australia",
-      "sourceCountryCode": "AU",
-      "sourceRegion": "Oceania",
-      "sourceLat": -25,
-      "sourceLon": 134,
-      "language": "en"
-    },
-    {
-      "id": "n-3f995581a08fe4",
-      "title": "이 대통령 “철통같은 방어막 구축해야”…청와대, 국가사이버안보 4대 전략 수립",
-      "titleEnglish": "President Lee: \"We must build an ironclad defensive shield\"... Blue House drafts four major national cybersecurity strategies",
-      "url": "https://www.hani.co.kr/arti/politics/politics_general/1291513.html",
-      "publisher": "한겨레",
-      "publisherDomain": "hani.co.kr",
-      "publishedAt": "2026-12-10T13:02:00Z",
-      "seenAt": "2026-12-10T13:32:00Z",
+      "id": "n-026a2edaff91be",
+      "title": "美서 AI해킹 피해 잇달아…트럼프, 연방·주정부에 사이버보안 점검 지시",
+      "titleEnglish": "Successive AI hacking damage in US; Trump orders federal and state governments to check cybersecurity",
+      "url": "https://biz.heraldcorp.com/article/10967346",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-11T23:27:13Z",
+      "seenAt": "2026-12-11T23:32:00Z",
       "dateBasis": "published-or-first-seen",
       "sourceCountry": "South Korea",
       "sourceCountryCode": "KR",
@@ -194,575 +42,14 @@
       "language": "ko"
     },
     {
-      "id": "n-595076a6156ad7",
-      "title": "Uganda bolsters response to cyber threats to financial systems - CAJ News Africa",
-      "titleEnglish": "Uganda bolsters response to cyber threats to financial systems - CAJ News Africa",
-      "url": "https://cajnewsafrica.com/2026/12/10/uganda-bolsters-response-to-cyber-threats-to-financial-systems/",
-      "publisher": "CAJ News Africa - Setting Journalism Standards for Africa",
-      "publisherDomain": "cajnewsafrica.com",
-      "publishedAt": "2026-12-10T16:12:57Z",
-      "seenAt": "2026-12-10T16:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "South Africa",
-      "sourceCountryCode": "ZA",
-      "sourceRegion": "Africa",
-      "sourceLat": -30,
-      "sourceLon": 25,
-      "language": "en"
-    },
-    {
-      "id": "n-936eed70d2ff03",
-      "title": "Ottawa makes $6B investment in Canada's spy agency over next decade | CBC News",
-      "titleEnglish": "Ottawa makes $6B investment in Canada's spy agency over next decade | CBC News",
-      "url": "https://www.cbc.ca/news/politics/ottawa-makes-6b-investment-in-canada-s-spy-agency-over-next-decade-9.7411098",
-      "publisher": "CBC",
-      "publisherDomain": "cbc.ca",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Canada",
-      "sourceCountryCode": "CA",
-      "sourceRegion": "North America",
-      "sourceLat": 56,
-      "sourceLon": -106,
-      "language": "en"
-    },
-    {
-      "id": "n-be66f30b3a1e90",
-      "title": "Canada plans to boost foreign intelligence capability amid US strains",
-      "titleEnglish": "Canada plans to boost foreign intelligence capability amid US strains",
-      "url": "https://bdnews24.com/world/dqhjc8v2na",
-      "publisher": "bdnews24.com",
-      "publisherDomain": "bdnews24.com",
-      "publishedAt": "2026-12-10T17:43:57Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Bangladesh",
-      "sourceCountryCode": "BD",
-      "sourceRegion": "Asia",
-      "sourceLat": 24,
-      "sourceLon": 90,
-      "language": "en"
-    },
-    {
-      "id": "n-750dbc5f12680e",
-      "title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-      "titleEnglish": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
-      "url": "https://www.rnz.co.nz/news/world/3159913/anthropic-ceo-dario-amodei-named-time-s-person-of-the-year",
-      "publisher": "RNZ",
-      "publisherDomain": "rnz.co.nz",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "New Zealand",
-      "sourceCountryCode": "NZ",
-      "sourceRegion": "Oceania",
-      "sourceLat": -41,
-      "sourceLon": 174,
-      "language": "en"
-    },
-    {
-      "id": "n-b0763460824b65",
-      "title": "\"تايم\" الأمريكية تختار رئيس \"أنثروبيك\" شخصية عام 2026",
-      "titleEnglish": "US magazine Time names Anthropic's chief executive Person of the Year 2026",
-      "url": "https://www.aljazeera.net/news/2026/12/10/%D8%AA%D8%A7%D9%8A%D9%85-%D8%AA%D8%AE%D8%AA%D8%A7%D8%B1-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D9%86%D8%AB%D8%B1%D9%88%D8%A8%D9%8A%D9%83-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
-      "publisher": "الجزيرة نت",
-      "publisherDomain": "aljazeera.net",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Qatar",
-      "sourceCountryCode": "QA",
-      "sourceRegion": "Middle East",
-      "sourceLat": 25.3,
-      "sourceLon": 51.2,
-      "language": "ar"
-    },
-    {
-      "id": "n-6b3c1aee8e778a",
-      "title": "Time har utsett Dario Amodei till årets person",
-      "titleEnglish": "Time names Dario Amodei Person of the Year",
-      "url": "https://yle.fi/a/7-10110283",
-      "publisher": "Svenska Yle",
-      "publisherDomain": "yle.fi",
-      "publishedAt": "2026-12-10T15:25:50Z",
-      "seenAt": "2026-12-10T16:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Finland",
-      "sourceCountryCode": "FI",
-      "sourceRegion": "Europe",
-      "sourceLat": 64,
-      "sourceLon": 26,
-      "language": "sv"
-    },
-    {
-      "id": "n-366f6a880a509e",
-      "title": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
-      "titleEnglish": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
-      "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about",
-      "publisher": "Al Jazeera",
-      "publisherDomain": "aljazeera.com",
-      "publishedAt": "2026-12-10T10:32:00Z",
-      "seenAt": "2026-12-10T10:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Qatar",
-      "sourceCountryCode": "QA",
-      "sourceRegion": "Middle East",
-      "sourceLat": 25.3,
-      "sourceLon": 51.2,
-      "language": "en"
-    },
-    {
-      "id": "n-fa399805349623",
-      "title": "محمد شردي: مصر تتحمل مليار جنيه يوميًا لدعم البترول وتحريك الأسعار فرضته أزمة عالمية - اليوم السابع",
-      "titleEnglish": "Mohamed Shardi: Egypt bears EGP 1 billion daily to subsidise petroleum; price moves were imposed by a global crisis - Al-Youm Al-Sabaa",
-      "url": "https://www.youm7.com/story/2026/12/10/%D9%85%D8%AD%D9%85%D8%AF-%D8%B4%D8%B1%D8%AF%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AA%D8%AD%D9%85%D9%84-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%8A%D9%88%D9%85%D9%8A%D9%8B%D8%A7-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%A8%D8%AA%D8%B1%D9%88%D9%84-%D9%88%D8%AA%D8%AD%D8%B1%D9%8A%D9%83/7650947",
-      "publisher": "اليوم السابع",
-      "publisherDomain": "youm7.com",
-      "publishedAt": "2026-12-10T20:26:25Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Egypt",
-      "sourceCountryCode": "EG",
-      "sourceRegion": "Africa",
-      "sourceLat": 27,
-      "sourceLon": 30,
-      "language": "ar"
-    },
-    {
-      "id": "n-ebef9a112fdd22",
-      "title": "متحدث الوزراء: الدولة تحملت 470 مليار جنيه لدعم الطاقة فقط منذ يوليو الماضي - اليوم السابع",
-      "titleEnglish": "Cabinet spokesperson: the state has spent EGP 470 billion on energy subsidies since last July alone - Al-Youm Al-Sabaa",
-      "url": "https://www.youm7.com/story/2026/12/10/%D9%85%D8%AA%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%AA%D8%AD%D9%85%D9%84%D8%AA-470-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AC%D9%86%D9%8A%D9%87-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%81%D9%82%D8%B7/7650948",
-      "publisher": "اليوم السابع",
-      "publisherDomain": "youm7.com",
-      "publishedAt": "2026-12-10T20:28:35Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Egypt",
-      "sourceCountryCode": "EG",
-      "sourceRegion": "Africa",
-      "sourceLat": 27,
-      "sourceLon": 30,
-      "language": "ar"
-    },
-    {
-      "id": "n-a1a7e90b99e278",
-      "title": "«تجنبنا بدائل أكثر صعوبة».. وزير الدولة للإعلام يكشف أسباب تحريك أسعار الوقود - الوطن",
-      "titleEnglish": "\"We avoided harder alternatives\"... Minister of State for Information explains reasons for fuel price changes - Al Watan",
-      "url": "https://www.elwatannews.com/news/details/8414118",
-      "publisher": "الوطن",
-      "publisherDomain": "elwatannews.com",
-      "publishedAt": "2026-12-10T12:55:13Z",
-      "seenAt": "2026-12-10T11:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Egypt",
-      "sourceCountryCode": "EG",
-      "sourceRegion": "Africa",
-      "sourceLat": 27,
-      "sourceLon": 30,
-      "language": "ar"
-    },
-    {
-      "id": "n-97dc2db346a575",
-      "title": "ضياء رشوان: الحديث عن الظروف العالمية ليس تبريرًا للأوضاع وإنما توضيح لجزء كبير من الحقيقة - الوطن",
-      "titleEnglish": "Diaa Rashwan: talk of global conditions is not a justification for the situation but a clarification of a large part of the truth - Al Watan",
-      "url": "https://www.elwatannews.com/news/details/8414110",
-      "publisher": "الوطن",
-      "publisherDomain": "elwatannews.com",
-      "publishedAt": "2026-12-10T12:48:07Z",
-      "seenAt": "2026-12-10T11:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Egypt",
-      "sourceCountryCode": "EG",
-      "sourceRegion": "Africa",
-      "sourceLat": 27,
-      "sourceLon": 30,
-      "language": "ar"
-    },
-    {
-      "id": "n-1c945c83434449",
-      "title": "বাণিজ্যিক ব্যাংকে নগদ ডলার কমে সোয়া ৩ কোটি, বিদেশি সম্পদ ৩ বিলিয়নের নিচে",
-      "titleEnglish": "Cash dollars in commercial banks fall by 3.25 crore, foreign assets below 3 billion",
-      "url": "https://bangla.bdnews24.com/business/5ur4cq15wj",
-      "publisher": "bdnews24.com",
-      "publisherDomain": "bangla.bdnews24.com",
-      "publishedAt": "2026-12-10T18:02:48Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Bangladesh",
-      "sourceCountryCode": "BD",
-      "sourceRegion": "Asia",
-      "sourceLat": 24,
-      "sourceLon": 90,
-      "language": "bn"
-    },
-    {
-      "id": "n-135f34a46bc8f6",
-      "title": "Single-burner gas connections to be phased out",
-      "titleEnglish": "Single-burner gas connections to be phased out",
-      "url": "https://www.thedailystar.net/news/power-and-energy/news/single-burner-gas-connections-be-phased-out-4357636",
-      "publisher": "The Daily Star",
-      "publisherDomain": "thedailystar.net",
-      "publishedAt": "2026-12-10T16:32:00Z",
-      "seenAt": "2026-12-10T16:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Bangladesh",
-      "sourceCountryCode": "BD",
-      "sourceRegion": "Asia",
-      "sourceLat": 24,
-      "sourceLon": 90,
-      "language": "en"
-    },
-    {
-      "id": "n-6d1b3a0a24cd1a",
-      "title": "Malawi steps up efforts to tackle fuel shortages - Channel Africa",
-      "titleEnglish": "Malawi steps up efforts to tackle fuel shortages - Channel Africa",
-      "url": "https://www.channelafrica.co.za/channelafrica/news/malawi-steps-up-efforts-to-tackle-fuel-shortages/",
-      "publisher": "Channel Africa",
-      "publisherDomain": "channelafrica.co.za",
-      "publishedAt": "2026-12-10T08:02:00Z",
-      "seenAt": "2026-12-10T08:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "South Africa",
-      "sourceCountryCode": "ZA",
-      "sourceRegion": "Africa",
-      "sourceLat": -30,
-      "sourceLon": 25,
-      "language": "en"
-    },
-    {
-      "id": "n-364441d5ba44de",
-      "title": "Saudi Arabia provides $150m fuel grant to support power supplies in Yemen",
-      "titleEnglish": "Saudi Arabia provides $150m fuel grant to support power supplies in Yemen",
-      "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-provides-150m-fuel-grant-to-support-power-supplies-in-yemen-3016006",
-      "publisher": "arabnews.com",
-      "publisherDomain": "arabnews.com",
-      "publishedAt": "2026-12-10T18:14:35Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Saudi Arabia",
-      "sourceCountryCode": "SA",
-      "sourceRegion": "Middle East",
-      "sourceLat": 24,
-      "sourceLon": 45,
-      "language": "en"
-    },
-    {
-      "id": "n-5488834b4f5246",
-      "title": "Atiku playing politics with subsidy restoration - Kwankwaso",
-      "titleEnglish": "Atiku playing politics with subsidy restoration - Kwankwaso",
-      "url": "https://dailypost.ng/2026/12/10/atiku-playing-politics-with-subsidy-restoration-kwankwaso/",
-      "publisher": "Daily Post Nigeria",
-      "publisherDomain": "dailypost.ng",
-      "publishedAt": "2026-12-10T17:47:51Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Nigeria",
-      "sourceCountryCode": "NG",
-      "sourceRegion": "Africa",
-      "sourceLat": 9,
-      "sourceLon": 8,
-      "language": "en"
-    },
-    {
-      "id": "n-5e7e33fc5ad681",
-      "title": "هل تتراجع أسعار النفط بعد زيادة المخزونات الأمريكية والعالمية؟ | مصراوي",
-      "titleEnglish": "Will oil prices fall after the rise in US and global inventories? | Masrawy",
-      "url": "https://www.masrawy.com/news/news_economy/details/2026/12/10/3092141/%D9%87%D9%84-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A8%D8%B9%D8%AF-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%B2%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-",
-      "publisher": "مصراوي.كوم",
-      "publisherDomain": "masrawy.com",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Egypt",
-      "sourceCountryCode": "EG",
-      "sourceRegion": "Africa",
-      "sourceLat": 27,
-      "sourceLon": 30,
-      "language": "ar"
-    },
-    {
-      "id": "n-8704003ba51972",
-      "title": "Global temperatures exceed 2 degrees for first time on record",
-      "titleEnglish": "Global temperatures exceed 2 degrees for first time on record",
-      "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
-      "publisher": "Al Jazeera",
-      "publisherDomain": "aljazeera.com",
-      "publishedAt": "2026-12-10T10:32:00Z",
-      "seenAt": "2026-12-10T10:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Qatar",
-      "sourceCountryCode": "QA",
-      "sourceRegion": "Middle East",
-      "sourceLat": 25.3,
-      "sourceLon": 51.2,
-      "language": "en"
-    },
-    {
-      "id": "n-d3f14efb16dc47",
-      "title": "Urgent: November 2026 marks 1st month with global temperature over 2 degrees above preindustrial levels -- EU climate monitor",
-      "titleEnglish": "Urgent: November 2026 marks 1st month with global temperature over 2 degrees above preindustrial levels -- EU climate monitor",
-      "url": "https://english.news.cn/20261210/527f06ab650d4dfe8d02d7b0b83f34b2/c.html",
-      "publisher": "english.news.cn",
-      "publisherDomain": "english.news.cn",
-      "publishedAt": "2026-12-10T04:32:00Z",
-      "seenAt": "2026-12-10T04:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "China",
-      "sourceCountryCode": "CN",
-      "sourceRegion": "Asia",
-      "sourceLat": 35,
-      "sourceLon": 104,
-      "language": "en"
-    },
-    {
-      "id": "n-f6dc072655917f",
-      "title": "November 2026 marks 1st month with global temperature over 2 degrees above preindustrial levels -- EU climate monitor",
-      "titleEnglish": "November 2026 marks 1st month with global temperature over 2 degrees above preindustrial levels -- EU climate monitor",
-      "url": "https://english.news.cn/europe/20261210/939d61af59804b9d98259aa17e7975ff/c.html",
-      "publisher": "english.news.cn",
-      "publisherDomain": "english.news.cn",
-      "publishedAt": "2026-12-10T04:32:00Z",
-      "seenAt": "2026-12-10T04:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "China",
-      "sourceCountryCode": "CN",
-      "sourceRegion": "Asia",
-      "sourceLat": 35,
-      "sourceLon": 104,
-      "language": "en"
-    },
-    {
-      "id": "n-477f2fd6083c5a",
-      "title": "2027 'very likely' to be hottest on record by a 'large margin'",
-      "titleEnglish": "2027 'very likely' to be hottest on record by a 'large margin'",
-      "url": "https://www.nzherald.co.nz/world/2027-very-likely-to-be-hottest-on-record-uk-weather-agency/FQPLO7QIYVG2ZLVA6VU2SQCIWA/",
-      "publisher": "NZ Herald",
-      "publisherDomain": "nzherald.co.nz",
-      "publishedAt": "2026-12-10T10:32:00Z",
-      "seenAt": "2026-12-10T10:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "New Zealand",
-      "sourceCountryCode": "NZ",
-      "sourceRegion": "Oceania",
-      "sourceLat": -41,
-      "sourceLon": 174,
-      "language": "en"
-    },
-    {
-      "id": "n-d7cad25af5595a",
-      "title": "\"Prête\" à la reprise des négociations de paix en Ukraine, la France \"regrette que la Russie continue de se dérober\", selon Emmanuel Macron",
-      "titleEnglish": "\"Ready\" to resume peace negotiations in Ukraine, France \"regrets that Russia continues to evade\", according to Emmanuel Macron",
-      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/prete-a-la-reprise-des-negociations-de-paix-en-ukraine-la-france-regrette-que-la-russie-continue-de-se-derober-selon-emmanuel-macron_8324031.html",
-      "publisher": "franceinfo",
-      "publisherDomain": "franceinfo.fr",
-      "publishedAt": "2026-12-10T18:19:53Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "France",
-      "sourceCountryCode": "FR",
-      "sourceRegion": "Europe",
-      "sourceLat": 46,
-      "sourceLon": 2,
-      "language": "fr"
-    },
-    {
-      "id": "n-2ebe8cefd2c637",
-      "title": "鹿児島市で12月に初の「夏日」…観測開始から140年超で最高",
-      "titleEnglish": "Kagoshima City records first 'summer day' in December, highest since observations began over 140 years ago",
-      "url": "https://373news.com/news/local/detail/243898/",
-      "publisher": "南日本新聞デジタル",
-      "publisherDomain": "373news.com",
-      "publishedAt": "2026-12-07T12:02:00Z",
-      "seenAt": "2026-12-07T12:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Japan",
-      "sourceCountryCode": "JP",
-      "sourceRegion": "Asia",
-      "sourceLat": 36,
-      "sourceLon": 138,
-      "language": "ja"
-    },
-    {
-      "id": "n-321123a4b5ce1d",
-      "title": "熊本・甲佐町で夏日に迫る24・9度 熊本県内、6日は季節外れの大雨おそれ",
-      "titleEnglish": "Kumamoto's Kōsa Town approaches 24.9 degrees in summer-like heat; heavy rain feared in Kumamoto Prefecture on the 6th, out of season",
-      "url": "https://www.47news.jp/15335343.html",
-      "publisher": "47NEWS",
-      "publisherDomain": "47news.jp",
-      "publishedAt": "2026-12-05T10:02:00Z",
-      "seenAt": "2026-12-05T10:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Japan",
-      "sourceCountryCode": "JP",
-      "sourceRegion": "Asia",
-      "sourceLat": 36,
-      "sourceLon": 138,
-      "language": "ja"
-    },
-    {
-      "id": "n-9945dfd2e333c9",
-      "title": "Τεράστιο το κόστος από τα ακράια καιρικά φαινόμενα στην ΕΕ -Περίπου 110 δισ. ευρώ μόνο το 2026 σύμφωνα με μελέτη - iefimerida.gr",
-      "titleEnglish": "Huge cost of extreme weather in the EU - About 110 billion euros in 2026 alone, according to a study - iefimerida.gr",
-      "url": "https://www.iefimerida.gr/oikonomia/kostos-apo-ta-akraia-kairika-fainomena-stin-ee",
-      "publisher": "iefimerida.gr",
-      "publisherDomain": "iefimerida.gr",
-      "publishedAt": "2026-12-03T20:37:16Z",
-      "seenAt": "2026-12-03T20:47:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Greece",
-      "sourceCountryCode": "GR",
-      "sourceRegion": "Europe",
-      "sourceLat": 39,
-      "sourceLon": 23,
-      "language": "el"
-    },
-    {
-      "id": "n-af201db7f0a34b",
-      "title": "Ευρώπη: Υψηλότατο το κόστος από τις ακραίες καιρικές συνθήκες του 2026 - Ξεπερνά τα 110 δισ. ευρώ",
-      "titleEnglish": "Europe: Extremely high cost of the 2026 extreme weather - Exceeds 110 billion euros",
-      "url": "https://www.efsyn.gr/periballon/1523246/eyropi-ypsilotato-to-kostos-apo-tis-akraies-kairikes-synthikes-toy-2026-xeperna-ta-110-dis-eyro/",
-      "publisher": "Η Εφημερίδα των Συντακτών",
-      "publisherDomain": "efsyn.gr",
-      "publishedAt": "2026-12-03T20:32:27Z",
-      "seenAt": "2026-12-03T20:47:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Greece",
-      "sourceCountryCode": "GR",
-      "sourceRegion": "Europe",
-      "sourceLat": 39,
-      "sourceLon": 23,
-      "language": "el"
-    },
-    {
-      "id": "n-6362dc7d83a0d0",
-      "title": "Les crédits des Monuments nationaux vont augmenter jusqu'à 12 millions d'euros par an d'ici 2029 pour s'adapter au changement climatique",
-      "titleEnglish": "National Monuments funding to rise by up to 12 million euros a year by 2029 to adapt to climate change",
-      "url": "https://www.franceinfo.fr/environnement/crise-climatique/les-credits-des-monuments-nationaux-vont-augmenter-jusqu-a-12-millions-d-euros-par-an-d-ici-2029-pour-s-adapter-au-changement-climatique_8313300.html",
-      "publisher": "franceinfo",
-      "publisherDomain": "franceinfo.fr",
-      "publishedAt": "2026-12-03T20:45:51Z",
-      "seenAt": "2026-12-03T23:47:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "France",
-      "sourceCountryCode": "FR",
-      "sourceRegion": "Europe",
-      "sourceLat": 46,
-      "sourceLon": 2,
-      "language": "fr"
-    },
-    {
-      "id": "n-47cb3f804eb7ba",
-      "title": "UN raises 2027 aid appeal to $37bn as Ebola, El Niño fuel needs",
-      "titleEnglish": "UN raises 2027 aid appeal to $37bn as Ebola, El Niño fuel needs",
-      "url": "https://www.businessday.co.za/news/2026-12-07-un-raises-2027-aid-appeal-to-37bn-as-ebola-el-nino-fuel-needs/",
-      "publisher": "Business Day",
-      "publisherDomain": "businessday.co.za",
-      "publishedAt": "2026-12-07T09:02:00Z",
-      "seenAt": "2026-12-07T09:02:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "South Africa",
-      "sourceCountryCode": "ZA",
-      "sourceRegion": "Africa",
-      "sourceLat": -30,
-      "sourceLon": 25,
-      "language": "en"
-    },
-    {
-      "id": "n-ad5bcc2c51aec6",
-      "title": "جنوب السودان.. 8 مناطق مهددة بالمجاعة في 2027",
-      "titleEnglish": "South Sudan: 8 areas threatened with famine in 2027",
-      "url": "https://www.aljazeera.net/news/2026/12/10/%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-8-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D9%87%D8%AF%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-2027",
-      "publisher": "الجزيرة نت",
-      "publisherDomain": "aljazeera.net",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Qatar",
-      "sourceCountryCode": "QA",
-      "sourceRegion": "Middle East",
-      "sourceLat": 25.3,
-      "sourceLon": 51.2,
-      "language": "ar"
-    },
-    {
-      "id": "n-f573ba5d8988ad",
-      "title": "El Niño: anticipan que el fenómeno más intenso se prolongará en 2027",
-      "titleEnglish": "El Niño: the most intense phenomenon is expected to last into 2027",
-      "url": "https://www.lv12.com.ar/el-nino/el-nino-anticipan-que-el-fenomeno-mas-intenso-se-prolongara-2027-n207748",
-      "publisher": "www.lv12.com.ar",
-      "publisherDomain": "lv12.com.ar",
-      "publishedAt": "2026-12-08T15:47:00Z",
-      "seenAt": "2026-12-08T15:47:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Argentina",
-      "sourceCountryCode": "AR",
-      "sourceRegion": "Latin America",
-      "sourceLat": -35,
-      "sourceLon": -64,
-      "language": "es"
-    },
-    {
-      "id": "n-12b82b3e9b0e7b",
-      "title": "El Niño's threat to milk output",
-      "titleEnglish": "El Niño's threat to milk output",
-      "url": "https://www.nzherald.co.nz/the-country/news/el-nino-could-cut-dairy-production-by-about-16-million-kg-of-milk-solids/TXPQJWSIRNBXHBTUTDG5W76UXQ/",
-      "publisher": "NZ Herald",
-      "publisherDomain": "nzherald.co.nz",
-      "publishedAt": "2026-12-08T21:47:00Z",
-      "seenAt": "2026-12-08T21:47:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "New Zealand",
-      "sourceCountryCode": "NZ",
-      "sourceRegion": "Oceania",
-      "sourceLat": -41,
-      "sourceLon": 174,
-      "language": "en"
-    },
-    {
-      "id": "n-ebbb58d085fad4",
-      "title": "Live: Fire, floods as winds linger as homes destroyed in Canterbury and Hawke's Bay",
-      "titleEnglish": "Live: Fire, floods as winds linger as homes destroyed in Canterbury and Hawke's Bay",
-      "url": "https://www.rnz.co.nz/news/weather/3159099/live-fire-floods-as-winds-linger-as-homes-destroyed-in-canterbury-and-hawke-s-bay",
-      "publisher": "RNZ",
-      "publisherDomain": "rnz.co.nz",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "New Zealand",
-      "sourceCountryCode": "NZ",
-      "sourceRegion": "Oceania",
-      "sourceLat": -41,
-      "sourceLon": 174,
-      "language": "en"
-    },
-    {
-      "id": "n-eb1f092f7847be",
-      "title": "Gia Lai chuyển mục đích sử dụng hơn 1ha rừng để xử lý sạt lở núi Một",
-      "titleEnglish": "Gia Lai changes land use of more than 1 hectare of forest to deal with landslides at Mot mountain",
-      "url": "https://dantri.com.vn/thoi-su/gia-lai-chuyen-muc-dich-su-dung-hon-1ha-rung-de-xu-ly-sat-lo-nui-mot-20261210203207565.htm",
-      "publisher": "Báo điện tử Dân trí",
-      "publisherDomain": "dantri.com.vn",
-      "publishedAt": "2026-12-10T16:32:00Z",
-      "seenAt": "2026-12-10T16:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Vietnam",
-      "sourceCountryCode": "VN",
-      "sourceRegion": "Asia",
-      "sourceLat": 16,
-      "sourceLon": 107,
-      "language": "vi"
-    },
-    {
-      "id": "n-da31072694f079",
-      "title": "Barra do Piraí decreta emergência após 53 ocorrências de chuva | G1",
-      "titleEnglish": "Barra do Piraí declares emergency after 53 rain incidents | G1",
-      "url": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/05/barra-do-pirai-decreta-emergencia-apos-53-ocorrencias-causadas-pela-chuva.ghtml",
-      "publisher": "G1",
-      "publisherDomain": "g1.globo.com",
-      "publishedAt": "2026-12-05T13:02:00Z",
-      "seenAt": "2026-12-05T13:02:00Z",
+      "id": "n-3e6fcf68322ca6",
+      "title": "Trump propõe troca de sistemas obsoletos em esforço para fortalecer segurança cibernética - Diário do Grande ABC",
+      "titleEnglish": "Trump proposes replacing obsolete systems in effort to strengthen cybersecurity - Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4373902/trump-propoe-troca-de-sistemas-obsoletos-em-esforco-para-fortalecer-seguranca-cibernetica",
+      "publisher": "Jornal Diário do Grande ABC",
+      "publisherDomain": "dgabc.com.br",
+      "publishedAt": "2026-12-11T20:06:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
       "dateBasis": "published-or-first-seen",
       "sourceCountry": "Brazil",
       "sourceCountryCode": "BR",
@@ -772,201 +59,65 @@
       "language": "pt"
     },
     {
-      "id": "n-d6e2436533393c",
-      "title": "نتنياهو يهاجم آيزنكوت: أغلبيتك في الكنيست مرهونة بالأحزاب العربية | مصراوي",
-      "titleEnglish": "Netanyahu attacks Eisenkot: your majority in the Knesset depends on the Arab parties | Masrawy",
-      "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/10/3092200/%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D8%BA%D9%84%D8%A8%D9%8A%D8%AA%D9%83-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D9%85%D8%B1%D9%87%D9%88%D9%86%D8%A9-%D8%A8%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9",
-      "publisher": "مصراوي.كوم",
-      "publisherDomain": "masrawy.com",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
+      "id": "n-bdbae1bba6c751",
+      "title": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare? | CBC News",
+      "titleEnglish": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare? | CBC News",
+      "url": "https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
       "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Egypt",
-      "sourceCountryCode": "EG",
-      "sourceRegion": "Africa",
-      "sourceLat": 27,
-      "sourceLon": 30,
-      "language": "ar"
-    },
-    {
-      "id": "n-1272f8709fb77b",
-      "title": "Netanjahun puhe parlamentissa venyi yliajalle – väitti Eisenkotin hallituksen tuhoavan Israelin",
-      "titleEnglish": "Netanyahu's speech in parliament overran – claimed Eisenkot's government would destroy Israel",
-      "url": "https://www.lansi-savo.fi/uutissuomalainen/10033314",
-      "publisher": "Länsi-Savo",
-      "publisherDomain": "lansi-savo.fi",
-      "publishedAt": "2026-12-10T18:03:53Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Finland",
-      "sourceCountryCode": "FI",
-      "sourceRegion": "Europe",
-      "sourceLat": 64,
-      "sourceLon": 26,
-      "language": "fi"
-    },
-    {
-      "id": "n-4ce9521f9d58c6",
-      "title": "الطيبي سننهي عهد نتنياهو الليلة",
-      "titleEnglish": "Tibi: we will end Netanyahu's era tonight",
-      "url": "https://alanbatnews.net/article/487802",
-      "publisher": "الأنباط",
-      "publisherDomain": "alanbatnews.net",
-      "publishedAt": "2026-12-10T16:34:07Z",
-      "seenAt": "2026-12-10T16:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Jordan",
-      "sourceCountryCode": "JO",
-      "sourceRegion": "Middle East",
-      "sourceLat": 31,
-      "sourceLon": 36,
-      "language": "ar"
-    },
-    {
-      "id": "n-09f4d98d262a42",
-      "title": "خُمس سكان إسرائيل ومفتاح حكومتها.. كيف تعاظم نفوذ فلسطينيي الداخل؟",
-      "titleEnglish": "A fifth of Israel's population and the key to its government: how the influence of Palestinians inside Israel has grown?",
-      "url": "https://www.aljazeera.net/politics/2026/12/10/%D8%AE%D9%85%D8%B3-%D8%B3%D9%83%D8%A7%D9%86-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%88%D9%85%D9%81%D8%AA%D8%A7%D8%AD-%D8%AD%D9%83%D9%88%D9%85%D8%AA%D9%87%D8%A7-%D9%83%D9%8A%D9%81",
-      "publisher": "الجزيرة نت",
-      "publisherDomain": "aljazeera.net",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Qatar",
-      "sourceCountryCode": "QA",
-      "sourceRegion": "Middle East",
-      "sourceLat": 25.3,
-      "sourceLon": 51.2,
-      "language": "ar"
-    },
-    {
-      "id": "n-60b0bced0985f1",
-      "title": "Naftali Bennett announces opposition to Eisenkot's government ahead of swearing-in | The Jerusalem Post",
-      "titleEnglish": "Naftali Bennett announces opposition to Eisenkot's government ahead of swearing-in | The Jerusalem Post",
-      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917737",
-      "publisher": "The Jerusalem Post | JPost.com",
-      "publisherDomain": "jpost.com",
-      "publishedAt": "2026-12-10T10:32:00Z",
-      "seenAt": "2026-12-10T10:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Israel",
-      "sourceCountryCode": "IL",
-      "sourceRegion": "Middle East",
-      "sourceLat": 31.5,
-      "sourceLon": 35,
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
       "language": "en"
     },
     {
-      "id": "n-79782efdd17e0a",
-      "title": "بينيت: أنا خارج ائتلاف آيزنكوت لكنني لست معارضا لها | مصراوي",
-      "titleEnglish": "Bennett: I am outside Eisenkot's coalition, but I am not opposed to it | Masrawy",
-      "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/10/3092208/%D8%A8%D9%8A%D9%86%D9%8A%D8%AA-%D8%A3%D9%86%D8%A7-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%A6%D8%AA%D9%84%D8%A7%D9%81-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%84%D9%83%D9%86%D9%86%D9%8A-%D9%84%D8%B3%D8%AA-%D9%85%D8%B9%D8%A7%D8%B1%D8%B6%D8%A7-%D9%84%D9%87%D8%A7",
-      "publisher": "مصراوي.كوم",
-      "publisherDomain": "masrawy.com",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
+      "id": "n-a47ae7102d6498",
+      "title": "‘প্রতি সপ্তাহেই সাইবার হামলা হবে’: ২০২৭ নিয়ে বিল গেটসের আশঙ্কা",
+      "titleEnglish": "'Cyberattacks will happen every week': Bill Gates's concern about 2027",
+      "url": "https://bangla.bdnews24.com/tech/eqefvm4qh5",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-12-12T04:13:21Z",
+      "seenAt": "2026-12-12T05:02:00Z",
       "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Egypt",
-      "sourceCountryCode": "EG",
-      "sourceRegion": "Africa",
-      "sourceLat": 27,
-      "sourceLon": 30,
-      "language": "ar"
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
     },
     {
-      "id": "n-bcbad46f9243f9",
-      "title": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-      "titleEnglish": "Ahead of Eisenkot’s vote of confidence, who stands where in the Knesset?",
-      "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset",
-      "publisher": "Al Jazeera",
-      "publisherDomain": "aljazeera.com",
-      "publishedAt": "2026-12-10T10:32:00Z",
-      "seenAt": "2026-12-10T10:32:00Z",
+      "id": "n-da53ccc8c47da7",
+      "title": "Макрон заявил о наступлении пятой эпохи войн с ИИ",
+      "titleEnglish": "Macron declares start of fifth era of wars with AI",
+      "url": "https://www.kommersant.ru/doc/9183323",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-11T23:27:45Z",
+      "seenAt": "2026-12-11T23:32:00Z",
       "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Qatar",
-      "sourceCountryCode": "QA",
-      "sourceRegion": "Middle East",
-      "sourceLat": 25.3,
-      "sourceLon": 51.2,
-      "language": "en"
-    },
-    {
-      "id": "n-df1beb3c1bda1e",
-      "title": "Siegmund wird Ministerpräsident: „Wir werden jetzt durch die Hölle gehen“, heißt es in der CDU - WELT",
-      "titleEnglish": "Siegmund becomes minister-president: \"We are now going to go through hell,\" is said in the CDU - WELT",
-      "url": "https://www.welt.de/politik/deutschland/plus6b1804f9a99f76c7278dd27e/siegmund-wird-ministerpraesident-wir-werden-jetzt-durch-die-hoelle-gehen-heisst-es-in-der-cdu.html",
-      "publisher": "DIE WELT",
-      "publisherDomain": "welt.de",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Germany",
-      "sourceCountryCode": "DE",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
       "sourceRegion": "Europe",
-      "sourceLat": 51,
-      "sourceLon": 10,
-      "language": "de"
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
     },
     {
-      "id": "n-a8742cf8e09ea2",
-      "title": "AfD: Der Aufstieg der AfD zur Regierungspartei",
-      "titleEnglish": "AfD: The rise of the AfD to governing party",
-      "url": "https://www.handelsblatt.com/politik/deutschland/afd-der-aufstieg-der-afd-zur-regierungspartei/100276800.html",
-      "publisher": "handelsblatt.com",
-      "publisherDomain": "handelsblatt.com",
-      "publishedAt": "2026-12-10T17:43:18Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Germany",
-      "sourceCountryCode": "DE",
-      "sourceRegion": "Europe",
-      "sourceLat": 51,
-      "sourceLon": 10,
-      "language": "de"
-    },
-    {
-      "id": "n-6823f7e0b4f51d",
-      "title": "AfD's rise: Is Germany becoming unsafe for foreigners?",
-      "titleEnglish": "AfD's rise: Is Germany becoming unsafe for foreigners?",
-      "url": "https://www.dw.com/en/afds-rise-is-germany-becoming-unsafe-for-foreigners/audio-80192902",
-      "publisher": "dw.com",
-      "publisherDomain": "dw.com",
-      "publishedAt": "2026-12-10T18:32:00Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Germany",
-      "sourceCountryCode": "DE",
-      "sourceRegion": "Europe",
-      "sourceLat": 51,
-      "sourceLon": 10,
-      "language": "en"
-    },
-    {
-      "id": "n-10ceebe3a02fb4",
-      "title": "Almanya Başbakanı Merz'in AfD'li Eyalet Başbakanı Siegmund'u kabul etmesi protesto edildi",
-      "titleEnglish": "Protest over German Chancellor Merz receiving AfD state premier Siegmund",
-      "url": "https://www.aa.com.tr/tr/dunya/almanya-basbakani-merzin-afdli-eyalet-basbakani-siegmundu-kabul-etmesi-protesto-edildi/4154778",
-      "publisher": "Anadolu Ajansı",
-      "publisherDomain": "aa.com.tr",
-      "publishedAt": "2026-12-10T20:50:14Z",
-      "seenAt": "2026-12-10T18:32:00Z",
-      "dateBasis": "published-or-first-seen",
-      "sourceCountry": "Turkey",
-      "sourceCountryCode": "TR",
-      "sourceRegion": "Middle East",
-      "sourceLat": 39,
-      "sourceLon": 35,
-      "language": "tr"
-    },
-    {
-      "id": "n-e61be40d272732",
-      "title": "Premier Francji może odetchnąć. Skrajna prawica nie zagłosuje za wotum nieufności wobec jego rządu. Na razie",
-      "titleEnglish": "French prime minister can breathe easy. Far right will not vote for no-confidence motion against his government. For now",
-      "url": "https://wiadomosci.onet.pl/politico/skrajna-prawica-nie-zaglosuje-za-wotum-nieufnosci-wobec-rzadu-francji-na-razie/dycr8xz",
+      "id": "n-e229ad0193dd18",
+      "title": "Ryanair ujawnił wyciek danych kilkuset tys. klientów. Powodem atak hakerski",
+      "titleEnglish": "Ryanair discloses data leak affecting several hundred thousand customers, cause a hacker attack",
+      "url": "https://wiadomosci.onet.pl/swiat/duzy-wyciek-danych-klientow-ryanair-poszkodowanych-jest-kilkaset-tysiecy-osob/0px3b3d",
       "publisher": "wiadomosci.onet.pl",
       "publisherDomain": "wiadomosci.onet.pl",
-      "publishedAt": "2026-12-10T13:32:00Z",
-      "seenAt": "2026-12-10T13:32:00Z",
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
       "dateBasis": "published-or-first-seen",
       "sourceCountry": "Poland",
       "sourceCountryCode": "PL",
@@ -976,201 +127,681 @@
       "language": "pl"
     },
     {
-      "id": "n-10619c515c0981",
-      "title": "معادلات انتخابات فرانسه به هم خورد؛ شهردار راست‌گرای کن کیست و چرا مارین لوپن و ملانشون نگران او هستند؟ - BBC News فارسی",
-      "titleEnglish": "French election calculations upset: who is Nice's right-wing mayor and why are Marine Le Pen and Mélenchon worried about him? - BBC News Persian",
-      "url": "https://www.bbc.com/persian/articles/c84gn55xl1eko",
-      "publisher": "BBC News فارسی",
+      "id": "n-ed5426236b0278",
+      "title": "Kiwi shoppers caught in David Jones cyber breach, personal details compromised",
+      "titleEnglish": "Kiwi shoppers caught in David Jones cyber breach, personal details compromised",
+      "url": "https://www.nzherald.co.nz/nz/politics/david-jones-cyber-breach-kiwis-names-puchase-history-accessed-a-day-after-pm-warns-remain-vigilant/7CSHY5UV3BEW5INYOHHTSTTSVY/",
+      "publisher": "NZ Herald",
+      "publisherDomain": "nzherald.co.nz",
+      "publishedAt": "2026-12-11T20:02:00Z",
+      "seenAt": "2026-12-11T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-1f0d0a93c5c7db",
+      "title": "Saxo Bank waarschuwt voor phishing na datalek",
+      "titleEnglish": "Saxo Bank warns of phishing after data leak",
+      "url": "https://nieuws.nl/economie/saxo-bank-waarschuwt-voor-phishing-na-datalek-bij-externe-partij",
+      "publisher": "Nieuws.nl",
+      "publisherDomain": "nieuws.nl",
+      "publishedAt": "2026-12-11T21:58:15Z",
+      "seenAt": "2026-12-11T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-aebc4c24d0b1a6",
+      "title": "Deloitte US payroll data breach disclosed to staff after three‑month delay",
+      "titleEnglish": "Deloitte US payroll data breach disclosed to staff after three‑month delay",
+      "url": "https://kenya-today.com/report-deloitte-us-payroll-data-breach-disclosed-to-staff-after-threemonth-delay-41855/",
+      "publisher": "Kenya Today",
+      "publisherDomain": "kenya-today.com",
+      "publishedAt": "2026-12-11T23:09:13Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Kenya",
+      "sourceCountryCode": "KE",
+      "sourceRegion": "Africa",
+      "sourceLat": 0.1,
+      "sourceLon": 38,
+      "language": "en"
+    },
+    {
+      "id": "n-c12335c6f3125e",
+      "title": "امریکی ہیکر کا اہم عالمی شخصیات کے ڈیٹا تک رسائی کا دعویٰ: ’امیگریشن سسٹمز میں موجود خامیاں انتہائی خطرناک تھیں‘ - BBC News اردو",
+      "titleEnglish": "American hacker claims access to data of important global figures: 'Vulnerabilities in immigration systems were extremely dangerous' - BBC News Urdu",
+      "url": "https://www.bbc.com/urdu/articles/c98r727del6go",
+      "publisher": "BBC News اردو",
       "publisherDomain": "bbc.com",
-      "publishedAt": "2026-12-10T06:24:05Z",
-      "seenAt": "2026-12-10T10:32:00Z",
+      "publishedAt": "2026-12-11T15:55:19Z",
+      "seenAt": "2026-12-11T20:02:00Z",
       "dateBasis": "published-or-first-seen",
       "sourceCountry": "United Kingdom",
       "sourceCountryCode": "GB",
       "sourceRegion": "Europe",
       "sourceLat": 54,
       "sourceLon": -2,
-      "language": "fa"
+      "language": "ur"
+    },
+    {
+      "id": "n-0b4fc25f0892ba",
+      "title": "Golpistas simulam audiências judiciais para roubar dados bancários - Tribuna do Norte",
+      "titleEnglish": "Scammers simulate court hearings to steal banking data - Tribuna do Norte",
+      "url": "https://tribunadonorte.com.br/brasil/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios/",
+      "publisher": "Tribuna do Norte",
+      "publisherDomain": "tribunadonorte.com.br",
+      "publishedAt": "2026-12-11T16:51:16Z",
+      "seenAt": "2026-12-11T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-6fd17b03e6b027",
+      "title": "What Bangladesh needs from a new Ganges treaty",
+      "titleEnglish": "What Bangladesh needs from a new Ganges treaty",
+      "url": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/what-bangladesh-needs-new-ganges-treaty-4358526",
+      "publisher": "The Daily Star",
+      "publisherDomain": "thedailystar.net",
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-5ca5a8362f0c20",
+      "title": "Who gets to decide the future of Bangladesh’s delta?",
+      "titleEnglish": "Who gets to decide the future of Bangladesh’s delta?",
+      "url": "https://www.thedailystar.net/slow-reads/big-picture/news/who-gets-decide-the-future-bangladeshs-delta-4357686",
+      "publisher": "The Daily Star",
+      "publisherDomain": "thedailystar.net",
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-616507eee79656",
+      "title": "南水北调东中线一期工程累计调水929亿立方米",
+      "titleEnglish": "Phase I of the South-to-North Water Diversion Project has cumulatively diverted 92.9 billion cubic metres of water",
+      "url": "https://www.yicai.com/brief/103479685.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-12T05:02:00Z",
+      "seenAt": "2026-12-12T05:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-60d290c09a8942",
+      "title": "Bilawal asks Mayor Wahab to prioritise supply to Karachi’s water-scarce neighbourhoods",
+      "titleEnglish": "Bilawal asks Mayor Wahab to prioritise supply to Karachi’s water-scarce neighbourhoods",
+      "url": "https://www.dawn.com/news/2050709/bilawal-asks-mayor-wahab-to-prioritise-supply-to-karachis-water-scarce-neighbourhoods",
+      "publisher": "Dawn",
+      "publisherDomain": "dawn.com",
+      "publishedAt": "2026-12-12T03:28:37Z",
+      "seenAt": "2026-12-12T05:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-d0c0c35f63448d",
+      "title": "Vox insta al PP a que extienda su modificación de la Ley del Mar Menor para \"dar aire\" a los agricultores: \"El sector está asfixiado\"",
+      "titleEnglish": "Vox urges PP to extend its amendment to the Mar Menor Law to \"give air\" to farmers: \"The sector is suffocating\"",
+      "url": "https://www.elmundo.es/murcia/2026/12/11/6b1bf880e4d4d8463c8b45aa.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-11T13:45:37Z",
+      "seenAt": "2026-12-11T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-cf974832e33723",
+      "title": "Campos de Hielo Sur: Venegas (PS) remarca que Cancillería de Boric “debió ser más categórica en marcar puntos de soberanía” - La Tercera",
+      "titleEnglish": "Campos de Hielo Sur: Venegas (PS) stresses Boric's Foreign Ministry \"should have been more categorical in marking points of sovereignty\" - La Tercera",
+      "url": "https://www.latercera.com/politica/noticia/campos-de-hielo-sur-venegas-ps-remarca-que-cancilleria-de-boric-debio-ser-mas-categorica-en-marcar-puntos-de-soberania/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-11T13:45:24Z",
+      "seenAt": "2026-12-11T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-56f9cbad630a88",
+      "title": "Une douche ou 12 millilitres d'eau ? Combien consomme vraiment une question posée à ChatGPT ?",
+      "titleEnglish": "A shower or 12 millilitres of water? How much does a question asked to ChatGPT really consume?",
+      "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/une-douche-ou-12-millilitres-d-eau-combien-consomme-vraiment-une-question-posee-a-chatgpt-8506900",
+      "publisher": "franceinfo",
+      "publisherDomain": "radiofrance.fr",
+      "publishedAt": "2026-12-11T13:17:00Z",
+      "seenAt": "2026-12-11T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-147626487cc7ca",
+      "title": "Kasus Pengeroyokan Maut di Malang, Mendikdasmen Minta Tunggu Hasil Penyelidikan Polisi",
+      "titleEnglish": "Fatal Mob Assault Case in Malang, Minister of Education and Culture Asks to Wait for Police Investigation Results",
+      "url": "https://www.jawapos.com/berita-daerah/2611280449/kasus-pengeroyokan-maut-di-malang-mendikdasmen-minta-tunggu-hasil-penyelidikan-polisi",
+      "publisher": "www.jawapos.com",
+      "publisherDomain": "jawapos.com",
+      "publishedAt": "2026-11-28T13:34:03Z",
+      "seenAt": "2026-11-28T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-0789ecd733d399",
+      "title": "Anger over student's death in alleged bullying fuels violent protests in Malang",
+      "titleEnglish": "Anger over student's death in alleged bullying fuels violent protests in Malang",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/anger-over-student039s-death-in-alleged-bullying-fuels-violent-protests-in-malang",
+      "publisher": "The Star",
+      "publisherDomain": "thestar.com.my",
+      "publishedAt": "2026-11-30T12:58:00Z",
+      "seenAt": "2026-11-30T06:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Malaysia",
+      "sourceCountryCode": "MY",
+      "sourceRegion": "Asia",
+      "sourceLat": 4,
+      "sourceLon": 109,
+      "language": "en"
+    },
+    {
+      "id": "n-a97f4c3c027f3f",
+      "title": "Berkas Perkara Tersangka Kematian Silva Dinyatakan Lengkap, Dijerat Pasal Pembunuhan Berencana",
+      "titleEnglish": "Case file of suspects in Silva's death declared complete, charged under premeditated murder article",
+      "url": "https://www.jawapos.com/nasional/2612090001/berkas-perkara-tersangka-kematian-silva-dinyatakan-lengkap-dijerat-pasal-pembunuhan-berencana",
+      "publisher": "www.jawapos.com",
+      "publisherDomain": "jawapos.com",
+      "publishedAt": "2026-12-08T20:43:55Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-d22c3a9f8ce38c",
+      "title": "Berkas Perkara Kasus Kematian Silva Malang Lengkap, Penyidik Terapkan Pasal Pembunuhan Berencana",
+      "titleEnglish": "Case file in the Silva Malang death case complete, investigators apply charge of premeditated murder",
+      "url": "https://jatim.viva.co.id/kabar/29470-berkas-perkara-kematian-silva-malang-lengkap-penyidik-terapkan-pasal-pembunuhan-berencana",
+      "publisher": "jatim.viva.co.id",
+      "publisherDomain": "jatim.viva.co.id",
+      "publishedAt": "2026-12-08T19:28:00Z",
+      "seenAt": "2026-12-08T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-5a70bd483a643e",
+      "title": "Update Kasus Kematian Silva: 4 Tersangka Diserahkan ke Kejaksaan - merdeka.com",
+      "titleEnglish": "Update on Silva Death Case: 4 Suspects Handed Over to Prosecutors - merdeka.com",
+      "url": "https://www.merdeka.com/peristiwa/read/8352871/update-kasus-kematian-silva-4-tersangka-diserahkan-ke-kejaksaan",
+      "publisher": "merdeka.com",
+      "publisherDomain": "merdeka.com",
+      "publishedAt": "2026-12-11T13:39:41Z",
+      "seenAt": "2026-12-11T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-324630276f75f6",
+      "title": "Pulang Sekolah Menangis, Siswa SMA di Makassar Mengaku Dipukul 3 Oknum Guru hingga Lapor Polisi",
+      "titleEnglish": "Crying after school, Makassar high school student says he was beaten by 3 teachers before reporting to police",
+      "url": "https://www.viva.co.id/berita/nasional/1947134-pulang-sekolah-menangis-siswa-sma-di-makassar-mengaku-dipukul-3-oknum-guru-hingga-lapor-polisi",
+      "publisher": "viva.co.id",
+      "publisherDomain": "viva.co.id",
+      "publishedAt": "2026-11-28T21:00:00Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-27f39db3aa1c16",
+      "title": "Kasus Pengeroyokan Pelajar di Cirebon Terungkap, 12 Pelaku Diamankan",
+      "titleEnglish": "Case of student assault in Cirebon revealed, 12 perpetrators secured",
+      "url": "https://rejabar.republika.co.id/berita/tp81w6282/kasus-pengeroyokan-pelajar-di-cirebon-terungkap-12-pelaku-diamankan",
+      "publisher": "Republika Online",
+      "publisherDomain": "rejabar.republika.co.id",
+      "publishedAt": "2026-11-28T20:50:00Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-9d436031584b3e",
+      "title": "Vicdanınız kurusun: Otizmli öğrencilere dayak kamerada",
+      "titleEnglish": "Shame on your conscience: beating of autistic students caught on camera",
+      "url": "https://www.hurriyet.com.tr/gundem/vicdaniniz-kurusun-otizmli-ogrencilere-dayak-kamerada-43396465",
+      "publisher": "Hürriyet",
+      "publisherDomain": "hurriyet.com.tr",
+      "publishedAt": "2026-11-30T15:17:00Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-d796d7eb398b6b",
+      "title": "[사설] 가장 안전해야 할 학교에서 ‘스토커 흉기 난동’이라니",
+      "titleEnglish": "[Editorial] A school, where safety should be paramount, has seen a 'stalker knife rampage'",
+      "url": "https://www.hani.co.kr/arti/opinion/editorial/1289805.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "seenAt": "2026-11-30T09:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-bcb41cf88f69ab",
+      "title": "Pachaiyappa’s College student attacked with knife during clashes over dominance on bus routes in Chennai",
+      "titleEnglish": "Pachaiyappa’s College student attacked with knife during clashes over dominance on bus routes in Chennai",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/pachaiyappas-college-student-attacked-with-knife-during-clashes-over-dominance-on-bus-routes-in-chennai/articleshow/136416242.cms",
+      "publisher": "The Times of India",
+      "publisherDomain": "timesofindia.indiatimes.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-3251098bec811a",
+      "title": "UP student’s death linked to hazing",
+      "titleEnglish": "UP student’s death linked to hazing",
+      "url": "https://www.manilatimes.net/2026/12/06/news/%20/up-students-death-linked-to-hazing/2484388",
+      "publisher": "The Manila Times",
+      "publisherDomain": "manilatimes.net",
+      "publishedAt": "2026-12-06T06:07:00Z",
+      "seenAt": "2026-12-06T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Philippines",
+      "sourceCountryCode": "PH",
+      "sourceRegion": "Asia",
+      "sourceLat": 12,
+      "sourceLon": 122,
+      "language": "en"
+    },
+    {
+      "id": "n-7ab28ee4df3df7",
+      "title": "School abduction: Police, Kogi residents disagree on rescue figures",
+      "titleEnglish": "School abduction: Police, Kogi residents disagree on rescue figures",
+      "url": "https://punchng.com/school-abduction-police-kogi-residents-disagree-on-rescue-figures/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-11T23:09:48Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-bdd05108f7f89e",
+      "title": "Παλλήνη: Συνελήφθησαν δύο 15χρονοι που έφτιαχναν ακατάλληλες φωτογραφίες συμμαθητριών τους με AI και τις πωλούσαν στο διαδίκτυο",
+      "titleEnglish": "Pallini: Two 15-year-olds arrested for making inappropriate AI photos of their classmates and selling them online",
+      "url": "https://www.enikos.gr/society/pallini-synelifthisan-dyo-15chronoi-pou-eftiachnan-akatalliles-fotografies-symmathitrion-tous-me-ai-kai-tis-polousan-sto-diadiktyo/2689190/",
+      "publisher": "ENIKOS",
+      "publisherDomain": "enikos.gr",
+      "publishedAt": "2026-12-08T18:10:47Z",
+      "seenAt": "2026-12-08T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-9f1a7ce8450cca",
+      "title": "Επικίνδυνο παιχνίδι μαθητών που θυμίζει UFC σε σχολείο στη Θεσσαλονίκη -Τι είναι το «ΤΑΠ ΤΑΠ» που ανησυχεί εκπαιδευτικούς και γονείς - iefimerida.gr",
+      "titleEnglish": "Dangerous game by students resembling UFC at a school in Thessaloniki - What is \"TAP TAP\" that worries teachers and parents - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/ellada/paihnidi-tap-tap-mathites-sholeio-thessaloniki",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-11T16:47:26Z",
+      "seenAt": "2026-12-11T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-9ef27a589ff317",
+      "title": "Famiglia nel bosco, uno dei bimbi vittima di bullismo a scuola. «Solo dopo mesi si è confidato con la mamma»",
+      "titleEnglish": "Family in the woods, one of the children a victim of bullying at school. \"Only after months did he confide in his mother\"",
+      "url": "https://www.ilmessaggero.it/abruzzo/famiglia_nel_bosco_bambino_bullizzato_scuola_cosa_e_successo-9928602.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-03T05:24:43Z",
+      "seenAt": "2026-12-03T06:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-9e974d9fa89265",
+      "title": "\"Eğitim Süreçlerinin Güvenliği\" konulu genelge Resmi Gazete'de",
+      "titleEnglish": "Circular on \"Security of Education Processes\" published in Official Gazette",
+      "url": "https://www.aa.com.tr/tr/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazetede/4156423",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-12T02:12:59Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-6358eaebf7b29d",
+      "title": "PHOTOS. En visite en Martinique, Brigitte Macron s'engage contre le harcèlement scolaire et appelle à ne pas rater le virage de l'IA - Outre-mer La 1ère",
+      "titleEnglish": "PHOTOS. Visiting Martinique, Brigitte Macron commits against school bullying and calls not to miss the AI turn - Overseas La 1ère",
+      "url": "https://la1ere.franceinfo.fr/martinique/photos-en-visite-en-martinique-brigitte-macron-s-engage-contre-le-harcelement-scolaire-et-appelle-a-ne-pas-rater-le-virage-de-l-ia-1766570.html",
+      "publisher": "Martinique La 1ère",
+      "publisherDomain": "la1ere.franceinfo.fr",
+      "publishedAt": "2026-12-11T23:02:00Z",
+      "seenAt": "2026-12-11T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
     }
   ],
   "settled": [
     {
-      "id": "20261130T152443-former-rulers-and-their-judges-2",
+      "id": "20261206T132753-protection-paid-by-the-protected-1",
       "status": "kept",
       "how": "headline"
     },
     {
-      "id": "20261110T214741-secrets-reached-through-people-2",
+      "id": "20261112T221414-few-suppliers-stop-many-1",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261111T224126-hormuz-risk-moves-supply-elsewhere-1",
+      "id": "20261112T221414-fuel-prices-set-by-states-2",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261111T224126-hormuz-risk-moves-supply-elsewhere-2",
+      "id": "20261112T221414-entry-traded-in-wartime-2",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261111T224126-pope-leo-politics-and-restraint-2",
+      "id": "20261113T215832-chip-scandal-becomes-enforcement-dispute-2",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261111T224126-seats-withdrawn-as-pressure-2",
+      "id": "20261114T204311-rule-set-incomes-fall-behind-2",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261112T221414-few-suppliers-stop-many-2",
+      "id": "20261117T232955-failures-hard-to-tell-apart-2",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261112T221414-fuel-prices-set-by-states-1",
+      "id": "20261119T230231-ai-listing-gains-before-savers-2",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261117T232955-europe-weekly-protests-living-costs-2",
+      "id": "20261119T230231-crime-fought-as-war-2",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261117T232955-failures-hard-to-tell-apart-1",
+      "id": "20261119T230231-pay-strikes-outside-europe-1",
       "status": "failed",
       "how": "expired"
     },
     {
-      "id": "20261118T225647-ai-found-flaws-patched-into-outages-1",
+      "id": "20261120T224019-data-centres-absorb-investment-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261120T224019-students-blockades-and-arrests-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261124T025350-cheaper-fuel-on-a-contested-pause-2",
       "status": "failed",
       "how": "expired"
     }
   ],
   "readings": [
     {
-      "id": "ai-makers-asked-to-defend",
-      "line": "Governments now ask AI's makers to help defend against attacks built with AI, so a few firms supply both the tools and the defence.",
-      "kicker": "SECURITY / VENDORS / SOVEREIGNTY",
-      "firmness": "tentative",
+      "id": "breach-costs-left-with-customers",
+      "line": "Governments now audit their own systems against AI-built attacks, while customers of breached firms are told to guard themselves.",
+      "kicker": "DISCLOSURE / LIABILITY / PUBLIC SYSTEMS",
+      "firmness": "plausible",
       "watch": [
         {
-          "what": "A second government besides Australia announces a meeting or agreement with AI company heads on defending against cyberattacks.",
-          "by": "2027-01-07",
-          "because": "If the knowledge of how these attacks are built now sits with the model makers, other governments hit by the same wave should go to them too, not only to their own agencies.",
-          "id": "20261210T193947-ai-makers-asked-to-defend-1"
+          "what": "A data protection regulator in Europe or Australasia fines a firm or opens an inquiry over a late or incomplete breach notice to customers.",
+          "by": "2027-01-08",
+          "because": "If firms pass the cost of breaches to customers, action on the timing and content of notices is the main way regulators push it back, and a cluster of notices invites it.",
+          "id": "20261212T081253-breach-costs-left-with-customers-1"
         },
         {
-          "what": "An AI company announces it will give a government agency access to its models to find or fix flaws in public systems.",
-          "by": "2027-01-07",
-          "because": "A meeting between a prime minister and AI chiefs about attacks only matters if it turns into the firms doing defensive work for the state.",
-          "id": "20261210T193947-ai-makers-asked-to-defend-2"
+          "what": "Customers of Ryanair, David Jones or Saxo Bank are reported receiving fraud or phishing messages that use the leaked data.",
+          "by": "2026-12-31",
+          "because": "The join says the next stage of each breach falls on the customer, so the first harm reported after the notices should reach customers rather than the firms.",
+          "id": "20261212T081253-breach-costs-left-with-customers-2"
         }
       ],
       "ahead": {
-        "precedent": "The nearest case is 2017, when the WannaCry and NotPetya attacks stopped hospitals and ports and governments relied on Microsoft for emergency patches, even for systems it no longer supported. Microsoft's president had proposed a 'Digital Geneva Convention' that February, and the company became a semi-public responder that no law defined. The difference now is that the firms being consulted make the capability used in the attack, not only the software being attacked.",
+        "precedent": "Equifax in 2017 is the closest case: a breach of 147 million Americans' records was disclosed six weeks after it was found, customers were offered credit monitoring and told to freeze their credit, and a settlement of up to 700 million dollars came only in July 2019, with most claimants receiving little. The present differs in that breaches now arrive several in a day, and governments are spending their effort on their own systems rather than on the firms.",
         "paths": [
           {
-            "name": "Standing deals between agencies and labs",
+            "name": "Notice rules tightened, losses stay put",
             "weight": "favoured",
-            "text": "Over the next six months more governments, starting with Australia, Britain, Japan and Korea, sign agreements giving their security agencies early access to models and threat reports from a few AI firms. This extends the model-testing arrangements of 2023 and 2024 into day-to-day defence. The Australian meeting shows the demand, and the firms gain standing by agreeing.",
-            "sign": "A national cyber or security agency signs a memorandum with an AI company covering defence against attacks."
+            "text": "Over the coming months regulators in Europe and Australia fine late or thin notices and the US sets deadlines for federal systems, but compensation to customers stays rare and depends on lawsuits. Changing passwords and watching for phishing becomes the standard remedy. The join points here because both governments and firms are acting on their own exposure, not on the customer's.",
+            "sign": "A regulator fines a company for telling customers too late about a breach."
           },
           {
-            "name": "Legal duties placed on AI firms",
+            "name": "States extend defence to firms",
             "weight": "possible",
-            "text": "A government, most likely Australia or the European Union, writes duties for AI providers to report or help investigate attacks that used their models, as telecoms laws did for carriers. This is slower because it needs legislation and the firms will resist liability.",
-            "sign": "A bill or regulation requires AI providers to report or assist with attacks made using their models."
+            "text": "National cyber agencies offer AI-based scanning and shared warnings to private companies, as governments have begun to do with AI makers. This would move part of the cost to the state. It is less likely in the short term because governments are still auditing their own systems.",
+            "sign": "A government agency announces free scanning or AI tools for private companies against cyberattacks."
           },
           {
-            "name": "The wave passes without change",
+            "name": "Firms made to compensate each customer",
             "weight": "unlikely",
-            "text": "Breaches continue at the usual rate, the Australian meeting ends with a statement, and governments go back to funding their own agencies. Unlikely because the US benefit fraud and the Changi theft involve records the state is answerable for.",
-            "sign": "A month passes with no further government meeting or agreement with AI firms over attacks."
+            "text": "A parliament passes fixed compensation per breached record, removing the need to sue. Firms and insurers would resist, and no such bill appears in these headlines.",
+            "sign": "A bill providing fixed compensation per person for data breaches passes a vote."
           }
         ],
-        "decade": "Over ten years, public defence against digital attacks is likely to rest on contracts with a handful of model makers, with states paying for access to a capability they do not own."
+        "decade": "Over ten years, breach notices will become as routine as bank statements, and unless law fixes compensation, protecting personal data will remain a task each customer performs alone."
       },
-      "continues": "",
-      "change": "",
-      "claim": "In one week, attacks described as AI-driven hit 17 US state unemployment insurance systems, data on 1.7 million passengers was stolen from Singapore's Changi Airport, Nestlé and the exchange Binance were hacked, and Australia's prime minister arranged to meet AI chief executives about a wave of cyberattacks on his country. On the same day Time named Anthropic's Dario Amodei its Person of the Year. Seoul, Kampala and Ottawa are answering with their own strategies and budgets, but the Australian meeting shows where the knowledge now sits: with the few companies whose models are also the attackers' tools. That gives those firms a part in public defence that no law has assigned them.",
+      "continues": "ai-makers-asked-to-defend",
+      "change": "The previous edition reported governments asking AI companies to help defend against attacks built with AI. Since then Washington has ordered federal and state governments to check their cybersecurity and proposed replacing obsolete systems, and Ryanair, David Jones, Saxo Bank and Deloitte have disclosed breaches to customers and staff. The question has moved from who supplies the defence to who carries the loss.",
+      "claim": "Washington ordered federal and state governments to check their cybersecurity after a run of AI-assisted hacks and proposed replacing obsolete systems, while Ryanair, the Australian department store David Jones, Saxo Bank and Deloitte's US arm disclosed breaches of customer and staff data, Deloitte's three months after it happened. The state is answering attacks by auditing and replacing the systems it owns. Customers of private firms learn of a breach after the event and are told to watch for phishing, so the cost of each breach lands on the people whose data was taken.",
       "events": [
         {
-          "label": "AI attacks on US benefit systems",
+          "label": "Washington orders checks and system replacement",
           "articleIds": [
-            "n-a72f89a5672d31"
+            "n-026a2edaff91be",
+            "n-3e6fcf68322ca6"
           ]
         },
         {
-          "label": "Changi Airport passenger data stolen",
+          "label": "Customer data leaked at airline, store, bank",
           "articleIds": [
-            "n-65811d41149807"
+            "n-e229ad0193dd18",
+            "n-ed5426236b0278",
+            "n-1f0d0a93c5c7db"
           ]
         },
         {
-          "label": "Nestlé and Binance breached, Microsoft flaw",
+          "label": "Deloitte tells staff of breach late",
           "articleIds": [
-            "n-16d579dcd7425a",
-            "n-a4dd302be71fdd",
-            "n-d185a1a61ae067"
+            "n-aebc4c24d0b1a6"
           ]
         },
         {
-          "label": "Australia's prime minister to meet AI chiefs",
+          "label": "Hacker claims immigration system access",
           "articleIds": [
-            "n-9828d6459da3c2",
-            "n-5aeb40e77559cb",
-            "n-ada3dd4d0ef1e7",
-            "n-f980b7dee2cf13"
+            "n-c12335c6f3125e"
           ]
         },
         {
-          "label": "Seoul, Kampala and Ottawa fund own defences",
+          "label": "Fake court hearings used to steal bank data",
           "articleIds": [
-            "n-3f995581a08fe4",
-            "n-595076a6156ad7",
-            "n-936eed70d2ff03",
-            "n-be66f30b3a1e90"
+            "n-0b4fc25f0892ba"
           ]
         },
         {
-          "label": "AI makers honoured and heard as authorities",
+          "label": "Warnings of weekly attacks and drills",
           "articleIds": [
-            "n-750dbc5f12680e",
-            "n-b0763460824b65",
-            "n-6b3c1aee8e778a",
-            "n-366f6a880a509e"
+            "n-a47ae7102d6498",
+            "n-bdbae1bba6c751",
+            "n-da53ccc8c47da7"
           ]
         }
       ],
       "rungs": [
         {
-          "id": "cyber-obs-1",
+          "id": "r1",
           "kind": "observation",
-          "label": "Attacks on four continents",
+          "label": "What governments ordered",
           "fragments": [
             {
-              "id": "cyber-obs-1a",
-              "label": "A benefit system and an airport",
-              "text": "International Business Times UK reports that claims in the names of dead people have surged in the US as AI attacks hit 17 state unemployment insurance systems. The Star in Malaysia reports Singapore's Changi Airport saying the data of 1.7 million passengers was stolen in a cyberattack. Both are records people must hand over to receive a benefit or to board a flight.",
+              "id": "r1f1",
+              "label": "Checks and replacement in Washington",
+              "text": "Herald Economy in South Korea reports that after successive AI hacking damage in the US, Trump ordered federal and state governments to check their cybersecurity. Diário do Grande ABC in Brazil reports that he proposes replacing obsolete systems to strengthen security. Both measures are aimed at the government's own computers.",
               "articleIds": [
-                "n-a72f89a5672d31",
-                "n-65811d41149807"
+                "n-026a2edaff91be",
+                "n-3e6fcf68322ca6"
               ],
               "bookIds": [],
               "trajectoryIds": []
             },
             {
-              "id": "cyber-obs-1b",
-              "label": "A food company and an exchange",
-              "text": "Nieuws.nl reports that Nestlé was hacked and the data of employees and customers leaked. Handelsblatt tells investors how to keep their Bitcoin safe after a hack at Binance. International Business Times UK reports British businesses being told to act immediately on a critical flaw in Microsoft's ASP.NET web software.",
+              "id": "r1f2",
+              "label": "Drills and forecasts",
+              "text": "CBC reports Canadian security officials simulating a catastrophic cyberattack in a bunker and asks what Canadians can do to prepare. bdnews24 in Bangladesh quotes Bill Gates expecting cyberattacks every week in 2027, and Kommersant reports Macron declaring a fifth era of wars, with AI. On Bluesky, cyberattacks hitting Australia were among the trending topics.",
               "articleIds": [
-                "n-16d579dcd7425a",
-                "n-a4dd302be71fdd",
-                "n-d185a1a61ae067"
+                "n-bdbae1bba6c751",
+                "n-a47ae7102d6498",
+                "n-da53ccc8c47da7"
               ],
               "bookIds": [],
               "trajectoryIds": []
@@ -1178,32 +809,30 @@
           ]
         },
         {
-          "id": "cyber-obs-2",
+          "id": "r2",
           "kind": "observation",
-          "label": "How governments are responding",
+          "label": "What customers were told",
           "fragments": [
             {
-              "id": "cyber-obs-2a",
-              "label": "Australia calls in the AI firms",
-              "text": "Xinhua reports that Australia's prime minister will meet AI chief executives amid a wave of cyberattacks. ABC Australia reports a stark warning from a 'godfather' of AI after a swathe of attacks, the Sydney Morning Herald has an expert explain what the wave of hacks means for readers, and ABC asks whether Australian businesses are ready as threats accelerate.",
+              "id": "r2f1",
+              "label": "Airline, store and bank",
+              "text": "Onet in Poland reports Ryanair disclosing a leak affecting several hundred thousand customers after a hacker attack. The NZ Herald reports New Zealand shoppers caught in a cyber breach at David Jones, with personal details compromised. Nieuws.nl reports Saxo Bank warning of phishing after a data leak.",
               "articleIds": [
-                "n-9828d6459da3c2",
-                "n-5aeb40e77559cb",
-                "n-ada3dd4d0ef1e7",
-                "n-f980b7dee2cf13"
+                "n-e229ad0193dd18",
+                "n-ed5426236b0278",
+                "n-1f0d0a93c5c7db"
               ],
               "bookIds": [],
               "trajectoryIds": []
             },
             {
-              "id": "cyber-obs-2b",
-              "label": "Others build their own",
-              "text": "Hankyoreh reports President Lee calling for an 'ironclad defensive shield' as the Blue House drafts four national cybersecurity strategies. CAJ News reports Uganda strengthening its response to cyber threats against financial systems. CBC reports Ottawa putting $6 billion into Canada's spy agency over ten years, and bdnews24 frames Canada's plan to expand foreign intelligence as a response to strains with the US.",
+              "id": "r2f2",
+              "label": "Late notice and false authority",
+              "text": "Kenya Today reports that Deloitte US disclosed a payroll data breach to its staff after a three-month delay. BBC Urdu reports an American hacker claiming access to data on important global figures through weak immigration systems. Tribuna do Norte in Brazil reports scammers staging fake court hearings to get people's banking details.",
               "articleIds": [
-                "n-3f995581a08fe4",
-                "n-595076a6156ad7",
-                "n-936eed70d2ff03",
-                "n-be66f30b3a1e90"
+                "n-aebc4c24d0b1a6",
+                "n-c12335c6f3125e",
+                "n-0b4fc25f0892ba"
               ],
               "bookIds": [],
               "trajectoryIds": []
@@ -1211,32 +840,31 @@
           ]
         },
         {
-          "id": "cyber-int-1",
+          "id": "r3",
           "kind": "interpretation",
-          "label": "Where the expertise sits",
+          "label": "Who carries the loss",
           "fragments": [
             {
-              "id": "cyber-int-1a",
-              "label": "The makers as the authority",
-              "text": "On the same day RNZ, Al Jazeera and Svenska Yle report Time naming Anthropic's Dario Amodei Person of the Year, and Al Jazeera explains 'neuralese', a machine language that Microsoft itself is warning about. The warnings about what AI can do now come mostly from those who build it. Australia's government took them to the table as the people who can explain the attacks and help blunt them, because no state agency trained the models and none can say on its own what they will do.",
+              "id": "r3f1",
+              "label": "Two kinds of response",
+              "text": "The state's response, as these headlines report it, is directed at systems the state owns: audits ordered from Washington, old machines to be replaced, drills in Canada. The firms' response is directed at customers: a notice that data has gone and a warning to be careful. No headline of the day reports a firm paying customers or a regulator acting over a notice.",
               "articleIds": [
-                "n-750dbc5f12680e",
-                "n-b0763460824b65",
-                "n-6b3c1aee8e778a",
-                "n-366f6a880a509e",
-                "n-9828d6459da3c2"
+                "n-026a2edaff91be",
+                "n-3e6fcf68322ca6",
+                "n-1f0d0a93c5c7db",
+                "n-e229ad0193dd18"
               ],
               "bookIds": [],
               "trajectoryIds": []
             },
             {
-              "id": "cyber-int-1b",
-              "label": "A public duty shared by arrangement",
-              "text": "Protecting benefit rolls and passenger lists is a public duty. When the best knowledge of how the attacks are built lies with a handful of firms, that duty is shared with them by meeting and goodwill, not by statute. Seoul's strategies and Ottawa's $6 billion are the other answer: buy capacity inside the state rather than borrow it from the makers.",
+              "id": "r3f2",
+              "label": "Why the phishing warning matters",
+              "text": "A phishing warning after a leak hands the next stage of the attack to the customer to stop. The Brazilian fake hearings show what that stage looks like: personal details used to impersonate an authority and extract more. Deloitte's three-month delay shows how long staff can carry that risk without knowing it.",
               "articleIds": [
-                "n-a72f89a5672d31",
-                "n-3f995581a08fe4",
-                "n-936eed70d2ff03"
+                "n-1f0d0a93c5c7db",
+                "n-0b4fc25f0892ba",
+                "n-aebc4c24d0b1a6"
               ],
               "bookIds": [],
               "trajectoryIds": []
@@ -1244,14 +872,26 @@
           ]
         },
         {
-          "id": "cyber-break",
+          "id": "r4",
           "kind": "break",
           "label": "The case against",
           "fragments": [
             {
-              "id": "cyber-break-a",
-              "label": "Different breaches, routine responses",
-              "text": "Only the US unemployment headline and the ABC warning tie the attacks to AI; the Changi, Nestlé and Binance headlines name no method, and a cluster of breaches in one week is not unusual. Korea's strategies and Canada's budget are standing programmes on their own timetables, and Canada's spending is framed by strains with Washington, not by AI. The events do not share a victim or a motive: one is fraud against a benefit system, one is theft of passenger records, one is an exchange losing coins, and a magazine naming a chief executive is not a policy. One Australian meeting is thin evidence that governments in general are turning to the firms.",
+              "id": "r4f1",
+              "label": "Different breaches, different victims",
+              "text": "Ryanair, David Jones and Saxo Bank are customer breaches; Deloitte's is of its own employees; the immigration claim concerns government systems; the Brazilian scam needs no breach at all. The headlines do not say AI was used in any of the corporate breaches, so the link between Washington's AI-driven audit and the firms' leaks is an inference. Breach notices and phishing warnings are required by law in Europe and Australia and appear on most days, which can make routine look like a pattern.",
+              "articleIds": [
+                "n-aebc4c24d0b1a6",
+                "n-c12335c6f3125e",
+                "n-0b4fc25f0892ba"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r4f2",
+              "label": "Too early to say who pays",
+              "text": "Regulators in the EU and Australia can fine firms after the fact, and the notices may be followed by compensation that no headline has yet reported. A single day of disclosures is too short to say who pays in the end, and the state may be carrying costs, such as investigation and fraud policing, that never appear in a headline.",
               "articleIds": [],
               "bookIds": [],
               "trajectoryIds": []
@@ -1264,11 +904,10 @@
           "span": "since-2020",
           "from": "",
           "label": "Since 2020",
-          "lens": "AI / FRAUD / CONCENTRATION",
-          "text": "The pandemic moved claims for public money online at a scale no system had been built for. In the United States the Government Accountability Office later estimated that between $100 billion and $135 billion of pandemic unemployment insurance went to fraud, much of it through stolen or invented identities. That is the ground on which the headline about AI attacks on 17 state unemployment systems lands. Then ChatGPT, released on 30 November 2022, showed that models trained by a few firms at a cost of billions could write text and code for anyone. In May 2023 the heads of those firms signed a one-sentence statement that AI risk should be a global priority, and the Bletchley Park summit that November set up government institutes that test models only with the makers' consent. The capability, and the knowledge of what it can do in an attack, stayed inside the companies. By these headlines, the Australian prime minister's meeting with AI chiefs and Time's choice of Dario Amodei follow from that.",
+          "lens": "REMOTE WORK / RANSOMWARE / AI",
+          "text": "The years since 2020 put more of daily life behind logins and then gave attackers new tools. Lockdowns moved work and shopping online at once. The SolarWinds compromise, disclosed in December 2020, reached US government departments through a software update, and the Colonial Pipeline ransomware attack in May 2021 halted fuel supply on the US east coast. In Australia, the Optus and Medibank breaches of late 2022 exposed millions of records and led parliament that December to raise maximum privacy penalties to 50 million Australian dollars. ChatGPT, released in November 2022, made fluent text cheap, and phishing messages lost the spelling errors that used to give them away. By these headlines, AI-assisted hacking has now done enough damage in the US for the president to order every level of government to check itself. The NZ Herald's report of New Zealanders caught in the David Jones breach sits inside the Australian regime built after Optus, which made notice compulsory but left the customer to change passwords and watch for scams.",
           "trajectoryIds": [
-            "chatgpt-2022",
-            "extinction-statement-2023"
+            "chatgpt-2022"
           ],
           "bookIds": []
         },
@@ -1276,8 +915,8 @@
           "span": "since-2008",
           "from": "",
           "label": "Since 2008",
-          "lens": "CLOUD / OUTSOURCING / RANSOM",
-          "text": "After 2008, governments short of money and firms short of capital moved their records onto rented computing. Amazon won a $600 million cloud contract from the CIA in 2013, and Britain opened its G-Cloud buying framework in 2012. Edward Snowden's disclosures in 2013 showed how much state intelligence already passed through private networks. Ransomware grew in the same years, from CryptoLocker in 2013 to WannaCry in May 2017, which stopped parts of Britain's National Health Service and spread with a tool stolen from the US National Security Agency. Each time the repair came from a vendor, and governments passed it on. The British warning to act at once on an ASP.NET flaw is that habit: a state relaying a company's fix. Changi's passenger lists and Nestlé's staff records sit in the same arrangement of outsourced systems, so a breach is a company's event and a public problem at once.",
+          "lens": "PLATFORMS / CLOUD / NOTIFICATION LAW",
+          "text": "After 2008 the large stores of personal data moved into a few clouds and platforms. Firms that had kept customer files in their own buildings rented servers from Amazon, Microsoft and Google, and collected far more about each customer than before, the business Shoshana Zuboff later called surveillance capitalism. The breaches grew with the stores: Target in 2013, Yahoo's three billion accounts disclosed in 2016 and 2017, Equifax's 147 million Americans in 2017. Europe answered with the General Data Protection Regulation in May 2018, which requires a firm to tell the regulator within 72 hours and to tell the people affected when the risk to them is high. The law set the clock for notice and the size of fines, but it did not make firms pay the people whose data was taken unless they went to court. Ryanair's disclosure, reported in Poland, and Saxo Bank's phishing warning in the Netherlands are notices of that kind, and Deloitte's three-month delay in the US shows what happens where the clock is looser.",
           "trajectoryIds": [
             "lehman-2008"
           ],
@@ -1289,10 +928,11 @@
           "span": "since-1989",
           "from": "",
           "label": "Since 1989",
-          "lens": "INTERNET / PRIVATISATION / PARTNERSHIP",
-          "text": "The network these attacks travel on was handed to private carriers in April 1995, when the US National Science Foundation retired its backbone, and was priced as a business four months later when Netscape went public. Security was left to vendors and buyers. In May 1998 President Clinton's directive PDD-63 described the protection of critical infrastructure as a partnership between government and the private owners of most of it, a formula almost every country later copied, Korea and Australia included. In January 2002 Bill Gates's Trustworthy Computing memo made security a product feature at Microsoft. The model was that the state sets goals and the owners of the systems do the work. Seoul's four strategies and Uganda's plan for its financial systems still follow it. What the model did not foresee was a tool of attack made by a third company that is neither the owner nor the state.",
+          "lens": "INTERNET / E-COMMERCE / DISCLOSURE",
+          "text": "The commercial internet of the 1990s created the online customer. Netscape's listing in August 1995 priced the web before it earned anything, and over the next decade airlines, banks and retailers moved sales online to cut costs. Ryanair made itself the low-cost airline of the web era by pushing passengers to book directly on its site, and Saxo Bank, founded in Copenhagen in 1992, was among the first banks to let clients trade online. The first law requiring firms to tell people their data had been taken was California's, which took effect in July 2003, and other US states and then other countries copied it. That model treated notice as the remedy: once the customer knew, the customer could act. The dot-com crash of 2000 removed many firms but left the infrastructure and the habits in place. The Brazilian scammers staging fake court hearings, reported by Tribuna do Norte, work in the gap that model left, where a warned customer must still judge which message is genuine.",
           "trajectoryIds": [
-            "netscape-1995"
+            "netscape-1995",
+            "dotcom-2000"
           ],
           "bookIds": []
         },
@@ -1300,170 +940,142 @@
           "span": "since-1945",
           "from": "",
           "label": "Since 1945",
-          "lens": "CODES / STATE SCIENCE / SECRECY",
-          "text": "After 1945 the means of making and breaking codes belonged to states. The Bletchley Park codebreakers became Britain's GCHQ, the United States founded the National Security Agency in 1952, and strong cryptography was treated as a munition under American export rules into the 1990s. Computing and early artificial intelligence were paid for by governments: the field was named at a Dartmouth workshop in 1956, and after Sputnik in 1957 the Pentagon's new research agency funded the work that became the internet. The public-key methods published by Diffie and Hellman in 1976 began to move the craft into universities and firms. For decades, a state that wanted to know what an attacker could do asked its own agency. Canada's $6 billion for its spy service is that older answer, still being paid for. The Australian meeting with AI chiefs shows how much of the knowledge has since moved outside the state.",
+          "lens": "STATE RECORDS / OLD MACHINES / PRIVACY LAW",
+          "text": "The idea that a state keeps large records on its citizens, and must protect them, comes from the postwar state. Social insurance, taxation and immigration control needed registers, and from the 1960s the registers moved onto mainframe computers, some of which in US agencies still run code written then. Government money also paid for the research that produced computer networks, through ARPA after 1957. Privacy law followed the machines: the German state of Hesse passed the first data protection act in 1970 and Sweden the first national one in 1973. David Edgerton argued in The Shock of the Old that the important technology of any period is often the old one still in use, and the cost of keeping it running. Trump's proposal to replace obsolete systems, reported in Brazil, is that postwar problem reaching its end: the state's records were built to last, and the machines they sit on are now the weak point. The BBC Urdu report of a hacker claiming access through immigration systems is the same problem seen from outside.",
           "trajectoryIds": [
-            "dartmouth-1956",
             "sputnik-1957"
           ],
-          "bookIds": []
+          "bookIds": [
+            "shock-of-the-old",
+            "seeing-like-a-state"
+          ]
         }
       ],
       "resumes": "",
       "builds": "",
       "articleIds": [
-        "n-a72f89a5672d31",
-        "n-65811d41149807",
-        "n-16d579dcd7425a",
-        "n-a4dd302be71fdd",
-        "n-d185a1a61ae067",
-        "n-9828d6459da3c2",
-        "n-5aeb40e77559cb",
-        "n-ada3dd4d0ef1e7",
-        "n-f980b7dee2cf13",
-        "n-3f995581a08fe4",
-        "n-595076a6156ad7",
-        "n-936eed70d2ff03",
-        "n-be66f30b3a1e90",
-        "n-750dbc5f12680e",
-        "n-b0763460824b65",
-        "n-6b3c1aee8e778a",
-        "n-366f6a880a509e"
+        "n-026a2edaff91be",
+        "n-3e6fcf68322ca6",
+        "n-bdbae1bba6c751",
+        "n-a47ae7102d6498",
+        "n-da53ccc8c47da7",
+        "n-e229ad0193dd18",
+        "n-ed5426236b0278",
+        "n-1f0d0a93c5c7db",
+        "n-aebc4c24d0b1a6",
+        "n-c12335c6f3125e",
+        "n-0b4fc25f0892ba"
       ]
     },
     {
-      "id": "fuel-priced-by-reserves",
-      "line": "Cheaper crude has not reached countries short of dollars, where fuel is rationed, priced up or paid for by a foreign patron.",
-      "kicker": "HARD CURRENCY / SUBSIDY / IMPORTS",
-      "firmness": "plausible",
+      "id": "water-shares-set-from-above",
+      "line": "As water deals expire or are rewritten, those upstream or in office set the terms, and those short of water can only petition.",
+      "kicker": "RIVERS / ALLOCATION / LEVERAGE",
+      "firmness": "tentative",
       "watch": [
         {
-          "what": "Egypt, Bangladesh, Malawi or Nigeria announces an IMF disbursement, a Gulf deposit or a credit line to pay for fuel imports.",
-          "by": "2027-01-07",
-          "because": "If reserves rather than the oil price set what these countries pay, relief should arrive as foreign currency, not as a lower pump price.",
-          "id": "20261210T193947-fuel-priced-by-reserves-1"
+          "what": "Bangladesh's government publicly asks India to renew or replace the Ganges water treaty, and no date for formal talks is announced.",
+          "by": "2027-01-09",
+          "because": "The join holds that the downstream party has to ask in public while the upstream one sets the pace, so a request without an agreed timetable is what it predicts.",
+          "id": "20261212T081253-water-shares-set-from-above-1"
         },
         {
-          "what": "Another fuel-importing government in Africa or South Asia raises regulated fuel prices or rations fuel and names a shortage of foreign currency.",
-          "by": "2027-01-07",
-          "because": "The join predicts that price rises and queues continue in dollar-short importers even while crude eases, which would not follow if the cause were the oil market.",
-          "id": "20261210T193947-fuel-priced-by-reserves-2"
+          "what": "The PP in Murcia's regional assembly passes or extends an amendment easing the Mar Menor law's limits on farming.",
+          "by": "2027-01-09",
+          "because": "If shares are set by whoever holds office, the regional majority should loosen the lagoon's protection for its farm voters rather than tighten it.",
+          "id": "20261212T081253-water-shares-set-from-above-2"
         }
       ],
       "ahead": {
-        "precedent": "The closest case is 2014 to 2016, when crude fell by more than half yet Egypt, Nigeria and Malawi had fuel queues and devaluations, because the same fall cut their dollar earnings from oil, remittances and aid. Egypt floated the pound in November 2016 under an IMF programme and raised fuel prices the same week. The present differs in that crude is easing after a war shock rather than a glut, and Gulf states now pay neighbours' fuel bills directly, as Saudi Arabia does in Yemen.",
+        "precedent": "The Farakka barrage, opened by India in 1975, diverted Ganges water towards Kolkata; Bangladesh took the dispute to the UN General Assembly in 1976 and won only a five-year agreement in 1977, which lapsed in 1982 and was followed by short memorandums and years without any binding deal until the thirty-year treaty of December 1996. The present differs in that the 1996 treaty's term is now ending, relations between Delhi and Dhaka have cooled since 2024, and India suspended the Indus treaty with Pakistan in 2025.",
         "paths": [
           {
-            "name": "Price rises under lenders' terms",
+            "name": "Treaty lapses into informal sharing",
             "weight": "favoured",
-            "text": "Through the first half of 2027, Egypt, Bangladesh and other importers raise regulated fuel prices in steps tied to IMF reviews and Gulf money, and present each rise as forced by a global crisis. Egypt's ministers are already using that explanation and its subsidy bill of EGP 1 billion a day leaves little room. Savings from cheaper crude go first to arrears and reserves.",
-            "sign": "An IMF review for Egypt or Bangladesh is completed with a commitment on fuel pricing or subsidy cuts."
+            "text": "The 1996 treaty's term ends without a signed successor, and India and Bangladesh keep to its dry-season schedule informally while officials meet. The first dry season without a treaty, from January to May, tests whether flows at Farakka hold. The join points here because the upstream party gains by waiting and the downstream one has no lever but argument.",
+            "sign": "A Joint Rivers Commission meeting or technical talks on the Ganges are announced without a new treaty."
           },
           {
-            "name": "Subsidies return before elections",
+            "name": "Bangladesh turns to China",
             "weight": "possible",
-            "text": "Nigeria, with general elections in 2027, or another government facing a vote restores or freezes fuel support despite thin reserves. The Kwankwaso-Atiku quarrel shows restoration is already a campaign issue.",
-            "sign": "A government announces a fuel price freeze or the return of a subsidy ahead of an election."
+            "text": "Dhaka uses China's long-standing offer to finance a Teesta river project as leverage and advances it, moving the dispute into rivalry between India and China. It is less likely within months because Bangladesh still depends on Indian trade and transit.",
+            "sign": "Bangladesh and China sign or announce financing for a Teesta river project."
           },
           {
-            "name": "Cheaper crude reaches the pump",
+            "name": "Quick renewal on old terms",
             "weight": "unlikely",
-            "text": "Falling world prices are passed on as regulated price cuts in Egypt or Bangladesh within months. Unlikely because both governments are paying down subsidy debts and rebuilding reserves first.",
-            "sign": "Egypt or Bangladesh announces a cut in its regulated petrol or diesel price."
+            "text": "Both governments sign an extension of the 1996 treaty within weeks. The cooling since 2024 and India's suspension of the Indus treaty in 2025 make a fast, unchanged renewal unlikely.",
+            "sign": "India and Bangladesh announce an extension of the Ganges water treaty."
           }
         ],
-        "decade": "Over the next decade the fuel bill of import-dependent states will be set by their access to dollars and to Gulf patrons more than by the oil price, so pump prices stay a political decision even as world demand for crude levels off."
+        "decade": "Over ten years, shares of rivers and lagoons will be reset by whoever holds the dams, canals and majorities, with data centres joining the claimants, and downstream users will hold rights mainly on paper."
       },
       "continues": "",
       "change": "",
-      "claim": "Egypt's government says it carries EGP 1 billion a day in petroleum subsidy and has spent EGP 470 billion on energy support since July, as ministers explain a fuel price rise as imposed by a global crisis; Bangladesh's commercial banks report their cash dollars falling and foreign assets below $3 billion while the country phases out single-burner gas connections; Malawi steps up efforts against fuel shortages; Saudi Arabia gives Yemen a $150 million fuel grant for its power stations; and Nigerian politicians fight over restoring the petrol subsidy. All this comes while Egyptian readers are asked whether oil will fall on rising world stocks. What these countries share is not the oil price but the currency they must pay it in: where a state cannot find dollars, the pump price is set by its reserves and its creditors, so a fall in crude changes little for the people who buy the fuel.",
+      "claim": "Bangladesh's Daily Star asks what the country needs from a new Ganges treaty with India and who will decide the future of its delta; in Karachi, Bilawal Bhutto Zardari asks the mayor to put water-scarce neighbourhoods first; China reports 92.9 billion cubic metres moved north by its south-to-north diversion; Vox asks Spain's PP to loosen the Mar Menor lagoon law for farmers; and a Chilean Socialist says the government should have been firmer on sovereignty over the southern ice field. In each case a share of water is being set or reset, and the decision lies with an upstream state, a central planner, a mayor or a regional majority. Those who receive least appear as petitioners or as the subject of someone else's argument.",
       "events": [
         {
-          "label": "Egypt raises fuel prices, cites subsidy bill",
+          "label": "Ganges treaty and the delta's future",
           "articleIds": [
-            "n-fa399805349623",
-            "n-ebef9a112fdd22",
-            "n-a1a7e90b99e278",
-            "n-97dc2db346a575"
+            "n-6fd17b03e6b027",
+            "n-5ca5a8362f0c20"
           ]
         },
         {
-          "label": "Bangladesh short of dollars and gas",
+          "label": "Karachi supply for water-scarce areas",
           "articleIds": [
-            "n-1c945c83434449",
-            "n-135f34a46bc8f6"
+            "n-60d290c09a8942"
           ]
         },
         {
-          "label": "Malawi tackles fuel shortages",
+          "label": "China's south-to-north diversion total",
           "articleIds": [
-            "n-6d1b3a0a24cd1a"
+            "n-616507eee79656"
           ]
         },
         {
-          "label": "Saudi fuel grant for Yemen's power",
+          "label": "Mar Menor law eased for farmers",
           "articleIds": [
-            "n-364441d5ba44de"
+            "n-d0c0c35f63448d"
           ]
         },
         {
-          "label": "Nigeria's quarrel over restoring the subsidy",
+          "label": "Chile's southern ice field sovereignty",
           "articleIds": [
-            "n-5488834b4f5246"
+            "n-cf974832e33723"
           ]
         },
         {
-          "label": "World oil stocks rise",
+          "label": "Water used by AI queries",
           "articleIds": [
-            "n-5e7e33fc5ad681"
+            "n-56f9cbad630a88"
           ]
         }
       ],
       "rungs": [
         {
-          "id": "fuel-obs-1",
+          "id": "r1",
           "kind": "observation",
-          "label": "Egypt explains its price rise",
+          "label": "Rivers, a delta and a city",
           "fragments": [
             {
-              "id": "fuel-obs-1a",
-              "label": "A billion pounds a day",
-              "text": "Al-Youm Al-Sabaa quotes Mohamed Shardi saying Egypt bears EGP 1 billion a day to subsidise petroleum and that the price moves were imposed by a global crisis, and the cabinet spokesperson saying the state has spent EGP 470 billion on energy subsidies since July. Al Watan quotes the minister of state for information: 'We avoided harder alternatives.' Diaa Rashwan adds that talk of global conditions is not a justification but explains a large part of the truth.",
+              "id": "r1f1",
+              "label": "The Ganges after 1996",
+              "text": "The Daily Star in Dhaka runs two pieces on one day: what Bangladesh needs from a new Ganges treaty, and who gets to decide the future of Bangladesh's delta. Both are written from the downstream side, setting out what Bangladesh should ask of India. Neither headline reports any Indian position.",
               "articleIds": [
-                "n-fa399805349623",
-                "n-ebef9a112fdd22",
-                "n-a1a7e90b99e278",
-                "n-97dc2db346a575"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            }
-          ]
-        },
-        {
-          "id": "fuel-obs-2",
-          "kind": "observation",
-          "label": "Four other importers",
-          "fragments": [
-            {
-              "id": "fuel-obs-2a",
-              "label": "Dollars and gas in Bangladesh",
-              "text": "bdnews24 reports cash dollars in Bangladesh's commercial banks down by 3.25 crore and their foreign assets below $3 billion. The Daily Star reports that single-burner household gas connections are to be phased out.",
-              "articleIds": [
-                "n-1c945c83434449",
-                "n-135f34a46bc8f6"
+                "n-6fd17b03e6b027",
+                "n-5ca5a8362f0c20"
               ],
               "bookIds": [],
               "trajectoryIds": []
             },
             {
-              "id": "fuel-obs-2b",
-              "label": "Malawi, Yemen and Nigeria",
-              "text": "Channel Africa reports Malawi stepping up efforts to tackle fuel shortages. Arab News reports a $150 million Saudi fuel grant to keep Yemen's power supplies running. Daily Post Nigeria quotes Rabiu Kwankwaso accusing Atiku Abubakar of playing politics with the restoration of the fuel subsidy.",
+              "id": "r1f2",
+              "label": "A canal and a city",
+              "text": "Yicai reports that the first phase of China's south-to-north water diversion has moved 92.9 billion cubic metres in total. Dawn reports Bilawal Bhutto Zardari asking Karachi's mayor to prioritise supply to water-scarce neighbourhoods. One is a state moving river water across provinces; the other is a party leader asking a city to change who is served first.",
               "articleIds": [
-                "n-6d1b3a0a24cd1a",
-                "n-364441d5ba44de",
-                "n-5488834b4f5246"
+                "n-616507eee79656",
+                "n-60d290c09a8942"
               ],
               "bookIds": [],
               "trajectoryIds": []
@@ -1471,32 +1083,61 @@
           ]
         },
         {
-          "id": "fuel-int-1",
+          "id": "r2",
+          "kind": "observation",
+          "label": "A lagoon, ice and servers",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "Farmers and the Mar Menor",
+              "text": "El Mundo reports Vox urging the PP to extend its amendment to the Mar Menor law to 'give air' to farmers, saying the sector is suffocating. The law protects a lagoon in Murcia damaged by farm run-off, and the argument is over how much of that protection to give back to irrigated farming.",
+              "articleIds": [
+                "n-d0c0c35f63448d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "Ice and AI",
+              "text": "La Tercera reports Venegas of the Socialist Party saying Boric's foreign ministry should have been more categorical in marking sovereignty over the Campos de Hielo Sur, the ice field Chile shares with Argentina. Franceinfo asks how much water a question to ChatGPT uses, a shower or 12 millilitres. A frozen reserve and a new kind of user both enter the argument over who holds water.",
+              "articleIds": [
+                "n-cf974832e33723",
+                "n-56f9cbad630a88"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
           "kind": "interpretation",
-          "label": "Reserves set the pump price",
+          "label": "Who sets the shares",
           "fragments": [
             {
-              "id": "fuel-int-1a",
-              "label": "The currency, not the barrel",
-              "text": "Masrawy asks whether oil prices will fall after rises in US and world inventories. For Egypt, Bangladesh and Malawi, which import much of their fuel and pay in dollars, a cheaper barrel helps only if the dollars can be found. Where they cannot, the government has three choices, and this collection shows all three: raise the price to cut the bill, as Egypt has; ration supply, as Malawi and Bangladesh are doing; or let a richer neighbour pay, as Saudi Arabia does for Yemen.",
+              "id": "r3f1",
+              "label": "Decided above, argued below",
+              "text": "In each case the share is set by whoever controls the upstream end or the office: India on the Ganges, Beijing's canal, Karachi's mayor, the PP's majority in Murcia, two foreign ministries over the ice field. The others write op-eds, appeals and amendments. The Daily Star's question, who gets to decide, is the question all of these headlines turn on.",
               "articleIds": [
-                "n-5e7e33fc5ad681",
-                "n-fa399805349623",
-                "n-6d1b3a0a24cd1a",
-                "n-1c945c83434449",
-                "n-364441d5ba44de"
+                "n-5ca5a8362f0c20",
+                "n-616507eee79656",
+                "n-60d290c09a8942",
+                "n-d0c0c35f63448d"
               ],
-              "bookIds": [],
+              "bookIds": [
+                "seeing-like-a-state"
+              ],
               "trajectoryIds": []
             },
             {
-              "id": "fuel-int-1b",
-              "label": "Who carries the cost",
-              "text": "The household pays either at the pump or through a budget that cuts something else. Egypt's spokesmen frame the rise as the lesser cost against a subsidy bill counted in hundreds of billions of pounds. Nigeria's quarrel shows the other side: a subsidy removed under pressure becomes a promise in the next election, so the fuel price is argued over by candidates, not set by the market.",
+              "id": "r3f2",
+              "label": "Old deals coming due",
+              "text": "Several of these arrangements date from the 1990s or earlier: the Ganges treaty of December 1996, the Chile-Argentina ice field agreement of 1998, Spain's Tajo-Segura transfer that feeds Murcia's farms. They were written when flows and users were different. As they are reopened, the stronger party can wait, and the weaker one has to make its case in public.",
               "articleIds": [
-                "n-ebef9a112fdd22",
-                "n-a1a7e90b99e278",
-                "n-5488834b4f5246"
+                "n-6fd17b03e6b027",
+                "n-cf974832e33723",
+                "n-d0c0c35f63448d"
               ],
               "bookIds": [],
               "trajectoryIds": []
@@ -1504,15 +1145,30 @@
           ]
         },
         {
-          "id": "fuel-break",
+          "id": "r4",
           "kind": "break",
           "label": "The case against",
           "fragments": [
             {
-              "id": "fuel-break-a",
-              "label": "Five different fuel problems",
-              "text": "Dollars are named only in the Bangladesh headline. Egypt's subsidy bill may owe more to falling domestic gas output and dearer imported LNG than to a currency shortage; Bangladesh's gas phase-out is about running down its own gas fields; Malawi's shortages have long tracked its state importer and transport as well as reserves; Saudi money for Yemen is a matter of war and influence; and Nigeria, an oil exporter, is arguing about an election, not a supply gap. Nor is it certain these buyers face cheaper fuel at all, since diesel and cooking gas can stay dear when crude eases. What survives the join is import dependence, not a shared cause on this day.",
-              "articleIds": [],
+              "id": "r4f1",
+              "label": "Six different waters",
+              "text": "These are not one kind of event. The Ganges is a treaty between states; Karachi is a city supply problem; China's figure is a routine progress report; the Mar Menor dispute is about pollution of a lagoon, not who drinks; the ice field is a border argument with little to do with use; the ChatGPT piece is a consumer explainer. What they do not share is the same scarcity: some concern too little water, some dirty water, some only sovereignty.",
+              "articleIds": [
+                "n-616507eee79656",
+                "n-56f9cbad630a88",
+                "n-cf974832e33723"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r4f2",
+              "label": "One newspaper's calendar",
+              "text": "Two of the seven headlines come from one Dhaka newspaper on one day, timed to the treaty's anniversary, and the rest are single items. The pattern may reflect the Daily Star's editorial calendar more than any change in how water is shared. Water has also always been allocated by the stronger party, so the shape itself is old.",
+              "articleIds": [
+                "n-6fd17b03e6b027",
+                "n-5ca5a8362f0c20"
+              ],
               "bookIds": [],
               "trajectoryIds": []
             }
@@ -1524,11 +1180,11 @@
           "span": "since-2020",
           "from": "",
           "label": "Since 2020",
-          "lens": "WAR / RATES / DEVALUATION",
-          "text": "The pandemic cut tourism and remittances, the main dollar sources of Egypt and Bangladesh. Russia's invasion of Ukraine in February 2022 raised the price of the fuel and wheat they import, and from March 2022 the Federal Reserve's rate rises drew dollars back to the United States. Egypt devalued in March 2022, October 2022, January 2023 and March 2024, the last after the United Arab Emirates agreed a $35 billion investment at Ras El Hekma. Bangladesh took a $4.7 billion IMF programme in January 2023 as its reserves fell, and in August 2024 students forced out its government. Nigeria's new president ended the petrol subsidy in May 2023, and Malawi devalued the kwacha by 44 per cent that November. By these headlines the Iran war since 2025 added a further shock. Egypt's EGP 1 billion a day and Bangladesh's bank assets below $3 billion are the balance of those years.",
+          "lens": "SUSPENDED TREATIES / DROUGHT / DATA CENTRES",
+          "text": "The years since 2020 showed that water agreements can be set aside. In April 2025, after the killing of tourists at Pahalgam, India declared the 1960 Indus Waters Treaty in abeyance, the first time it had suspended the agreement governing the rivers that Pakistan, and Karachi at the end of the Indus, depend on. In August 2024 Sheikh Hasina, who had signed the Ganges treaty in 1996, left Bangladesh after student protests, and relations with Delhi cooled; the Daily Star's two pieces on a new treaty are written in that climate. In Spain the Mar Menor became, in September 2022, the first ecosystem in Europe given legal personhood, after mass fish deaths in 2019 and 2021, and the farm lobby has pressed back since, which is the amendment Vox wants extended. Droughts in Catalonia and Andalusia between 2022 and 2024 made allocation a daily political question. A new user also appeared: data centres for AI, whose cooling water franceinfo's question about ChatGPT puts to the ordinary reader.",
           "trajectoryIds": [
             "dhaka-2024",
-            "fordow-2025"
+            "chatgpt-2022"
           ],
           "bookIds": []
         },
@@ -1536,608 +1192,348 @@
           "span": "since-2008",
           "from": "",
           "label": "Since 2008",
-          "lens": "COMMODITIES / REVOLT / GULF MONEY",
-          "text": "The food and fuel price spike of 2008 and the credit crisis that followed showed import-dependent states how quickly dollar earnings could vanish. In Egypt, prices and bread were among the grievances of the eighteen days in Tahrir Square in 2011. After 2013 the Gulf states lent and gave Egypt tens of billions of dollars, and from then on Riyadh and Abu Dhabi, as well as the IMF, decided how long a subsidy could last. When crude fell by more than half between 2014 and 2016, Nigeria lost dollars as an exporter of crude and still queued for petrol as an importer of refined fuel, while Egypt floated the pound in November 2016 and raised fuel prices within days. Saudi Arabia's $150 million fuel grant to Yemen continues the Gulf practice, set in those years, of paying a neighbour's energy bill as a form of influence.",
-          "trajectoryIds": [
-            "lehman-2008",
-            "tahrir-2011"
-          ],
-          "bookIds": [
-            "crashed"
-          ]
+          "lens": "MEGAPROJECTS / UPSTREAM POWER / IRRIGATION",
+          "text": "After 2008 the large upstream states built. China opened the eastern route of its south-to-north diversion in 2013 and the central route to Beijing in December 2014; the 92.9 billion cubic metres Yicai reports were moved through them. Ethiopia began its dam on the Blue Nile in 2011, a project Egypt could protest but not stop. The Teesta, a second river shared by India and Bangladesh, came close to an agreement in September 2011 until West Bengal's chief minister, Mamata Banerjee, refused it, and it has stayed unsigned since, which shows that inside India the upstream decision can rest with a state government as well as Delhi. In Murcia, export farming grew on water from the Tajo-Segura transfer and from wells, and nitrate run-off turned the Mar Menor green in 2016. In each case the party that built or held the water moved first and the others responded with protests, reports and appeals. The library has no entry for these moments; they are named here instead.",
+          "trajectoryIds": [],
+          "bookIds": []
         },
         {
           "span": "since-1989",
           "from": "",
           "label": "Since 1989",
-          "lens": "ADJUSTMENT / SUBSIDY / UNREST",
-          "text": "In 1989 the economist John Williamson listed the policies Washington's institutions pressed on borrowing countries, and cutting consumer subsidies was among them. For thirty years IMF loans came paired with fuel price rises. The risk showed in Jakarta in May 1998, when a fuel price rise agreed with the IMF set off riots, and Suharto resigned within three weeks. Nigeria tried to end its petrol subsidy in January 2012 and backed down after a week of strikes; the Kwankwaso headline shows the subsidy is still a campaign weapon fourteen years later. Malawi's fuel imports depend on the central bank's allocation of foreign exchange, which is why its shortages track its reserves. Karl Polanyi's argument, that societies move to protect themselves when prices are left to the market, fits the way each government insists the rise was imposed from outside.",
+          "lens": "TREATIES / BORDERS / WATER LAW",
+          "text": "The 1990s produced the settlements now coming due. In December 1996 India's prime minister Deve Gowda and Bangladesh's Sheikh Hasina signed the Ganges treaty, fixing dry-season shares at Farakka for thirty years after more than a decade without a binding agreement. In December 1998 Chile and Argentina signed an agreement on the southern ice field that left one stretch of the border to be marked later, the stretch La Tercera's report concerns. In May 1997 the UN General Assembly adopted a convention on shared watercourses requiring 'equitable and reasonable' use; India, China and Pakistan stayed out, and it entered into force only in 2014. The same decade began to treat water as a priced service: the Dublin statement of 1992 called it an economic good, and city supplies from Manila to Cochabamba were handed to private operators. Karachi's supply, which Bilawal asks the mayor to share out differently, became neither a working public utility nor a private one, and is still filled in by tankers.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "PARTITION / DAMS / PLANNING",
+          "text": "The rivers in these headlines were divided first by the postwar map and then by engineers. Partition in 1947 cut the Indus and Ganges basins across new borders, and the Indus Waters Treaty of 1960, brokered by the World Bank, gave the eastern rivers to India and the western ones to Pakistan. On the Ganges, India built the Farakka barrage, opened in 1975, to push water towards Kolkata's port; Bangladesh took the case to the UN in 1976 and won only a five-year agreement in 1977. In China, Mao's remark of 1952 about borrowing water from the south began the planning that became the diversion Yicai now reports. In Spain, the Franco government approved the Tajo-Segura transfer in 1971 and water reached Murcia in 1979, building the farming that now drains into the Mar Menor. James Scott's Seeing Like a State describes this postwar confidence that a central planner could redraw water to fit a plan. The petitions of these headlines come from those the plans served last.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-6fd17b03e6b027",
+        "n-5ca5a8362f0c20",
+        "n-616507eee79656",
+        "n-60d290c09a8942",
+        "n-d0c0c35f63448d",
+        "n-cf974832e33723",
+        "n-56f9cbad630a88"
+      ]
+    },
+    {
+      "id": "pupils-hurt-at-school",
+      "line": "For two weeks, harm to pupils has been handled as crime by police and prosecutors, and seldom by changing how schools are run.",
+      "kicker": "CHILDREN / PROSECUTION / OVERSIGHT",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A government proposes lowering the age of criminal responsibility or raising penalties for minors after a school assault or death.",
+          "by": "2027-01-09",
+          "because": "If harm to pupils is handled mainly as crime, the next step is to widen the criminal route to younger offenders rather than to change how schools supervise.",
+          "id": "20261212T081253-pupils-hurt-at-school-1"
+        },
+        {
+          "what": "A national government outside Indonesia and Turkey announces police officers, cameras or a duty to report to police in schools after a pupil is hurt.",
+          "by": "2027-01-09",
+          "because": "The join predicts responses that bring policing into schools, not changes to staffing or supervision.",
+          "id": "20261212T081253-pupils-hurt-at-school-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "South Korea in 2011 and 2012 is the closest case. After a bullied pupil's suicide in Daegu in December 2011, the government announced measures in February 2012 that assigned police officers to schools and recorded violence in pupils' files; the records became a fight over university admission that returned in 2023 after a prosecutor's son's case. The present differs in that cases run across a dozen countries at once and include AI images and abductions that no school rule can reach.",
+        "paths": [
+          {
+            "name": "Penalties and police first",
+            "weight": "favoured",
+            "text": "Over the coming months more governments answer school cases with tougher penalties for minors, police in schools and records in pupils' files, as Korea did in 2012, and the Malang case goes to trial as a murder case. The join points here because each case of the fortnight has gone to prosecutors, and political pressure follows the visible case.",
+            "sign": "A minister proposes tougher sentences for minors or police posts in schools after a named case."
+          },
+          {
+            "name": "Schools held to account",
+            "weight": "possible",
+            "text": "Courts or ministries begin to discipline heads and teachers for failing to stop harm, moving blame to the institution. The Makassar case, where teachers are the accused, could start this. It is less likely because school staff are public employees protected by unions and civil service rules.",
+            "sign": "A head teacher or school official is charged or dismissed for failing to prevent harm to a pupil."
+          },
+          {
+            "name": "Money for counsellors and staff",
+            "weight": "unlikely",
+            "text": "A government funds counsellors, supervisors or smaller classes in response. Budgets this winter are being cut rather than raised for items of this kind.",
+            "sign": "A national budget adds a named line for school counsellors or anti-bullying staff."
+          }
+        ],
+        "decade": "Over ten years, schools will become more policed and recorded, with pupils' conduct entering criminal and admissions files, while the number of adults supervising each child changes little."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 28 November, headlines from a dozen countries have reported pupils beaten by teachers and classmates in Indonesia and Turkey, a knife attack at a Korean school, a hazing death in the Philippines and AI nude images of classmates in Greece; on 12 December prosecutors took over the Malang death case, Turkey published a circular on security in education, Brigitte Macron campaigned against bullying in Martinique and police and residents in Kogi disputed how many abducted pupils were rescued. Across the fortnight the response reported, case after case, is arrest, charge and prosecution. Changes to how schools are staffed and supervised appear far less often, so the harm is treated as the act of individuals rather than a failure of the institution meant to prevent it.",
+      "events": [
+        {
+          "label": "Malang pupil's death charged as murder",
+          "articleIds": [
+            "n-5a70bd483a643e",
+            "n-a97f4c3c027f3f",
+            "n-d22c3a9f8ce38c",
+            "n-0789ecd733d399",
+            "n-147626487cc7ca"
+          ]
+        },
+        {
+          "label": "Pupils beaten by teachers and classmates",
+          "articleIds": [
+            "n-324630276f75f6",
+            "n-27f39db3aa1c16",
+            "n-9d436031584b3e"
+          ]
+        },
+        {
+          "label": "Knife attacks and hazing death",
+          "articleIds": [
+            "n-d796d7eb398b6b",
+            "n-bcb41cf88f69ab",
+            "n-3251098bec811a"
+          ]
+        },
+        {
+          "label": "AI images and fight games in Greece",
+          "articleIds": [
+            "n-bdd05108f7f89e",
+            "n-9f1a7ce8450cca"
+          ]
+        },
+        {
+          "label": "Bullying campaign and Turkish school circular",
+          "articleIds": [
+            "n-9e974d9fa89265",
+            "n-6358eaebf7b29d",
+            "n-9ef27a589ff317"
+          ]
+        },
+        {
+          "label": "Abducted pupils in Kogi",
+          "articleIds": [
+            "n-7ab28ee4df3df7"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Two weeks of cases",
+          "fragments": [
+            {
+              "id": "r1f1",
+              "label": "Malang",
+              "text": "On 28 November Jawa Pos reported Indonesia's education minister asking people to wait for police findings in a fatal mob assault on a pupil in Malang, and on 30 November The Star in Malaysia reported violent protests over the death. On 8 December Jawa Pos and Viva reported the case file complete and a premeditated murder charge applied. On 12 December Merdeka reports four suspects handed over to prosecutors.",
+              "articleIds": [
+                "n-147626487cc7ca",
+                "n-0789ecd733d399",
+                "n-a97f4c3c027f3f",
+                "n-d22c3a9f8ce38c",
+                "n-5a70bd483a643e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f2",
+              "label": "Teachers, classmates and outsiders",
+              "text": "On 28 November Viva reported a Makassar pupil saying three teachers beat him, and Republika twelve people held over an assault on a pupil in Cirebon. On 30 November Hürriyet reported autistic pupils beaten on camera in Turkey and Hankyoreh a knife rampage at a Korean school. On 3 December The Times of India reported a college student knifed in Chennai clashes over bus routes, and on 6 December The Manila Times a University of the Philippines student's death linked to hazing. On 12 December Punch reports police and residents in Kogi disagreeing on how many abducted pupils were rescued.",
+              "articleIds": [
+                "n-324630276f75f6",
+                "n-27f39db3aa1c16",
+                "n-9d436031584b3e",
+                "n-d796d7eb398b6b",
+                "n-bcb41cf88f69ab",
+                "n-3251098bec811a",
+                "n-7ab28ee4df3df7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Images, games and campaigns",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "Greece",
+              "text": "On 8 December Enikos reported two 15-year-olds arrested in Pallini for making AI images of classmates and selling them online. On 12 December iefimerida reports teachers and parents in Thessaloniki worried by 'TAP TAP', a fighting game among pupils that resembles cage fighting.",
+              "articleIds": [
+                "n-bdd05108f7f89e",
+                "n-9f1a7ce8450cca"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "Rules and visits",
+              "text": "On 3 December Il Messaggero reported an Italian child who told his mother only after months that he was being bullied at school. On 12 December Anadolu reports a circular on the security of education processes published in Turkey's Official Gazette, and Martinique La 1ère reports Brigitte Macron committing herself against school bullying on a visit. These are the fortnight's measures that address schools as institutions.",
+              "articleIds": [
+                "n-9ef27a589ff317",
+                "n-9e974d9fa89265",
+                "n-6358eaebf7b29d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "The route the harm takes",
+          "fragments": [
+            {
+              "id": "r3f1",
+              "label": "Into the criminal courts",
+              "text": "In Malang, Cirebon, Pallini and Makassar the reported path runs from the school to the police and the prosecutor: arrests, case files, charges. The question each case answers is who did it. What the school saw, and who in it should have acted, rarely reaches a headline, even in Makassar, where the accused are teachers.",
+              "articleIds": [
+                "n-5a70bd483a643e",
+                "n-27f39db3aa1c16",
+                "n-bdd05108f7f89e",
+                "n-324630276f75f6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r3f2",
+              "label": "What the fortnight shows",
+              "text": "On any single day these cases read as local crime. Over fourteen days and a dozen countries they follow one sequence: a video or a death, public anger, police action, and a minister asking for patience. The Turkish circular and the Martinique campaign are the exceptions that address schools, and they are few against the number of prosecutions.",
+              "articleIds": [
+                "n-0789ecd733d399",
+                "n-147626487cc7ca",
+                "n-9e974d9fa89265",
+                "n-6358eaebf7b29d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "r4f1",
+              "label": "Not one kind of harm",
+              "text": "A mob killing in Malang, a hazing death at a university, bandits abducting pupils in Kogi, teenagers selling AI images and a playground fighting game share little beyond the age of those involved. Abduction is a security failure outside any school's control; hazing is an initiation practice among adult students; AI images are a new offence. What they do not share is a setting: some happened inside schools, some on buses or campuses, some online.",
+              "articleIds": [
+                "n-7ab28ee4df3df7",
+                "n-3251098bec811a",
+                "n-bdd05108f7f89e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r4f2",
+              "label": "Headlines report arrests",
+              "text": "Prosecutions make news and staffing reviews do not, so the pattern may be an artefact of what gets reported. School authorities may be changing rules quietly, and the Turkish circular may be the visible part of that. Indonesia's ministry already requires anti-violence teams in schools under a 2023 regulation, which a headline about a murder charge would not mention.",
+              "articleIds": [
+                "n-9e974d9fa89265"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "LOCKDOWN / PHONES / AI IMAGES",
+          "text": "The schools of 2026 are those that reopened after the closures of 2020 and 2021, when many pupils lost a year or more of ordinary school life and teachers in several countries reported more fights and distress on their return. Phones made each incident a video: the Turkish footage of autistic pupils being beaten, reported by Hürriyet, is the kind of evidence that now starts a case. Generative AI added a new offence. In September 2023 in Almendralejo, Spain, boys made AI nude images of girls at their schools, and fifteen minors were sentenced in 2024; South Korea, after a wave of school deepfakes, made even viewing such images a crime in September 2024. The Pallini arrests in Greece follow that path, from school discipline to criminal law within a few years. In each country the first response has gone to police and prosecutors, because criminal law could be changed faster than school staffing.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "SCHOOL POLICE / ANTI-BULLYING LAW / ABDUCTION",
+          "text": "The legal frame for school violence in Asia was built in the decade after 2008, mostly after a death. In Japan, the suicide of a bullied boy in Otsu in October 2011 led to a national law on preventing bullying in 2013. In South Korea, a bullied pupil's suicide in Daegu in December 2011 led the government in 2012 to assign police officers to schools and record violence in pupils' files. Indonesia issued a ministerial rule against violence in schools in 2015 and replaced it in 2023 with one requiring an anti-violence team in each school; the Malang and Cirebon cases came under that rule and still went to the police. In Nigeria, the abduction of 276 girls from Chibok in April 2014 made schools in the north a target, and the Kogi dispute over rescue figures reported by Punch belongs to that line. The pattern of the period was legislation after a death, enforced through police and records more than counsellors. The library has no entries for these moments.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "CHILDREN'S RIGHTS / CORPORAL PUNISHMENT / HAZING",
+          "text": "In November 1989 the UN General Assembly adopted the Convention on the Rights of the Child, which requires states to protect children from violence while in anyone's care and to keep school discipline consistent with the child's dignity. Almost every country ratified it within a decade, Indonesia in 1990, and corporal punishment was banned in schools across much of the world in the years that followed. The Makassar pupil who said three teachers beat him, reported by Viva, was appealing to a standard set then. In the Philippines, an anti-hazing law of 1995 regulated initiations after a law student's death in 1991, and a stricter law in 2018 banned hazing outright after another death in 2017; the University of the Philippines case reported by The Manila Times falls under it. In Indonesia, the end of Suharto's rule in 1998 was followed by decentralisation that handed schools to regional governments, which is part of why ministers in Jakarta now ask the public to wait for local police.",
           "trajectoryIds": [
             "jakarta-1998"
           ],
-          "bookIds": [
-            "great-transformation"
-          ]
+          "bookIds": []
         },
         {
           "span": "since-1945",
           "from": "",
           "label": "Since 1945",
-          "lens": "OIL / DOLLAR / PATRONAGE",
-          "text": "The Bretton Woods agreement of 1944 made the dollar the currency of trade, and the meeting of Roosevelt and Ibn Saud in February 1945 tied Gulf oil to American protection. After the embargo of October 1973 quadrupled prices, Saudi Arabia agreed in 1974 to price its oil in dollars and put its surplus into US Treasury bonds, so every importer since has needed dollars to buy fuel. Egypt learned the politics early: in January 1977, when President Sadat cut bread and other subsidies under IMF pressure, two days of riots made him restore them. That lesson, that a subsidy is easy to give and hard to remove, still shapes how Cairo explains a price rise, as in the minister's 'we avoided harder alternatives'. Gulf money for poorer Arab states, from aid after 1973 to the Yemen fuel grant, belongs to the same order.",
+          "lens": "MASS SCHOOLING / THE STATE / CHILDHOOD",
+          "text": "The postwar state made school compulsory and long for almost every child, and so made the school the place where most children spend most waking hours away from family. Newly independent states, Indonesia from 1945 and Nigeria from 1960, treated mass schooling as proof of independence; Nigeria launched universal primary education in 1976. The school took over the parent's authority and, for decades, the parent's licence to hit; Sweden banned corporal punishment in schools in 1958, many countries much later. Schools were also places the state itself could harm children: on 16 June 1976 pupils in Soweto marched against teaching in Afrikaans and police shot them. The fortnight's cases, from Malang to Kogi, test the postwar promise that a child sent to school is in safe keeping. The answer reported so far comes from prosecutors, after the harm, more than from the schools that were meant to prevent it.",
           "trajectoryIds": [
-            "quincy-1945",
-            "oil-embargo-1973"
+            "soweto-1976"
           ],
-          "bookIds": [
-            "the-prize"
-          ]
-        }
-      ],
-      "resumes": "",
-      "builds": "",
-      "articleIds": [
-        "n-fa399805349623",
-        "n-ebef9a112fdd22",
-        "n-a1a7e90b99e278",
-        "n-97dc2db346a575",
-        "n-1c945c83434449",
-        "n-135f34a46bc8f6",
-        "n-6d1b3a0a24cd1a",
-        "n-364441d5ba44de",
-        "n-5488834b4f5246",
-        "n-5e7e33fc5ad681"
-      ]
-    },
-    {
-      "id": "weather-losses-budgeted",
-      "line": "For a week, weather damage has been costed a year ahead, as a recurring bill for budgets and aid rather than a one-off emergency.",
-      "kicker": "WARMING / FISCAL PLANNING / LOSS",
-      "firmness": "plausible",
-      "watch": [
-        {
-          "what": "A national finance ministry presents a 2027 budget or reserve with a named line for weather or climate disaster costs.",
-          "by": "2027-01-07",
-          "because": "If weather damage is now costed in advance, the budgets passed in December and January should carry it as a standing line rather than a later supplement.",
-          "id": "20261210T193947-weather-losses-budgeted-1"
-        },
-        {
-          "what": "A government or agency outside Europe publishes a total cost of its country's 2026 weather damage.",
-          "by": "2027-01-07",
-          "because": "The European total of 110 billion euros was one sign of losses being counted like a deficit; the join predicts the practice is spreading, not confined to one study.",
-          "id": "20261210T193947-weather-losses-budgeted-2"
-        }
-      ],
-      "ahead": {
-        "precedent": "The last strong El Niño, in 2015 and 2016, brought record global temperatures, drought in southern Africa and Ethiopia, and what was then the largest UN aid appeal. When it passed, most budgets went back to treating disasters as one-off supplementary spending. The present differs because monthly records now cross two degrees, and because Europe now publishes annual weather losses rather than costing single disasters.",
-        "paths": [
-          {
-            "name": "Standing disaster lines in budgets",
-            "weight": "favoured",
-            "text": "Through 2027 more governments, first in Europe and among El Niño-hit states, create permanent reserves or levies for weather damage, often funded through insurance surcharges or utility tariffs rather than general tax. The week's totals, multi-year adaptation funds and 2027 appeals already point that way.",
-            "sign": "A government creates a permanent disaster fund or a levy earmarked for weather damage."
-          },
-          {
-            "name": "Insurers withdraw and states take the risk",
-            "weight": "possible",
-            "text": "Private insurers raise premiums sharply or leave exposed regions at the January renewals, and governments step in as insurers of last resort, as New Zealand and France already partly are. This puts the bill on the state without a planned budget line.",
-            "sign": "An insurer withdraws home cover from a named region citing weather losses, and a government offers to cover it."
-          },
-          {
-            "name": "A return to one-off emergencies",
-            "weight": "unlikely",
-            "text": "El Niño fades by mid-2027, temperatures dip, and damage is met again with emergency declarations and supplementary budgets. Unlikely because the published annual totals and the two-degree month make it hard to present the losses as rare.",
-            "sign": "Weather agencies declare El Niño over and 2027 budgets show no new weather line."
-          }
-        ],
-        "decade": "Over ten years weather damage is likely to become a fixed share of public budgets and household bills, like debt interest, and the argument will move from whether to pay to whether taxpayers, insured owners or the poorest regions carry it."
-      },
-      "continues": "",
-      "change": "",
-      "claim": "On 10 December the EU's climate monitor reported November 2026 as the first month more than two degrees above pre-industrial temperatures, New Zealand's Herald reported that 2027 is very likely to be hotter still, eight areas of South Sudan were named as threatened with famine in 2027, Vietnam's Gia Lai changed forest land to deal with landslides and New Zealand counted homes destroyed in Canterbury and Hawke's Bay. In the days before, a study reported in Greece put the EU's 2026 weather losses at about 110 billion euros (4 December), France raised monuments funding to 2029 to adapt to climate change (4 December), and the UN raised its 2027 aid appeal to $37 billion, citing El Niño (7 December). Over the week, weather damage has been written in the future tense with a sum attached: forecast, totalled and entered in next year's accounts. That moves the public question from relief after a disaster to who carries a bill that now arrives every year.",
-      "events": [
-        {
-          "label": "Two degrees passed, 2027 forecast hotter",
-          "articleIds": [
-            "n-8704003ba51972",
-            "n-d3f14efb16dc47",
-            "n-f6dc072655917f",
-            "n-477f2fd6083c5a"
-          ]
-        },
-        {
-          "label": "Warm December in Thailand and southern Japan",
-          "articleIds": [
-            "n-d7cad25af5595a",
-            "n-2ebe8cefd2c637",
-            "n-321123a4b5ce1d"
-          ]
-        },
-        {
-          "label": "Europe totals 2026 weather costs",
-          "articleIds": [
-            "n-9945dfd2e333c9",
-            "n-af201db7f0a34b",
-            "n-6362dc7d83a0d0"
-          ]
-        },
-        {
-          "label": "Aid and famine planned for 2027",
-          "articleIds": [
-            "n-47cb3f804eb7ba",
-            "n-ad5bcc2c51aec6"
-          ]
-        },
-        {
-          "label": "El Niño forecast to last into 2027",
-          "articleIds": [
-            "n-f573ba5d8988ad",
-            "n-12b82b3e9b0e7b"
-          ]
-        },
-        {
-          "label": "Floods and landslides met with emergency and rezoning",
-          "articleIds": [
-            "n-ebbb58d085fad4",
-            "n-eb1f092f7847be",
-            "n-da31072694f079"
-          ]
-        }
-      ],
-      "rungs": [
-        {
-          "id": "weather-obs-1",
-          "kind": "observation",
-          "label": "Records and forecasts",
-          "fragments": [
-            {
-              "id": "weather-obs-1a",
-              "label": "Two degrees and a hotter 2027",
-              "text": "Al Jazeera and Xinhua, twice, report the EU climate monitor's finding that November 2026 was the first month with global temperatures more than two degrees above pre-industrial levels. The NZ Herald reports that 2027 is very likely to be the hottest year on record by a large margin. The Bangkok Post describes Thailand facing a 'winter that never comes', after Kagoshima recorded its first December 'summer day' on 7 December, the highest in more than 140 years of records, and Kumamoto approached 24.9 degrees on 5 December.",
-              "articleIds": [
-                "n-8704003ba51972",
-                "n-d3f14efb16dc47",
-                "n-f6dc072655917f",
-                "n-477f2fd6083c5a",
-                "n-d7cad25af5595a",
-                "n-2ebe8cefd2c637",
-                "n-321123a4b5ce1d"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            }
-          ]
-        },
-        {
-          "id": "weather-obs-2",
-          "kind": "observation",
-          "label": "Damage counted and planned for",
-          "fragments": [
-            {
-              "id": "weather-obs-2a",
-              "label": "Totals and multi-year funds",
-              "text": "On 4 December iefimerida and Efimerida ton Syntakton reported a study putting the cost of extreme weather in the EU at about 110 billion euros for 2026 alone, and franceinfo reported national monuments funding rising by up to 12 million euros a year by 2029 to adapt to climate change. On 7 December Business Day reported the UN raising its 2027 aid appeal to $37 billion as Ebola and El Niño add to needs.",
-              "articleIds": [
-                "n-9945dfd2e333c9",
-                "n-af201db7f0a34b",
-                "n-6362dc7d83a0d0",
-                "n-47cb3f804eb7ba"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            },
-            {
-              "id": "weather-obs-2b",
-              "label": "Next year's hunger and harvests",
-              "text": "Al Jazeera reports eight areas of South Sudan threatened with famine in 2027. On 8 December an Argentine broadcaster reported the most intense phase of El Niño expected to last into 2027, and the NZ Herald weighed its threat to milk output.",
-              "articleIds": [
-                "n-ad5bcc2c51aec6",
-                "n-f573ba5d8988ad",
-                "n-12b82b3e9b0e7b"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            },
-            {
-              "id": "weather-obs-2c",
-              "label": "Local damage, local answers",
-              "text": "RNZ reports fire, floods and lingering winds destroying homes in Canterbury and Hawke's Bay. Dan Tri reports Gia Lai changing the use of more than a hectare of forest to deal with landslides at Mot mountain. On 5 December G1 reported Barra do Piraí declaring an emergency after 53 rain incidents.",
-              "articleIds": [
-                "n-ebbb58d085fad4",
-                "n-eb1f092f7847be",
-                "n-da31072694f079"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            }
-          ]
-        },
-        {
-          "id": "weather-int-1",
-          "kind": "interpretation",
-          "label": "From emergency to budget line",
-          "fragments": [
-            {
-              "id": "weather-int-1a",
-              "label": "Written in the future tense",
-              "text": "The events differ in place and kind, but a growing share of them come with a year and a sum: famine areas for 2027, an aid appeal for 2027, monument funding to 2029, a European total for 2026. Emergency declarations in Brazil and New Zealand still happen, but they now sit beside accounts that assume the damage will return. The two-degree month makes that assumption harder to dispute.",
-              "articleIds": [
-                "n-ad5bcc2c51aec6",
-                "n-47cb3f804eb7ba",
-                "n-6362dc7d83a0d0",
-                "n-9945dfd2e333c9",
-                "n-8704003ba51972"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            },
-            {
-              "id": "weather-int-1b",
-              "label": "A bill that must be met each year",
-              "text": "A recurring cost has to be paid from somewhere every year: from a culture budget in France, from donors in the UN appeal, from farm incomes in New Zealand's dairy forecast. That makes adaptation a standing claim on public money in the same months that earlier editions found governments cutting what is not fixed by law. Nothing in this week's headlines says who will pay when these claims compete.",
-              "articleIds": [
-                "n-6362dc7d83a0d0",
-                "n-47cb3f804eb7ba",
-                "n-12b82b3e9b0e7b"
-              ],
-              "bookIds": [
-                "slow-violence"
-              ],
-              "trajectoryIds": []
-            }
-          ]
-        },
-        {
-          "id": "weather-break",
-          "kind": "break",
-          "label": "The case against",
-          "fragments": [
-            {
-              "id": "weather-break-a",
-              "label": "Normal El Niño accounting",
-              "text": "El Niño years are always costly, and 2015 and 2016 brought similar records and famine warnings, followed by a return to ordinary budgeting. A cost study and a heritage fund are routine annual exercises, not a change in how governments plan. The events do not share a payer: one is a total of insured and uninsured losses across the EU, one a culture ministry line, one a donor appeal, one a provincial land decision in Vietnam. No finance ministry in these headlines has added a standing weather line, which was the test this notebook set, and one month above two degrees in an El Niño year is not the long-run average.",
-              "articleIds": [],
-              "bookIds": [],
-              "trajectoryIds": []
-            }
-          ]
-        }
-      ],
-      "horizons": [
-        {
-          "span": "since-2020",
-          "from": "",
-          "label": "Since 2020",
-          "lens": "HEAT / LOSS AND DAMAGE / ACCOUNTING",
-          "text": "This decade's warming arrived faster than the targets written for it. 2023 and then 2024 were the hottest years on record, and the EU's Copernicus service reported 2024 as the first calendar year more than 1.5 degrees above pre-industrial levels, the limit the Paris Agreement hoped to hold. The floods around Valencia in October 2024 killed more than 220 people. In March 2024 the European Environment Agency published its first European Climate Risk Assessment, asking governments to plan for losses as a recurring cost rather than as accidents. The COP27 summit in 2022 agreed a fund for loss and damage in poorer countries, though its money has stayed small next to the appeals. By these headlines, November 2026 is the first month above two degrees, and a study puts the EU's 2026 weather losses near 110 billion euros. A year's weather damage has become a published total, read like a deficit.",
-          "trajectoryIds": [],
-          "bookIds": []
-        },
-        {
-          "span": "since-2008",
-          "from": "",
-          "label": "Since 2008",
-          "lens": "AUSTERITY / INSURANCE / ATTRIBUTION",
-          "text": "After 2008 budgets tightened just as the science of weather losses sharpened. In 2015 the Paris Agreement, the Sendai framework on disaster risk and Mark Carney's speech at Lloyd's on the 'tragedy of the horizon' all argued that climate losses had to be counted before they happened. World Weather Attribution, founded in the middle of that decade, began to say within days how far a flood or heatwave had been made likelier by warming, which turned weather into a cost that could be assigned. Insurers raised prices or left, and by the early 2020s home cover was being withdrawn in parts of California and Florida. France, whose public catastrophe scheme is funded by a surcharge on every home policy, raised that surcharge in 2025. The franceinfo report of monuments funding to 2029 is the same move made in a culture budget: a cost written in for years ahead.",
-          "trajectoryIds": [
-            "lehman-2008"
-          ],
-          "bookIds": [
-            "risk-society"
-          ]
-        },
-        {
-          "span": "since-1989",
-          "from": "",
-          "label": "Since 1989",
-          "lens": "SCIENCE / OCEAN CYCLES / RELIEF",
-          "text": "The Intergovernmental Panel on Climate Change published its first report in 1990, and the Rio summit of 1992 produced the climate convention every later conference works under. The El Niño of 1997 and 1998, then the strongest measured, made 1998 the warmest year then recorded and brought floods from Peru to China. It also taught forecasters that the Pacific cycle could be predicted months ahead, which is why Argentina can now say El Niño will last into 2027 and New Zealand can weigh its threat to milk before the season. In 1991 the UN General Assembly's resolution 46/182 set up the system of coordinated humanitarian appeals. The $37 billion appeal for 2027 and the famine warning for eight areas of South Sudan are that system planning a year of losses in advance. Rob Nixon's account of harms too slow for headlines fits how these totals arrive: as forecasts, not events.",
-          "trajectoryIds": [],
-          "bookIds": [
-            "slow-violence"
-          ]
-        },
-        {
-          "span": "since-1945",
-          "from": "",
-          "label": "Since 1945",
-          "lens": "MEASUREMENT / WELFARE / RELIEF",
-          "text": "The postwar state took over disaster relief from charity and began to measure the weather as a public service. The World Meteorological Organization was set up in 1950, and Charles Keeling began measuring carbon dioxide at Mauna Loa in 1958, the record that still anchors the count of degrees above pre-industrial levels. New Zealand created its Earthquake and War Damage Commission in 1945, a public insurer for homes, which is why the houses destroyed in Canterbury and Hawke's Bay become a claim on a state scheme as well as on private policies. France set up its natural catastrophe regime in 1982 on the principle that such losses are shared nationally. These schemes assumed disasters were rare and spread across many years. This week's headlines, from Gia Lai rezoning forest against landslides to Thailand's missing winter, show them meeting losses that now come every year.",
-          "trajectoryIds": [],
           "bookIds": []
         }
       ],
       "resumes": "",
-      "builds": "weather-losses-budgeted",
+      "builds": "pupils-hurt-at-school",
       "built": {
-        "key": "weather-losses-budgeted",
-        "subject": "Extreme weather losses counted and written into budgets as a recurring cost",
-        "firstSeen": "2026-12-04",
+        "key": "pupils-hurt-at-school",
+        "subject": "Violence against and by school pupils, and governments tightening rules or penalties in response",
+        "firstSeen": "2026-11-28",
         "days": 5
       },
       "articleIds": [
-        "n-8704003ba51972",
-        "n-d3f14efb16dc47",
-        "n-f6dc072655917f",
-        "n-477f2fd6083c5a",
-        "n-d7cad25af5595a",
-        "n-2ebe8cefd2c637",
-        "n-321123a4b5ce1d",
-        "n-9945dfd2e333c9",
-        "n-af201db7f0a34b",
-        "n-6362dc7d83a0d0",
-        "n-47cb3f804eb7ba",
-        "n-ad5bcc2c51aec6",
-        "n-f573ba5d8988ad",
-        "n-12b82b3e9b0e7b",
-        "n-ebbb58d085fad4",
-        "n-eb1f092f7847be",
-        "n-da31072694f079"
+        "n-147626487cc7ca",
+        "n-0789ecd733d399",
+        "n-a97f4c3c027f3f",
+        "n-d22c3a9f8ce38c",
+        "n-5a70bd483a643e",
+        "n-324630276f75f6",
+        "n-27f39db3aa1c16",
+        "n-9d436031584b3e",
+        "n-d796d7eb398b6b",
+        "n-bcb41cf88f69ab",
+        "n-3251098bec811a",
+        "n-7ab28ee4df3df7",
+        "n-bdd05108f7f89e",
+        "n-9f1a7ce8450cca",
+        "n-9ef27a589ff317",
+        "n-9e974d9fa89265",
+        "n-6358eaebf7b29d"
       ]
-    },
+    }
+  ],
+  "refused": [
     {
-      "id": "whose-votes-count",
-      "line": "Who may be counted in a majority is now the fight itself, as votes from the far right or from a minority decide who governs.",
-      "kicker": "COALITIONS / EXCLUSION / LEGITIMACY",
-      "firmness": "plausible",
-      "watch": [
-        {
-          "what": "Eisenkot's government wins its Knesset confidence vote with an Arab party voting for it or abstaining to secure the margin.",
-          "by": "2026-12-14",
-          "because": "If parties long kept out now decide governments, the first test of the new Israeli coalition should show their votes deciding it.",
-          "id": "20261210T193947-whose-votes-count-1"
-        },
-        {
-          "what": "The Rassemblement National lets a French government survive a budget or no-confidence vote by abstaining or voting with it.",
-          "by": "2027-01-07",
-          "because": "The join holds that the excluded now decide whether governments stand; the RN's 'for now' is the French form of that power.",
-          "id": "20261210T193947-whose-votes-count-2"
-        }
-      ],
-      "ahead": {
-        "precedent": "The closest case is Thuringia in February 2020, when the FDP's Thomas Kemmerich was elected minister-president with AfD and CDU votes and resigned within days after Angela Merkel called the vote unforgivable. In Israel, Mansour Abbas's Ra'am joined Naftali Bennett's coalition in June 2021, and that government fell within a year. The difference now is that the AfD itself governs a state and the federal chancellor receives its premier, while in Israel the argument over Arab votes is the opposition's main charge against the new government from its first day.",
-        "paths": [
-          {
-            "name": "Bans kept in words, not in votes",
-            "weight": "favoured",
-            "text": "Over the next six months the centre parties keep their formal refusals but vote alongside the excluded when they must, in Magdeburg, Paris and the Knesset, and accuse each other of doing so. Fragmented parliaments leave no other way to pass budgets. The CDU's own expectation of 'hell' in Saxony-Anhalt suggests case-by-case dealing rather than open cooperation.",
-            "sign": "A CDU group in Saxony-Anhalt votes for a bill of the AfD-led government, or the RN abstains to let a French budget pass."
-          },
-          {
-            "name": "The narrow coalition falls",
-            "weight": "possible",
-            "text": "Eisenkot's government loses a member within months over a security or Gaza vote that Arab parties decided, as Bennett's coalition did in 2022. Netanyahu's attack is designed to produce exactly that defection.",
-            "sign": "A member of Eisenkot's coalition quits, citing reliance on Arab party votes."
-          },
-          {
-            "name": "Formal coalitions with the excluded",
-            "weight": "unlikely",
-            "text": "A CDU state chapter opens coalition talks with the AfD, or the Republicans form a national alliance with the RN. Unlikely within a year because both party leaderships still treat it as a breaking point.",
-            "sign": "A CDU state party announces coalition talks with the AfD."
-          }
-        ],
-        "decade": "Over ten years, fragmented parliaments in Europe and Israel will make governments depend on parties that others once refused, and the dispute over whose votes may count will become a standing part of every election campaign."
-      },
-      "continues": "far-right-seats-decide-anyway",
-      "change": "The previous edition argued that the far right's seats decide premiers and budgets whether or not others cooperate. Today Ulrich Siegmund took office in Saxony-Anhalt and Chancellor Merz's meeting with him drew a protest, while in Israel the same argument runs from the other side: Netanyahu attacks Gadi Eisenkot's coalition because its majority rests on the Arab parties.",
-      "claim": "In Israel, Netanyahu tells Gadi Eisenkot that his Knesset majority depends on the Arab parties, as Ahmad Tibi promises to end Netanyahu's era and Naftali Bennett stays outside the coalition; in Germany, the AfD's Ulrich Siegmund becomes minister-president of Saxony-Anhalt and Chancellor Merz's meeting with him draws a protest; in France, the far right decides not to vote down the prime minister, for now. In each, the argument is less about what the government will do than about whose votes may be counted toward it. Customs that kept certain parties out of any majority are being broken or turned into weapons, so the make-up of a majority becomes the first thing voters are asked to judge.",
-      "events": [
-        {
-          "label": "Arab parties' votes decide Israel's new government",
-          "articleIds": [
-            "n-d6e2436533393c",
-            "n-09f4d98d262a42",
-            "n-4ce9521f9d58c6",
-            "n-1272f8709fb77b",
-            "n-bcbad46f9243f9"
-          ]
-        },
-        {
-          "label": "Bennett stays outside Eisenkot's coalition",
-          "articleIds": [
-            "n-60b0bced0985f1",
-            "n-79782efdd17e0a"
-          ]
-        },
-        {
-          "label": "AfD's Siegmund becomes Saxony-Anhalt premier",
-          "articleIds": [
-            "n-df1beb3c1bda1e",
-            "n-a8742cf8e09ea2",
-            "n-6823f7e0b4f51d"
-          ]
-        },
-        {
-          "label": "Protest over Merz receiving Siegmund",
-          "articleIds": [
-            "n-10ceebe3a02fb4"
-          ]
-        },
-        {
-          "label": "French far right spares the government for now",
-          "articleIds": [
-            "n-e61be40d272732",
-            "n-10619c515c0981"
-          ]
-        }
-      ],
-      "rungs": [
-        {
-          "id": "votes-obs-1",
-          "kind": "observation",
-          "label": "Israel's majority and its arithmetic",
-          "fragments": [
-            {
-              "id": "votes-obs-1a",
-              "label": "Netanyahu's charge",
-              "text": "Masrawy in Egypt reports Netanyahu telling Eisenkot that his majority in the Knesset depends on the Arab parties, and Länsi-Savo in Finland reports his overrunning speech claiming the new government would destroy Israel. Al-Anbat in Jordan quotes Ahmad Tibi: 'We will end Netanyahu's era tonight.' Al Jazeera's Arabic site asks how Palestinian citizens, a fifth of Israel's population, became the key to its government.",
-              "articleIds": [
-                "n-d6e2436533393c",
-                "n-1272f8709fb77b",
-                "n-4ce9521f9d58c6",
-                "n-09f4d98d262a42"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            },
-            {
-              "id": "votes-obs-1b",
-              "label": "The right splits",
-              "text": "The Jerusalem Post reports Naftali Bennett announcing his opposition to Eisenkot's government before its swearing-in, while Masrawy quotes him saying he is outside the coalition but not opposed to it. Al Jazeera English sets out who stands where before the confidence vote.",
-              "articleIds": [
-                "n-60b0bced0985f1",
-                "n-79782efdd17e0a",
-                "n-bcbad46f9243f9"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            }
-          ]
-        },
-        {
-          "id": "votes-obs-2",
-          "kind": "observation",
-          "label": "Germany and France",
-          "fragments": [
-            {
-              "id": "votes-obs-2a",
-              "label": "An AfD premier in office",
-              "text": "Die Welt reports Siegmund becoming minister-president, with a CDU voice saying 'we are now going to go through hell'. Handelsblatt describes the AfD's rise to governing party, Deutsche Welle asks whether Germany is becoming unsafe for foreigners, and Anadolu reports a protest over Chancellor Merz receiving Siegmund.",
-              "articleIds": [
-                "n-df1beb3c1bda1e",
-                "n-a8742cf8e09ea2",
-                "n-6823f7e0b4f51d",
-                "n-10ceebe3a02fb4"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            },
-            {
-              "id": "votes-obs-2b",
-              "label": "France's deciding abstention",
-              "text": "Onet in Poland reports that the French prime minister can breathe easy because the far right will not vote for a no-confidence motion, 'for now'. BBC Persian reports Nice's right-wing mayor upsetting the election calculations of both Marine Le Pen and Jean-Luc Mélenchon.",
-              "articleIds": [
-                "n-e61be40d272732",
-                "n-10619c515c0981"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            }
-          ]
-        },
-        {
-          "id": "votes-int-1",
-          "kind": "interpretation",
-          "label": "Whose votes may count",
-          "fragments": [
-            {
-              "id": "votes-int-1a",
-              "label": "The same question in three systems",
-              "text": "In all three countries a party kept out by long custom holds the deciding position: in Israel by supplying votes, in Germany by governing a state, in France by withholding a no-confidence vote. Opponents attack a government for where its votes come from rather than for its programme. Netanyahu's charge is about arithmetic, not policy, and the German protest is about a meeting, not a law.",
-              "articleIds": [
-                "n-d6e2436533393c",
-                "n-10ceebe3a02fb4",
-                "n-e61be40d272732"
-              ],
-              "bookIds": [],
-              "trajectoryIds": []
-            },
-            {
-              "id": "votes-int-1b",
-              "label": "What voters are asked to judge",
-              "text": "When a majority needs the excluded, the excluded can set a price, and everyone else must say whether their votes count. Netanyahu's line tells voters that the representatives of a fifth of citizens should not decide a government; the German protest says an elected premier should not be received by the chancellor. Both make the legitimacy of a majority depend on who is in it, a question an election result cannot settle on its own.",
-              "articleIds": [
-                "n-d6e2436533393c",
-                "n-09f4d98d262a42",
-                "n-a8742cf8e09ea2"
-              ],
-              "bookIds": [
-                "how-democracies-die"
-              ],
-              "trajectoryIds": []
-            }
-          ]
-        },
-        {
-          "id": "votes-break",
-          "kind": "break",
-          "label": "The case against",
-          "fragments": [
-            {
-              "id": "votes-break-a",
-              "label": "Not new, and not alike",
-              "text": "Israel had an Arab party, Ra'am, in Naftali Bennett's coalition in 2021 and 2022, and Arab parties gave Yitzhak Rabin's government outside support from 1992, so the Israeli case repeats something already done. The excluded also differ in kind: the AfD is shunned for its programme and has been watched by Germany's domestic intelligence service, while Israel's Arab parties are shunned for whom they represent, and treating the two as alike is unfair to the second. France's RN is not excluded from votes at all; it has helped bring down governments since 2024. The shared feature may be no more than fragmented parliaments in three different systems.",
-              "articleIds": [],
-              "bookIds": [],
-              "trajectoryIds": []
-            }
-          ]
-        }
-      ],
-      "horizons": [
-        {
-          "span": "since-2020",
-          "from": "",
-          "label": "Since 2020",
-          "lens": "FRAGMENTATION / CORDONS / WAR",
-          "text": "The decade opened with the German cordon tested in Thuringia: in February 2020 Thomas Kemmerich was elected minister-president with AfD votes and resigned within days. Israel held five elections between 2019 and 2022; in June 2021 Mansour Abbas's Ra'am became the first Arab party to join a governing coalition, under Naftali Bennett, and that government lasted a year. Netanyahu returned in December 2022 with partners from the far right, and the war that began on 7 October 2023 hardened every argument about who belongs in a majority. In January 2025 the CDU passed a migration motion in the Bundestag with AfD votes, and the AfD came second in the federal election that February. In France, Michel Barnier's government fell in December 2024 when the Rassemblement National voted with the left. By these headlines, Siegmund now governs Saxony-Anhalt and Eisenkot's majority rests on the Arab parties.",
-          "trajectoryIds": [],
-          "bookIds": [
-            "how-democracies-die"
-          ]
-        },
-        {
-          "span": "since-2008",
-          "from": "",
-          "label": "Since 2008",
-          "lens": "EURO CRISIS / PROTEST PARTIES / THRESHOLDS",
-          "text": "The AfD was founded in 2013 by economists opposed to the euro bailouts that followed the 2008 crisis, and turned to migration after 2015. The crisis years opened room everywhere for parties outside the old pairing of centre-right and centre-left: Marine Le Pen took over the Front National in 2011 and renamed it Rassemblement National in 2018. In Israel the 2011 tent protests over housing showed the same strain on the established parties. In 2014 the Knesset raised the electoral threshold to 3.25 per cent, a change many Arab politicians saw as aimed at them; the Arab parties answered by merging into the Joint List, which won 13 seats in 2015 and 15 in March 2020. A rule written to shrink them made them a bloc. Tibi's promise to end Netanyahu's era comes out of that bloc's arithmetic.",
-          "trajectoryIds": [
-            "lehman-2008"
-          ],
-          "bookIds": [
-            "crashed"
-          ]
-        },
-        {
-          "span": "since-1989",
-          "from": "",
-          "label": "Since 1989",
-          "lens": "REUNIFICATION / OSLO / PARTY SYSTEMS",
-          "text": "German reunification in 1990 added eastern states with thin party loyalties and high unemployment. Saxony-Anhalt showed it early: in 1998 the far-right DVU won almost 13 per cent there, then a record for such a party in a German state. The refusal to deal with the far right was a western custom carried east. In Israel, Yitzhak Rabin's government signed the Oslo Accords in 1993 with a Knesset majority that relied on the outside support of Arab parties, and his opponents attacked the agreements as lacking a 'Jewish majority'; Rabin was murdered in 1995. Netanyahu's line to Eisenkot repeats that argument thirty years on. In France, the 'republican front' against Jean-Marie Le Pen in the 2002 presidential run-off set the custom that the far right's votes are not added to anyone else's, the custom the RN's 'for now' is testing.",
-          "trajectoryIds": [],
-          "bookIds": [
-            "light-that-failed"
-          ]
-        },
-        {
-          "span": "since-1945",
-          "from": "",
-          "label": "Since 1945",
-          "lens": "MILITANT DEMOCRACY / CITIZENSHIP / PARTY BANS",
-          "text": "The rules on whose votes may count were written after 1945. West Germany's Basic Law of 1949 let the Constitutional Court ban parties that threatened the constitutional order, and it banned the neo-Nazi SRP in 1952 and the Communist KPD in 1956; the AfD government in Saxony-Anhalt holds office under that same law, which is why its critics talk of a ban rather than only a boycott. Israel, founded in 1948, kept its Arab citizens under military government until 1966, and in 1985 amended its Basic Law to bar lists that reject Israel as a Jewish and democratic state, a clause used against Kach in 1988 and later against Arab lists, whose disqualifications the Supreme Court mostly overturned. Tony Judt's history of postwar Europe describes these exclusions as part of the settlement that made democracy acceptable after the war.",
-          "trajectoryIds": [],
-          "bookIds": [
-            "postwar"
-          ]
-        }
-      ],
-      "resumes": "",
-      "builds": "",
-      "articleIds": [
-        "n-d6e2436533393c",
-        "n-1272f8709fb77b",
-        "n-4ce9521f9d58c6",
-        "n-09f4d98d262a42",
-        "n-60b0bced0985f1",
-        "n-79782efdd17e0a",
-        "n-bcbad46f9243f9",
-        "n-df1beb3c1bda1e",
-        "n-a8742cf8e09ea2",
-        "n-6823f7e0b4f51d",
-        "n-10ceebe3a02fb4",
-        "n-e61be40d272732",
-        "n-10619c515c0981"
+      "id": "truce-leaves-the-rear-war",
+      "reasons": [
+        "line is a list; it should say what the join shows, not list the evidence"
       ]
     }
   ]

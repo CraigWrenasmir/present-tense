@@ -1,0 +1,1540 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-12T08:21:08Z",
+  "newsGeneratedAt": "2026-12-12T08:12:53Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-10T19:39:47Z",
+  "usage": {
+    "input": 95987,
+    "output": 83856,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads.",
+    "One or more narratives in this edition were refused by the site's own rules (a tile line that listed its evidence or named a publisher, no stated firmness, no usable expectation or no favoured path ahead) and are not shown; the ids and reasons are kept in this file under 'refused'."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-026a2edaff91be",
+      "title": "美서 AI해킹 피해 잇달아…트럼프, 연방·주정부에 사이버보안 점검 지시",
+      "titleEnglish": "Successive AI hacking damage in US; Trump orders federal and state governments to check cybersecurity",
+      "url": "https://biz.heraldcorp.com/article/10967346",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-11T23:27:13Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-3e6fcf68322ca6",
+      "title": "Trump propõe troca de sistemas obsoletos em esforço para fortalecer segurança cibernética - Diário do Grande ABC",
+      "titleEnglish": "Trump proposes replacing obsolete systems in effort to strengthen cybersecurity - Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4373902/trump-propoe-troca-de-sistemas-obsoletos-em-esforco-para-fortalecer-seguranca-cibernetica",
+      "publisher": "Jornal Diário do Grande ABC",
+      "publisherDomain": "dgabc.com.br",
+      "publishedAt": "2026-12-11T20:06:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-bdbae1bba6c751",
+      "title": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare? | CBC News",
+      "titleEnglish": "Security officials simulated a catastrophic cyberattack in a bunker. What can Canadians do to prepare? | CBC News",
+      "url": "https://www.cbc.ca/news/politics/cyber-attack-simulation-diefenbunker-advice-canadian-response-9.7453224",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-a47ae7102d6498",
+      "title": "‘প্রতি সপ্তাহেই সাইবার হামলা হবে’: ২০২৭ নিয়ে বিল গেটসের আশঙ্কা",
+      "titleEnglish": "'Cyberattacks will happen every week': Bill Gates's concern about 2027",
+      "url": "https://bangla.bdnews24.com/tech/eqefvm4qh5",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-12-12T04:13:21Z",
+      "seenAt": "2026-12-12T05:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-da53ccc8c47da7",
+      "title": "Макрон заявил о наступлении пятой эпохи войн с ИИ",
+      "titleEnglish": "Macron declares start of fifth era of wars with AI",
+      "url": "https://www.kommersant.ru/doc/9183323",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-11T23:27:45Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-e229ad0193dd18",
+      "title": "Ryanair ujawnił wyciek danych kilkuset tys. klientów. Powodem atak hakerski",
+      "titleEnglish": "Ryanair discloses data leak affecting several hundred thousand customers, cause a hacker attack",
+      "url": "https://wiadomosci.onet.pl/swiat/duzy-wyciek-danych-klientow-ryanair-poszkodowanych-jest-kilkaset-tysiecy-osob/0px3b3d",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-ed5426236b0278",
+      "title": "Kiwi shoppers caught in David Jones cyber breach, personal details compromised",
+      "titleEnglish": "Kiwi shoppers caught in David Jones cyber breach, personal details compromised",
+      "url": "https://www.nzherald.co.nz/nz/politics/david-jones-cyber-breach-kiwis-names-puchase-history-accessed-a-day-after-pm-warns-remain-vigilant/7CSHY5UV3BEW5INYOHHTSTTSVY/",
+      "publisher": "NZ Herald",
+      "publisherDomain": "nzherald.co.nz",
+      "publishedAt": "2026-12-11T20:02:00Z",
+      "seenAt": "2026-12-11T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-1f0d0a93c5c7db",
+      "title": "Saxo Bank waarschuwt voor phishing na datalek",
+      "titleEnglish": "Saxo Bank warns of phishing after data leak",
+      "url": "https://nieuws.nl/economie/saxo-bank-waarschuwt-voor-phishing-na-datalek-bij-externe-partij",
+      "publisher": "Nieuws.nl",
+      "publisherDomain": "nieuws.nl",
+      "publishedAt": "2026-12-11T21:58:15Z",
+      "seenAt": "2026-12-11T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-aebc4c24d0b1a6",
+      "title": "Deloitte US payroll data breach disclosed to staff after three‑month delay",
+      "titleEnglish": "Deloitte US payroll data breach disclosed to staff after three‑month delay",
+      "url": "https://kenya-today.com/report-deloitte-us-payroll-data-breach-disclosed-to-staff-after-threemonth-delay-41855/",
+      "publisher": "Kenya Today",
+      "publisherDomain": "kenya-today.com",
+      "publishedAt": "2026-12-11T23:09:13Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Kenya",
+      "sourceCountryCode": "KE",
+      "sourceRegion": "Africa",
+      "sourceLat": 0.1,
+      "sourceLon": 38,
+      "language": "en"
+    },
+    {
+      "id": "n-c12335c6f3125e",
+      "title": "امریکی ہیکر کا اہم عالمی شخصیات کے ڈیٹا تک رسائی کا دعویٰ: ’امیگریشن سسٹمز میں موجود خامیاں انتہائی خطرناک تھیں‘ - BBC News اردو",
+      "titleEnglish": "American hacker claims access to data of important global figures: 'Vulnerabilities in immigration systems were extremely dangerous' - BBC News Urdu",
+      "url": "https://www.bbc.com/urdu/articles/c98r727del6go",
+      "publisher": "BBC News اردو",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-11T15:55:19Z",
+      "seenAt": "2026-12-11T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "ur"
+    },
+    {
+      "id": "n-0b4fc25f0892ba",
+      "title": "Golpistas simulam audiências judiciais para roubar dados bancários - Tribuna do Norte",
+      "titleEnglish": "Scammers simulate court hearings to steal banking data - Tribuna do Norte",
+      "url": "https://tribunadonorte.com.br/brasil/golpistas-simulam-audiencias-judiciais-para-roubar-dados-bancarios/",
+      "publisher": "Tribuna do Norte",
+      "publisherDomain": "tribunadonorte.com.br",
+      "publishedAt": "2026-12-11T16:51:16Z",
+      "seenAt": "2026-12-11T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-6fd17b03e6b027",
+      "title": "What Bangladesh needs from a new Ganges treaty",
+      "titleEnglish": "What Bangladesh needs from a new Ganges treaty",
+      "url": "https://www.thedailystar.net/slow-reads/geopolitical-insights/news/what-bangladesh-needs-new-ganges-treaty-4358526",
+      "publisher": "The Daily Star",
+      "publisherDomain": "thedailystar.net",
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-5ca5a8362f0c20",
+      "title": "Who gets to decide the future of Bangladesh’s delta?",
+      "titleEnglish": "Who gets to decide the future of Bangladesh’s delta?",
+      "url": "https://www.thedailystar.net/slow-reads/big-picture/news/who-gets-decide-the-future-bangladeshs-delta-4357686",
+      "publisher": "The Daily Star",
+      "publisherDomain": "thedailystar.net",
+      "publishedAt": "2026-12-11T23:32:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-616507eee79656",
+      "title": "南水北调东中线一期工程累计调水929亿立方米",
+      "titleEnglish": "Phase I of the South-to-North Water Diversion Project has cumulatively diverted 92.9 billion cubic metres of water",
+      "url": "https://www.yicai.com/brief/103479685.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-12T05:02:00Z",
+      "seenAt": "2026-12-12T05:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-60d290c09a8942",
+      "title": "Bilawal asks Mayor Wahab to prioritise supply to Karachi’s water-scarce neighbourhoods",
+      "titleEnglish": "Bilawal asks Mayor Wahab to prioritise supply to Karachi’s water-scarce neighbourhoods",
+      "url": "https://www.dawn.com/news/2050709/bilawal-asks-mayor-wahab-to-prioritise-supply-to-karachis-water-scarce-neighbourhoods",
+      "publisher": "Dawn",
+      "publisherDomain": "dawn.com",
+      "publishedAt": "2026-12-12T03:28:37Z",
+      "seenAt": "2026-12-12T05:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-d0c0c35f63448d",
+      "title": "Vox insta al PP a que extienda su modificación de la Ley del Mar Menor para \"dar aire\" a los agricultores: \"El sector está asfixiado\"",
+      "titleEnglish": "Vox urges PP to extend its amendment to the Mar Menor Law to \"give air\" to farmers: \"The sector is suffocating\"",
+      "url": "https://www.elmundo.es/murcia/2026/12/11/6b1bf880e4d4d8463c8b45aa.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-11T13:45:37Z",
+      "seenAt": "2026-12-11T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-cf974832e33723",
+      "title": "Campos de Hielo Sur: Venegas (PS) remarca que Cancillería de Boric “debió ser más categórica en marcar puntos de soberanía” - La Tercera",
+      "titleEnglish": "Campos de Hielo Sur: Venegas (PS) stresses Boric's Foreign Ministry \"should have been more categorical in marking points of sovereignty\" - La Tercera",
+      "url": "https://www.latercera.com/politica/noticia/campos-de-hielo-sur-venegas-ps-remarca-que-cancilleria-de-boric-debio-ser-mas-categorica-en-marcar-puntos-de-soberania/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-11T13:45:24Z",
+      "seenAt": "2026-12-11T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-56f9cbad630a88",
+      "title": "Une douche ou 12 millilitres d'eau ? Combien consomme vraiment une question posée à ChatGPT ?",
+      "titleEnglish": "A shower or 12 millilitres of water? How much does a question asked to ChatGPT really consume?",
+      "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/une-douche-ou-12-millilitres-d-eau-combien-consomme-vraiment-une-question-posee-a-chatgpt-8506900",
+      "publisher": "franceinfo",
+      "publisherDomain": "radiofrance.fr",
+      "publishedAt": "2026-12-11T13:17:00Z",
+      "seenAt": "2026-12-11T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-147626487cc7ca",
+      "title": "Kasus Pengeroyokan Maut di Malang, Mendikdasmen Minta Tunggu Hasil Penyelidikan Polisi",
+      "titleEnglish": "Fatal Mob Assault Case in Malang, Minister of Education and Culture Asks to Wait for Police Investigation Results",
+      "url": "https://www.jawapos.com/berita-daerah/2611280449/kasus-pengeroyokan-maut-di-malang-mendikdasmen-minta-tunggu-hasil-penyelidikan-polisi",
+      "publisher": "www.jawapos.com",
+      "publisherDomain": "jawapos.com",
+      "publishedAt": "2026-11-28T13:34:03Z",
+      "seenAt": "2026-11-28T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-0789ecd733d399",
+      "title": "Anger over student's death in alleged bullying fuels violent protests in Malang",
+      "titleEnglish": "Anger over student's death in alleged bullying fuels violent protests in Malang",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/anger-over-student039s-death-in-alleged-bullying-fuels-violent-protests-in-malang",
+      "publisher": "The Star",
+      "publisherDomain": "thestar.com.my",
+      "publishedAt": "2026-11-30T12:58:00Z",
+      "seenAt": "2026-11-30T06:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Malaysia",
+      "sourceCountryCode": "MY",
+      "sourceRegion": "Asia",
+      "sourceLat": 4,
+      "sourceLon": 109,
+      "language": "en"
+    },
+    {
+      "id": "n-a97f4c3c027f3f",
+      "title": "Berkas Perkara Tersangka Kematian Silva Dinyatakan Lengkap, Dijerat Pasal Pembunuhan Berencana",
+      "titleEnglish": "Case file of suspects in Silva's death declared complete, charged under premeditated murder article",
+      "url": "https://www.jawapos.com/nasional/2612090001/berkas-perkara-tersangka-kematian-silva-dinyatakan-lengkap-dijerat-pasal-pembunuhan-berencana",
+      "publisher": "www.jawapos.com",
+      "publisherDomain": "jawapos.com",
+      "publishedAt": "2026-12-08T20:43:55Z",
+      "seenAt": "2026-12-08T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-d22c3a9f8ce38c",
+      "title": "Berkas Perkara Kasus Kematian Silva Malang Lengkap, Penyidik Terapkan Pasal Pembunuhan Berencana",
+      "titleEnglish": "Case file in the Silva Malang death case complete, investigators apply charge of premeditated murder",
+      "url": "https://jatim.viva.co.id/kabar/29470-berkas-perkara-kematian-silva-malang-lengkap-penyidik-terapkan-pasal-pembunuhan-berencana",
+      "publisher": "jatim.viva.co.id",
+      "publisherDomain": "jatim.viva.co.id",
+      "publishedAt": "2026-12-08T19:28:00Z",
+      "seenAt": "2026-12-08T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-5a70bd483a643e",
+      "title": "Update Kasus Kematian Silva: 4 Tersangka Diserahkan ke Kejaksaan - merdeka.com",
+      "titleEnglish": "Update on Silva Death Case: 4 Suspects Handed Over to Prosecutors - merdeka.com",
+      "url": "https://www.merdeka.com/peristiwa/read/8352871/update-kasus-kematian-silva-4-tersangka-diserahkan-ke-kejaksaan",
+      "publisher": "merdeka.com",
+      "publisherDomain": "merdeka.com",
+      "publishedAt": "2026-12-11T13:39:41Z",
+      "seenAt": "2026-12-11T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-324630276f75f6",
+      "title": "Pulang Sekolah Menangis, Siswa SMA di Makassar Mengaku Dipukul 3 Oknum Guru hingga Lapor Polisi",
+      "titleEnglish": "Crying after school, Makassar high school student says he was beaten by 3 teachers before reporting to police",
+      "url": "https://www.viva.co.id/berita/nasional/1947134-pulang-sekolah-menangis-siswa-sma-di-makassar-mengaku-dipukul-3-oknum-guru-hingga-lapor-polisi",
+      "publisher": "viva.co.id",
+      "publisherDomain": "viva.co.id",
+      "publishedAt": "2026-11-28T21:00:00Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-27f39db3aa1c16",
+      "title": "Kasus Pengeroyokan Pelajar di Cirebon Terungkap, 12 Pelaku Diamankan",
+      "titleEnglish": "Case of student assault in Cirebon revealed, 12 perpetrators secured",
+      "url": "https://rejabar.republika.co.id/berita/tp81w6282/kasus-pengeroyokan-pelajar-di-cirebon-terungkap-12-pelaku-diamankan",
+      "publisher": "Republika Online",
+      "publisherDomain": "rejabar.republika.co.id",
+      "publishedAt": "2026-11-28T20:50:00Z",
+      "seenAt": "2026-11-28T21:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-9d436031584b3e",
+      "title": "Vicdanınız kurusun: Otizmli öğrencilere dayak kamerada",
+      "titleEnglish": "Shame on your conscience: beating of autistic students caught on camera",
+      "url": "https://www.hurriyet.com.tr/gundem/vicdaniniz-kurusun-otizmli-ogrencilere-dayak-kamerada-43396465",
+      "publisher": "Hürriyet",
+      "publisherDomain": "hurriyet.com.tr",
+      "publishedAt": "2026-11-30T15:17:00Z",
+      "seenAt": "2026-11-30T15:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-d796d7eb398b6b",
+      "title": "[사설] 가장 안전해야 할 학교에서 ‘스토커 흉기 난동’이라니",
+      "titleEnglish": "[Editorial] A school, where safety should be paramount, has seen a 'stalker knife rampage'",
+      "url": "https://www.hani.co.kr/arti/opinion/editorial/1289805.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-11-30T09:00:00Z",
+      "seenAt": "2026-11-30T09:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-bcb41cf88f69ab",
+      "title": "Pachaiyappa’s College student attacked with knife during clashes over dominance on bus routes in Chennai",
+      "titleEnglish": "Pachaiyappa’s College student attacked with knife during clashes over dominance on bus routes in Chennai",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/pachaiyappas-college-student-attacked-with-knife-during-clashes-over-dominance-on-bus-routes-in-chennai/articleshow/136416242.cms",
+      "publisher": "The Times of India",
+      "publisherDomain": "timesofindia.indiatimes.com",
+      "publishedAt": "2026-12-03T12:17:00Z",
+      "seenAt": "2026-12-03T12:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-3251098bec811a",
+      "title": "UP student’s death linked to hazing",
+      "titleEnglish": "UP student’s death linked to hazing",
+      "url": "https://www.manilatimes.net/2026/12/06/news/%20/up-students-death-linked-to-hazing/2484388",
+      "publisher": "The Manila Times",
+      "publisherDomain": "manilatimes.net",
+      "publishedAt": "2026-12-06T06:07:00Z",
+      "seenAt": "2026-12-06T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Philippines",
+      "sourceCountryCode": "PH",
+      "sourceRegion": "Asia",
+      "sourceLat": 12,
+      "sourceLon": 122,
+      "language": "en"
+    },
+    {
+      "id": "n-7ab28ee4df3df7",
+      "title": "School abduction: Police, Kogi residents disagree on rescue figures",
+      "titleEnglish": "School abduction: Police, Kogi residents disagree on rescue figures",
+      "url": "https://punchng.com/school-abduction-police-kogi-residents-disagree-on-rescue-figures/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-11T23:09:48Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-bdd05108f7f89e",
+      "title": "Παλλήνη: Συνελήφθησαν δύο 15χρονοι που έφτιαχναν ακατάλληλες φωτογραφίες συμμαθητριών τους με AI και τις πωλούσαν στο διαδίκτυο",
+      "titleEnglish": "Pallini: Two 15-year-olds arrested for making inappropriate AI photos of their classmates and selling them online",
+      "url": "https://www.enikos.gr/society/pallini-synelifthisan-dyo-15chronoi-pou-eftiachnan-akatalliles-fotografies-symmathitrion-tous-me-ai-kai-tis-polousan-sto-diadiktyo/2689190/",
+      "publisher": "ENIKOS",
+      "publisherDomain": "enikos.gr",
+      "publishedAt": "2026-12-08T18:10:47Z",
+      "seenAt": "2026-12-08T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-9f1a7ce8450cca",
+      "title": "Επικίνδυνο παιχνίδι μαθητών που θυμίζει UFC σε σχολείο στη Θεσσαλονίκη -Τι είναι το «ΤΑΠ ΤΑΠ» που ανησυχεί εκπαιδευτικούς και γονείς - iefimerida.gr",
+      "titleEnglish": "Dangerous game by students resembling UFC at a school in Thessaloniki - What is \"TAP TAP\" that worries teachers and parents - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/ellada/paihnidi-tap-tap-mathites-sholeio-thessaloniki",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-11T16:47:26Z",
+      "seenAt": "2026-12-11T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-9ef27a589ff317",
+      "title": "Famiglia nel bosco, uno dei bimbi vittima di bullismo a scuola. «Solo dopo mesi si è confidato con la mamma»",
+      "titleEnglish": "Family in the woods, one of the children a victim of bullying at school. \"Only after months did he confide in his mother\"",
+      "url": "https://www.ilmessaggero.it/abruzzo/famiglia_nel_bosco_bambino_bullizzato_scuola_cosa_e_successo-9928602.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-03T05:24:43Z",
+      "seenAt": "2026-12-03T06:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-9e974d9fa89265",
+      "title": "\"Eğitim Süreçlerinin Güvenliği\" konulu genelge Resmi Gazete'de",
+      "titleEnglish": "Circular on \"Security of Education Processes\" published in Official Gazette",
+      "url": "https://www.aa.com.tr/tr/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazetede/4156423",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-12T02:12:59Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-6358eaebf7b29d",
+      "title": "PHOTOS. En visite en Martinique, Brigitte Macron s'engage contre le harcèlement scolaire et appelle à ne pas rater le virage de l'IA - Outre-mer La 1ère",
+      "titleEnglish": "PHOTOS. Visiting Martinique, Brigitte Macron commits against school bullying and calls not to miss the AI turn - Overseas La 1ère",
+      "url": "https://la1ere.franceinfo.fr/martinique/photos-en-visite-en-martinique-brigitte-macron-s-engage-contre-le-harcelement-scolaire-et-appelle-a-ne-pas-rater-le-virage-de-l-ia-1766570.html",
+      "publisher": "Martinique La 1ère",
+      "publisherDomain": "la1ere.franceinfo.fr",
+      "publishedAt": "2026-12-11T23:02:00Z",
+      "seenAt": "2026-12-11T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261206T132753-protection-paid-by-the-protected-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261112T221414-few-suppliers-stop-many-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261112T221414-fuel-prices-set-by-states-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261112T221414-entry-traded-in-wartime-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261113T215832-chip-scandal-becomes-enforcement-dispute-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261114T204311-rule-set-incomes-fall-behind-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261117T232955-failures-hard-to-tell-apart-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261119T230231-ai-listing-gains-before-savers-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261119T230231-crime-fought-as-war-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261119T230231-pay-strikes-outside-europe-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261120T224019-data-centres-absorb-investment-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261120T224019-students-blockades-and-arrests-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261124T025350-cheaper-fuel-on-a-contested-pause-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "breach-costs-left-with-customers",
+      "line": "Governments now audit their own systems against AI-built attacks, while customers of breached firms are told to guard themselves.",
+      "kicker": "DISCLOSURE / LIABILITY / PUBLIC SYSTEMS",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A data protection regulator in Europe or Australasia fines a firm or opens an inquiry over a late or incomplete breach notice to customers.",
+          "by": "2027-01-08",
+          "because": "If firms pass the cost of breaches to customers, action on the timing and content of notices is the main way regulators push it back, and a cluster of notices invites it.",
+          "id": "20261212T081253-breach-costs-left-with-customers-1"
+        },
+        {
+          "what": "Customers of Ryanair, David Jones or Saxo Bank are reported receiving fraud or phishing messages that use the leaked data.",
+          "by": "2026-12-31",
+          "because": "The join says the next stage of each breach falls on the customer, so the first harm reported after the notices should reach customers rather than the firms.",
+          "id": "20261212T081253-breach-costs-left-with-customers-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Equifax in 2017 is the closest case: a breach of 147 million Americans' records was disclosed six weeks after it was found, customers were offered credit monitoring and told to freeze their credit, and a settlement of up to 700 million dollars came only in July 2019, with most claimants receiving little. The present differs in that breaches now arrive several in a day, and governments are spending their effort on their own systems rather than on the firms.",
+        "paths": [
+          {
+            "name": "Notice rules tightened, losses stay put",
+            "weight": "favoured",
+            "text": "Over the coming months regulators in Europe and Australia fine late or thin notices and the US sets deadlines for federal systems, but compensation to customers stays rare and depends on lawsuits. Changing passwords and watching for phishing becomes the standard remedy. The join points here because both governments and firms are acting on their own exposure, not on the customer's.",
+            "sign": "A regulator fines a company for telling customers too late about a breach."
+          },
+          {
+            "name": "States extend defence to firms",
+            "weight": "possible",
+            "text": "National cyber agencies offer AI-based scanning and shared warnings to private companies, as governments have begun to do with AI makers. This would move part of the cost to the state. It is less likely in the short term because governments are still auditing their own systems.",
+            "sign": "A government agency announces free scanning or AI tools for private companies against cyberattacks."
+          },
+          {
+            "name": "Firms made to compensate each customer",
+            "weight": "unlikely",
+            "text": "A parliament passes fixed compensation per breached record, removing the need to sue. Firms and insurers would resist, and no such bill appears in these headlines.",
+            "sign": "A bill providing fixed compensation per person for data breaches passes a vote."
+          }
+        ],
+        "decade": "Over ten years, breach notices will become as routine as bank statements, and unless law fixes compensation, protecting personal data will remain a task each customer performs alone."
+      },
+      "continues": "ai-makers-asked-to-defend",
+      "change": "The previous edition reported governments asking AI companies to help defend against attacks built with AI. Since then Washington has ordered federal and state governments to check their cybersecurity and proposed replacing obsolete systems, and Ryanair, David Jones, Saxo Bank and Deloitte have disclosed breaches to customers and staff. The question has moved from who supplies the defence to who carries the loss.",
+      "claim": "Washington ordered federal and state governments to check their cybersecurity after a run of AI-assisted hacks and proposed replacing obsolete systems, while Ryanair, the Australian department store David Jones, Saxo Bank and Deloitte's US arm disclosed breaches of customer and staff data, Deloitte's three months after it happened. The state is answering attacks by auditing and replacing the systems it owns. Customers of private firms learn of a breach after the event and are told to watch for phishing, so the cost of each breach lands on the people whose data was taken.",
+      "events": [
+        {
+          "label": "Washington orders checks and system replacement",
+          "articleIds": [
+            "n-026a2edaff91be",
+            "n-3e6fcf68322ca6"
+          ]
+        },
+        {
+          "label": "Customer data leaked at airline, store, bank",
+          "articleIds": [
+            "n-e229ad0193dd18",
+            "n-ed5426236b0278",
+            "n-1f0d0a93c5c7db"
+          ]
+        },
+        {
+          "label": "Deloitte tells staff of breach late",
+          "articleIds": [
+            "n-aebc4c24d0b1a6"
+          ]
+        },
+        {
+          "label": "Hacker claims immigration system access",
+          "articleIds": [
+            "n-c12335c6f3125e"
+          ]
+        },
+        {
+          "label": "Fake court hearings used to steal bank data",
+          "articleIds": [
+            "n-0b4fc25f0892ba"
+          ]
+        },
+        {
+          "label": "Warnings of weekly attacks and drills",
+          "articleIds": [
+            "n-a47ae7102d6498",
+            "n-bdbae1bba6c751",
+            "n-da53ccc8c47da7"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "What governments ordered",
+          "fragments": [
+            {
+              "id": "r1f1",
+              "label": "Checks and replacement in Washington",
+              "text": "Herald Economy in South Korea reports that after successive AI hacking damage in the US, Trump ordered federal and state governments to check their cybersecurity. Diário do Grande ABC in Brazil reports that he proposes replacing obsolete systems to strengthen security. Both measures are aimed at the government's own computers.",
+              "articleIds": [
+                "n-026a2edaff91be",
+                "n-3e6fcf68322ca6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f2",
+              "label": "Drills and forecasts",
+              "text": "CBC reports Canadian security officials simulating a catastrophic cyberattack in a bunker and asks what Canadians can do to prepare. bdnews24 in Bangladesh quotes Bill Gates expecting cyberattacks every week in 2027, and Kommersant reports Macron declaring a fifth era of wars, with AI. On Bluesky, cyberattacks hitting Australia were among the trending topics.",
+              "articleIds": [
+                "n-bdbae1bba6c751",
+                "n-a47ae7102d6498",
+                "n-da53ccc8c47da7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "What customers were told",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "Airline, store and bank",
+              "text": "Onet in Poland reports Ryanair disclosing a leak affecting several hundred thousand customers after a hacker attack. The NZ Herald reports New Zealand shoppers caught in a cyber breach at David Jones, with personal details compromised. Nieuws.nl reports Saxo Bank warning of phishing after a data leak.",
+              "articleIds": [
+                "n-e229ad0193dd18",
+                "n-ed5426236b0278",
+                "n-1f0d0a93c5c7db"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "Late notice and false authority",
+              "text": "Kenya Today reports that Deloitte US disclosed a payroll data breach to its staff after a three-month delay. BBC Urdu reports an American hacker claiming access to data on important global figures through weak immigration systems. Tribuna do Norte in Brazil reports scammers staging fake court hearings to get people's banking details.",
+              "articleIds": [
+                "n-aebc4c24d0b1a6",
+                "n-c12335c6f3125e",
+                "n-0b4fc25f0892ba"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Who carries the loss",
+          "fragments": [
+            {
+              "id": "r3f1",
+              "label": "Two kinds of response",
+              "text": "The state's response, as these headlines report it, is directed at systems the state owns: audits ordered from Washington, old machines to be replaced, drills in Canada. The firms' response is directed at customers: a notice that data has gone and a warning to be careful. No headline of the day reports a firm paying customers or a regulator acting over a notice.",
+              "articleIds": [
+                "n-026a2edaff91be",
+                "n-3e6fcf68322ca6",
+                "n-1f0d0a93c5c7db",
+                "n-e229ad0193dd18"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r3f2",
+              "label": "Why the phishing warning matters",
+              "text": "A phishing warning after a leak hands the next stage of the attack to the customer to stop. The Brazilian fake hearings show what that stage looks like: personal details used to impersonate an authority and extract more. Deloitte's three-month delay shows how long staff can carry that risk without knowing it.",
+              "articleIds": [
+                "n-1f0d0a93c5c7db",
+                "n-0b4fc25f0892ba",
+                "n-aebc4c24d0b1a6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "r4f1",
+              "label": "Different breaches, different victims",
+              "text": "Ryanair, David Jones and Saxo Bank are customer breaches; Deloitte's is of its own employees; the immigration claim concerns government systems; the Brazilian scam needs no breach at all. The headlines do not say AI was used in any of the corporate breaches, so the link between Washington's AI-driven audit and the firms' leaks is an inference. Breach notices and phishing warnings are required by law in Europe and Australia and appear on most days, which can make routine look like a pattern.",
+              "articleIds": [
+                "n-aebc4c24d0b1a6",
+                "n-c12335c6f3125e",
+                "n-0b4fc25f0892ba"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r4f2",
+              "label": "Too early to say who pays",
+              "text": "Regulators in the EU and Australia can fine firms after the fact, and the notices may be followed by compensation that no headline has yet reported. A single day of disclosures is too short to say who pays in the end, and the state may be carrying costs, such as investigation and fraud policing, that never appear in a headline.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "REMOTE WORK / RANSOMWARE / AI",
+          "text": "The years since 2020 put more of daily life behind logins and then gave attackers new tools. Lockdowns moved work and shopping online at once. The SolarWinds compromise, disclosed in December 2020, reached US government departments through a software update, and the Colonial Pipeline ransomware attack in May 2021 halted fuel supply on the US east coast. In Australia, the Optus and Medibank breaches of late 2022 exposed millions of records and led parliament that December to raise maximum privacy penalties to 50 million Australian dollars. ChatGPT, released in November 2022, made fluent text cheap, and phishing messages lost the spelling errors that used to give them away. By these headlines, AI-assisted hacking has now done enough damage in the US for the president to order every level of government to check itself. The NZ Herald's report of New Zealanders caught in the David Jones breach sits inside the Australian regime built after Optus, which made notice compulsory but left the customer to change passwords and watch for scams.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / CLOUD / NOTIFICATION LAW",
+          "text": "After 2008 the large stores of personal data moved into a few clouds and platforms. Firms that had kept customer files in their own buildings rented servers from Amazon, Microsoft and Google, and collected far more about each customer than before, the business Shoshana Zuboff later called surveillance capitalism. The breaches grew with the stores: Target in 2013, Yahoo's three billion accounts disclosed in 2016 and 2017, Equifax's 147 million Americans in 2017. Europe answered with the General Data Protection Regulation in May 2018, which requires a firm to tell the regulator within 72 hours and to tell the people affected when the risk to them is high. The law set the clock for notice and the size of fines, but it did not make firms pay the people whose data was taken unless they went to court. Ryanair's disclosure, reported in Poland, and Saxo Bank's phishing warning in the Netherlands are notices of that kind, and Deloitte's three-month delay in the US shows what happens where the clock is looser.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / E-COMMERCE / DISCLOSURE",
+          "text": "The commercial internet of the 1990s created the online customer. Netscape's listing in August 1995 priced the web before it earned anything, and over the next decade airlines, banks and retailers moved sales online to cut costs. Ryanair made itself the low-cost airline of the web era by pushing passengers to book directly on its site, and Saxo Bank, founded in Copenhagen in 1992, was among the first banks to let clients trade online. The first law requiring firms to tell people their data had been taken was California's, which took effect in July 2003, and other US states and then other countries copied it. That model treated notice as the remedy: once the customer knew, the customer could act. The dot-com crash of 2000 removed many firms but left the infrastructure and the habits in place. The Brazilian scammers staging fake court hearings, reported by Tribuna do Norte, work in the gap that model left, where a warned customer must still judge which message is genuine.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "STATE RECORDS / OLD MACHINES / PRIVACY LAW",
+          "text": "The idea that a state keeps large records on its citizens, and must protect them, comes from the postwar state. Social insurance, taxation and immigration control needed registers, and from the 1960s the registers moved onto mainframe computers, some of which in US agencies still run code written then. Government money also paid for the research that produced computer networks, through ARPA after 1957. Privacy law followed the machines: the German state of Hesse passed the first data protection act in 1970 and Sweden the first national one in 1973. David Edgerton argued in The Shock of the Old that the important technology of any period is often the old one still in use, and the cost of keeping it running. Trump's proposal to replace obsolete systems, reported in Brazil, is that postwar problem reaching its end: the state's records were built to last, and the machines they sit on are now the weak point. The BBC Urdu report of a hacker claiming access through immigration systems is the same problem seen from outside.",
+          "trajectoryIds": [
+            "sputnik-1957"
+          ],
+          "bookIds": [
+            "shock-of-the-old",
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-026a2edaff91be",
+        "n-3e6fcf68322ca6",
+        "n-bdbae1bba6c751",
+        "n-a47ae7102d6498",
+        "n-da53ccc8c47da7",
+        "n-e229ad0193dd18",
+        "n-ed5426236b0278",
+        "n-1f0d0a93c5c7db",
+        "n-aebc4c24d0b1a6",
+        "n-c12335c6f3125e",
+        "n-0b4fc25f0892ba"
+      ]
+    },
+    {
+      "id": "water-shares-set-from-above",
+      "line": "As water deals expire or are rewritten, those upstream or in office set the terms, and those short of water can only petition.",
+      "kicker": "RIVERS / ALLOCATION / LEVERAGE",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "Bangladesh's government publicly asks India to renew or replace the Ganges water treaty, and no date for formal talks is announced.",
+          "by": "2027-01-09",
+          "because": "The join holds that the downstream party has to ask in public while the upstream one sets the pace, so a request without an agreed timetable is what it predicts.",
+          "id": "20261212T081253-water-shares-set-from-above-1"
+        },
+        {
+          "what": "The PP in Murcia's regional assembly passes or extends an amendment easing the Mar Menor law's limits on farming.",
+          "by": "2027-01-09",
+          "because": "If shares are set by whoever holds office, the regional majority should loosen the lagoon's protection for its farm voters rather than tighten it.",
+          "id": "20261212T081253-water-shares-set-from-above-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The Farakka barrage, opened by India in 1975, diverted Ganges water towards Kolkata; Bangladesh took the dispute to the UN General Assembly in 1976 and won only a five-year agreement in 1977, which lapsed in 1982 and was followed by short memorandums and years without any binding deal until the thirty-year treaty of December 1996. The present differs in that the 1996 treaty's term is now ending, relations between Delhi and Dhaka have cooled since 2024, and India suspended the Indus treaty with Pakistan in 2025.",
+        "paths": [
+          {
+            "name": "Treaty lapses into informal sharing",
+            "weight": "favoured",
+            "text": "The 1996 treaty's term ends without a signed successor, and India and Bangladesh keep to its dry-season schedule informally while officials meet. The first dry season without a treaty, from January to May, tests whether flows at Farakka hold. The join points here because the upstream party gains by waiting and the downstream one has no lever but argument.",
+            "sign": "A Joint Rivers Commission meeting or technical talks on the Ganges are announced without a new treaty."
+          },
+          {
+            "name": "Bangladesh turns to China",
+            "weight": "possible",
+            "text": "Dhaka uses China's long-standing offer to finance a Teesta river project as leverage and advances it, moving the dispute into rivalry between India and China. It is less likely within months because Bangladesh still depends on Indian trade and transit.",
+            "sign": "Bangladesh and China sign or announce financing for a Teesta river project."
+          },
+          {
+            "name": "Quick renewal on old terms",
+            "weight": "unlikely",
+            "text": "Both governments sign an extension of the 1996 treaty within weeks. The cooling since 2024 and India's suspension of the Indus treaty in 2025 make a fast, unchanged renewal unlikely.",
+            "sign": "India and Bangladesh announce an extension of the Ganges water treaty."
+          }
+        ],
+        "decade": "Over ten years, shares of rivers and lagoons will be reset by whoever holds the dams, canals and majorities, with data centres joining the claimants, and downstream users will hold rights mainly on paper."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Bangladesh's Daily Star asks what the country needs from a new Ganges treaty with India and who will decide the future of its delta; in Karachi, Bilawal Bhutto Zardari asks the mayor to put water-scarce neighbourhoods first; China reports 92.9 billion cubic metres moved north by its south-to-north diversion; Vox asks Spain's PP to loosen the Mar Menor lagoon law for farmers; and a Chilean Socialist says the government should have been firmer on sovereignty over the southern ice field. In each case a share of water is being set or reset, and the decision lies with an upstream state, a central planner, a mayor or a regional majority. Those who receive least appear as petitioners or as the subject of someone else's argument.",
+      "events": [
+        {
+          "label": "Ganges treaty and the delta's future",
+          "articleIds": [
+            "n-6fd17b03e6b027",
+            "n-5ca5a8362f0c20"
+          ]
+        },
+        {
+          "label": "Karachi supply for water-scarce areas",
+          "articleIds": [
+            "n-60d290c09a8942"
+          ]
+        },
+        {
+          "label": "China's south-to-north diversion total",
+          "articleIds": [
+            "n-616507eee79656"
+          ]
+        },
+        {
+          "label": "Mar Menor law eased for farmers",
+          "articleIds": [
+            "n-d0c0c35f63448d"
+          ]
+        },
+        {
+          "label": "Chile's southern ice field sovereignty",
+          "articleIds": [
+            "n-cf974832e33723"
+          ]
+        },
+        {
+          "label": "Water used by AI queries",
+          "articleIds": [
+            "n-56f9cbad630a88"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Rivers, a delta and a city",
+          "fragments": [
+            {
+              "id": "r1f1",
+              "label": "The Ganges after 1996",
+              "text": "The Daily Star in Dhaka runs two pieces on one day: what Bangladesh needs from a new Ganges treaty, and who gets to decide the future of Bangladesh's delta. Both are written from the downstream side, setting out what Bangladesh should ask of India. Neither headline reports any Indian position.",
+              "articleIds": [
+                "n-6fd17b03e6b027",
+                "n-5ca5a8362f0c20"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f2",
+              "label": "A canal and a city",
+              "text": "Yicai reports that the first phase of China's south-to-north water diversion has moved 92.9 billion cubic metres in total. Dawn reports Bilawal Bhutto Zardari asking Karachi's mayor to prioritise supply to water-scarce neighbourhoods. One is a state moving river water across provinces; the other is a party leader asking a city to change who is served first.",
+              "articleIds": [
+                "n-616507eee79656",
+                "n-60d290c09a8942"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "A lagoon, ice and servers",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "Farmers and the Mar Menor",
+              "text": "El Mundo reports Vox urging the PP to extend its amendment to the Mar Menor law to 'give air' to farmers, saying the sector is suffocating. The law protects a lagoon in Murcia damaged by farm run-off, and the argument is over how much of that protection to give back to irrigated farming.",
+              "articleIds": [
+                "n-d0c0c35f63448d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "Ice and AI",
+              "text": "La Tercera reports Venegas of the Socialist Party saying Boric's foreign ministry should have been more categorical in marking sovereignty over the Campos de Hielo Sur, the ice field Chile shares with Argentina. Franceinfo asks how much water a question to ChatGPT uses, a shower or 12 millilitres. A frozen reserve and a new kind of user both enter the argument over who holds water.",
+              "articleIds": [
+                "n-cf974832e33723",
+                "n-56f9cbad630a88"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Who sets the shares",
+          "fragments": [
+            {
+              "id": "r3f1",
+              "label": "Decided above, argued below",
+              "text": "In each case the share is set by whoever controls the upstream end or the office: India on the Ganges, Beijing's canal, Karachi's mayor, the PP's majority in Murcia, two foreign ministries over the ice field. The others write op-eds, appeals and amendments. The Daily Star's question, who gets to decide, is the question all of these headlines turn on.",
+              "articleIds": [
+                "n-5ca5a8362f0c20",
+                "n-616507eee79656",
+                "n-60d290c09a8942",
+                "n-d0c0c35f63448d"
+              ],
+              "bookIds": [
+                "seeing-like-a-state"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r3f2",
+              "label": "Old deals coming due",
+              "text": "Several of these arrangements date from the 1990s or earlier: the Ganges treaty of December 1996, the Chile-Argentina ice field agreement of 1998, Spain's Tajo-Segura transfer that feeds Murcia's farms. They were written when flows and users were different. As they are reopened, the stronger party can wait, and the weaker one has to make its case in public.",
+              "articleIds": [
+                "n-6fd17b03e6b027",
+                "n-cf974832e33723",
+                "n-d0c0c35f63448d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "r4f1",
+              "label": "Six different waters",
+              "text": "These are not one kind of event. The Ganges is a treaty between states; Karachi is a city supply problem; China's figure is a routine progress report; the Mar Menor dispute is about pollution of a lagoon, not who drinks; the ice field is a border argument with little to do with use; the ChatGPT piece is a consumer explainer. What they do not share is the same scarcity: some concern too little water, some dirty water, some only sovereignty.",
+              "articleIds": [
+                "n-616507eee79656",
+                "n-56f9cbad630a88",
+                "n-cf974832e33723"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r4f2",
+              "label": "One newspaper's calendar",
+              "text": "Two of the seven headlines come from one Dhaka newspaper on one day, timed to the treaty's anniversary, and the rest are single items. The pattern may reflect the Daily Star's editorial calendar more than any change in how water is shared. Water has also always been allocated by the stronger party, so the shape itself is old.",
+              "articleIds": [
+                "n-6fd17b03e6b027",
+                "n-5ca5a8362f0c20"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "SUSPENDED TREATIES / DROUGHT / DATA CENTRES",
+          "text": "The years since 2020 showed that water agreements can be set aside. In April 2025, after the killing of tourists at Pahalgam, India declared the 1960 Indus Waters Treaty in abeyance, the first time it had suspended the agreement governing the rivers that Pakistan, and Karachi at the end of the Indus, depend on. In August 2024 Sheikh Hasina, who had signed the Ganges treaty in 1996, left Bangladesh after student protests, and relations with Delhi cooled; the Daily Star's two pieces on a new treaty are written in that climate. In Spain the Mar Menor became, in September 2022, the first ecosystem in Europe given legal personhood, after mass fish deaths in 2019 and 2021, and the farm lobby has pressed back since, which is the amendment Vox wants extended. Droughts in Catalonia and Andalusia between 2022 and 2024 made allocation a daily political question. A new user also appeared: data centres for AI, whose cooling water franceinfo's question about ChatGPT puts to the ordinary reader.",
+          "trajectoryIds": [
+            "dhaka-2024",
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "MEGAPROJECTS / UPSTREAM POWER / IRRIGATION",
+          "text": "After 2008 the large upstream states built. China opened the eastern route of its south-to-north diversion in 2013 and the central route to Beijing in December 2014; the 92.9 billion cubic metres Yicai reports were moved through them. Ethiopia began its dam on the Blue Nile in 2011, a project Egypt could protest but not stop. The Teesta, a second river shared by India and Bangladesh, came close to an agreement in September 2011 until West Bengal's chief minister, Mamata Banerjee, refused it, and it has stayed unsigned since, which shows that inside India the upstream decision can rest with a state government as well as Delhi. In Murcia, export farming grew on water from the Tajo-Segura transfer and from wells, and nitrate run-off turned the Mar Menor green in 2016. In each case the party that built or held the water moved first and the others responded with protests, reports and appeals. The library has no entry for these moments; they are named here instead.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "TREATIES / BORDERS / WATER LAW",
+          "text": "The 1990s produced the settlements now coming due. In December 1996 India's prime minister Deve Gowda and Bangladesh's Sheikh Hasina signed the Ganges treaty, fixing dry-season shares at Farakka for thirty years after more than a decade without a binding agreement. In December 1998 Chile and Argentina signed an agreement on the southern ice field that left one stretch of the border to be marked later, the stretch La Tercera's report concerns. In May 1997 the UN General Assembly adopted a convention on shared watercourses requiring 'equitable and reasonable' use; India, China and Pakistan stayed out, and it entered into force only in 2014. The same decade began to treat water as a priced service: the Dublin statement of 1992 called it an economic good, and city supplies from Manila to Cochabamba were handed to private operators. Karachi's supply, which Bilawal asks the mayor to share out differently, became neither a working public utility nor a private one, and is still filled in by tankers.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "PARTITION / DAMS / PLANNING",
+          "text": "The rivers in these headlines were divided first by the postwar map and then by engineers. Partition in 1947 cut the Indus and Ganges basins across new borders, and the Indus Waters Treaty of 1960, brokered by the World Bank, gave the eastern rivers to India and the western ones to Pakistan. On the Ganges, India built the Farakka barrage, opened in 1975, to push water towards Kolkata's port; Bangladesh took the case to the UN in 1976 and won only a five-year agreement in 1977. In China, Mao's remark of 1952 about borrowing water from the south began the planning that became the diversion Yicai now reports. In Spain, the Franco government approved the Tajo-Segura transfer in 1971 and water reached Murcia in 1979, building the farming that now drains into the Mar Menor. James Scott's Seeing Like a State describes this postwar confidence that a central planner could redraw water to fit a plan. The petitions of these headlines come from those the plans served last.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-6fd17b03e6b027",
+        "n-5ca5a8362f0c20",
+        "n-616507eee79656",
+        "n-60d290c09a8942",
+        "n-d0c0c35f63448d",
+        "n-cf974832e33723",
+        "n-56f9cbad630a88"
+      ]
+    },
+    {
+      "id": "pupils-hurt-at-school",
+      "line": "For two weeks, harm to pupils has been handled as crime by police and prosecutors, and seldom by changing how schools are run.",
+      "kicker": "CHILDREN / PROSECUTION / OVERSIGHT",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A government proposes lowering the age of criminal responsibility or raising penalties for minors after a school assault or death.",
+          "by": "2027-01-09",
+          "because": "If harm to pupils is handled mainly as crime, the next step is to widen the criminal route to younger offenders rather than to change how schools supervise.",
+          "id": "20261212T081253-pupils-hurt-at-school-1"
+        },
+        {
+          "what": "A national government outside Indonesia and Turkey announces police officers, cameras or a duty to report to police in schools after a pupil is hurt.",
+          "by": "2027-01-09",
+          "because": "The join predicts responses that bring policing into schools, not changes to staffing or supervision.",
+          "id": "20261212T081253-pupils-hurt-at-school-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "South Korea in 2011 and 2012 is the closest case. After a bullied pupil's suicide in Daegu in December 2011, the government announced measures in February 2012 that assigned police officers to schools and recorded violence in pupils' files; the records became a fight over university admission that returned in 2023 after a prosecutor's son's case. The present differs in that cases run across a dozen countries at once and include AI images and abductions that no school rule can reach.",
+        "paths": [
+          {
+            "name": "Penalties and police first",
+            "weight": "favoured",
+            "text": "Over the coming months more governments answer school cases with tougher penalties for minors, police in schools and records in pupils' files, as Korea did in 2012, and the Malang case goes to trial as a murder case. The join points here because each case of the fortnight has gone to prosecutors, and political pressure follows the visible case.",
+            "sign": "A minister proposes tougher sentences for minors or police posts in schools after a named case."
+          },
+          {
+            "name": "Schools held to account",
+            "weight": "possible",
+            "text": "Courts or ministries begin to discipline heads and teachers for failing to stop harm, moving blame to the institution. The Makassar case, where teachers are the accused, could start this. It is less likely because school staff are public employees protected by unions and civil service rules.",
+            "sign": "A head teacher or school official is charged or dismissed for failing to prevent harm to a pupil."
+          },
+          {
+            "name": "Money for counsellors and staff",
+            "weight": "unlikely",
+            "text": "A government funds counsellors, supervisors or smaller classes in response. Budgets this winter are being cut rather than raised for items of this kind.",
+            "sign": "A national budget adds a named line for school counsellors or anti-bullying staff."
+          }
+        ],
+        "decade": "Over ten years, schools will become more policed and recorded, with pupils' conduct entering criminal and admissions files, while the number of adults supervising each child changes little."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 28 November, headlines from a dozen countries have reported pupils beaten by teachers and classmates in Indonesia and Turkey, a knife attack at a Korean school, a hazing death in the Philippines and AI nude images of classmates in Greece; on 12 December prosecutors took over the Malang death case, Turkey published a circular on security in education, Brigitte Macron campaigned against bullying in Martinique and police and residents in Kogi disputed how many abducted pupils were rescued. Across the fortnight the response reported, case after case, is arrest, charge and prosecution. Changes to how schools are staffed and supervised appear far less often, so the harm is treated as the act of individuals rather than a failure of the institution meant to prevent it.",
+      "events": [
+        {
+          "label": "Malang pupil's death charged as murder",
+          "articleIds": [
+            "n-5a70bd483a643e",
+            "n-a97f4c3c027f3f",
+            "n-d22c3a9f8ce38c",
+            "n-0789ecd733d399",
+            "n-147626487cc7ca"
+          ]
+        },
+        {
+          "label": "Pupils beaten by teachers and classmates",
+          "articleIds": [
+            "n-324630276f75f6",
+            "n-27f39db3aa1c16",
+            "n-9d436031584b3e"
+          ]
+        },
+        {
+          "label": "Knife attacks and hazing death",
+          "articleIds": [
+            "n-d796d7eb398b6b",
+            "n-bcb41cf88f69ab",
+            "n-3251098bec811a"
+          ]
+        },
+        {
+          "label": "AI images and fight games in Greece",
+          "articleIds": [
+            "n-bdd05108f7f89e",
+            "n-9f1a7ce8450cca"
+          ]
+        },
+        {
+          "label": "Bullying campaign and Turkish school circular",
+          "articleIds": [
+            "n-9e974d9fa89265",
+            "n-6358eaebf7b29d",
+            "n-9ef27a589ff317"
+          ]
+        },
+        {
+          "label": "Abducted pupils in Kogi",
+          "articleIds": [
+            "n-7ab28ee4df3df7"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Two weeks of cases",
+          "fragments": [
+            {
+              "id": "r1f1",
+              "label": "Malang",
+              "text": "On 28 November Jawa Pos reported Indonesia's education minister asking people to wait for police findings in a fatal mob assault on a pupil in Malang, and on 30 November The Star in Malaysia reported violent protests over the death. On 8 December Jawa Pos and Viva reported the case file complete and a premeditated murder charge applied. On 12 December Merdeka reports four suspects handed over to prosecutors.",
+              "articleIds": [
+                "n-147626487cc7ca",
+                "n-0789ecd733d399",
+                "n-a97f4c3c027f3f",
+                "n-d22c3a9f8ce38c",
+                "n-5a70bd483a643e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f2",
+              "label": "Teachers, classmates and outsiders",
+              "text": "On 28 November Viva reported a Makassar pupil saying three teachers beat him, and Republika twelve people held over an assault on a pupil in Cirebon. On 30 November Hürriyet reported autistic pupils beaten on camera in Turkey and Hankyoreh a knife rampage at a Korean school. On 3 December The Times of India reported a college student knifed in Chennai clashes over bus routes, and on 6 December The Manila Times a University of the Philippines student's death linked to hazing. On 12 December Punch reports police and residents in Kogi disagreeing on how many abducted pupils were rescued.",
+              "articleIds": [
+                "n-324630276f75f6",
+                "n-27f39db3aa1c16",
+                "n-9d436031584b3e",
+                "n-d796d7eb398b6b",
+                "n-bcb41cf88f69ab",
+                "n-3251098bec811a",
+                "n-7ab28ee4df3df7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Images, games and campaigns",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "Greece",
+              "text": "On 8 December Enikos reported two 15-year-olds arrested in Pallini for making AI images of classmates and selling them online. On 12 December iefimerida reports teachers and parents in Thessaloniki worried by 'TAP TAP', a fighting game among pupils that resembles cage fighting.",
+              "articleIds": [
+                "n-bdd05108f7f89e",
+                "n-9f1a7ce8450cca"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "Rules and visits",
+              "text": "On 3 December Il Messaggero reported an Italian child who told his mother only after months that he was being bullied at school. On 12 December Anadolu reports a circular on the security of education processes published in Turkey's Official Gazette, and Martinique La 1ère reports Brigitte Macron committing herself against school bullying on a visit. These are the fortnight's measures that address schools as institutions.",
+              "articleIds": [
+                "n-9ef27a589ff317",
+                "n-9e974d9fa89265",
+                "n-6358eaebf7b29d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "The route the harm takes",
+          "fragments": [
+            {
+              "id": "r3f1",
+              "label": "Into the criminal courts",
+              "text": "In Malang, Cirebon, Pallini and Makassar the reported path runs from the school to the police and the prosecutor: arrests, case files, charges. The question each case answers is who did it. What the school saw, and who in it should have acted, rarely reaches a headline, even in Makassar, where the accused are teachers.",
+              "articleIds": [
+                "n-5a70bd483a643e",
+                "n-27f39db3aa1c16",
+                "n-bdd05108f7f89e",
+                "n-324630276f75f6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r3f2",
+              "label": "What the fortnight shows",
+              "text": "On any single day these cases read as local crime. Over fourteen days and a dozen countries they follow one sequence: a video or a death, public anger, police action, and a minister asking for patience. The Turkish circular and the Martinique campaign are the exceptions that address schools, and they are few against the number of prosecutions.",
+              "articleIds": [
+                "n-0789ecd733d399",
+                "n-147626487cc7ca",
+                "n-9e974d9fa89265",
+                "n-6358eaebf7b29d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "r4f1",
+              "label": "Not one kind of harm",
+              "text": "A mob killing in Malang, a hazing death at a university, bandits abducting pupils in Kogi, teenagers selling AI images and a playground fighting game share little beyond the age of those involved. Abduction is a security failure outside any school's control; hazing is an initiation practice among adult students; AI images are a new offence. What they do not share is a setting: some happened inside schools, some on buses or campuses, some online.",
+              "articleIds": [
+                "n-7ab28ee4df3df7",
+                "n-3251098bec811a",
+                "n-bdd05108f7f89e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r4f2",
+              "label": "Headlines report arrests",
+              "text": "Prosecutions make news and staffing reviews do not, so the pattern may be an artefact of what gets reported. School authorities may be changing rules quietly, and the Turkish circular may be the visible part of that. Indonesia's ministry already requires anti-violence teams in schools under a 2023 regulation, which a headline about a murder charge would not mention.",
+              "articleIds": [
+                "n-9e974d9fa89265"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "LOCKDOWN / PHONES / AI IMAGES",
+          "text": "The schools of 2026 are those that reopened after the closures of 2020 and 2021, when many pupils lost a year or more of ordinary school life and teachers in several countries reported more fights and distress on their return. Phones made each incident a video: the Turkish footage of autistic pupils being beaten, reported by Hürriyet, is the kind of evidence that now starts a case. Generative AI added a new offence. In September 2023 in Almendralejo, Spain, boys made AI nude images of girls at their schools, and fifteen minors were sentenced in 2024; South Korea, after a wave of school deepfakes, made even viewing such images a crime in September 2024. The Pallini arrests in Greece follow that path, from school discipline to criminal law within a few years. In each country the first response has gone to police and prosecutors, because criminal law could be changed faster than school staffing.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "SCHOOL POLICE / ANTI-BULLYING LAW / ABDUCTION",
+          "text": "The legal frame for school violence in Asia was built in the decade after 2008, mostly after a death. In Japan, the suicide of a bullied boy in Otsu in October 2011 led to a national law on preventing bullying in 2013. In South Korea, a bullied pupil's suicide in Daegu in December 2011 led the government in 2012 to assign police officers to schools and record violence in pupils' files. Indonesia issued a ministerial rule against violence in schools in 2015 and replaced it in 2023 with one requiring an anti-violence team in each school; the Malang and Cirebon cases came under that rule and still went to the police. In Nigeria, the abduction of 276 girls from Chibok in April 2014 made schools in the north a target, and the Kogi dispute over rescue figures reported by Punch belongs to that line. The pattern of the period was legislation after a death, enforced through police and records more than counsellors. The library has no entries for these moments.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "CHILDREN'S RIGHTS / CORPORAL PUNISHMENT / HAZING",
+          "text": "In November 1989 the UN General Assembly adopted the Convention on the Rights of the Child, which requires states to protect children from violence while in anyone's care and to keep school discipline consistent with the child's dignity. Almost every country ratified it within a decade, Indonesia in 1990, and corporal punishment was banned in schools across much of the world in the years that followed. The Makassar pupil who said three teachers beat him, reported by Viva, was appealing to a standard set then. In the Philippines, an anti-hazing law of 1995 regulated initiations after a law student's death in 1991, and a stricter law in 2018 banned hazing outright after another death in 2017; the University of the Philippines case reported by The Manila Times falls under it. In Indonesia, the end of Suharto's rule in 1998 was followed by decentralisation that handed schools to regional governments, which is part of why ministers in Jakarta now ask the public to wait for local police.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "MASS SCHOOLING / THE STATE / CHILDHOOD",
+          "text": "The postwar state made school compulsory and long for almost every child, and so made the school the place where most children spend most waking hours away from family. Newly independent states, Indonesia from 1945 and Nigeria from 1960, treated mass schooling as proof of independence; Nigeria launched universal primary education in 1976. The school took over the parent's authority and, for decades, the parent's licence to hit; Sweden banned corporal punishment in schools in 1958, many countries much later. Schools were also places the state itself could harm children: on 16 June 1976 pupils in Soweto marched against teaching in Afrikaans and police shot them. The fortnight's cases, from Malang to Kogi, test the postwar promise that a child sent to school is in safe keeping. The answer reported so far comes from prosecutors, after the harm, more than from the schools that were meant to prevent it.",
+          "trajectoryIds": [
+            "soweto-1976"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "pupils-hurt-at-school",
+      "built": {
+        "key": "pupils-hurt-at-school",
+        "subject": "Violence against and by school pupils, and governments tightening rules or penalties in response",
+        "firstSeen": "2026-11-28",
+        "days": 5
+      },
+      "articleIds": [
+        "n-147626487cc7ca",
+        "n-0789ecd733d399",
+        "n-a97f4c3c027f3f",
+        "n-d22c3a9f8ce38c",
+        "n-5a70bd483a643e",
+        "n-324630276f75f6",
+        "n-27f39db3aa1c16",
+        "n-9d436031584b3e",
+        "n-d796d7eb398b6b",
+        "n-bcb41cf88f69ab",
+        "n-3251098bec811a",
+        "n-7ab28ee4df3df7",
+        "n-bdd05108f7f89e",
+        "n-9f1a7ce8450cca",
+        "n-9ef27a589ff317",
+        "n-9e974d9fa89265",
+        "n-6358eaebf7b29d"
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "id": "truce-leaves-the-rear-war",
+      "reasons": [
+        "line is a list; it should say what the join shows, not list the evidence"
+      ]
+    }
+  ]
+}
