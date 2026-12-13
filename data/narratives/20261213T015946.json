@@ -1,0 +1,1568 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-13T02:04:18Z",
+  "newsGeneratedAt": "2026-12-13T01:59:46Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-12T08:12:53Z",
+  "usage": {
+    "input": 70779,
+    "output": 68751,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-f3951a6eb5b309",
+      "title": "سربیا میں بارود تیار کرنے والی فیکٹری میں دھماکے، کم از کم 11 افراد ہلاک اور 1300 سے زائد زخمی",
+      "titleEnglish": "Explosions at Serbian explosives factory kill at least 11 people, more than 1,300 injured",
+      "url": "https://www.dw.com/ur/%D8%B3%D8%B1%D8%A8%DB%8C%D8%A7-%D9%81%DB%8C%DA%A9%D9%B9%D8%B1%DB%8C-%D9%85%DB%8C%DA%BA-%D8%AF%DA%BE%D9%85%D8%A7%DA%A9%D9%88%DA%BA-%D8%B3%DB%92-%DA%A9%D9%85-%D8%A7%D8%B2-%DA%A9%D9%85-%DA%AF%DB%8C%D8%A7%D8%B1%DB%81-%D8%A7%D9%81%D8%B1%D8%A7%D8%AF-%DB%81%D9%84%D8%A7%DA%A9-%D8%B3%DB%8C%D9%86%DA%A9%DA%91%D9%88%DA%BA-%D8%B2%D8%AE%D9%85%DB%8C/live-80207345",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-12T14:17:00Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "ur"
+    },
+    {
+      "id": "n-6f8b63bd8ced0f",
+      "title": "塞尔维亚军工厂爆炸事故已致11人死亡 超1600人就医",
+      "titleEnglish": "Explosion at Serbian military factory kills 11, over 1,600 receive treatment",
+      "url": "https://www.yicai.com/news/103479868.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-12T14:17:00Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-b454b226d2338e",
+      "title": "Σερβία: 11 νεκροί και πάνω από 1.600 τραυματίες από τις εκρήξεις σε εργοστάσιο εκρηκτικών - Έρευνα ακόμη και για σαμποτάζ",
+      "titleEnglish": "Serbia: 11 dead and over 1,600 injured from explosions at explosives factory - Investigation includes possible sabotage",
+      "url": "https://www.enikos.gr/international/servia-11-nekroi-kai-pano-apo-1-600-travmaties-apo-tis-ekrixeis-se-ergostasio-ekriktikon-erevna-akomi-kai-gia-sabotaz/2691298/",
+      "publisher": "ENIKOS",
+      "publisherDomain": "enikos.gr",
+      "publishedAt": "2026-12-12T14:08:32Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-1fc0bc72e4ebaa",
+      "title": "У Сербії вибухнув завод, пов'язаний із фірмами, які РФ звинувачувала в постачанні зброї ЗСУ - ЗМІ",
+      "titleEnglish": "Factory linked to firms that Russia accused of supplying weapons to Ukraine's armed forces explodes in Serbia - media",
+      "url": "https://www.dw.com/uk/vibuh-u-serbii-rf-povazuvala-zavod-iz-postacannam-zbroi-dla-zsu/a-80208432",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-12T14:17:00Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "uk"
+    },
+    {
+      "id": "n-1687329fde347a",
+      "title": "Посольство РФ выразило соболезнования после взрыва в Сербии",
+      "titleEnglish": "Russian Embassy expresses condolences after explosion in Serbia",
+      "url": "https://www.kommersant.ru/doc/9183506",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-12T14:14:05Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-95e690b383d983",
+      "title": "Патриарх Кирилл выразил сербскому патриарху соболезнования после трагедии в Бариче",
+      "titleEnglish": "Patriarch Kirill expresses condolences to Serbian Patriarch after tragedy in Baric",
+      "url": "https://www.kommersant.ru/doc/9183483",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-12T12:51:33Z",
+      "seenAt": "2026-12-12T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-b877c1fcc2930d",
+      "title": "تاياني: إيطاليا مستعدة لتقديم كافة أشكال الدعم لصربيا عقب الانفجار المأساوي - آخر الأخبار - Ansa.it",
+      "titleEnglish": "Tajani: Italy ready to provide all forms of support to Serbia after the tragic explosion - Latest news - Ansa.it",
+      "url": "https://www.ansa.it/ansamednew/ar/notizie/topnews/latestnews/2026/12/12/-_2b89248c-07ea-416d-8de2-d15225120309.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-12T16:33:00Z",
+      "seenAt": "2026-12-12T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "ar"
+    },
+    {
+      "id": "n-2389404b16a0aa",
+      "title": "Стало известно о переносе производства украинских дронов в Германию",
+      "titleEnglish": "Reports emerge of relocating Ukrainian drone production to Germany",
+      "url": "https://lenta.ru/news/2026/12/12/stalo-izvestno-o-perenose-proizvodstva-ukrainskih-dronov-v-germaniyu/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-12T14:17:00Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-f8e2adb2118231",
+      "title": "Власти российского региона введут режим ЧС после атаки ВСУ",
+      "titleEnglish": "Authorities of Russian region to introduce emergency regime after Ukrainian armed forces attack",
+      "url": "https://lenta.ru/news/2026/12/12/vlasti-rossiyskogo-regiona-vvedut-rezhim-chs-posle-ataki-vsu/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-12T14:17:00Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-6dd5c8206cfdcf",
+      "title": "Ουκρανία: Λουτρό αίματος με 31 νεκρούς και τουλάχιστον 92 τραυματίες σε ένα 24ωρο – Βαρύς απολογισμός στη Ζαπορίζια μετά τα πλήγματα σε λεωφορεία",
+      "titleEnglish": "Ukraine: Bloodbath with 31 dead and at least 92 injured in 24 hours – Heavy toll in Zaporizhzhia after strikes on buses",
+      "url": "https://www.enikos.gr/international/oukrania-loutro-aimatos-me-31-nekrous-kai-toulachiston-92-travmaties-se-ena-24oro-varys-apologismos-sti-zaporizia-meta-ta-pligmata-se-leoforeia/2691291/",
+      "publisher": "ENIKOS",
+      "publisherDomain": "enikos.gr",
+      "publishedAt": "2026-12-12T13:36:39Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-f0ca0e76dc4fd9",
+      "title": "عاجل| سر مكالمة الـ50 دقيقة.. ترامب يتقرب من روسيا عبر بوابة أوكرانيا ويطالب زيلنسكي بالذهاب إلى موسكو - الوطن",
+      "titleEnglish": "Breaking| The secret of the 50-minute call.. Trump courts Russia through the Ukraine gateway and asks Zelensky to go to Moscow - Al-Watan",
+      "url": "https://www.elwatannews.com/news/details/8415666",
+      "publisher": "الوطن",
+      "publisherDomain": "elwatannews.com",
+      "publishedAt": "2026-12-13T01:24:02Z",
+      "seenAt": "2026-12-13T00:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-b43ca452b5fbfd",
+      "title": "Zelensky renova convite para Trump ir à Ucrânia após anúncio de tréguas e troca de prisioneiros - Jornal de Brasília",
+      "titleEnglish": "Zelensky renews invitation for Trump to visit Ukraine after announcement of truce and prisoner exchange - Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/noticias/mundo/zelensky-renova-convite-para-trump-ir-a-ucrania-apos-anuncio-de-treguas-e-troca-de-prisioneiros/",
+      "publisher": "Jornal de Brasília",
+      "publisherDomain": "jornaldebrasilia.com.br",
+      "publishedAt": "2026-12-12T13:47:00Z",
+      "seenAt": "2026-12-12T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-6265b61d8029cd",
+      "title": "Кошта привітав можливе різдвяно-новорічне перемир'я між Україною й РФ",
+      "titleEnglish": "Kosha welcomes possible Christmas-New Year truce between Ukraine and Russia",
+      "url": "https://www.dw.com/uk/kosta-privitav-mozlive-rizdvanonovoricne-peremira-miz-ukrainou-j-rf/a-80208151",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-12T14:17:00Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "uk"
+    },
+    {
+      "id": "n-163536e48ccbb2",
+      "title": "В России прокомментировали разговор Трампа и Зеленского на повышенных тонах",
+      "titleEnglish": "Russia comments on Trump and Zelensky's heated conversation",
+      "url": "https://lenta.ru/news/2026/12/12/v-rossii-prokommentirovali-razgovor-trampa-i-zelenskogo-na-povyshennyh-tonah/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-12T14:17:00Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-51bf46415a4cba",
+      "title": "Corteo a Roma contro il carovita e il riarmo. Tensione con la polizia, usati gli idranti - Notizie - Ansa.it",
+      "titleEnglish": "March in Rome against the high cost of living and rearmament. Tension with police, water cannons used - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/corteo-a-roma-contro-il-carovita-e-il-riarmo.-tensione-con-la-polizia-usati-gli_91e8bab2-27cb-4056-a260-59aa847aa792.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-12T16:22:58Z",
+      "seenAt": "2026-12-12T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-d25edcbe248018",
+      "title": "Conte ad Atreju: 'Da patrioti dire basta armi a Kiev, rompere l'inerzia verso la guerra' - Notizie - Ansa.it",
+      "titleEnglish": "Conte at Atreju: 'Patriots say stop arms to Kyiv, break the inertia towards war' - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/conte-ad-atreju-da-patrioti-dire-basta-armi-a-kiev-rompere-linerzia-verso_2de9081e-7b82-4ce5-b15a-a17b2116abc3.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-12T15:15:00Z",
+      "seenAt": "2026-12-12T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-3a99bb43f702ff",
+      "title": "محافظ المنيا يفتتح مطحن «البراق» بالمنطقة الصناعية لتعزيز الأمن الغذائي وضبط الأسواق - الوطن",
+      "titleEnglish": "Minya governor opens Al-Barraq mill in the industrial zone to enhance food security and control markets - Al-Watan",
+      "url": "https://www.elwatannews.com/news/details/8411189",
+      "publisher": "الوطن",
+      "publisherDomain": "elwatannews.com",
+      "publishedAt": "2026-12-06T14:41:32Z",
+      "seenAt": "2026-12-06T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-0bd38e21c3da84",
+      "title": "التموين: لا مساس بسعر رغيف الخبز المدعم والسلع وعقوبات رادعة للمتلاعبين بالأسعار - اليوم السابع",
+      "titleEnglish": "Supply ministry: no change to the price of subsidised bread and goods, and deterrent penalties for price manipulators - Al-Youm Al-Sabaa",
+      "url": "https://www.youm7.com/story/2026/12/10/%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%86-%D9%84%D8%A7-%D9%85%D8%B3%D8%A7%D8%B3-%D8%A8%D8%B3%D8%B9%D8%B1-%D8%B1%D8%BA%D9%8A%D9%81-%D8%A7%D9%84%D8%AE%D8%A8%D8%B2-%D8%A7%D9%84%D9%85%D8%AF%D8%B9%D9%85-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D8%B9-%D9%88%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D8%B1%D8%A7%D8%AF%D8%B9%D8%A9/7650949",
+      "publisher": "اليوم السابع",
+      "publisherDomain": "youm7.com",
+      "publishedAt": "2026-12-10T20:27:11Z",
+      "seenAt": "2026-12-10T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-64c0bc04521660",
+      "title": "وزير التموين: شكاوى المحذوفين من بطاقات التموين لا تتجاوز 2% من إجمالي المستبعدين - الوطن",
+      "titleEnglish": "Minister of Supply: complaints from those removed from ration cards do not exceed 2% of total excluded - Al Watan",
+      "url": "https://www.elwatannews.com/news/details/8414106",
+      "publisher": "الوطن",
+      "publisherDomain": "elwatannews.com",
+      "publishedAt": "2026-12-10T12:51:36Z",
+      "seenAt": "2026-12-10T11:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-f02a8d03404e97",
+      "title": "سعر كيلو الفراخ البيضاء الآن بعد الانخفاض الكبير.. أسعار الدواجن والبيض اليوم الجمعة 11-12-2026 | المصري اليوم",
+      "titleEnglish": "Price of white chicken per kilo now after the big drop.. poultry and egg prices today, Friday 11-12-2026 | Al-Masry Al-Youm",
+      "url": "https://www.almasryalyoum.com/news/details/4434945",
+      "publisher": "المصري اليوم",
+      "publisherDomain": "almasryalyoum.com",
+      "publishedAt": "2026-12-11T03:07:16Z",
+      "seenAt": "2026-12-11T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-8701c838621156",
+      "title": "Yuletide: Consumer Protection Commission Warns Traders Against Artificial Scarcity",
+      "titleEnglish": "Yuletide: Consumer Protection Commission Warns Traders Against Artificial Scarcity",
+      "url": "https://leadership.ng/yuletide-consumer-protection-commission-warns-traders-against-artificial-scarcity/",
+      "publisher": "LEADERSHIP Newspapers",
+      "publisherDomain": "leadership.ng",
+      "publishedAt": "2026-12-10T04:11:03Z",
+      "seenAt": "2026-12-10T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-bac2b2590a1c54",
+      "title": "Nigeria’s priority should be making goods affordable, not artificially forcing prices down - Oyedele",
+      "titleEnglish": "Nigeria’s priority should be making goods affordable, not artificially forcing prices down - Oyedele",
+      "url": "https://dailypost.ng/2026/12/07/nigerias-priority-should-be-making-goods-affordable-not-artificially-forcing-prices-down-oyedele/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-12-07T13:47:34Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-c1959331182ce1",
+      "title": "Tegaskan Tak Lawan Mekanisme Pasar, Prabowo: Kita Mau Bisnis yang Benar, Jangan Manipulasi",
+      "titleEnglish": "Insisting he does not oppose market mechanisms, Prabowo: We want proper business, not manipulation",
+      "url": "https://www.viva.co.id/berita/nasional/1950191-tegaskan-tak-lawan-mekanisme-pasar-prabowo-kita-mau-bisnis-yang-benar-jangan-manipulasi",
+      "publisher": "viva.co.id",
+      "publisherDomain": "viva.co.id",
+      "publishedAt": "2026-12-11T23:00:00Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-2743665ece41e1",
+      "title": "Resmi Jadi Wakil Presiden, Ini PR Besar Andi Amran Sulaiman Soal Harga Pangan",
+      "titleEnglish": "Officially Vice President, here is Andi Amran Sulaiman's big homework on food prices",
+      "url": "https://www.jawapos.com/nasional/2612120350/resmi-jadi-wakil-presiden-ini-pr-besar-andi-amran-sulaiman-soal-harga-pangan",
+      "publisher": "www.jawapos.com",
+      "publisherDomain": "jawapos.com",
+      "publishedAt": "2026-12-12T14:01:53Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-5fed875150149b",
+      "title": "IVA zero: PS insiste que o Governo deve adotar medida mas admite alternativas | Jornal Económico",
+      "titleEnglish": "Zero VAT: PS insists the government must adopt the measure but admits alternatives | Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/iva-zero-ps-insiste-que-o-governo-deve-adotar-medida-mas-admite-alternativas/",
+      "publisher": "Jornal Económico",
+      "publisherDomain": "jornaleconomico.sapo.pt",
+      "publishedAt": "2026-12-06T12:54:56Z",
+      "seenAt": "2026-12-06T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-be1c0eb9858578",
+      "title": "AAC cria minimercado a custos acessíveis para alunos",
+      "titleEnglish": "AAC creates minimarket with affordable prices for students",
+      "url": "https://sapo.pt/artigo/aac-cria-minimercado-a-custos-acessiveis-para-alunos-6b1c819d4ded98ad67555b23",
+      "publisher": "SAPO",
+      "publisherDomain": "sapo.pt",
+      "publishedAt": "2026-12-11T23:03:31Z",
+      "seenAt": "2026-12-11T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-4d79e4fa977744",
+      "title": "Cartão Prato Cheio custou R$ 197,2 milhões aos cofres do DF em oito meses - Jornal de Brasília",
+      "titleEnglish": "Full Plate card cost R$ 197.2 million to the DF coffers in eight months - Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/brasilia/cartao-prato-cheio-custou-r-1972-milhoes-aos-cofres-do-df-em-oito-meses/",
+      "publisher": "Jornal de Brasília",
+      "publisherDomain": "jornaldebrasilia.com.br",
+      "publishedAt": "2026-12-12T13:47:00Z",
+      "seenAt": "2026-12-12T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-7abb4a299cdc3f",
+      "title": "ਰਸੋਈ ਤੇ ਪਈ ਮਹਿੰਗਾਈ ਦੀ ਮਾਰ ! ਸਰ੍ਹੋਂ ਦਾ ਤੇਲ ਤੇ ਦਾਲਾਂ ਦੇ ਅਸਮਾਨੀਂ ਚੜ੍ਹੇ ਭਾਅ",
+      "titleEnglish": "Inflation hits kitchens! Mustard oil and pulses prices soar",
+      "url": "https://jagbani.punjabkesari.in/national/news/inflation-mustard-oil-pulses-price-increase-1688279",
+      "publisher": "jagbani",
+      "publisherDomain": "jagbani.punjabkesari.in",
+      "publishedAt": "2026-12-06T06:32:10Z",
+      "seenAt": "2026-12-06T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "pa"
+    },
+    {
+      "id": "n-4bf4e4964dc17f",
+      "title": "Популярный в Украине овощ подорожал в полтора раза: как изменились цены",
+      "titleEnglish": "Popular Ukrainian vegetable rises one and a half times in price: how prices changed",
+      "url": "https://www.unian.net/economics/agro/ovoshch-polzuyushchiysya-v-ukraine-osoboy-populyarnostyu-podorozhal-13583349.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-07T14:02:00Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-c4e53268d77878",
+      "title": "ایا د ایران بې‌ کنټروله انفلاسیون د تغذیې بحران رامنځته کوي؟",
+      "titleEnglish": "Will Iran's uncontrolled inflation create a food crisis?",
+      "url": "https://www.dw.com/ps/%D8%A8%DB%90%D8%B3%D8%A7%D8%B1%DB%8C-%D8%A7%D9%86%D9%81%D9%84%D8%A7%D8%B3%DB%8C%D9%88%D9%86-%D8%A7%DB%8C%D8%A7-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D8%AF-%D8%AA%D8%BA%D8%B0%DB%8C%DB%90-%D9%84%D9%87-%D8%A8%D8%AD%D8%B1%D8%A7%D9%86-%D8%B3%D8%B1%D9%87-%D9%85%D8%AE-%D8%AF%D9%8A/a-80160043",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-07T14:02:00Z",
+      "seenAt": "2026-12-07T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "ps"
+    },
+    {
+      "id": "n-9bf562f998d689",
+      "title": "Жители Украины начали брать микрозаймы на еду и оплату коммунальных услуг",
+      "titleEnglish": "Ukrainian residents begin taking microloans for food and utility bills",
+      "url": "https://iz.ru/2218299/2026-12-12/zhiteli-ukrainy-nachali-brat-mikrozaimy-na-edu-i-oplatu-kommunalnykh-uslug",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-12T13:29:00Z",
+      "seenAt": "2026-12-12T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-423ce4c44fa800",
+      "title": "«Due caffè e due pasticcini al banco a 21,50 euro»: cliente denuncia con la foto dello scontrino e scatena la polemica",
+      "titleEnglish": "\"Two coffees and two pastries at the counter for 21.50 euros\": customer complains with photo of receipt and sparks controversy",
+      "url": "https://www.ilmessaggero.it:443/italia/scontrino_bar_caffe_pasticcini_21_euro_genova-9946840.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-12T12:17:51Z",
+      "seenAt": "2026-12-12T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-80f12e028d5a34",
+      "title": "刚刚，OpenAI连发12篇数学论文！82页挑战abc猜想，黎曼假设再迎新证明",
+      "titleEnglish": "Just in: OpenAI releases 12 math papers in a row! 82 pages challenging the abc conjecture, new proof of the Riemann hypothesis",
+      "url": "https://finance.sina.com.cn/roll/2026-12-13/doc-inkcxsrx5370423.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-12T22:44:20Z",
+      "seenAt": "2026-12-12T22:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-635a21f9a765cc",
+      "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
+      "titleEnglish": "OpenAI details Codex persistent mode: GPT-6.3 Astra can autonomously execute multi-step tasks",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcxwxm2347282.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-13T00:37:16Z",
+      "seenAt": "2026-12-13T00:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-47256fc252c900",
+      "title": "AI进化速递丨OpenAI据悉寻求最早于2027年初IPO",
+      "titleEnglish": "AI Evolution Express: OpenAI reportedly seeks IPO as early as early 2027",
+      "url": "https://www.yicai.com/news/103479855.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-12T14:17:00Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-88fa0739b70e1f",
+      "title": "Elon Musk Warns Protocols Are 'No Longer Secure' Hours After Apple, Google and Microsoft Joint Statement",
+      "titleEnglish": "Elon Musk Warns Protocols Are 'No Longer Secure' Hours After Apple, Google and Microsoft Joint Statement",
+      "url": "https://www.ibtimes.co.uk/elon-musk-nsa-post-quantum-cryptography-warning-1838286",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2026-12-12T15:07:36Z",
+      "seenAt": "2026-12-12T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-3f726fc0bc3a10",
+      "title": "'딸깍 출판' 이어 AI 번역 논란…출판계, AI 활용 경계령",
+      "titleEnglish": "After 'instant publishing', AI translation controversy…publishing sector wary of AI use",
+      "url": "https://www.fnnews.com/news/202612130832581992",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-12T23:32:58Z",
+      "seenAt": "2026-12-13T00:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-88e7feeadd910d",
+      "title": "专访帕西尼夏云鹏：具身智能机器人规模化落地还要过四道坎，有壁垒的企业仍然能融到钱",
+      "titleEnglish": "Interview with Pacini's Xia Yunpeng: scaling embodied intelligence robots faces four hurdles, firms with barriers can still raise money",
+      "url": "https://www.163.com/dy/article/LDVTUCF00550WHYR.html",
+      "publisher": "163.com",
+      "publisherDomain": "163.com",
+      "publishedAt": "2026-12-12T14:12:23Z",
+      "seenAt": "2026-12-12T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-2f54e4a1a4aed1",
+      "title": "Gitex Global: La robotique, une révolution en marche - Le Soleil",
+      "titleEnglish": "Gitex Global: Robotics, a revolution in progress - Le Soleil",
+      "url": "https://lesoleil.sn/actualites/economie/gitex-global-la-robotique-une-revolution-en-marche/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-12-12T10:43:50Z",
+      "seenAt": "2026-12-12T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261114T204311-food-supply-returns-to-the-state-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261121T213836-personal-data-breaches-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261128T222921-foreign-leaders-address-other-voters-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "arms-plants-outside-the-war",
+      "line": "The war's explosives and drones are now made in countries at peace, which carry its risks but have no seat at the truce talks.",
+      "kicker": "ARMS INDUSTRY / BYSTANDERS / SABOTAGE",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "A European government reports sabotage, arson or an arrest at an arms or explosives plant that supplies Ukraine.",
+          "by": "2027-01-08",
+          "because": "If the war's production has moved into countries at peace, those plants are its targets whatever happens at the talks, so Barić should not stay the only case.",
+          "id": "20261213T015946-arms-plants-outside-the-war-1"
+        },
+        {
+          "what": "Russia names a factory or firm in an EU or NATO country as a legitimate target for supplying Ukraine.",
+          "by": "2027-01-10",
+          "because": "If production outside Ukraine is part of the war, Moscow's pressure should shift to the host countries as the front is discussed for a truce.",
+          "id": "20261213T015946-arms-plants-outside-the-war-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Vrbětice in the Czech Republic, where two arms depots exploded in October and December 2014, killing two people; in April 2021 Prague named Russian military intelligence as responsible, and the stock was reported to be bound for Ukraine and Georgia. That case was treated as an accident for seven years and ended in expelled diplomats. The difference now is that production for Ukraine is open policy in Germany and elsewhere, sabotage is named as a line of inquiry on the first day, and the host in this case is a state friendly to Moscow.",
+        "paths": [
+          {
+            "name": "Arms plants guarded as targets",
+            "weight": "favoured",
+            "text": "Over the coming months European governments, Serbia's included, put arms and explosives plants under police or military protection and tighten vetting of staff, while more production for Ukraine moves west. Any Christmas truce or longer ceasefire covers the front line and prisoners only. This is favoured because the headlines show production moving to Germany and talks confined to the front, and neither Washington nor Kyiv has reason to put supply on the table.",
+            "sign": "A European government announces police or army guards, or new security vetting, at arms factories."
+          },
+          {
+            "name": "Russia makes supply a truce term",
+            "weight": "possible",
+            "text": "Moscow makes a halt to arms deliveries, or to production for Ukraine in third countries, a condition of a longer ceasefire, and Washington presses European hosts to accept it in the first months of 2027. Possible because Russia has asked for this before and Trump is courting Moscow, but European governments now pay for most of this production themselves and would resist.",
+            "sign": "A reported draft of a Ukraine ceasefire includes limits on arms deliveries or production outside Ukraine."
+          },
+          {
+            "name": "Serbia stops the trade",
+            "weight": "unlikely",
+            "text": "Belgrade bans exports that could reach Ukraine to protect its ties with Moscow after the blast. Unlikely because arms exports are a large earner for Serbia and a ban would amount to admitting the trade existed.",
+            "sign": "Serbia announces a halt or new controls on ammunition exports, naming the Barić blast."
+          }
+        ],
+        "decade": "Over ten years European arms production will grow and spread into smaller states, and attacks on it short of open war, by fire, drone or insider, will become a routine police matter in countries that consider themselves at peace."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "An explosives factory at Barić near Belgrade, linked to firms Moscow has accused of arming Ukraine, blew up on 12 December, killing at least eleven people by the later reports, with possible sabotage under investigation, on the same day Russian media reported Ukrainian drone production moving to Germany and Washington, Kyiv and Moscow discussed a Christmas truce. In Rome that day marchers protested against rearmament and the cost of living, and Giuseppe Conte called for an end to arms for Kyiv. The war's industry has spread into countries that are not fighting it, so its accidents, its targets and its domestic arguments now sit there. The truce under discussion concerns the front line and prisoners, and would leave the factories, and the question of who protects them, where they are.",
+      "events": [
+        {
+          "label": "Explosives factory blast near Belgrade",
+          "articleIds": [
+            "n-1fc0bc72e4ebaa",
+            "n-b454b226d2338e",
+            "n-f3951a6eb5b309",
+            "n-6f8b63bd8ced0f"
+          ]
+        },
+        {
+          "label": "Moscow and Rome offer Serbia sympathy",
+          "articleIds": [
+            "n-1687329fde347a",
+            "n-95e690b383d983",
+            "n-b877c1fcc2930d"
+          ]
+        },
+        {
+          "label": "Ukrainian drone making reported moving to Germany",
+          "articleIds": [
+            "n-2389404b16a0aa"
+          ]
+        },
+        {
+          "label": "Christmas truce and Moscow visit discussed",
+          "articleIds": [
+            "n-f0ca0e76dc4fd9",
+            "n-b43ca452b5fbfd",
+            "n-6265b61d8029cd",
+            "n-163536e48ccbb2"
+          ]
+        },
+        {
+          "label": "Rome march and Conte against rearmament",
+          "articleIds": [
+            "n-51bf46415a4cba",
+            "n-d25edcbe248018"
+          ]
+        },
+        {
+          "label": "Strikes go on behind both fronts",
+          "articleIds": [
+            "n-f8e2adb2118231",
+            "n-6dd5c8206cfdcf"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-o1",
+          "kind": "observation",
+          "label": "A blast at a Serbian arms plant",
+          "fragments": [
+            {
+              "id": "a-o1-f1",
+              "label": "Dead, injured and a possible motive",
+              "text": "DW's Urdu service reports at least 11 dead and more than 1,300 injured in explosions at a Serbian explosives factory, and China's Yicai says more than 1,600 people received treatment. Greece's ENIKOS reports that the investigation includes possible sabotage. DW's Ukrainian service adds the detail the others leave out: the factory is linked to firms Russia had accused of supplying weapons to Ukraine's armed forces.",
+              "articleIds": [
+                "n-f3951a6eb5b309",
+                "n-6f8b63bd8ced0f",
+                "n-b454b226d2338e",
+                "n-1fc0bc72e4ebaa"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-o1-f2",
+              "label": "Condolences from both directions",
+              "text": "Russia's Kommersant reports condolences from the Russian embassy and from Patriarch Kirill to the Serbian Patriarch. ANSA, in its Arabic service, reports Italy's foreign minister Antonio Tajani offering Serbia all forms of support. Moscow is offering sympathy over a plant it had accused of helping its enemy.",
+              "articleIds": [
+                "n-1687329fde347a",
+                "n-95e690b383d983",
+                "n-b877c1fcc2930d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-o2",
+          "kind": "observation",
+          "label": "Production moves, talks go on",
+          "fragments": [
+            {
+              "id": "a-o2-f1",
+              "label": "Drone making to Germany",
+              "text": "Russia's Lenta reports that Ukrainian drone production is being relocated to Germany. The same outlet reports a Russian region declaring an emergency regime after a Ukrainian attack, and Greece's ENIKOS reports 31 dead in 24 hours in Ukraine, many in strikes on buses in Zaporizhzhia.",
+              "articleIds": [
+                "n-2389404b16a0aa",
+                "n-f8e2adb2118231",
+                "n-6dd5c8206cfdcf"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-o2-f2",
+              "label": "A truce about the front",
+              "text": "Egypt's Al-Watan reports a 50-minute call in which Trump asked Zelensky to go to Moscow. Brazil's Jornal de Brasília reports Zelensky renewing his invitation to Trump after a truce and prisoner exchange were announced, DW's Ukrainian service reports Ukraine's Kosha welcoming a possible Christmas and New Year truce, and Lenta reports Moscow's comment on a heated Trump-Zelensky conversation. None of these headlines mentions arms production or deliveries.",
+              "articleIds": [
+                "n-f0ca0e76dc4fd9",
+                "n-b43ca452b5fbfd",
+                "n-6265b61d8029cd",
+                "n-163536e48ccbb2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-o2-f3",
+              "label": "Rearmament argued in Rome",
+              "text": "ANSA reports a march in Rome against the high cost of living and rearmament, with water cannon used. At the Atreju festival Giuseppe Conte said that patriots say stop arms to Kyiv.",
+              "articleIds": [
+                "n-51bf46415a4cba",
+                "n-d25edcbe248018"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-i1",
+          "kind": "interpretation",
+          "label": "Where the war is now made",
+          "fragments": [
+            {
+              "id": "a-i1-f1",
+              "label": "Hosts without a say",
+              "text": "What joins these events is location. Shells and drones for Ukraine now come from plants in Serbia, Germany and other countries at peace, so when one explodes, sabotage is the first question asked, and Moscow can condole and accuse in the same week. The talks reported on 12 December are between Washington, Kyiv and Moscow about the front and prisoners; the countries hosting the factories are not party to them. Italy's march shows the host countries' voters arguing over rearmament as a cost-of-living question.",
+              "articleIds": [
+                "n-b454b226d2338e",
+                "n-1fc0bc72e4ebaa",
+                "n-2389404b16a0aa",
+                "n-51bf46415a4cba",
+                "n-f0ca0e76dc4fd9"
+              ],
+              "bookIds": [
+                "new-and-old-wars"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-i1-f2",
+              "label": "What a truce leaves out",
+              "text": "A Christmas and New Year truce would stop strikes on buses in Zaporizhzhia and on Russian regions for its length. It would not stop production, and a pause is the time either side would use to restock. The risk to plants in host countries is therefore not reduced by a truce, and may be greater during one, since production becomes the main way to prepare for what follows.",
+              "articleIds": [
+                "n-6265b61d8029cd",
+                "n-6dd5c8206cfdcf",
+                "n-f8e2adb2118231"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "spiderweb-2025"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a-b1",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-b1-f1",
+              "label": "An accident is not a front",
+              "text": "Explosives plants blow up in peacetime through faults in handling, and ENIKOS reports sabotage only as one line of inquiry. The drone move to Germany is a Russian media report, not a German announcement. What the events do not share is plain: one is a blast of unknown cause in Serbia, one a reported business move in Germany, one a street protest in Rome about living costs, one a phone call between presidents. Arms made in neutral countries for a war elsewhere is also old: American plants supplied Britain and France from 1914, and Swiss and Swedish firms sold to both sides in the Second World War.",
+              "articleIds": [
+                "n-b454b226d2338e",
+                "n-2389404b16a0aa"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-b1-f2",
+              "label": "The talks may yet cover supply",
+              "text": "Russia has asked before for Western deliveries to stop as a condition of any ceasefire, and a text drafted between Washington and Moscow could include it. In that case the host countries would have their production discussed without being present, which is a different complaint from the one the line makes.",
+              "articleIds": [
+                "n-f0ca0e76dc4fd9",
+                "n-163536e48ccbb2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "ARMS INDUSTRY / INVASION / SUBSIDY",
+          "text": "Russia's full invasion in February 2022 found Europe without the shells to supply a long war. In March 2023 the EU promised Ukraine a million rounds within a year and missed the date; the Act in Support of Ammunition Production that July put 500 million euros into European plants, and in 2024 the Czech government organised purchases of shells from countries outside the EU that preferred not to be named. Ukraine met its own shortage with drones built in small workshops, and in 2025 agreed to build parts of its production abroad, Denmark among the first hosts. Each step moved part of the war's supply into states not at war. In May 2025 Russia's foreign intelligence service accused Serbian firms of letting ammunition reach Ukraine through third countries, the accusation DW's Ukrainian service recalls beside the Barić blast. The Spiderweb raid of June 2025 showed how much a cheap drone can do, which is why its production is worth hosting and worth attacking.",
+          "trajectoryIds": [
+            "spiderweb-2025",
+            "karabakh-2020"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / STOCKPILES / COVERT ACTION",
+          "text": "After the crisis of 2008 European governments cut defence among the first budgets they could cut. Armies ran down ammunition stocks and plants closed or merged, so that by 2014 there was little spare capacity on the continent. Smaller producers in central and south-eastern Europe, in Serbia and Bulgaria among them, survived by exporting to the Middle East and Africa. The same year showed what that trade could attract. In October and December 2014 two depots at Vrbětice in the Czech Republic exploded, killing two people; in 2021 Prague named Russian military intelligence as responsible, and the stock was reported to belong to a Bulgarian dealer supplying Ukraine and Georgia. That is the nearest model for what ENIKOS reports from Barić, where possible sabotage is under investigation. The difference is time: Vrbětice took seven years to attribute, while sabotage is named as a line of inquiry at Barić on the first day.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "BREAK-UP / EXPORTS / PEACE DIVIDEND",
+          "text": "Yugoslavia's arms industry was built to supply a non-aligned army and a non-aligned market, and the wars of the 1990s divided it among the successor states. Serbia kept much of it, under sanctions for much of that decade, until students and a bulldozer ended Milošević's rule in October 2000. The governments that followed rebuilt the plants as exporters, and the state trading company Yugoimport SDPR sold to whoever paid. Serbia's position since has been to keep its arms trade open while joining neither NATO nor the sanctions on Russia. Barić sits inside that position: a plant whose output Moscow says reached Ukraine, in a country whose embassy and church ties to Russia produced condolences within hours, as Kommersant reports. Italy's argument is the other legacy of 1989. The peace dividend, the belief that defence could be cut for good, is what the Rome marchers say rearmament is now spending.",
+          "trajectoryIds": [
+            "belgrade-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "NEUTRALITY / LAW / TECHNOLOGY",
+          "text": "The order built after 1945 drew a line between belligerents and everyone else. The Hague convention of 1907 had already allowed private firms in neutral countries to sell arms to either side so long as the neutral state itself did not. The Geneva conventions of 1949 and the Protocol of 1977 then set out what in a war may be attacked, and a munitions factory has always been on that list. What the system assumed was that factories in neutral countries were out of reach. The V-1 of June 1944 began to change that, and the cheap drone of the 2020s has completed it: a war's factories can now be hit far from any front, by a drone or by a person inside. Serbia inherited from Tito's leadership of the Non-Aligned Movement the habit of selling to all sides. The Barić blast, reported in at least nine countries' headlines, shows what that habit costs when one side treats the seller as a party.",
+          "trajectoryIds": [
+            "geneva-1949",
+            "v1-1944"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-f3951a6eb5b309",
+        "n-6f8b63bd8ced0f",
+        "n-b454b226d2338e",
+        "n-1fc0bc72e4ebaa",
+        "n-1687329fde347a",
+        "n-95e690b383d983",
+        "n-b877c1fcc2930d",
+        "n-2389404b16a0aa",
+        "n-f8e2adb2118231",
+        "n-6dd5c8206cfdcf",
+        "n-f0ca0e76dc4fd9",
+        "n-b43ca452b5fbfd",
+        "n-6265b61d8029cd",
+        "n-163536e48ccbb2",
+        "n-51bf46415a4cba",
+        "n-d25edcbe248018"
+      ]
+    },
+    {
+      "id": "food-prices-met-by-state-tools",
+      "line": "For eight days, governments facing dear food have policed traders and paid for food cards, moving the cost from the till to budgets.",
+      "kicker": "STAPLES / BLAME / PUBLIC FINANCE",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A government outside Egypt, Nigeria and Indonesia announces raids, fines or caps aimed at food traders it accuses of hoarding or manipulation.",
+          "by": "2027-01-06",
+          "because": "If blaming sellers is a shared response to dear food rather than the habit of three governments, it should appear in another country within weeks.",
+          "id": "20261213T015946-food-prices-met-by-state-tools-1"
+        },
+        {
+          "what": "A national or city government announces a new or enlarged food card, voucher or subsidised food shop for 2027.",
+          "by": "2027-01-10",
+          "because": "If the cost of dear food is moving from shoppers to public accounts, the budgets being set for 2027 should show it.",
+          "id": "20261213T015946-food-prices-met-by-state-tools-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the food price crisis of 2007 and 2008, when some thirty governments met protests with export bans, price controls and subsidies. Prices fell within a year because the financial crash cut demand, and many measures were dropped; the spike of 2010 and 2011 found the same tools and ended in uprisings in Tunisia and Egypt. The difference now is that prices have stayed high for years rather than months, and budgets already carry high interest bills.",
+        "paths": [
+          {
+            "name": "Food lines written into 2027 budgets",
+            "weight": "favoured",
+            "text": "Through the first quarter of 2027 governments carry food cards, held bread prices and penalties for traders into their new budgets, and food VAT cuts are debated in more European parliaments. This is favoured because the tools are already in use in several countries, they are cheaper and quicker than wage rises or imports, and blaming sellers costs a government nothing.",
+            "sign": "A government publishes a 2027 budget with a larger line for food subsidies or food cards."
+          },
+          {
+            "name": "Controls bring shortages",
+            "weight": "possible",
+            "text": "Penalties and held prices lead some sellers to stop supplying, and shortages or queues for a capped staple are reported in Egypt, Nigeria or Indonesia by the spring. Possible because this followed earlier controls in all three countries, but it needs prices to keep rising.",
+            "sign": "Reports of shortages or queues for a staple whose price the government has held or capped."
+          },
+          {
+            "name": "Prices ease and the tools lapse",
+            "weight": "unlikely",
+            "text": "World food prices fall over 2027 and governments end cards, VAT cuts and price campaigns. Unlikely within a year while the war in Ukraine continues and several importers' currencies remain weak.",
+            "sign": "A government ends a food subsidy or VAT cut, citing lower prices."
+          }
+        ],
+        "decade": "Over ten years food is likely to become a standing line in government accounts again, as it was before the reforms of the 1990s, and governments will be judged by the price of staples as much as by wages."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 6 December, Egypt has opened a state mill, held the price of subsidised bread and threatened price manipulators with penalties, Nigeria's consumer agency has warned traders against artificial scarcity, and Portugal's opposition has pressed for zero VAT on food; on 12 December Indonesia's new vice president, Andi Amran Sulaiman, was given food prices as his main task and Brasília counted R$197.2 million spent on its Full Plate food card in eight months. Over the same days households have paid in other ways: Izvestia reports Ukrainians taking microloans for food and utility bills, and an Italian customer's €21.50 receipt for two coffees and two pastries caused an outcry. Across eight days and nine countries, governments have answered dear food in two ways, by casting sellers as the cause and by paying the difference from public money. Neither changes what food costs to grow or import, so the price of staples is being moved onto government accounts.",
+      "events": [
+        {
+          "label": "Indonesia gives its vice president food prices",
+          "articleIds": [
+            "n-2743665ece41e1",
+            "n-c1959331182ce1"
+          ]
+        },
+        {
+          "label": "Egypt holds bread price, threatens manipulators",
+          "articleIds": [
+            "n-0bd38e21c3da84",
+            "n-64c0bc04521660",
+            "n-3a99bb43f702ff",
+            "n-f02a8d03404e97"
+          ]
+        },
+        {
+          "label": "Nigeria warns traders against artificial scarcity",
+          "articleIds": [
+            "n-8701c838621156",
+            "n-bac2b2590a1c54"
+          ]
+        },
+        {
+          "label": "Brasília counts the cost of its food card",
+          "articleIds": [
+            "n-4d79e4fa977744"
+          ]
+        },
+        {
+          "label": "Portugal argues zero VAT, Coimbra opens cheap shop",
+          "articleIds": [
+            "n-5fed875150149b",
+            "n-be1c0eb9858578"
+          ]
+        },
+        {
+          "label": "Households pay more or borrow for food",
+          "articleIds": [
+            "n-7abb4a299cdc3f",
+            "n-4bf4e4964dc17f",
+            "n-c4e53268d77878",
+            "n-9bf562f998d689",
+            "n-423ce4c44fa800"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-o1",
+          "kind": "observation",
+          "label": "What governments did",
+          "fragments": [
+            {
+              "id": "b-o1-f1",
+              "label": "Egypt's mill, bread and penalties",
+              "text": "On 6 December Al-Watan reported the Minya governor opening the Al-Barraq mill to strengthen food security and control markets. On 10 December Youm7 reported the supply ministry promising no change to the price of subsidised bread and goods and deterrent penalties for price manipulators, and Al-Watan quoted the minister saying complaints from people removed from ration cards were under 2 per cent of those excluded. On 12 December Al-Masry Al-Youm reported a big drop in the price of white chicken.",
+              "articleIds": [
+                "n-3a99bb43f702ff",
+                "n-0bd38e21c3da84",
+                "n-64c0bc04521660",
+                "n-f02a8d03404e97"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-o1-f2",
+              "label": "Warnings in Nigeria and Indonesia",
+              "text": "On 10 December Leadership reported Nigeria's Consumer Protection Commission warning traders against artificial scarcity over the holidays; on 7 December Daily Post quoted the tax reform chief Taiwo Oyedele saying the priority should be making goods affordable, not forcing prices down. On 12 December viva.co.id quoted Prabowo saying he does not oppose market mechanisms but wants proper business, not manipulation, and Jawa Pos set out the food price task awaiting Andi Amran Sulaiman as vice president.",
+              "articleIds": [
+                "n-8701c838621156",
+                "n-bac2b2590a1c54",
+                "n-c1959331182ce1",
+                "n-2743665ece41e1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-o1-f3",
+              "label": "Cards, VAT and a cheap shop",
+              "text": "On 6 December Jornal Económico reported Portugal's Socialists insisting on zero VAT on food while admitting alternatives. On 12 December SAPO reported Coimbra's student association opening a minimarket with affordable prices. Jornal de Brasília reports today that the Full Plate card cost the Federal District R$197.2 million in eight months.",
+              "articleIds": [
+                "n-5fed875150149b",
+                "n-be1c0eb9858578",
+                "n-4d79e4fa977744"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-o2",
+          "kind": "observation",
+          "label": "What households report",
+          "fragments": [
+            {
+              "id": "b-o2-f1",
+              "label": "Prices and borrowing",
+              "text": "On 6 December India's Jagbani reported mustard oil and pulse prices soaring; on 7 December UNIAN reported a common Ukrainian vegetable up by half and DW asked whether Iran's inflation would cause a food crisis. Today Izvestia reports Ukrainians taking microloans for food and utility bills, and Il Messaggero reports a customer's photo of a €21.50 bill for two coffees and two pastries setting off a row.",
+              "articleIds": [
+                "n-7abb4a299cdc3f",
+                "n-4bf4e4964dc17f",
+                "n-c4e53268d77878",
+                "n-9bf562f998d689",
+                "n-423ce4c44fa800"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-i1",
+          "kind": "interpretation",
+          "label": "Who is blamed and who pays",
+          "fragments": [
+            {
+              "id": "b-i1-f1",
+              "label": "Sellers cast as the cause",
+              "text": "In Egypt, Nigeria and Indonesia the official words are manipulation and artificial scarcity, which name the seller as the cause of the price. That is cheap for a government and can be acted on at once with inspections and fines. The Italian receipt shows the same reflex among customers, aimed at a café rather than a wholesaler.",
+              "articleIds": [
+                "n-0bd38e21c3da84",
+                "n-8701c838621156",
+                "n-c1959331182ce1",
+                "n-423ce4c44fa800"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-i1-f2",
+              "label": "Budgets take the bill",
+              "text": "Where governments go beyond warnings, they pay: a state mill, a held bread price, a food card costing Brasília about R$25 million a month, a VAT cut argued in Lisbon. Making food prices the first task of a vice president makes the price part of an office's record. The cost leaves the shop counter and arrives in public accounts at a time when those accounts are already carrying high interest bills.",
+              "articleIds": [
+                "n-4d79e4fa977744",
+                "n-3a99bb43f702ff",
+                "n-5fed875150149b",
+                "n-2743665ece41e1"
+              ],
+              "bookIds": [
+                "great-transformation"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-i1-f3",
+              "label": "What eight days show",
+              "text": "No single day showed this. On 6 December it was a mill and a VAT argument, on 10 December penalties and a warning to traders, on 12 December a vice president and a card bill. Seen together they are one response in nine countries, made by governments of very different kinds.",
+              "articleIds": [
+                "n-3a99bb43f702ff",
+                "n-8701c838621156",
+                "n-2743665ece41e1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-b1",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-b1-f1",
+              "label": "Different shocks, old habits",
+              "text": "The causes differ. Egypt's prices follow a weak pound and dependence on imports, Iran's follow sanctions and war, Ukraine's follow the war, and Italy's receipt is from a café, not a staple food. Brazil's card is a standing welfare scheme rather than a reply to this month's prices, and Egypt's chicken price is falling, not rising. What the events do not share is a common price shock. And blaming traders for dear food is as old as markets, so its appearance in several countries in one week may be normal rather than new.",
+              "articleIds": [
+                "n-f02a8d03404e97",
+                "n-4d79e4fa977744",
+                "n-423ce4c44fa800"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-b1-f2",
+              "label": "A sample of the cheap tools",
+              "text": "Announcements of penalties and cards are easy to report; costlier measures such as imports, farm credit or wage rises may be under way and less visible in headlines. Oyedele's remark in Nigeria shows the case against forcing prices down is being made inside the governments concerned.",
+              "articleIds": [
+                "n-bac2b2590a1c54"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "SUPPLY SHOCKS / EXPORT BANS / CURRENCY",
+          "text": "The pandemic disrupted shipping and harvest labour in 2020, and Russia's invasion in February 2022 took two of the world's largest grain and sunflower oil exporters into a war. The FAO food price index reached its highest recorded level in March 2022. Exporters protected themselves first: Indonesia banned palm oil exports for three weeks in April 2022, and India stopped wheat exports in May 2022 and most rice exports in July 2023. Importers with weak currencies paid twice, once in dollars and again as their money fell. Egypt devalued several times from 2022 and in June 2024 raised the price of its subsidised loaf for the first time in decades, from 5 to 20 piastres. The supply ministry's promise, reported by Youm7 on 10 December, that the bread price will not change is made against that memory. By these headlines high prices are now in their fifth year, and Ukraine, once a supplier, reports households borrowing for food.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "FOOD RIOTS / UPRISING / WELFARE",
+          "text": "The price spike of 2007 and 2008 brought protests over food to some thirty countries, from Haiti to Bangladesh, and governments learned to reach for export bans and price controls. Prices fell with the financial crash and rose again in late 2010; bread and unemployment were among the grievances in Tunisia and in Cairo's Tahrir Square in January 2011, and Egyptian governments since have treated the price of the subsidised loaf as a question of the state's survival. Brazil offered the other model of the period, paying households directly: Bolsa Família, begun under Lula in 2003, was copied across Latin America, and the Federal District's Full Plate card, whose eight-month cost Jornal de Brasília reports, is a local descendant. Holding a price and paying a household are both visible in this week's headlines, and both put the bill on a public budget rather than on the seller or the buyer.",
+          "trajectoryIds": [
+            "tahrir-2011",
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "ADJUSTMENT / MARKETS / CRISIS",
+          "text": "The 1990s were the years of taking the state out of the food trade. Nigeria abolished its commodity marketing boards under its 1986 adjustment programme, Egypt's agreement with the IMF from 1991 cut subsidies and freed many prices, and the WTO's Agreement on Agriculture of 1995 committed members to limit trade-distorting support. Indonesia shows the limit of that turn. In 1997 and 1998 the rupiah collapsed, the IMF required the food agency Bulog to give up most of its monopolies, rice and cooking oil prices rose, and in May 1998 Suharto resigned after riots and a student occupation of parliament. Every Indonesian government since has treated the rice price as a political matter. Prabowo's statement on 12 December that he does not oppose market mechanisms but will not accept manipulation, and his vice president's food price task, are made in the vocabulary of the 1990s about a problem those reforms did not settle.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "RATIONING / NATIONHOOD / BUREAUCRACY",
+          "text": "Bread subsidies and ration cards are older than most of the states that run them. Egypt's ration card began with wartime supply controls in the 1940s and became, under Nasser, part of the terms between the republic and its citizens. When Sadat's government cut subsidies in January 1977 under pressure from lenders, riots in Cairo and Alexandria forced a reversal within two days, and no Egyptian government has since raised the bread price quickly. Indonesia created Bulog in 1967 to buy and store rice, and India's public distribution system grew out of wartime rationing. These were institutions of the postwar state, which judged itself by the price of staples. The minister's figure on people removed from ration cards, reported by Al-Watan on 10 December, is the same office still deciding who is on the list. James C. Scott's account of how states see only what they can count describes the card well: a register of eligible households, kept in a ministry.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "food-prices-met-by-state-tools",
+      "built": {
+        "key": "food-prices-met-by-state-tools",
+        "subject": "Food prices answered with state mills, tax cuts, market controls and low-price shops",
+        "firstSeen": "2026-12-06",
+        "days": 4
+      },
+      "articleIds": [
+        "n-3a99bb43f702ff",
+        "n-0bd38e21c3da84",
+        "n-64c0bc04521660",
+        "n-f02a8d03404e97",
+        "n-8701c838621156",
+        "n-bac2b2590a1c54",
+        "n-c1959331182ce1",
+        "n-2743665ece41e1",
+        "n-5fed875150149b",
+        "n-be1c0eb9858578",
+        "n-4d79e4fa977744",
+        "n-7abb4a299cdc3f",
+        "n-4bf4e4964dc17f",
+        "n-c4e53268d77878",
+        "n-9bf562f998d689",
+        "n-423ce4c44fa800"
+      ]
+    },
+    {
+      "id": "ai-claims-before-listing",
+      "line": "Claims about what AI can do now come from firms preparing to sell their shares, and others act on them before anyone has checked.",
+      "kicker": "CAPABILITY / PROOF / FLOTATION",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "Mathematicians or a journal publicly report a gap in, or decline to confirm, OpenAI's claimed proofs on the Riemann hypothesis or the abc conjecture.",
+          "by": "2027-01-10",
+          "because": "If capability claims are now made by sellers ahead of outside checking, the first outside checks should find less than was announced.",
+          "id": "20261213T015946-ai-claims-before-listing-1"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the run of internet listings that began with Netscape in August 1995: companies sold shares on claims about what the technology would do, the Nasdaq fell by more than three quarters from March 2000, and the Sarbanes-Oxley Act of 2002 followed. The difference now is that some of the claims are scientific and can be checked by specialists, but checking a proof takes far longer than preparing a listing.",
+        "paths": [
+          {
+            "name": "Listing goes ahead before checking",
+            "weight": "favoured",
+            "text": "OpenAI moves towards a listing in 2027 while mathematicians take months over the papers, accepting some partial results and leaving the largest claims open. The prospectus describes the models' abilities in careful legal terms that differ from the public announcements. Favoured because the reported timetable is short and no one with power to slow it appears in these headlines.",
+            "sign": "A report that OpenAI has filed confidentially for a listing or chosen banks to run it."
+          },
+          {
+            "name": "A claim is publicly knocked down",
+            "weight": "possible",
+            "text": "Within weeks specialists find a gap in the Riemann or abc papers, the story becomes one of overclaiming, and the listing is delayed. Possible because a proof of the Riemann hypothesis would be the largest result in mathematics in a century and most such announcements have failed.",
+            "sign": "A named mathematician or journal says one of OpenAI's proofs is incomplete or wrong."
+          },
+          {
+            "name": "Regulators police capability claims",
+            "weight": "unlikely",
+            "text": "The US Securities and Exchange Commission or the EU's AI Office opens cases or sets rules on how AI firms describe what their models can do. Unlikely within a year because the SEC's 'AI washing' cases have so far been against small advisers, not laboratories.",
+            "sign": "A securities regulator opens an inquiry into an AI laboratory's public statements about its models."
+          }
+        ],
+        "decade": "Over ten years the checking of AI claims is likely to move into securities law and specialist testing bodies, as company accounts did after 2001, and probably only after one large claim has failed in public."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "On 12 December Chinese financial sites reported that OpenAI had released twelve mathematics papers, including 82 pages on the abc conjecture and a new proof of the Riemann hypothesis, that its Codex agent can now carry out multi-step tasks on its own, and that it may seek a share listing as early as early 2027. The same day Elon Musk warned that common protocols are no longer secure after a joint statement by Apple, Google and Microsoft, Korean publishers grew wary of AI after an 'instant publishing' translation row, and a Chinese robotics founder said firms with barriers can still raise money. Statements of what AI can do are being made by the companies that profit from them, at the moment the largest of them prepares to sell shares, and publishers, engineers and investors act on those statements before anyone independent has checked them. Confirming a proof of the Riemann hypothesis would take mathematicians months or years; a listing can be priced in a day.",
+      "events": [
+        {
+          "label": "OpenAI claims proofs of famous problems",
+          "articleIds": [
+            "n-80f12e028d5a34"
+          ]
+        },
+        {
+          "label": "OpenAI says its coding agent works alone",
+          "articleIds": [
+            "n-635a21f9a765cc"
+          ]
+        },
+        {
+          "label": "OpenAI reported seeking a 2027 listing",
+          "articleIds": [
+            "n-47256fc252c900"
+          ]
+        },
+        {
+          "label": "Musk says protocols are no longer secure",
+          "articleIds": [
+            "n-88fa0739b70e1f"
+          ]
+        },
+        {
+          "label": "Korean publishers wary after translation row",
+          "articleIds": [
+            "n-3f726fc0bc3a10"
+          ]
+        },
+        {
+          "label": "Robot makers court investors and trade fairs",
+          "articleIds": [
+            "n-88e7feeadd910d",
+            "n-2f54e4a1a4aed1"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-o1",
+          "kind": "observation",
+          "label": "One laboratory's claims and listing",
+          "fragments": [
+            {
+              "id": "c-o1-f1",
+              "label": "Proofs, an agent and a listing",
+              "text": "Sina Finance reports that OpenAI released twelve mathematics papers in a row, 82 pages challenging the abc conjecture and a new proof of the Riemann hypothesis. Sina also reports OpenAI's Codex persistent mode, in which a model it calls GPT-6.3 Astra carries out multi-step tasks on its own. Yicai reports that OpenAI is said to be seeking a listing as early as the start of 2027. All three came from the Chinese financial press on the same day.",
+              "articleIds": [
+                "n-80f12e028d5a34",
+                "n-635a21f9a765cc",
+                "n-47256fc252c900"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-o2",
+          "kind": "observation",
+          "label": "Others acting on the claims",
+          "fragments": [
+            {
+              "id": "c-o2-f1",
+              "label": "Security and publishing",
+              "text": "International Business Times UK reports Elon Musk warning that protocols are no longer secure, hours after a joint statement by Apple, Google and Microsoft. South Korea's Financial News reports the publishing sector growing wary of AI after a controversy over 'instant publishing' of AI translations.",
+              "articleIds": [
+                "n-88fa0739b70e1f",
+                "n-3f726fc0bc3a10"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-o2-f2",
+              "label": "Robots and money",
+              "text": "NetEase interviews Xia Yunpeng of the robot maker Pacini, who names four hurdles to scaling embodied robots and says firms with barriers can still raise money. Senegal's Le Soleil, reporting from the Gitex Global fair, calls robotics a revolution in progress.",
+              "articleIds": [
+                "n-88e7feeadd910d",
+                "n-2f54e4a1a4aed1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-i1",
+          "kind": "interpretation",
+          "label": "Who checks the claim",
+          "fragments": [
+            {
+              "id": "c-i1-f1",
+              "label": "The seller as the source",
+              "text": "In each headline the statement of what AI can do comes from the maker, a rival or a founder raising money. No mathematician, regulator or independent tester is quoted. A new proof of the Riemann hypothesis would be the largest result in mathematics in a century, and it is reported on the same day as the listing plans of the company that claims it.",
+              "articleIds": [
+                "n-80f12e028d5a34",
+                "n-47256fc252c900",
+                "n-88e7feeadd910d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "theranos-2015"
+              ]
+            },
+            {
+              "id": "c-i1-f2",
+              "label": "Acting before checking",
+              "text": "Korean publishers are changing practice, engineers are reacting to a security warning within hours, and investors are deciding which robot makers to fund. Each acts on a statement of capability that has not been tested by anyone without a stake in it. The gap between the speed of the claim and the speed of the check is the mechanism that joins these stories.",
+              "articleIds": [
+                "n-3f726fc0bc3a10",
+                "n-88fa0739b70e1f",
+                "n-635a21f9a765cc"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-b1",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-b1-f1",
+              "label": "A topic, not a mechanism",
+              "text": "The joint statement by Apple, Google and Microsoft concerns protocols and may have nothing to do with OpenAI; the Korean row is a local publishing dispute; the robotics remarks are a founder's fundraising talk and a trade fair report. What these events share is the subject of AI, not a cause, and they do not share a seller. Companies have always praised their products before a listing, from Netscape onwards, and the listing itself is only reported. The Riemann headline may also have lost precision in translation in the Chinese press, and the whole pattern may reflect what Sina and Yicai chose to cover on one day.",
+              "articleIds": [
+                "n-88fa0739b70e1f",
+                "n-47256fc252c900",
+                "n-80f12e028d5a34"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "MODELS / BENCHMARKS / DISCLOSURE",
+          "text": "ChatGPT's release on 30 November 2022 turned AI from a research field into a product, and capability became something announced by the companies selling it. In May 2023 the heads of the main laboratories signed a one-sentence statement placing the risk of extinction from AI beside pandemics and nuclear war, a statement about the power of the technology made by those who owned it. In March 2024 the US Securities and Exchange Commission fined two investment advisers for 'AI washing', claiming to use AI they did not use, the first time a regulator treated an AI claim as a disclosure matter. In July 2024 DeepMind reported silver-medal results at the International Mathematical Olympiad, and in July 2025 OpenAI announced gold-medal performance before the organisers had finished their own process, drawing complaints about timing. Twelve papers on the abc conjecture and the Riemann hypothesis, as Sina reports them, take the same practice from contest problems, marked in days, to open problems, which are not.",
+          "trajectoryIds": [
+            "chatgpt-2022",
+            "extinction-statement-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "VENTURE CAPITAL / VALUATION / DISPUTED PROOF",
+          "text": "Near-zero interest rates after 2008 sent money into private companies that stayed unlisted for longer, and a valuation set by a few investors on the strength of a story became normal. Theranos, valued at about nine billion dollars on a blood test that did not work, was exposed from October 2015 by reporting in the Wall Street Journal; WeWork's prospectus in 2019 was read by the public and the listing was withdrawn. Mathematics had its own case in these years. In August 2012 Shinichi Mochizuki posted a claimed proof of the abc conjecture; in 2018 Peter Scholze and Jakob Stix said it contained a gap, and when a Kyoto journal edited by Mochizuki published it in 2021 most specialists still did not accept it. The abc conjecture is one of the two problems Sina says OpenAI's papers address, and the clearest recent example of a claimed proof that a decade of checking has not settled.",
+          "trajectoryIds": [
+            "theranos-2015",
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / LISTINGS / PEER REVIEW",
+          "text": "Netscape's listing in August 1995 was the first time the public was asked to price a technology on what it might do; the shares more than doubled on the first day. Five years of listings followed in which a prospectus described a future and the market paid for it, until the Nasdaq peaked in March 2000 and lost more than three quarters of its value. The reforms that followed, the Sarbanes-Oxley Act of 2002 and the 2003 settlement separating banks' research from their deal-making, were about who checks a company's claims before the public buys. The same years show how mathematics checks. Andrew Wiles announced a proof of Fermat's last theorem in June 1993, a gap was found that autumn, and the corrected proof was published in 1995. Grigori Perelman's proof of the Poincaré conjecture, posted in 2002 and 2003, took specialists about three years to accept. A listing by early 2027, as Yicai reports, would come well inside that time.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "STATE SCIENCE / PROMISE / FUNDING CUTS",
+          "text": "For most of the period after 1945 the technologies expected to change the world were paid for by governments and judged by their scientists. The Dartmouth workshop of 1956 that named artificial intelligence was funded by the Rockefeller Foundation, and after Sputnik in 1957 the United States created ARPA, which paid for most AI research for two decades. Large claims were made then too: in 1958 the US Navy presented Frank Rosenblatt's perceptron as the beginning of a machine that would walk, talk and be conscious of its existence. The checking came from the funders. Britain's Lighthill report of 1973 found that AI had not delivered what it promised, and money was cut on both sides of the Atlantic. What these headlines show is a change in who makes the claim and who checks it: the builder is now a company preparing a listing, and journals, regulators and publishers' bodies are responding to claims rather than commissioning the work.",
+          "trajectoryIds": [
+            "dartmouth-1956",
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-80f12e028d5a34",
+        "n-635a21f9a765cc",
+        "n-47256fc252c900",
+        "n-88fa0739b70e1f",
+        "n-3f726fc0bc3a10",
+        "n-88e7feeadd910d",
+        "n-2f54e4a1a4aed1"
+      ]
+    }
+  ]
+}
