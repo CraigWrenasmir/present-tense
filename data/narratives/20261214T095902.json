@@ -1,0 +1,1784 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-14T10:08:39Z",
+  "newsGeneratedAt": "2026-12-14T09:59:02Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-13T01:59:46Z",
+  "usage": {
+    "input": 75991,
+    "output": 80115,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-b82f233a12b659",
+      "title": "UK targets Russian security unit with sanctions after cyberattack on energy sector",
+      "titleEnglish": "UK targets Russian security unit with sanctions after cyberattack on energy sector",
+      "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-14T09:47:00Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "en"
+    },
+    {
+      "id": "n-6600351ae80450",
+      "title": "Londra, 'cyberattacco russo al nostro settore energetico a giugno' - Notizie - Ansa.it",
+      "titleEnglish": "London, 'Russian cyberattack on our energy sector in June' - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/londra-cyberattacco-russo-al-nostro-settore-energetico-a-giugno_70fb4836-82c3-46f2-b886-1bd08bff9bac.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-14T08:40:00Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-e8733452ddadf9",
+      "title": "Cyberatak Rosji na Wielką Brytanię. \"Jesteśmy niemal pewni\"",
+      "titleEnglish": "Russian cyberattack on Great Britain. \"We are almost certain\"",
+      "url": "https://wiadomosci.onet.pl/swiat/cyberatak-rosji-na-wielka-brytanie-premier-andy-burnham-zabral-glos/716pg1k",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-14T09:47:00Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-f38203ef0b6fb8",
+      "title": "Alarmujące oceny brytyjskiego wywiadu. Chodzi o plany Rosji",
+      "titleEnglish": "Alarming assessments from British intelligence. It concerns Russia's plans",
+      "url": "https://wiadomosci.onet.pl/swiat/rosja-planuje-zwiekszyc-ataki-na-ukraine-brytyjski-wywiad-ujawnia-plany/v46rk0g",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-14T09:47:00Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-bf91a0a600defd",
+      "title": "Londres acusa Moscovo de ataque informático contra sistema elétrico, Burnham promete confrontar Putin na cimeira do G20",
+      "titleEnglish": "London accuses Moscow of cyberattack on electrical system; Burnham promises to confront Putin at G20 summit",
+      "url": "https://sapo.pt/artigo/londres-acusa-moscovo-de-ataque-informatico-contra-sistema-eletrico-burnham-promete-confrontar-putin-na-cimeira-do-g20-6b1fb4947663c142d7698f90",
+      "publisher": "SAPO",
+      "publisherDomain": "sapo.pt",
+      "publishedAt": "2026-12-14T09:18:35Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-238c105e665cb9",
+      "title": "Kallas, 'oggi nuove sanzioni alla Russia e le estenderemo per tre anni' - Notizie - Ansa.it",
+      "titleEnglish": "Kallas, 'today new sanctions on Russia and we will extend them for three years' - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/14/kallas-oggi-nuove-sanzioni-alla-russia-e-le-estenderemo-per-tre-anni_060846c0-55ee-45ec-abae-4500f0598b73.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-14T08:42:00Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-7d4bfba1ba200c",
+      "title": "Putin issues new nuclear warning and claims Russia is prepared for a European attack",
+      "titleEnglish": "Putin issues new nuclear warning and claims Russia is prepared for a European attack",
+      "url": "https://www.independent.co.uk/news/world/europe/russia-putin-trump-ukraine-european-attack-b3101786.html",
+      "publisher": "The Independent",
+      "publisherDomain": "independent.co.uk",
+      "publishedAt": "2026-12-13T14:42:06Z",
+      "seenAt": "2026-12-13T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-396d860765b5a2",
+      "title": "Bloomberg: РФ імовірно вивела на бойове чергування міжконтинентальну ракету Сармат",
+      "titleEnglish": "Bloomberg: Russia reportedly put Sarmat intercontinental missile on combat duty",
+      "url": "https://lb.ua/society/2026/12/13/788106_bloomberg_rf_imovirno_vivela.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2026-12-13T15:47:00Z",
+      "seenAt": "2026-12-13T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    },
+    {
+      "id": "n-b0550f7fcce51a",
+      "title": "Trump espera un trato respetuoso para Putin en la Cumbre del G-20",
+      "titleEnglish": "Trump expects respectful treatment for Putin at the G-20 Summit",
+      "url": "https://www.excelsior.com.mx/internacional/trump-espera-trato-respetuoso-para-putin-cumbre-g-20",
+      "publisher": "Excélsior",
+      "publisherDomain": "excelsior.com.mx",
+      "publishedAt": "2026-12-14T02:03:46Z",
+      "seenAt": "2026-12-14T03:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Mexico",
+      "sourceCountryCode": "MX",
+      "sourceRegion": "Latin America",
+      "sourceLat": 23,
+      "sourceLon": -102,
+      "language": "es"
+    },
+    {
+      "id": "n-8d2ec6ea7c4707",
+      "title": "Trump hosts G20 at his golf resort amid conflict-of-interest claims",
+      "titleEnglish": "Trump hosts G20 at his golf resort amid conflict-of-interest claims",
+      "url": "https://www.nzherald.co.nz/world/g20-summit-zelenskyy-not-invited-as-trump-hosts-leaders-in-florida/QZHDJE6JCFF75D5VW7AKSK4ELU/",
+      "publisher": "NZ Herald",
+      "publisherDomain": "nzherald.co.nz",
+      "publishedAt": "2026-12-13T18:47:00Z",
+      "seenAt": "2026-12-13T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-0fbb72977d65f7",
+      "title": "Carney has one-on-one time with several world leaders at G20, but not with Trump",
+      "titleEnglish": "Carney has one-on-one time with several world leaders at G20, but not with Trump",
+      "url": "https://www.niagarafallsreview.ca/news/canada/carney-has-one-on-one-time-with-several-world-leaders-at-g20-but-not-with-trump/article_30cc7a03-b755-58b1-b50e-46b49e2012f6.html",
+      "publisher": "Niagara Falls Review",
+      "publisherDomain": "niagarafallsreview.ca",
+      "publishedAt": "2026-12-14T09:47:00Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-771eb04b1c4f65",
+      "title": "Президент Зеленський обговорив із премєром Норвегії підготовку до саміту G20",
+      "titleEnglish": "President Zelensky discussed preparations for the G20 summit with the Norwegian prime minister",
+      "url": "https://lb.ua/news/2026/12/13/788122_prezident_zelenskiy_obgovoriv.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2026-12-13T15:47:00Z",
+      "seenAt": "2026-12-13T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    },
+    {
+      "id": "n-722eddda788e26",
+      "title": "Украина входит в зиму в сильнейшей за годы войны позиции на фронте, – Reuters",
+      "titleEnglish": "Ukraine enters winter in the strongest front-line position of the war in years, Reuters says",
+      "url": "https://www.unian.net/war/ukraina-perehvatyvaet-iniciativu-na-fronte-no-rf-usilivaet-vozdushnyy-terror-13590033.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-13T15:47:00Z",
+      "seenAt": "2026-12-13T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-22b09777bc68e4",
+      "title": "Киселев высказался о планах Европы по восстановлению Украины",
+      "titleEnglish": "Kiselev comments on Europe's plans for rebuilding Ukraine",
+      "url": "https://lenta.ru/news/2026/12/13/kiselev-vyskazalsya-o-planah-evropy-po-vosstanovleniyu-ukrainy/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-13T15:47:00Z",
+      "seenAt": "2026-12-13T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-762d64fc5f0b54",
+      "title": "Juros já estabilizaram, hipotecas ainda sobem",
+      "titleEnglish": "Interest rates have already stabilised, mortgages still rising",
+      "url": "https://observador.pt/programas/boa-moeda/juros-ja-estabilizaram-hipotecas-ainda-sobem/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-04T22:02:00Z",
+      "seenAt": "2026-12-04T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-ac9ad82e4847e5",
+      "title": "Mortgage costs are on the rise following rate hike — and could hurt the already weak housing market | CBC News",
+      "titleEnglish": "Mortgage costs are on the rise following rate hike — and could hurt the already weak housing market | CBC News",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-hike-mortgage-housing-market-9.7400127",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2026-12-07T15:02:00Z",
+      "seenAt": "2026-12-07T15:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-744395d6f1a00a",
+      "title": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
+      "titleEnglish": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
+      "url": "https://www.wsls.com/business/2026/12/10/the-average-us-30-year-mortgage-rate-rises-to-723-its-first-increase-in-three-weeks/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-12-10T17:00:51Z",
+      "seenAt": "2026-12-10T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-5355eb15e8d6e8",
+      "title": "30年房貸躍主流！第2季國人平均房貸達27年、再創新高 這都除外 | 聯合新聞網",
+      "titleEnglish": "30-year mortgages become mainstream: average mortgage for Q2 reaches 27 years, a new high; excluding these | United Daily News",
+      "url": "https://udn.com/news/story/7239/9939435",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-14T08:46:07Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-79fca15108a17d",
+      "title": "Kelas Menengah Mulai Sulit Bayar KPR, CIMB Niaga Soroti Kenaikan Kredit Bermasalah",
+      "titleEnglish": "Middle Class Starts to Struggle to Pay Mortgages, CIMB Niaga Highlights Rise in Problem Loans",
+      "url": "https://ekonomi.republika.co.id/berita/tpjswc490/kelas-menengah-mulai-sulit-bayar-kpr-cimb-niaga-soroti-kenaikan-kredit-bermasalah",
+      "publisher": "Republika Online",
+      "publisherDomain": "ekonomi.republika.co.id",
+      "publishedAt": "2026-12-05T01:17:00Z",
+      "seenAt": "2026-12-05T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-9d11ca63225c0d",
+      "title": "Polacy zadłużają się na Boże Narodzenie. Nowe badanie pokazuje skalę zjawiska",
+      "titleEnglish": "Poles are going into debt for Christmas. New study shows the scale of the phenomenon",
+      "url": "https://wiadomosci.radiozet.pl/biznes/polacy-zadluzaja-sie-na-boze-narodzenie-nowe-badanie-pokazuje-skale-zjawiska",
+      "publisher": "wiadomosci.radiozet.pl",
+      "publisherDomain": "wiadomosci.radiozet.pl",
+      "publishedAt": "2026-12-10T04:34:06Z",
+      "seenAt": "2026-12-10T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-5a845b1b76a5e2",
+      "title": "Украинцы начали брать микрозаймы на продукты",
+      "titleEnglish": "Ukrainians start taking microloans for food",
+      "url": "https://lenta.ru/news/2026/12/12/ukraintsy-nachali-brat-mikrozaymy-na-produkty/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-12T05:02:00Z",
+      "seenAt": "2026-12-12T05:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-9bf562f998d689",
+      "title": "Жители Украины начали брать микрозаймы на еду и оплату коммунальных услуг",
+      "titleEnglish": "Ukrainian residents begin taking microloans for food and utility bills",
+      "url": "https://iz.ru/2218299/2026-12-12/zhiteli-ukrainy-nachali-brat-mikrozaimy-na-edu-i-oplatu-kommunalnykh-uslug",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-12T13:29:00Z",
+      "seenAt": "2026-12-12T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-e4782c81ccdcf5",
+      "title": "Bergamo, salgono le tredicesime, ma diminuiscono i soldi per i regali: colpa di bollette e mutui",
+      "titleEnglish": "Bergamo, thirteenth-month pay rises, but money for gifts falls: blame bills and mortgages",
+      "url": "https://bergamo.corriere.it/notizie/26_dicembre_12/bergamo-salgono-le-tredicesime-ma-diminuiscono-i-soldi-per-i-regali-colpa-di-bollette-e-mutui-1ce062ac-edff-4cb8-a309-3f6742a24xlk.shtml",
+      "publisher": "Corriere della sera",
+      "publisherDomain": "bergamo.corriere.it",
+      "publishedAt": "2026-12-12T14:48:49Z",
+      "seenAt": "2026-12-12T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-971caec903bae3",
+      "title": "Umfrage: 60 Prozent kaufen seltener in Warenhäusern als früher",
+      "titleEnglish": "Survey: 60 percent buy less often in department stores than before",
+      "url": "https://www.handelsblatt.com/politik/deutschland/umfrage-60-prozent-kaufen-seltener-in-warenhaeusern-als-frueher/100277443.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-12-14T03:01:04Z",
+      "seenAt": "2026-12-14T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-896ed0918602cd",
+      "title": "Businesses urged to act now as Christmas cashflow pressures mount",
+      "titleEnglish": "Businesses urged to act now as Christmas cashflow pressures mount",
+      "url": "https://www.thisisoxfordshire.co.uk/news/26810168.businesses-urged-focus-cashflow-christmas/",
+      "publisher": "This is Oxfordshire",
+      "publisherDomain": "thisisoxfordshire.co.uk",
+      "publishedAt": "2026-12-13T18:47:00Z",
+      "seenAt": "2026-12-13T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-d3789976213aec",
+      "title": "Россиянам назвали лучший месяц для банковских вкладов и накопительных счетов",
+      "titleEnglish": "Russians told the best month for bank deposits and savings accounts",
+      "url": "https://lenta.ru/news/2026/12/14/rossiyanam-nazvali-luchshiy-mesyats-dlya-bankovskih-vkladov-i-nakopitelnyh-schetov/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-14T03:47:00Z",
+      "seenAt": "2026-12-14T03:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-eaca91c4b09533",
+      "title": "Emekli promosyon kampanyası Aralık 2026: En yüksek emekli promosyonu veren banka hangisi, ne kadar ve başvuru şartları neler?",
+      "titleEnglish": "Retiree promotion campaign December 2026: which bank offers the highest retiree promotion, how much, and what are the application requirements?",
+      "url": "https://www.haberturk.com/bilgi/foto/emekli-promosyon-kampanyalari-suruyor-2026-aralik-ayi-en-yuksek-emekli-promosyonu-veren-banka-hangisi-ne-kadar-ve-sartlari-neler-3934261",
+      "publisher": "Habertürk",
+      "publisherDomain": "haberturk.com",
+      "publishedAt": "2026-12-13T15:47:00Z",
+      "seenAt": "2026-12-13T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-2f793e2fe9dda0",
+      "title": "Juros altos no Brasil faz com que a classe média ganhe dinheiro - e também sofra com eles - BBC News Brasil",
+      "titleEnglish": "High interest rates in Brazil make the middle class earn money – and also suffer from them - BBC News Brasil",
+      "url": "https://www.bbc.com/portuguese/articles/c65y1e1v8rj9o",
+      "publisher": "BBC News Brasil",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-10T12:09:35Z",
+      "seenAt": "2026-12-10T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "pt"
+    },
+    {
+      "id": "n-9535c275e8fac9",
+      "title": "Debt payments soar to P320 billion in October",
+      "titleEnglish": "Debt payments soar to P320 billion in October",
+      "url": "https://www.philstar.com/business/2026/12/14/2576611/debt-payments-soar-p320-billion-october",
+      "publisher": "Philstar.com",
+      "publisherDomain": "philstar.com",
+      "publishedAt": "2026-12-13T18:47:00Z",
+      "seenAt": "2026-12-13T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Philippines",
+      "sourceCountryCode": "PH",
+      "sourceRegion": "Asia",
+      "sourceLat": 12,
+      "sourceLon": 122,
+      "language": "en"
+    },
+    {
+      "id": "n-0bc49d73e7609d",
+      "title": "Foreign debt climbs to $157.81 billion in September",
+      "titleEnglish": "Foreign debt climbs to $157.81 billion in September",
+      "url": "https://www.philstar.com/business/2026/12/14/2576613/foreign-debt-climbs-15781-billion-september",
+      "publisher": "Philstar.com",
+      "publisherDomain": "philstar.com",
+      "publishedAt": "2026-12-13T18:47:00Z",
+      "seenAt": "2026-12-13T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Philippines",
+      "sourceCountryCode": "PH",
+      "sourceRegion": "Asia",
+      "sourceLat": 12,
+      "sourceLon": 122,
+      "language": "en"
+    },
+    {
+      "id": "n-c2e02c6104b7d1",
+      "title": "Penerimaan Pajak hingga November 2026 Rp 2.014,9 T, Belum Penuhi Target",
+      "titleEnglish": "Tax revenue up to November 2026 at Rp 2,014.9 trillion, target not yet met",
+      "url": "https://www.jawapos.com/ekonomi/2612140273/penerimaan-pajak-hingga-november-2026-rp-20149-t-belum-penuhi-target",
+      "publisher": "www.jawapos.com",
+      "publisherDomain": "jawapos.com",
+      "publishedAt": "2026-12-14T09:18:37Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-c049ecb8e14725",
+      "title": "محمد معيط: أي وزير مالية يواجه عجزا في الموازنة سيضطر إلى الاقتراض - الوطن",
+      "titleEnglish": "Mohamed Moeait: any finance minister facing a budget deficit will be forced to borrow - Al-Watan",
+      "url": "https://www.elwatannews.com/news/details/8416373",
+      "publisher": "الوطن",
+      "publisherDomain": "elwatannews.com",
+      "publishedAt": "2026-12-14T02:32:35Z",
+      "seenAt": "2026-12-14T00:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-9d19b362f958ae",
+      "title": "«معيط»: الإصلاحات الهيكلية المصاحبة لبرنامج صندوق النقد عززت الثقة في الاقتصاد - الوطن",
+      "titleEnglish": "\"Moeait\": structural reforms accompanying the IMF programme have strengthened confidence in the economy - Al-Watan",
+      "url": "https://www.elwatannews.com/news/details/8416372",
+      "publisher": "الوطن",
+      "publisherDomain": "elwatannews.com",
+      "publishedAt": "2026-12-14T02:30:33Z",
+      "seenAt": "2026-12-14T00:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-8dfe5a510d8c4e",
+      "title": "The bill for a cheap dollar",
+      "titleEnglish": "The bill for a cheap dollar",
+      "url": "https://www.dawn.com/news/2050971/the-bill-for-a-cheap-dollar",
+      "publisher": "Dawn",
+      "publisherDomain": "dawn.com",
+      "publishedAt": "2026-12-14T03:30:01Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-486a7523042a7f",
+      "title": "ベルギーで内閣総辞職 財政再建策が与党内で決裂 総選挙の可能性も：朝日新聞",
+      "titleEnglish": "Belgian cabinet resigns as fiscal consolidation plan breaks down within ruling coalition; snap election possible: Asahi Shimbun",
+      "url": "https://www.asahi.com/articles/ASVDF3PY4VDFSFVU1GQM.html",
+      "publisher": "朝日新聞",
+      "publisherDomain": "asahi.com",
+      "publishedAt": "2026-12-13T12:30:00Z",
+      "seenAt": "2026-12-13T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-634c286190de0b",
+      "title": "AI支出放缓？大摩：10月贸易数据显示扩张仍在加速，料2027年超大规模云厂商资本开支达1.6万亿美元",
+      "titleEnglish": "AI spending slows? Morgan Stanley: October trade data shows expansion still accelerating; hyperscale cloud capex expected to reach 1.6 trillion dollars in 2027",
+      "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-14/doc-inkeaxai3031562.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-14T09:33:26Z",
+      "seenAt": "2026-12-14T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-50ae2158ae7388",
+      "title": "Musk prepara la mega fabbrica dei chip: «In futuro dai robot l’80% dei ricavi»",
+      "titleEnglish": "Musk prepares mega chip factory: \"In the future, robots will generate 80% of revenue\"",
+      "url": "https://www.ilmessaggero.it:443/economia/news/musk_prepara_la_mega_fabbrica_chip_futuro_dai_robot_80_ricavi-9949414.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-14T02:20:04Z",
+      "seenAt": "2026-12-14T03:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-d38fabe7173b0a",
+      "title": "Elon Musk Plans Six-Storey Wall Around Mississippi Data Centre as Locals Say Noise Sounds Like a Plane Landing",
+      "titleEnglish": "Elon Musk Plans Six-Storey Wall Around Mississippi Data Centre as Locals Say Noise Sounds Like a Plane Landing",
+      "url": "https://www.ibtimes.co.uk/musk-linked-mississippi-data-centre-noise-wall-1838403",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2026-12-13T15:37:57Z",
+      "seenAt": "2026-12-13T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-4cfe54bcbe2de0",
+      "title": "Bologna, il data center spuntato dal nulla in periferia al Bargellino su un'area di 30mila metri quadrati. Il Comune: «Il permesso 21 anni fa, ora una stretta»",
+      "titleEnglish": "Bologna, the data center that appeared out of nowhere on the outskirts at Bargellino, on an area of 30,000 square meters. The Comune: \"The permit was issued 21 years ago, now a crackdown\"",
+      "url": "https://corrieredibologna.corriere.it/notizie/cronaca/26_dicembre_08/bologna-il-data-center-spuntato-dal-nulla-in-periferia-al-bargellino-su-un-area-di-30mila-metri-quadrati-il-comune-il-permesso-267e472c-e5a3-40fa-bdfd-93b54ba3cxlk.shtml",
+      "publisher": "Corriere della sera",
+      "publisherDomain": "corrieredibologna.corriere.it",
+      "publishedAt": "2026-12-08T05:30:00Z",
+      "seenAt": "2026-12-08T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-2813b8dc017e84",
+      "title": "Ministério Público de SP vai definir regras ambientais para data centers até janeiro",
+      "titleEnglish": "São Paulo Public Prosecutor's Office will define environmental rules for data centers by January",
+      "url": "https://noticias.r7.com/sao-paulo/ministerio-publico-de-sp-vai-definir-regras-ambientais-para-data-centers-ate-janeiro-05122026/",
+      "publisher": "R7 Notícias",
+      "publisherDomain": "noticias.r7.com",
+      "publishedAt": "2026-12-05T16:06:03Z",
+      "seenAt": "2026-12-05T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-7d7a157c32d4bb",
+      "title": "Community demands moratorium on data centre approvals",
+      "titleEnglish": "Community demands moratorium on data centre approvals",
+      "url": "https://www.irrigator.com.au/story/9403721/community-demands-moratorium-on-data-centre-approvals/",
+      "publisher": "irrigator.com.au",
+      "publisherDomain": "irrigator.com.au",
+      "publishedAt": "2026-12-05T04:45:11Z",
+      "seenAt": "2026-12-05T07:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-e768752cae9d16",
+      "title": "聯合報社論／張忠謀戳破供電神話，賴政府抱三原則裝睡 - 我愛寶島",
+      "titleEnglish": "United Daily News editorial: Chang Chung-mou exposes the power supply myth, Lai government holds three principles and feigns sleep - I Love Taiwan",
+      "url": "https://city.udn.com/70826/7301474",
+      "publisher": "city.udn.com",
+      "publisherDomain": "city.udn.com",
+      "publishedAt": "2026-12-13T18:47:00Z",
+      "seenAt": "2026-12-13T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261122T214457-ai-listings-draw-from-other-assets-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261122T214457-ai-listings-draw-from-other-assets-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "russia-measures-fixed-in-europe",
+      "line": "Europe now sets its sanctions on Russia to run for years, so they outlast any deal the American summit host makes with Moscow.",
+      "kicker": "ATTRIBUTION / PERMANENCE / ALLIANCE",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "The EU formally adopts sanctions on Russia that run for longer than six months before the next renewal.",
+          "by": "2027-01-11",
+          "because": "If Europe is fixing its position to outlast a US-Russia understanding, the three-year term announced before the summit should become law, not stay a statement.",
+          "id": "20261214T095902-russia-measures-fixed-in-europe-1"
+        },
+        {
+          "what": "A European head of government says after the G20 that Europe will keep its Russia sanctions even if the United States eases its own.",
+          "by": "2026-12-31",
+          "because": "The join says European measures are being separated in time and law from Washington's, so leaders should say so openly once the host has met Putin.",
+          "id": "20261214T095902-russia-measures-fixed-in-europe-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the US Countering America's Adversaries Through Sanctions Act of August 2017, which wrote Russia sanctions into law and required congressional review before a president could lift them; it held through Trump's first term. Earlier, the Jackson-Vanik amendment of 1974 outlasted détente and the Soviet Union and was lifted for Russia only in 2012. The difference now is that the binding is done by allies against the leader of their own alliance, and in the EU it still rests on unanimity among 27 governments.",
+        "paths": [
+          {
+            "name": "Europe holds apart from Washington",
+            "weight": "favoured",
+            "text": "Through January the EU adopts a long-term renewal and Britain adds further designations, while whatever Trump and Putin discuss in Florida brings no European easing. This is favoured because every step reported this week was taken before the summit and in legal forms that are slow to undo.",
+            "sign": "The EU adopts a three-year sanctions renewal over the objections of Hungary or Slovakia."
+          },
+          {
+            "name": "Washington eases and Europe splits",
+            "weight": "possible",
+            "text": "The US lifts some sanctions on Russian banks or energy after the summit in the first months of 2027, and Hungary or Slovakia use the change to cut the EU term back to six months. European firms then face rivals free of restrictions they still carry.",
+            "sign": "Hungary blocks the three-year term and the EU renews for six months only."
+          },
+          {
+            "name": "A joint Western offer to Moscow",
+            "weight": "unlikely",
+            "text": "The US, Britain, France and Germany agree a common schedule of sanctions relief tied to a Ukraine settlement. Little in this week's headlines points that way, since London is naming Russian units and Moscow is threatening Europe.",
+            "sign": "A meeting of US and European leaders on the G20 sidelines announces a shared sanctions plan for Russia."
+          }
+        ],
+        "decade": "Over ten years Europe's measures against Russia will be set by long-term law rather than six-month bargains, so its position will change more slowly than America's in either direction."
+      },
+      "continues": "",
+      "change": "Since 4 December, when Russia's threats were reported aimed at European capitals, Bloomberg has reported the Sarmat missile on combat duty and Putin has warned he is ready for a European attack. Britain has now named a Russian unit for a June attack on its energy sector, and the EU says it will extend sanctions for three years, in the days before a G20 at which Trump expects Putin to be treated with respect.",
+      "claim": "Britain has named and sanctioned a Russian security unit for a June cyberattack on its energy sector, the EU's Kaja Kallas says new sanctions will be extended for three years, and Putin has issued a nuclear warning aimed at Europe, all as Trump prepares to host a G20 at his Florida resort where he expects Putin to be treated with respect. European governments are setting their measures against Russia to run for years and announcing them before the summit, so that they stand whatever the American host agrees with Moscow. Measures that used to be coordinated with Washington are now being fixed in Europe in advance of it.",
+      "events": [
+        {
+          "label": "Britain names Russia for energy cyberattack",
+          "articleIds": [
+            "n-b82f233a12b659",
+            "n-e8733452ddadf9",
+            "n-6600351ae80450",
+            "n-bf91a0a600defd",
+            "n-f38203ef0b6fb8"
+          ]
+        },
+        {
+          "label": "EU extends Russia sanctions for three years",
+          "articleIds": [
+            "n-238c105e665cb9"
+          ]
+        },
+        {
+          "label": "Putin's nuclear warning and Sarmat on duty",
+          "articleIds": [
+            "n-7d4bfba1ba200c",
+            "n-396d860765b5a2"
+          ]
+        },
+        {
+          "label": "Trump's resort G20 welcomes Putin",
+          "articleIds": [
+            "n-b0550f7fcce51a",
+            "n-8d2ec6ea7c4707",
+            "n-0fbb72977d65f7",
+            "n-771eb04b1c4f65"
+          ]
+        },
+        {
+          "label": "Europe plans Ukraine's rebuilding as front holds",
+          "articleIds": [
+            "n-722eddda788e26",
+            "n-22b09777bc68e4"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Attribution and sanctions in Europe",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Britain names a Russian unit",
+              "text": "DW (Germany) reports Britain targeting a Russian security unit with sanctions after a cyberattack on its energy sector, and ANSA (Italy) dates the attack to June. Onet (Poland) quotes London as almost certain and separately carries alarming British intelligence assessments of Russia's plans. SAPO (Portugal) pairs the accusation with Burnham's promise to confront Putin at the G20. The attack is six months old; the naming comes in the week of the summit.",
+              "articleIds": [
+                "n-b82f233a12b659",
+                "n-6600351ae80450",
+                "n-e8733452ddadf9",
+                "n-f38203ef0b6fb8",
+                "n-bf91a0a600defd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "A three-year term",
+              "text": "ANSA reports Kallas announcing new sanctions on Russia and saying they will be extended for three years. EU sanctions on Russia have until now been renewed every six months by unanimity, so a three-year term removes several occasions on which one government could block them.",
+              "articleIds": [
+                "n-238c105e665cb9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Moscow and the summit host",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Warnings aimed at Europe",
+              "text": "The Independent (UK) reports Putin issuing a new nuclear warning and claiming Russia is prepared for a European attack. LB.ua (Ukraine), citing Bloomberg, reports the Sarmat intercontinental missile put on combat duty.",
+              "articleIds": [
+                "n-7d4bfba1ba200c",
+                "n-396d860765b5a2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Respect at the resort",
+              "text": "Excélsior (Mexico) reports Trump expecting respectful treatment for Putin at the G20, and NZ Herald notes the summit is at Trump's golf resort amid conflict-of-interest claims. Canada's Niagara Falls Review reports Carney meeting several leaders one-on-one but not Trump, and LB.ua has Zelensky preparing the summit with Norway's prime minister. Unian, citing Reuters, says Ukraine enters winter in its strongest front-line position in years, while Lenta carries Kiselev mocking Europe's plans to rebuild Ukraine.",
+              "articleIds": [
+                "n-b0550f7fcce51a",
+                "n-8d2ec6ea7c4707",
+                "n-0fbb72977d65f7",
+                "n-771eb04b1c4f65",
+                "n-722eddda788e26",
+                "n-22b09777bc68e4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Positions fixed before the summit",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "Measures set to outlast a deal",
+              "text": "What joins these is timing and duration. A June attack named in December, a three-year sanctions term and a planned confrontation at the summit all fix Europe's position before the host can offer Moscow anything. A sanction on a three-year term cannot be lifted by a US-Russia understanding, and a published attribution cannot be taken back.",
+              "articleIds": [
+                "n-6600351ae80450",
+                "n-238c105e665cb9",
+                "n-bf91a0a600defd",
+                "n-b0550f7fcce51a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f6",
+              "label": "Two kinds of treatment",
+              "text": "Putin's warning names a European attack, not an American one, while the American president asks that he be treated with respect. Moscow is treating Washington as a host and Europe as the adversary, and Europe is acting on that division rather than waiting to see if it lasts.",
+              "articleIds": [
+                "n-7d4bfba1ba200c",
+                "n-b0550f7fcce51a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "Calendars, not strategy",
+              "text": "EU sanctions decisions follow a fixed calendar with renewals each January and July, British attributions follow intelligence work that takes months, and Putin's nuclear warnings are frequent; any of these could fall in summit week by chance. The events do not share an author: one is a British intelligence finding, one an EU legal decision, one a Russian statement and one an American hosting choice, and no headline says a European government acted because of Trump's invitation. Kallas's three-year term is still an announcement, and Hungary may cut it back.",
+              "articleIds": [
+                "n-238c105e665cb9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f8",
+              "label": "Britain is engaging, not separating",
+              "text": "Britain is outside the EU, and Burnham's plan is to confront Putin in person at the same summit. That is taking part in Washington's forum, which sits awkwardly with a reading in which Europe is building positions apart from it.",
+              "articleIds": [
+                "n-bf91a0a600defd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INVASION / SANCTIONS / UNANIMITY",
+          "text": "The regime this join lives inside began on 24 February 2022, when Russia's full invasion of Ukraine turned the EU's Russia sanctions into the largest it had ever adopted: frozen central bank reserves, a G7 oil price cap from December 2022 and a long series of numbered packages. Every package needed unanimity and every renewal came round each six months, which gave Viktor Orbán's Hungary a recurring veto that it used to bargain. Attacks on energy systems belonged to the same war; the one Britain now names, by these headlines, came in June and was attributed only this week. Trump's second term from January 2025 added a second uncertainty: an American president negotiating directly with Moscow, up to a G20 at his own resort where, as Excélsior reports, he expects Putin to be treated with respect. The three-year extension Kallas announced to ANSA answers both weaknesses at once, the veto inside the Union and the negotiator outside it. Whether a legal term can hold if the politics change is the part still contested.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "GAS / CRIMEA / BINDING LAW",
+          "text": "From 2008 Europe's dealings with Russia rested on gas and on the hope that trade would tie the two together. The Georgian war of August 2008 caused only a pause; Washington announced a reset in 2009; Nord Stream 1 opened in 2011, and Germany approved Nord Stream 2 after Crimea was annexed. The EU's first economic sanctions, in July 2014 after the shooting down of MH17, set the six-month renewal rhythm that Kallas now wants to replace. In the same years the United States learned to bind its own executive: in August 2017 Congress required its own review before a president could lift Russia sanctions. Europe is now applying that lesson from the other side, against the alliance leader rather than against its own leader. Britain, which voted to leave the EU in June 2016, runs its own sanctions list, which is why the June attack named by London, reported by DW and ANSA, is answered with a British designation rather than a European one.",
+          "trajectoryIds": [
+            "brexit-2016"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "SUMMITS / ENLARGEMENT / MEMBERSHIP",
+          "text": "The end of the Cold War brought Russia into the clubs. It joined the G7 to make the G8 in 1997 and hosted it in St Petersburg in 2006; it was suspended in March 2014 and has not returned. The G20, set up for finance ministers in 1999 after the Asian crisis and raised to leaders' level in November 2008, kept Russia in the room, which is why a G20 in Florida can receive Putin when the G7 cannot. In the same years NATO and the EU enlarged east in 1999, 2004 and 2007, bringing in Poland and the Baltic states, whose governments have pushed hardest for sanctions; Onet's coverage of British intelligence warnings reflects that readership. After the Rose Revolution in Tbilisi in 2003 Moscow came to read every pro-Western movement on its border as a project run by others. Ivan Krastev and Stephen Holmes describe Russia's turn as a refusal to keep imitating the West. The present split is between a European membership that treats Russia as a threat and an American host that treats it as a guest.",
+          "trajectoryIds": [
+            "tbilisi-2003"
+          ],
+          "bookIds": [
+            "light-that-failed"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "ALLIANCE / PIPELINES / GUARANTEE",
+          "text": "The order of 1945 made the United States Europe's guarantor and the leader of its economic measures against Moscow; CoCom, set up in 1949, coordinated Western export controls under American direction for forty years. The relationship has been tested before in the opposite direction from today. In 1982 the Reagan administration sanctioned European companies supplying turbines for the Soviet Urengoy gas pipeline; Britain, France, West Germany and Italy refused to comply, and Washington lifted the measures that November. Then America wanted to punish Moscow harder and Europe wanted to keep trading. Now European governments fix sanctions for three years and name Russian units, while the American president expects Putin to be welcomed at his resort. The lesson of Suez in 1956, that an outside power's guarantee can be withdrawn, has reached Europe itself. Tony Judt describes a postwar Europe rebuilt under an American guarantee it seldom had to pay for; these headlines show it writing its own rules for the case where that guarantee is shared with the adversary.",
+          "trajectoryIds": [
+            "suez-1956"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "20261204T085629/europe-supplies-its-own-defence",
+      "builds": "",
+      "articleIds": [
+        "n-b82f233a12b659",
+        "n-6600351ae80450",
+        "n-e8733452ddadf9",
+        "n-f38203ef0b6fb8",
+        "n-bf91a0a600defd",
+        "n-238c105e665cb9",
+        "n-7d4bfba1ba200c",
+        "n-396d860765b5a2",
+        "n-b0550f7fcce51a",
+        "n-8d2ec6ea7c4707",
+        "n-0fbb72977d65f7",
+        "n-771eb04b1c4f65",
+        "n-722eddda788e26",
+        "n-22b09777bc68e4"
+      ]
+    },
+    {
+      "id": "household-loans-after-rate-peak",
+      "line": "For ten days, high rates have moved money from households that borrow to those that save, and banks now bid for pensioners.",
+      "kicker": "CREDIT / DEPOSITS / GENERATIONS",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A central bank or bank regulator in Europe or Asia reports a rise in household loan or mortgage arrears.",
+          "by": "2027-01-11",
+          "because": "If the same high rates are being carried by borrowers in many countries at once, official arrears figures should start to show it in more than one place.",
+          "id": "20261214T095902-household-loans-after-rate-peak-1"
+        },
+        {
+          "what": "A lender or government in Europe or Asia offers mortgages longer than 30 years, or lets struggling borrowers extend their loan terms.",
+          "by": "2027-01-11",
+          "because": "The join says the cost is being moved later into borrowers' lives by lengthening loans rather than by default, as Taiwan's 27-year average shows.",
+          "id": "20261214T095902-household-loans-after-rate-peak-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Britain in 1989 to 1992 is the nearest case: the base rate stood at 15 per cent from October 1989 to October 1990, repossessions peaked at about 75,000 in 1991, and depositors earned well while borrowers lost homes. It ended when sterling left the European exchange rate mechanism in September 1992 and rates fell. Today more loans are fixed or extendable, so the cost arrives as longer terms rather than repossessions, and pensioners with deposits are a larger share of voters.",
+        "paths": [
+          {
+            "name": "Terms lengthen, arrears rise slowly",
+            "weight": "favoured",
+            "text": "Through the first half of 2027 lenders restructure and extend loans instead of repossessing, arrears rise modestly and spending on gifts and shops stays weak. This is favoured because rates are not falling in these headlines, with a Canadian rise and a Federal Reserve official worried about inflation, while lenders have every reason to avoid forced sales.",
+            "sign": "A regulator reports a rise in mortgage restructurings or term extensions."
+          },
+          {
+            "name": "Spring rate cuts relieve borrowers",
+            "weight": "possible",
+            "text": "If inflation eases, the Federal Reserve and ECB cut by spring 2027 and payments fall at the next reset. Savers' gains shrink and the Christmas debt stories do not return next year.",
+            "sign": "A G7 central bank cuts its rate and names household debt as a reason."
+          },
+          {
+            "name": "A wave of repossessions",
+            "weight": "unlikely",
+            "text": "Arrears turn into forced sales in several countries at once. Little points to it yet, since lenders and governments are extending rather than enforcing.",
+            "sign": "Repossession or foreclosure figures jump in a national release."
+          }
+        ],
+        "decade": "Over the next decade, whether a household borrowed or saved in the high-rate years will divide it more than its income, and loans stretched past thirty years will reach into borrowers' retirements."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 5 December, households in Portugal, Canada, the US, Indonesia, Poland, Italy and Ukraine have been reported paying more on mortgages, falling behind on loans, or borrowing for Christmas and for food, and today Taiwan's average new mortgage term reaches a record 27 years. In the same days Russians are told the best month for bank deposits, Turkish banks compete with December promotions for pensioners' accounts, and a BBC report from Brazil finds the middle class both earning from and suffering under high rates. Rates that have stopped rising but not fallen are moving income from households that hold debt to households that hold deposits, and the borrowers are mostly younger than the savers.",
+      "events": [
+        {
+          "label": "Mortgages lengthen and keep rising",
+          "articleIds": [
+            "n-5355eb15e8d6e8",
+            "n-762d64fc5f0b54",
+            "n-ac9ad82e4847e5",
+            "n-744395d6f1a00a"
+          ]
+        },
+        {
+          "label": "Problem loans and microloans for food",
+          "articleIds": [
+            "n-79fca15108a17d",
+            "n-5a845b1b76a5e2",
+            "n-9bf562f998d689"
+          ]
+        },
+        {
+          "label": "Christmas bought on credit or cut back",
+          "articleIds": [
+            "n-9d11ca63225c0d",
+            "n-e4782c81ccdcf5",
+            "n-971caec903bae3",
+            "n-896ed0918602cd"
+          ]
+        },
+        {
+          "label": "Banks court savers and pensioners",
+          "articleIds": [
+            "n-d3789976213aec",
+            "n-eaca91c4b09533",
+            "n-2f793e2fe9dda0"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Borrowers stretched over ten days",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Longer and dearer mortgages",
+              "text": "On 5 December Observador (Portugal) reported rates stabilised but mortgage payments still rising; on 7 December CBC (Canada) reported mortgage costs up after a rate rise; on 10 December WSLS (US) reported the 30-year rate up to 7.23 per cent. Today UDN (Taiwan) reports 30-year mortgages now the mainstream, with the average term in the second quarter at a record 27 years.",
+              "articleIds": [
+                "n-762d64fc5f0b54",
+                "n-ac9ad82e4847e5",
+                "n-744395d6f1a00a",
+                "n-5355eb15e8d6e8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Arrears, microloans and Christmas credit",
+              "text": "On 5 December Republika (Indonesia) reported CIMB Niaga's problem loans rising among middle-class mortgage holders. On 10 December Radio Zet (Poland) reported Poles going into debt for Christmas; on 12 and 13 December Lenta and Izvestia reported Ukrainians taking microloans for food and utility bills; on 13 December Corriere (Italy) reported Bergamo's thirteenth-month pay up but gift spending down because of bills and mortgages. Today Handelsblatt reports 60 per cent of Germans shopping less often in department stores and an Oxfordshire paper warns of Christmas cashflow pressure on businesses.",
+              "articleIds": [
+                "n-79fca15108a17d",
+                "n-9d11ca63225c0d",
+                "n-5a845b1b76a5e2",
+                "n-9bf562f998d689",
+                "n-e4782c81ccdcf5",
+                "n-971caec903bae3",
+                "n-896ed0918602cd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Savers and pensioners courted",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Deposits in demand",
+              "text": "Lenta (Russia) today tells readers which month is best for bank deposits and savings accounts. Habertürk (Turkey) lists which bank pays the largest December promotion to retirees who move their pension to it. On 10 December BBC News Brasil reported that Brazil's high rates let the middle class earn on savings while also making it suffer on debts.",
+              "articleIds": [
+                "n-d3789976213aec",
+                "n-eaca91c4b09533",
+                "n-2f793e2fe9dda0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "One rate, two kinds of household",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "A transfer by balance sheet",
+              "text": "The mechanism is the same across these countries: a policy rate held high pays whoever holds deposits and charges whoever holds loans. Turkish banks pay pensioners to move their pension payments because that money is cheap funding at high rates, while Taiwanese lenders stretch terms so buyers can meet payments at all. The same rate reads as income in one headline and a burden in the next.",
+              "articleIds": [
+                "n-eaca91c4b09533",
+                "n-5355eb15e8d6e8",
+                "n-d3789976213aec",
+                "n-2f793e2fe9dda0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f5",
+              "label": "What the fortnight shows",
+              "text": "No single day showed a crisis: there has been no default wave, only longer terms, smaller gift budgets and loans for food. Seen over ten days and fifteen countries, the pattern is that what borrowers cannot pay now is being moved further into their working lives, while savers are paid now.",
+              "articleIds": [
+                "n-5355eb15e8d6e8",
+                "n-e4782c81ccdcf5",
+                "n-762d64fc5f0b54",
+                "n-9bf562f998d689"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "Different rates, different reasons",
+              "text": "These are not the same rates. Turkey's deposit rates follow its own inflation, Russia's follow a central bank fighting war spending, Ukraine's microloans come from a war economy, and Taiwan's long mortgages reflect house prices more than interest. The events do not share a central bank or even a direction of policy, and no regulator has yet published an arrears figure: the squeeze rests on surveys, lender reports and the December habit of Christmas debt stories.",
+              "articleIds": [
+                "n-eaca91c4b09533",
+                "n-d3789976213aec",
+                "n-9d11ca63225c0d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INFLATION / RATES / RESETS",
+          "text": "The rates these households pay were set in the years since 2020. Lockdowns left savers in rich countries with large deposits earning nothing, and buyers took mortgages at record low rates in 2020 and 2021. Inflation followed the reopening and Russia's invasion of Ukraine: the Federal Reserve raised its rate from March 2022 to over five per cent by July 2023, and the ECB began in July 2022. Turkey held rates down until mid-2023 and then raised them to 50 per cent by March 2024; Russia's key rate reached 21 per cent in October 2024 to contain war spending. Variable loans in Portugal and fixed terms elsewhere passed the higher rates on with a delay, which is why Observador could report on 5 December that rates had stabilised while mortgage payments kept rising. By these headlines the Bank of Canada has raised again and the Chicago Fed's Goolsbee fears inflation is worsening, so the resets are meeting rates that are not coming down.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "ZERO RATES / HOUSE PRICES / GENERATIONS",
+          "text": "After Lehman Brothers failed in September 2008, central banks held rates near zero and bought bonds for most of the years to 2021. That raised the price of houses and shares and paid almost nothing on deposits. Those who already owned homes gained; those who had to buy later needed larger loans. In Taiwan, Taipei house prices rose far faster than wages and lenders answered with longer terms, which is why UDN now reports 30-year mortgages as the mainstream and a record average of 27 years. In the same years savers learned to treat deposits as a loss after inflation, so the return of real interest since 2022 has been a gain for them: Lenta's advice on the best month for deposits and Turkish banks' December offers to pensioners are the other side of the Taiwanese borrower's longer loan. The arrangement by which each generation bought homes on terms like its parents' did not survive the period.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "TRANSITION / CONSUMER CREDIT / CRISES",
+          "text": "Most of the countries in this fortnight built household credit after 1989. In Poland and Russia consumer borrowing barely existed before the transition; by the 2000s Polish families were taking mortgages in Swiss francs, and the franc's jump in January 2015 left many owing more than their homes were worth. Russia's default and devaluation of August 1998 wiped out savings, and Turkey's banking crisis of 2001 did the same, which is why savers in both countries still hunt for the best short deposit, as Lenta's advice and Habertürk's list of pensioner promotions show. Indonesia's crisis of 1997 and 1998 made its banks cautious with mortgages for years; the problem loans CIMB Niaga reported to Republika on 5 December come from the lending of the decades since. These economies share an unsettled question: whether household credit is a way into ownership or a new exposure that no state insures, as Ukraine's microloans for food suggest.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "WELFARE / PENSIONS / HOME OWNERSHIP",
+          "text": "The postwar settlement promised households security through two channels, the welfare state and, more and more, the owned home. Pay-as-you-go pensions, thirteenth-month salaries like the one Bergamo workers still receive, and tax relief on mortgages made property the main store of middle-class savings in western Europe, North America and later East Asia. After the Depression of the 1930s governments treated a slump as something they had to act against, and Karl Polanyi argued in 1944 that markets pulled loose from social protection provoke a movement to pull them back. The postwar decades were that movement. The present fortnight shows what remains of it when interest rates do the deciding: pensioners with deposits are courted by banks in Turkey and Russia, while younger borrowers in Taiwan, Poland and Indonesia take longer loans and Christmas credit. Protection now depends less on the benefit office than on which side of the balance sheet a household sits.",
+          "trajectoryIds": [
+            "great-depression-1929"
+          ],
+          "bookIds": [
+            "great-transformation"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "household-loans-after-rate-peak",
+      "built": {
+        "key": "household-loans-after-rate-peak",
+        "subject": "Household loans and payments falling into arrears while rates stay high",
+        "firstSeen": "2026-12-05",
+        "days": 6
+      },
+      "articleIds": [
+        "n-762d64fc5f0b54",
+        "n-ac9ad82e4847e5",
+        "n-744395d6f1a00a",
+        "n-5355eb15e8d6e8",
+        "n-79fca15108a17d",
+        "n-9d11ca63225c0d",
+        "n-5a845b1b76a5e2",
+        "n-9bf562f998d689",
+        "n-e4782c81ccdcf5",
+        "n-971caec903bae3",
+        "n-896ed0918602cd",
+        "n-d3789976213aec",
+        "n-eaca91c4b09533",
+        "n-2f793e2fe9dda0"
+      ]
+    },
+    {
+      "id": "interest-outgrows-revenue",
+      "line": "Where interest grows faster than tax, governments borrow more, because the cuts that would close the gap bring coalitions down.",
+      "kicker": "DEBT SERVICE / REVENUE / CONSENT",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Belgium's caretaker government or its parties ask the EU for more time on the deficit, or put consolidation off until after an election.",
+          "by": "2027-01-11",
+          "because": "If cuts are what break governments, the next step after Belgium's fall should be delay rather than a smaller plan passed quickly.",
+          "id": "20261214T095902-interest-outgrows-revenue-1"
+        },
+        {
+          "what": "Indonesia or the Philippines announces larger 2027 borrowing or an early bond sale, naming a revenue shortfall or debt payments.",
+          "by": "2027-01-08",
+          "because": "The join says shortfalls and rising debt service are met by new borrowing, so the two Asian cases should show it in their first financing plans for the year.",
+          "id": "20261214T095902-interest-outgrows-revenue-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Belgium itself is the closest case: between 1981 and 1993 its public debt rose above 130 per cent of GDP, interest became one of the largest items in the budget, and governments under Wilfried Martens and then Jean-Luc Dehaene passed cuts partly through special powers that bypassed parliament. It worked because Maastricht offered a prize, entry to the euro, that justified the cuts. Today there is no comparable prize, and the emerging borrowers in this join pay dollar rates set in Washington.",
+        "paths": [
+          {
+            "name": "Targets slip and borrowing rises",
+            "weight": "favoured",
+            "text": "Through 2027 deficit targets are revised up: Belgium governs by caretaker or a slow new coalition while the EU tolerates delay, Indonesia runs close to its three per cent cap, and Egypt and Pakistan lean on IMF programmes and Gulf deposits. This is favoured because each headline already describes borrowing or deferral as the answer, and the one attempt at cuts this week ended a government.",
+            "sign": "A government in this join revises its 2027 deficit target upward."
+          },
+          {
+            "name": "A new majority passes cuts",
+            "weight": "possible",
+            "text": "A Belgian snap election produces a coalition with a mandate for savings, and it passes a consolidation plan by mid-2027. That would show that the fall was about this coalition, not about cuts as such.",
+            "sign": "Belgian parties sign a coalition agreement with a named savings figure."
+          },
+          {
+            "name": "Markets force emergency cuts",
+            "weight": "unlikely",
+            "text": "Bond yields jump for one of these borrowers and it passes an emergency budget within weeks. IMF programmes in Egypt and Pakistan and low Philippine yields make a forced turn unlikely within a year.",
+            "sign": "A government in this join announces an emergency budget after its bond yields jump."
+          }
+        ],
+        "decade": "Over ten years interest will take a rising share of budgets, and fiscal rules will be rewritten each time a government falls trying to enforce them."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Belgium's cabinet has resigned after its coalition failed to agree a fiscal consolidation plan, the Philippines reports debt payments soaring to 320 billion pesos in October and foreign debt rising, Egypt's former finance minister Mohamed Moeait says any minister facing a deficit is forced to borrow, Indonesia's tax take to November is short of target, and Dawn in Pakistan counts the bill for keeping the dollar cheap. In each the cost of past borrowing is rising faster than what the state collects, and the answer given is more borrowing or a bill deferred rather than cuts. Belgium shows why: the one government that tried to agree cuts this week lost its majority doing so.",
+      "events": [
+        {
+          "label": "Belgian cabinet falls over deficit plan",
+          "articleIds": [
+            "n-486a7523042a7f"
+          ]
+        },
+        {
+          "label": "Philippine debt payments and foreign debt rise",
+          "articleIds": [
+            "n-9535c275e8fac9",
+            "n-0bc49d73e7609d"
+          ]
+        },
+        {
+          "label": "Egypt's ex-minister says deficits force borrowing",
+          "articleIds": [
+            "n-c049ecb8e14725",
+            "n-9d19b362f958ae"
+          ]
+        },
+        {
+          "label": "Indonesia's tax take short of target",
+          "articleIds": [
+            "n-c2e02c6104b7d1"
+          ]
+        },
+        {
+          "label": "Pakistan counts the cost of a cheap dollar",
+          "articleIds": [
+            "n-8dfe5a510d8c4e"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Five budgets under strain",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Debt service and revenue",
+              "text": "Philstar (Philippines) reports debt payments soaring to 320 billion pesos in October and foreign debt climbing to 157.81 billion dollars in September. Jawa Pos (Indonesia) reports tax revenue to November at 2,014.9 trillion rupiah, with the target not yet met and one month left.",
+              "articleIds": [
+                "n-9535c275e8fac9",
+                "n-0bc49d73e7609d",
+                "n-c2e02c6104b7d1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Borrowing defended",
+              "text": "Al-Watan (Egypt) quotes Mohamed Moeait saying any finance minister facing a budget deficit will be forced to borrow, and that the reforms accompanying the IMF programme have strengthened confidence in the economy. Dawn (Pakistan) runs a piece on the bill for a cheap dollar, the cost paid later for holding the rupee steady now.",
+              "articleIds": [
+                "n-c049ecb8e14725",
+                "n-9d19b362f958ae",
+                "n-8dfe5a510d8c4e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f3",
+              "label": "A coalition breaks",
+              "text": "Asahi Shimbun (Japan) reports the Belgian cabinet resigning after its fiscal consolidation plan broke down inside the ruling coalition, with a snap election possible.",
+              "articleIds": [
+                "n-486a7523042a7f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "interpretation",
+          "label": "Who pays, and when",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "The bill moved forward",
+              "text": "The shape is the same in each country: the question is who pays for debt already incurred, and the answer is a later taxpayer. Egypt's former minister says so outright, the Philippines pays more on its debt while adding to it abroad, Indonesia must fill its shortfall within a legal deficit cap, and Dawn describes a currency held up now and paid for later.",
+              "articleIds": [
+                "n-c049ecb8e14725",
+                "n-9535c275e8fac9",
+                "n-0bc49d73e7609d",
+                "n-c2e02c6104b7d1",
+                "n-8dfe5a510d8c4e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f5",
+              "label": "What cutting costs",
+              "text": "Belgium is the case where a government tried the other answer this week, and its cabinet fell. A cut has to be agreed now by parties facing voters, while a loan is repaid by a later government, which is why borrowing is the answer the others give.",
+              "articleIds": [
+                "n-486a7523042a7f",
+                "n-c049ecb8e14725"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "Five unrelated budgets",
+              "text": "The Philippine figure may reflect a single month of large repayments; Indonesia's shortfall follows commodity prices; Belgium's fall turns on Flemish and Walloon coalition politics and EU rules; Moeait is defending his own record; and Pakistan's question is exchange-rate policy, not interest. What the events do not share is a lender or a currency: one is a rich euro member under EU rules, the others borrow in dollars under IMF programmes. Budget stories also cluster every December.",
+              "articleIds": [
+                "n-486a7523042a7f",
+                "n-9535c275e8fac9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "PANDEMIC DEBT / IMF / SUSPENDED RULES",
+          "text": "Each of these budgets carries debt taken on after 2020. The EU suspended its fiscal rules from 2020 to 2023 and adopted new ones in April 2024; in July 2024 Belgium was placed under an excessive deficit procedure, which set the consolidation plan whose breakdown Asahi now reports. Indonesia suspended its legal deficit cap of three per cent of GDP from 2020 to 2022 and restored it in 2023, so the tax shortfall Jawa Pos reports to November has to be met inside the cap. Egypt lost billions in portfolio money when Russia invaded Ukraine in 2022, devalued repeatedly, and was rescued in 2024 by an IMF programme enlarged to eight billion dollars and a 35 billion dollar UAE investment at Ras El Hekma. Pakistan entered a new IMF programme in 2024. The Philippines borrowed heavily through the pandemic, and by these headlines its debt payments reached 320 billion pesos in October.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / RATINGS / COALITIONS",
+          "text": "After 2008 public debt became a political question as it had not been since the 1990s. Adam Tooze describes how the euro crisis of 2010 to 2012 turned bond markets into a veto on national budgets and produced the fiscal compact of 2012. Belgium spent 541 days without a government in 2010 and 2011 while its parties argued over state reform and spending, which shows how long a divided coalition can postpone a budget. The Philippines went the other way, winning an investment-grade rating in 2013 that let it borrow more cheaply abroad, part of why the foreign debt Philstar reports at 157.81 billion dollars kept growing. Pakistan went through IMF programmes in 2008, 2013 and 2019. Low global rates for most of the period let revenue shortfalls be covered without crisis; the present headlines show that arrangement once interest costs rise again.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "MAASTRICHT / ASIAN CRISIS / FISCAL CAPS",
+          "text": "The rules these governments argue over were mostly written after 1989. The Maastricht Treaty of 1992 set the euro's limits of three per cent of GDP for deficits and sixty per cent for debt; Belgium, with debt above 130 per cent, qualified only after Jean-Luc Dehaene's government passed a plan of cuts and tax rises in 1993, partly by special powers. Indonesia learned its rule through crisis: in 1997 and 1998 the rupiah collapsed, the IMF imposed conditions and students forced Suharto out in May 1998; its 2003 state finance law then wrote the three per cent cap into law. Egypt had about half of its official debt written off by the Paris Club in 1991 after joining the Gulf War coalition, a precedent that still shapes how Cairo expects outside help, as Moeait's praise of the IMF programme in Al-Watan suggests. In each case the fiscal rule came out of one crisis and was meant to prevent the next.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "BRETTON WOODS / SUBSIDIES / THE DOLLAR",
+          "text": "The postwar order created the institutions these governments borrow from and answer to. The IMF and World Bank, agreed at Bretton Woods in 1944, made lending conditional on budgets, and the dollar became the currency in which poorer countries borrowed. That made the exchange rate a fiscal question: Dawn's account of the bill for a cheap dollar is an argument about who pays later for holding the rupee steady now. Egypt's memory of January 1977, when Sadat's government cut bread subsidies on IMF advice and reversed the cuts within two days after deadly riots, still limits what an Egyptian finance minister can propose, and helps explain Moeait's view that borrowing is forced rather than chosen. The Philippines declared a moratorium on its foreign debt in 1983 under Marcos. The welfare states of western Europe, Belgium's among them, fixed pensions and benefits in law, so the room for cuts lies in what is left over.",
+          "trajectoryIds": [],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-9535c275e8fac9",
+        "n-0bc49d73e7609d",
+        "n-c2e02c6104b7d1",
+        "n-c049ecb8e14725",
+        "n-9d19b362f958ae",
+        "n-8dfe5a510d8c4e",
+        "n-486a7523042a7f"
+      ]
+    },
+    {
+      "id": "data-centre-permits-contested",
+      "line": "Data centres go up on old permits and loose rules, so neighbours learn of the noise and power draw only once the machines run.",
+      "kicker": "ZONING / CAPITAL / NUISANCE",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A city, regional or national government outside the US pauses data centre approvals or adds noise, power or water conditions to them.",
+          "by": "2027-01-11",
+          "because": "If rules arrive after the buildings in many places, more councils should act on sites already built or permitted, not only one city.",
+          "id": "20261214T095902-data-centre-permits-contested-1"
+        },
+        {
+          "what": "São Paulo's public prosecutor issues data centre environmental rules that also apply to sites already operating.",
+          "by": "2027-01-11",
+          "because": "The join says the rules are written after the buildings, so the first rules should reach back to existing sites rather than cover only new ones.",
+          "id": "20261214T095902-data-centre-permits-contested-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Amsterdam and Haarlemmermeer paused new data centres in July 2019, Singapore paused approvals from 2019 to 2022, and Ireland's energy regulator required new Dublin sites from 2021 to show they could supply their own power. In each the pause came after the buildings had arrived and ended with building allowed under conditions. The difference now is scale, with AI spending many times larger, and the disputes reaching the American South, Brazil and Italian suburbs rather than only grid-tight hubs.",
+        "paths": [
+          {
+            "name": "Conditions follow, building continues",
+            "weight": "favoured",
+            "text": "Through 2027 councils, prosecutors and states add noise, water and power conditions to data centres, with few outright bans, and builders pay for walls and their own generation. This is favoured because the spending forecasts are still rising and every local response in these headlines is a rule or a mitigation, not a refusal.",
+            "sign": "A city attaches noise or power conditions to a named data centre."
+          },
+          {
+            "name": "Local moratoria spread",
+            "weight": "possible",
+            "text": "After Australia's demand and Bologna's promised crackdown, two or more councils vote moratoria on approvals within the year. Builders then move to places with weaker rules.",
+            "sign": "A second council votes a moratorium on data centre approvals."
+          },
+          {
+            "name": "Spending falls first",
+            "weight": "unlikely",
+            "text": "AI capital spending is cut in 2027 and the disputes fade because fewer sites are built. Morgan Stanley's reading of October trade data points the other way.",
+            "sign": "A large cloud company cuts its capital spending forecast."
+          }
+        ],
+        "decade": "Over ten years data centres will be regulated like heavy industry, through zoning, noise limits and grid quotas, and the fight will move from whether they are built to who is served first when power is short."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Elon Musk plans a six-storey wall round a Mississippi data centre after neighbours compare its noise to a plane landing, a Taiwanese editorial says Morris Chang has exposed the government's claims about power supply, Morgan Stanley forecasts 1.6 trillion dollars of cloud spending in 2027, and Musk is also preparing a giant chip factory. Earlier this month Bologna found a 30,000 square metre data centre standing on a 21-year-old permit, São Paulo's prosecutors promised environmental rules for data centres by January, and an Australian community demanded a moratorium on approvals. The spending is planned years ahead, but the rules on where these buildings go and what they may draw are being written after they stand, by councils, prosecutors and neighbours.",
+      "events": [
+        {
+          "label": "AI building spending still accelerating",
+          "articleIds": [
+            "n-634c286190de0b",
+            "n-50ae2158ae7388"
+          ]
+        },
+        {
+          "label": "Musk walls a Mississippi data centre",
+          "articleIds": [
+            "n-d38fabe7173b0a"
+          ]
+        },
+        {
+          "label": "Taiwan argues over power for chipmakers",
+          "articleIds": [
+            "n-e768752cae9d16"
+          ]
+        },
+        {
+          "label": "Bologna data centre on old permit",
+          "articleIds": [
+            "n-4cfe54bcbe2de0"
+          ]
+        },
+        {
+          "label": "São Paulo prosecutors write data centre rules",
+          "articleIds": [
+            "n-2813b8dc017e84"
+          ]
+        },
+        {
+          "label": "Australian community demands approvals moratorium",
+          "articleIds": [
+            "n-7d7a157c32d4bb"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Spending planned years ahead",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Forecasts and factories",
+              "text": "Sina (China) reports Morgan Stanley reading October trade data as showing AI expansion still accelerating, with hyperscale cloud capital spending expected to reach 1.6 trillion dollars in 2027. Il Messaggero (Italy) reports Musk preparing a giant chip factory and saying robots will one day bring 80 per cent of revenue. Both treat the buildings as settled; neither mentions a site or a permit.",
+              "articleIds": [
+                "n-634c286190de0b",
+                "n-50ae2158ae7388"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Rules arriving after buildings",
+          "fragments": [
+            {
+              "id": "f2",
+              "label": "A wall in Mississippi",
+              "text": "International Business Times UK reports Musk planning a six-storey wall around a Mississippi data centre after locals say its noise sounds like a plane landing. The remedy comes from the builder after the complaint, not from a permit before construction.",
+              "articleIds": [
+                "n-d38fabe7173b0a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f3",
+              "label": "Old permits and promised rules",
+              "text": "On 8 December Corriere della Sera reported a 30,000 square metre data centre at Bargellino, outside Bologna, that the council said stood on a permit issued 21 years ago, with a crackdown promised. On 6 December R7 reported that São Paulo's public prosecutor would set environmental rules for data centres by January, and on 5 December irrigator.com.au reported an Australian community demanding a moratorium on approvals.",
+              "articleIds": [
+                "n-4cfe54bcbe2de0",
+                "n-2813b8dc017e84",
+                "n-7d7a157c32d4bb"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Power as the dispute",
+              "text": "In Taiwan, a UDN editorial says Morris Chang has exposed the government's account of power supply and accuses the Lai government of pretending not to see the problem. The argument is about whether the grid can serve chip and AI demand already committed.",
+              "articleIds": [
+                "n-e768752cae9d16"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Builders first, rules second",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "The order of events",
+              "text": "Across these countries the sequence repeats: money committed on a scale planned years ahead, a site found under permits written for other buildings, neighbours or industrialists discovering the noise or the power draw, and then a council, prosecutor or editorial asking for rules. Musk's wall is the builder supplying privately what a public rule would otherwise have required.",
+              "articleIds": [
+                "n-634c286190de0b",
+                "n-d38fabe7173b0a",
+                "n-4cfe54bcbe2de0",
+                "n-2813b8dc017e84",
+                "n-e768752cae9d16"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f6",
+              "label": "Ten days of it",
+              "text": "Between 5 and 8 December the disputes came from Australia, Brazil and Italy; today adds the American South and Taiwan. The fortnight shows the contest arriving in places with no data centre policy at all, not only in the grid-tight hubs that paused building years ago.",
+              "articleIds": [
+                "n-7d7a157c32d4bb",
+                "n-2813b8dc017e84",
+                "n-4cfe54bcbe2de0",
+                "n-d38fabe7173b0a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "One building type, different disputes",
+              "text": "Bologna is an administrative irregularity in one permit, São Paulo a prosecutor's routine environmental rule, the Australian demand a farm-country quarrel over water, Taiwan a national argument about nuclear power and gas in which data centres are one part, and Mississippi one firm's response. They share the building type, not a cause of objection or a regulator. Data centre moratoria date from 2019, so this may be an old story, and the Musk report comes from a single British outlet.",
+              "articleIds": [
+                "n-4cfe54bcbe2de0",
+                "n-e768752cae9d16",
+                "n-d38fabe7173b0a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "AI / CAPITAL / LOCAL POWER",
+          "text": "The buildings in this join belong to the years since ChatGPT was released on 30 November 2022. Demand for computing to train and run models turned the largest technology firms into the largest builders of industrial plant in the world, and their capital spending passed 200 billion dollars a year by 2024; Morgan Stanley's forecast of 1.6 trillion dollars in 2027, reported by Sina, extends the same line. The builders stopped waiting for grids: in 2024 Musk's xAI ran gas turbines at its Memphis site while residents and lawyers disputed the permits, and by these headlines his firm now plans a six-storey wall at a Mississippi site after neighbours complained of noise. Taiwan shut its last nuclear reactor, Maanshan, in May 2025 while TSMC's demand for power grew with AI orders, which is the background to UDN's editorial on Morris Chang's warning. Speed has been the purpose of the spending, and local rules were not written for that speed.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CLOUD / HUBS / GRID QUEUES",
+          "text": "The data centre as a large shed at the edge of a town came with the cloud. After 2008 companies moved their computing to rented servers, and Amazon, Microsoft and Google built clusters near cheap land and power, from northern Virginia to Dublin and the edges of Amsterdam. Local limits followed only when the grid ran short: Amsterdam and Haarlemmermeer paused new data centres in July 2019, Singapore paused approvals from 2019 to 2022, and Ireland's regulator from 2021 required new Dublin sites to show they could supply power of their own. By 2023 data centres used about a fifth of Ireland's electricity. In each case the rules came years after the first buildings. The Bologna site reported by Corriere on 8 December, standing on a permit issued 21 years ago, shows the same sequence in a city that had no data centre policy, and São Paulo's promised January rules show it in Brazil.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / FIBRE / CHIPS",
+          "text": "The physical internet was built after 1989 by private money moving faster than planners. Netscape's listing in August 1995 priced a technology that had not yet earned anything, and the fibre and server farms laid in the years to 2000 ran so far ahead of demand that the crash of March 2000 left much of the fibre unused for a decade. David Edgerton argues that the history of technology is mostly about use and upkeep rather than invention, and data centres fit his case: what decides where they go is the substation and the water main. Taiwan's part was set in the same years. Morris Chang founded TSMC in 1987, and the island came to depend on imported gas after its fourth nuclear plant was halted in 2014 and voters declined to restart it in a 2021 referendum. The UDN editorial reported today argues over that inheritance.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": [
+            "shock-of-the-old"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "PLANNING / NUISANCE / STATE COMPUTING",
+          "text": "For most of the years after 1945 the machines expected to change everything were commissioned by states. After Sputnik in October 1957 the United States founded the research agency that later paid for the internet, and early computers sat in government and university buildings that no neighbour could object to. Planning law grew in the same decades to keep industry away from homes, through zoning in American towns and laws such as Britain's Town and Country Planning Act of 1947, which made building depend on permission. James C. Scott describes how planners see a territory from above and miss what those living on it know. These headlines show the reverse case: a private builder working at the scale of a state arrives under permits written for other kinds of building, and neighbours in Mississippi, Bologna and rural Australia supply the knowledge the permit lacked, about noise, water and the grid.",
+          "trajectoryIds": [
+            "sputnik-1957"
+          ],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "data-centre-permits-contested",
+      "built": {
+        "key": "data-centre-permits-contested",
+        "subject": "Local authorities halting or questioning data centre construction and permits",
+        "firstSeen": "2026-11-28",
+        "days": 4
+      },
+      "articleIds": [
+        "n-634c286190de0b",
+        "n-50ae2158ae7388",
+        "n-d38fabe7173b0a",
+        "n-4cfe54bcbe2de0",
+        "n-2813b8dc017e84",
+        "n-7d7a157c32d4bb",
+        "n-e768752cae9d16"
+      ]
+    }
+  ]
+}
