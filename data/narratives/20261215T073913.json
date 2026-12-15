@@ -1,0 +1,2141 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-15T07:57:27Z",
+  "newsGeneratedAt": "2026-12-15T07:39:13Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-14T09:59:02Z",
+  "usage": {
+    "input": 96980,
+    "output": 88672,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-96b104126da719",
+      "title": "【速報】エヌビディアが対中半導体出荷停止",
+      "titleEnglish": "[BREAKING] Nvidia halts shipments of semiconductors to China",
+      "url": "https://www.47news.jp/15382683.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-12-15T07:32:00Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-6b35b301d8ece3",
+      "title": "美政壇緊盯黃仁勳！輝達暫停4款合規晶片輸中 350億大單恐生變",
+      "titleEnglish": "US Political Circles Closely Watch Jensen Huang! Nvidia Suspends Shipments of 4 Compliant Chips to China, 35 Billion Mega Order Could Change",
+      "url": "https://news.tvbs.com.tw/world/4065590",
+      "publisher": "TVBS新聞網",
+      "publisherDomain": "news.tvbs.com.tw",
+      "publishedAt": "2026-12-15T07:26:40Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-9c0efcac93b5c4",
+      "title": "輝達重大轉向！驚傳停供中國4款AI晶片 衝擊350億美元大單 | ETtoday國際新聞 | ETtoday新聞雲",
+      "titleEnglish": "Nvidia Makes Major Turn! Reportedly Halts Supply of 4 AI Chips to China, Threatening a 35 Billion Dollar Mega Order | ETtoday International News | ETtoday News Cloud",
+      "url": "https://www.ettoday.net/news/20261215/3289141.htm",
+      "publisher": "ETtoday新聞雲",
+      "publisherDomain": "ettoday.net",
+      "publishedAt": "2026-12-15T07:24:00Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-689073f38a4527",
+      "title": "অনুমতি সত্ত্বেও চীনে এআই চিপের শিপমেন্ট আটকাল এনভিডিয়া",
+      "titleEnglish": "Despite Permission, Nvidia Blocked AI Chip Shipment to China",
+      "url": "https://bangla.bdnews24.com/tech/btunx5agt2",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-12-15T07:08:56Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-3ba948efaec3e0",
+      "title": "黃仁勳回鍋行情全蒸發！川普介入細節曝光 國會促查內線交易 | ETtoday財經雲 | ETtoday新聞雲",
+      "titleEnglish": "Jensen Huang rally evaporates entirely! Details of Trump's intervention exposed, Congress calls for insider trading probe | ETtoday Finance Cloud | ETtoday News Cloud",
+      "url": "https://finance.ettoday.net/news/3289168",
+      "publisher": "ETtoday財經雲",
+      "publisherDomain": "finance.ettoday.net",
+      "publishedAt": "2026-12-15T07:32:00Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-c833844401d96a",
+      "title": "李忠謙專欄：真正的輝達醜聞—當該監督黃仁勳的人，也怕失去黃仁勳 | 李忠謙 | 評論",
+      "titleEnglish": "Li Chung-chien column: the real Nvidia scandal — those who should oversee Jensen Huang are also afraid of losing Jensen Huang | Li Chung-chien | Commentary",
+      "url": "https://www.storm.mg/article/11190910",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-14T22:10:00Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-2ce4f9dc7f4b23",
+      "title": "孔令信觀點：黃仁勳唇亡馬斯克齒寒？這不只是一場期中選舉的秋後算帳 | 孔令信 | 評論",
+      "titleEnglish": "Kong Ling-hsin Opinion: Is Jensen Huang's Lips Gone, Musk's Teeth Cold? This Is More Than Post-Midterm Settling of Scores | Kong Ling-hsin | Commentary",
+      "url": "https://www.storm.mg/article/11190487",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-14T22:50:00Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-1e56139f324dfe",
+      "title": "Russia-Ukraine war dominates G20; Trump signs deals with India, Vietnam",
+      "titleEnglish": "Russia-Ukraine war dominates G20; Trump signs deals with India, Vietnam",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?update=5246105",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-15T01:32:00Z",
+      "seenAt": "2026-12-15T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-414f2f64b41fed",
+      "title": "US, India sign trade deal on G20 summit sidelines",
+      "titleEnglish": "US, India sign trade deal on G20 summit sidelines",
+      "url": "https://www.channelnewsasia.com/world/us-india-trade-deal-g20-summit-6716176",
+      "publisher": "CNA",
+      "publisherDomain": "channelnewsasia.com",
+      "publishedAt": "2026-12-14T23:02:00Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-9b7502fc9c21f4",
+      "title": "ΗΠΑ και Βιετνάμ υπέγραψαν εμπορική συμφωνία - iefimerida.gr",
+      "titleEnglish": "US and Vietnam signed a trade agreement - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/kosmos/ipa-bietnam-ypegrapsan-emporiki-symfonia",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-14T21:47:00Z",
+      "seenAt": "2026-12-14T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-e7861c7cb8b414",
+      "title": "India, U.S. sign document, Trump says trade deal, India says statement on negotiations on ‘interim’ trade deal",
+      "titleEnglish": "India, U.S. sign document, Trump says trade deal, India says statement on negotiations on ‘interim’ trade deal",
+      "url": "https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-14T21:48:00Z",
+      "seenAt": "2026-12-14T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-79d41e1b6ea183",
+      "title": "ट्रेड डील: अमेरिका में सस्ते होंगे भारतीय कपड़े-जूते और दवाएं, भारत में क्या होगा सस्ता? 10 पॉइंट में समझें",
+      "titleEnglish": "Trade deal: Indian clothes, shoes and medicines to become cheaper in America; what will get cheaper in India? Understand in 10 points",
+      "url": "https://www.amarujala.com/business/business-diary/india-us-trade-deal-explained-what-gets-cheaper-in-america-and-india-key-benefits-in-10-points-2026-12-15",
+      "publisher": "Amar Ujala",
+      "publisherDomain": "amarujala.com",
+      "publishedAt": "2026-12-15T04:32:00Z",
+      "seenAt": "2026-12-15T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "hi"
+    },
+    {
+      "id": "n-8bdb4129034612",
+      "title": "Τραμπ μετά τη συνάντηση με τον Ερντογάν: Συμφωνήσαμε με την Τουρκία για τα F-35, παραχωρεί τους S-400 - iefimerida.gr",
+      "titleEnglish": "Trump after meeting Erdogan: We agreed with Turkey on F-35s, it will hand over S-400s - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/kosmos/tramp-synantisi-erntogan-toyrkia-s-400-f-35",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-14T20:51:59Z",
+      "seenAt": "2026-12-14T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-dc7db2065bf5bd",
+      "title": "Trump: Erdogan gibt russisches Waffensystem S-400 ab - WELT",
+      "titleEnglish": "Trump: Erdogan Hands Over Russian S-400 Weapons System - WELT",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/politik_ausland_nt/article6b2055b20a225cf940a81bae/trump-erdogan-gibt-russisches-waffensystem-s-400-ab.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-14T22:32:00Z",
+      "seenAt": "2026-12-14T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-c6b54592720141",
+      "title": "Cumhurbaşkanı Erdoğan ile Trump Miami'de bir araya geliyor! Masada F-35, S-400 ve CAATSA var",
+      "titleEnglish": "President Erdoğan and Trump to meet in Miami! F-35, S-400 and CAATSA on the table",
+      "url": "https://www.hurriyet.com.tr/dunya/cumhurbaskani-erdogan-ile-trump-miamide-bir-araya-geliyor-masada-f-35-s-400-ve-caatsa-var-43414061",
+      "publisher": "Hürriyet",
+      "publisherDomain": "hurriyet.com.tr",
+      "publishedAt": "2026-12-14T13:32:00Z",
+      "seenAt": "2026-12-14T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-ba88c555b694e5",
+      "title": "В Индонезии прокомментировали слухи о покупке С-400 у Турции",
+      "titleEnglish": "Indonesia comments on rumours of purchasing S-400 from Turkey",
+      "url": "https://lenta.ru/news/2026/12/15/v-indonezii-prokommentirovali-sluhi-o-pokupke-s-400-u-turtsii/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-15T07:32:00Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-67f1566f22d8bb",
+      "title": "السعودية وأمريكا تتفقان على صفقة مقاتلات (تفاصيل) | مصراوي",
+      "titleEnglish": "Saudi Arabia and America agree on fighter jet deal (details) | Masrawy",
+      "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/14/3094107/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AA%D8%AA%D9%81%D9%82%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D9%81%D9%82%D8%A9-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%A5%D9%81-35-%D8%A8%D9%82%D9%8A%D9%85%D8%A9-24-3-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
+      "publisher": "مصراوي.كوم",
+      "publisherDomain": "masrawy.com",
+      "publishedAt": "2026-12-14T20:02:00Z",
+      "seenAt": "2026-12-14T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-7ffb03cc68d760",
+      "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+      "titleEnglish": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+      "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
+      "publisher": "The Straits Times",
+      "publisherDomain": "straitstimes.com",
+      "publishedAt": "2026-12-15T07:08:20Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-221efe9e62c9eb",
+      "title": "Trump prevede un'estensione della tregua commerciale con la Cina - Ultima ora - Ansa.it",
+      "titleEnglish": "Trump Plans to Extend Trade Truce With China - Latest News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/trump-prevede-unestensione-della-tregua-commerciale-con-la-cina_6e621b3d-66ec-40f8-b567-2dd44a2eccdc.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-14T22:54:00Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-1b02e90aa43102",
+      "title": "中美同意延长关税暂停措施的期限？外交部：关于中美元首互动会适时发布消息",
+      "titleEnglish": "China and US Agree to Extend Tariff Suspension Period? Foreign Ministry: Will Release Information on China-US Leaders' Interaction at an Appropriate Time",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkeezzq7407277.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-15T07:22:37Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-f465bd8c606611",
+      "title": "トランプ氏のリゾートでG20サミット開幕 「主役」として権勢誇示：朝日新聞",
+      "titleEnglish": "G20 summit opens at Trump's resort; he asserts power as the 'star': Asahi Shimbun",
+      "url": "https://www.asahi.com/articles/ASVDG5FM1VDGUHBI02FM.html",
+      "publisher": "朝日新聞",
+      "publisherDomain": "asahi.com",
+      "publishedAt": "2026-12-14T16:32:00Z",
+      "seenAt": "2026-12-14T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-984e354373a774",
+      "title": "فخامة الرئيس السيسى يشارك فى حفل استقبال رسمى أقامه ترامب لقادة العشرين بمنتجع مارالاجو.. صور - اليوم السابع",
+      "titleEnglish": "President Al-Sisi attends official reception hosted by Trump for G20 leaders at Mar-a-Lago resort.. photos - Youm7",
+      "url": "https://www.youm7.com/story/2026/12/15/%D9%81%D8%AE%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%89-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%89-%D8%AD%D9%81%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%B1%D8%B3%D9%85%D9%89-%D8%A3%D9%82%D8%A7%D9%85%D9%87-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8/7655838",
+      "publisher": "اليوم السابع",
+      "publisherDomain": "youm7.com",
+      "publishedAt": "2026-12-15T09:17:30Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-d1b2deeb4edddc",
+      "title": "川普G20力挺關稅點名台積電！大讚亞利桑那擴廠是美國史上最大製造業投資，坐身旁的習近平卻強調保護主義保護不出競爭力 | 中央社 | 財經",
+      "titleEnglish": "Trump backs tariffs at G20, names TSMC! Praises Arizona plant as the largest manufacturing investment in US history, while Xi Jinping beside him stressed that protectionism does not build competitiveness | CNA | Finance",
+      "url": "https://www.storm.mg/article/11190906",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-14T22:06:00Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-5dd7566a861eee",
+      "title": "日銀の「1.25％→1.50％」利上げ織り込むも円安止まらず…年明けから深刻物価高が家計を襲う｜日刊ゲンダイDIGITAL",
+      "titleEnglish": "BOJ rate hike from 1.25% to 1.50% priced in but yen weakness doesn't stop... serious price rises hit household finances from the new year | Nikkan Gendai DIGITAL",
+      "url": "https://www.nikkan-gendai.com/articles/view/money/396866",
+      "publisher": "日刊ゲンダイDIGITAL",
+      "publisherDomain": "nikkan-gendai.com",
+      "publishedAt": "2026-12-14T22:32:00Z",
+      "seenAt": "2026-12-14T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-65fda676491b3e",
+      "title": "Bank of England expected to raise interest rates to 4.25 per cent",
+      "titleEnglish": "Bank of England expected to raise interest rates to 4.25 per cent",
+      "url": "https://www.thisisoxfordshire.co.uk/news/26817652.bank-england-expected-raise-interest-rates-4-25/",
+      "publisher": "This is Oxfordshire",
+      "publisherDomain": "thisisoxfordshire.co.uk",
+      "publishedAt": "2026-12-14T19:32:00Z",
+      "seenAt": "2026-12-14T19:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-524604d8e58e9b",
+      "title": "Higher EMIs ahead on SBI loans: State Bank of India hikes EBLR, RLLR and MCLR rates; check latest lending interest rates - The Economic Times",
+      "titleEnglish": "Higher EMIs ahead on SBI loans: State Bank of India hikes EBLR, RLLR and MCLR rates; check latest lending interest rates - The Economic Times",
+      "url": "https://economictimes.indiatimes.com/wealth/borrow/higher-emis-ahead-on-sbi-loans-state-bank-of-india-hikes-eblr-rllr-and-mclr-rates-check-latest-lending-interest-rates/articleshow/136749324.cms",
+      "publisher": "The Economic Times",
+      "publisherDomain": "economictimes.indiatimes.com",
+      "publishedAt": "2026-12-15T07:32:00Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-9b8e91b8b6a01c",
+      "title": "The Fed Bakal Agresif, Rupiah Melemah ke 18.438 per Dolar AS",
+      "titleEnglish": "The Fed to be aggressive, rupiah weakens to 18,438 per US dollar",
+      "url": "https://www.liputan6.com/bisnis/read/8354435/the-fed-bakal-agresif-rupiah-melemah-ke-18438-per-dolar-as",
+      "publisher": "liputan6.com",
+      "publisherDomain": "liputan6.com",
+      "publishedAt": "2026-12-15T04:19:21Z",
+      "seenAt": "2026-12-15T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-270b52b220e15d",
+      "title": "[채권/외환] 美 국채 수익률 하락·달러 21개월래 최고치 부근…안전자산 선호",
+      "titleEnglish": "[Bonds/FX] US Treasury Yields Fall and Dollar Nears 21-Month High; Safe-Haven Preference",
+      "url": "https://www.newspim.com/news/view/20261215000029",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-14T22:43:00Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-150c2fd2aaa60e",
+      "title": "[브라질증시] 재정 우려 등 경제 불확실성에 하락...헤알화도 후퇴",
+      "titleEnglish": "[Brazil Stocks] Fall Amid Economic Uncertainty Including Fiscal Concerns; Real Also Retreats",
+      "url": "https://www.newspim.com/news/view/20261215000023",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-14T22:33:00Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-b1094d67102ac7",
+      "title": "投信砍213億比外資還兇！三大法人賣超298億 台股挫926點、緊盯3變數 | 聯合新聞網",
+      "titleEnglish": "Investment Trust Sells 21.3 Billion, Fiercer Than Foreign Investors; Three Major Institutions Net Sell 29.8 Billion; Taiwan Stocks Fall 926 Points, Watch 3 Variables | United Daily News Network",
+      "url": "https://udn.com/news/story/7251/9941506",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-15T07:21:46Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-e4dd81e9c5d783",
+      "title": "أسعار النفط تتراجع وسط مخاوف فائض المعروض - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Oil prices fall amid fears of oversupply - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/352430",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-15T05:52:40Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-ab1f06ad1f21c6",
+      "title": "IEA Sees Mixed Oil Market Outlook As Middle East Peace Hopes Rise",
+      "titleEnglish": "IEA Sees Mixed Oil Market Outlook As Middle East Peace Hopes Rise",
+      "url": "https://leadership.ng/iea-sees-mixed-oil-market-outlook-as-middle-east-peace-hopes-rise/",
+      "publisher": "LEADERSHIP Newspapers",
+      "publisherDomain": "leadership.ng",
+      "publishedAt": "2026-12-14T19:28:17Z",
+      "seenAt": "2026-12-14T19:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-8453ddb7f60a5a",
+      "title": "Hack leaves shelves empty at Woolworths",
+      "titleEnglish": "Hack leaves shelves empty at Woolworths",
+      "url": "https://www.smh.com.au/national/hack-leaves-shelves-empty-at-woolworths-20261215-p61mg1.html",
+      "publisher": "The Sydney Morning Herald",
+      "publisherDomain": "smh.com.au",
+      "publishedAt": "2026-12-14T19:32:00Z",
+      "seenAt": "2026-12-14T19:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-a53857619e219e",
+      "title": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
+      "titleEnglish": "Woolworths warns of 'difficult few days' ahead as suppliers lose products",
+      "url": "https://www.abc.net.au/news/2026-12-15/woolworths-warns-of-difficult-few-days-ahead/107500080",
+      "publisher": "abc.net.au",
+      "publisherDomain": "abc.net.au",
+      "publishedAt": "2026-12-14T22:15:14Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-b396dce4e0313b",
+      "title": "【速報】免許証画像流出のパーク24が社長交代",
+      "titleEnglish": "[BREAKING] Park24, whose driver's licence image data leaked, changes president",
+      "url": "https://www.47news.jp/15382717.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-12-15T07:32:00Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-12c77c1ef6ff88",
+      "title": "Is your money safe? What to do as data breaches sweep Canada",
+      "titleEnglish": "Is your money safe? What to do as data breaches sweep Canada",
+      "url": "https://www.niagarafallsreview.ca/business/is-your-money-safe-what-to-do-as-data-breaches-sweep-canada/article_c61262e3-a685-5d6b-9127-1c9cc834a43e.html",
+      "publisher": "Niagara Falls Review",
+      "publisherDomain": "niagarafallsreview.ca",
+      "publishedAt": "2026-12-14T23:02:00Z",
+      "seenAt": "2026-12-14T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-c97e76cbee8747",
+      "title": "Kondomeriet utsatt for datainnbrudd",
+      "titleEnglish": "Kondomeriet hit by data breach",
+      "url": "https://www.nrk.no/artikkel/kondomeriet-utsatt-for-datainnbrudd-1536005",
+      "publisher": "nrk.no",
+      "publisherDomain": "nrk.no",
+      "publishedAt": "2026-12-14T19:35:12Z",
+      "seenAt": "2026-12-14T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Norway",
+      "sourceCountryCode": "NO",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 11,
+      "language": "no"
+    },
+    {
+      "id": "n-8af19c51d2caa2",
+      "title": "Thuisbatterijen in trek na stroomstoring: 'Je wil 's nachts niet verrast worden'",
+      "titleEnglish": "Home batteries in demand after power outage: 'You don't want to be surprised at night'",
+      "url": "https://nos.nl/regio/overijssel/artikel/828952-thuisbatterijen-in-trek-na-stroomstoring-je-wil-s-nachts-niet-verrast-worden",
+      "publisher": "nos.nl",
+      "publisherDomain": "nos.nl",
+      "publishedAt": "2026-12-15T04:32:00Z",
+      "seenAt": "2026-12-15T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-cfdddc095596e3",
+      "title": "Meta apologises for social media outage, reveals what caused it",
+      "titleEnglish": "Meta apologises for social media outage, reveals what caused it",
+      "url": "https://www.nzherald.co.nz/technology/facebook-messenger-whatsapp-and-instagram-outage-caused-by-technical-issue-meta-says/ZYZOTQ5E3NE7FM6GA5YKRC73UE/",
+      "publisher": "NZ Herald",
+      "publisherDomain": "nzherald.co.nz",
+      "publishedAt": "2026-12-15T01:32:00Z",
+      "seenAt": "2026-12-15T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-d3be9d5aac5440",
+      "title": "Meta outage reports fall after thousands disrupted",
+      "titleEnglish": "Meta outage reports fall after thousands disrupted",
+      "url": "https://www.katherinetimes.com.au/story/9409012/meta-outage-reports-fall-after-thousands-disrupted/",
+      "publisher": "katherinetimes.com.au",
+      "publisherDomain": "katherinetimes.com.au",
+      "publishedAt": "2026-12-14T09:26:07Z",
+      "seenAt": "2026-12-14T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-db37c7304f3eea",
+      "title": "S’pore police join international agencies in op targeting ransomware group; one arrested overseas",
+      "titleEnglish": "S’pore police join international agencies in op targeting ransomware group; one arrested overseas",
+      "url": "https://www.straitstimes.com/singapore/spore-police-join-international-agencies-in-op-targeting-ransomware-group-one-arrested-overseas",
+      "publisher": "The Straits Times",
+      "publisherDomain": "straitstimes.com",
+      "publishedAt": "2026-12-15T04:40:00Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-2f6b979d0536ca",
+      "title": "Cryptofraudenetwerk op Cyprus opgerold, 2600 slachtoffers in Europa",
+      "titleEnglish": "Crypto Fraud Network Dismantled in Cyprus, 2,600 Victims in Europe",
+      "url": "https://nos.nl/artikel/2643871-cryptofraudenetwerk-op-cyprus-opgerold-2600-slachtoffers-in-europa",
+      "publisher": "nos.nl",
+      "publisherDomain": "nos.nl",
+      "publishedAt": "2026-12-14T22:32:00Z",
+      "seenAt": "2026-12-14T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-d9b989480495c4",
+      "title": "Haryana Police tops states in cyber fraud recovery, blocks 1.82 lakh mobile numbers - The Tribune",
+      "titleEnglish": "Haryana Police tops states in cyber fraud recovery, blocks 1.82 lakh mobile numbers - The Tribune",
+      "url": "https://www.tribuneindia.com/news/haryana/haryana-police-tops-states-in-cyber-fraud-recovery-blocks-1-82-lakh-mobile-numbers/",
+      "publisher": "The Tribune",
+      "publisherDomain": "tribuneindia.com",
+      "publishedAt": "2026-12-15T06:54:21Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-03f7d7bec3cf3f",
+      "title": "Attacchi hacker alle aziende, la piattaforma della startup bolognese Cyberating: «Valuta l’esposizione al rischio delle imprese e della loro filiera»",
+      "titleEnglish": "Hacker attacks on companies, platform of Bologna startup Cyberating: \"Assess the risk exposure of businesses and their supply chain\"",
+      "url": "https://corrieredibologna.corriere.it/notizie/cronaca/26_dicembre_14/attacchi-hacker-alle-aziende-la-piattaforma-della-startup-bolognese-cyberating-valuta-l-esposizione-al-rischio-delle-imprese-e-8a377530-c51c-4478-8170-2afeefae2xlk.shtml",
+      "publisher": "Corriere della sera",
+      "publisherDomain": "corrieredibologna.corriere.it",
+      "publishedAt": "2026-12-14T15:34:24Z",
+      "seenAt": "2026-12-14T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-f2d163add63fdd",
+      "title": "사상 첫 대법원장 탄핵안 통과…“역사적 사명감” “역사의 죄인”",
+      "titleEnglish": "Chief Justice impeached for first time ever; \"historic sense of duty\" \"sinner of history\"",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1291510.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-10T12:55:00Z",
+      "seenAt": "2026-12-10T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-2bfd2587f5b646",
+      "title": "헌재, 헌정사상 첫 대법원장 탄핵심판 착수…조희대 직무정지",
+      "titleEnglish": "Constitutional Court Begins First-Ever Impeachment Trial of Supreme Court Chief Justice; Cho Hee-dae Suspended from Duties",
+      "url": "https://www.newspim.com/news/view/20261210001442",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-10T10:42:00Z",
+      "seenAt": "2026-12-10T11:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-bf80bc30990b0e",
+      "title": "국민의힘 “탄핵의결로 대한민국 민주주의 멈췄다”",
+      "titleEnglish": "People Power Party: \"Impeachment resolution has halted democracy in the Republic of Korea\"",
+      "url": "https://biz.heraldcorp.com/article/10966090",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-10T10:51:17Z",
+      "seenAt": "2026-12-10T11:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-83223791a24dc1",
+      "title": "조희대 탄핵심판 본격화…'대법 상대 증거조사 범위'가 심리 속도 가른다",
+      "titleEnglish": "Cho Hee-dae impeachment trial gets under way: scope of evidence examination against the Supreme Court will decide pace of hearings",
+      "url": "https://www.newspim.com/news/view/20261214000692",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-14T06:35:00Z",
+      "seenAt": "2026-12-14T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-a5e7eda55c6115",
+      "title": "속전속결 ‘조희대 탄핵심판’ 오늘 힌트 나온다…헌재 9명 전원 참석 첫 재판관회의 [세상&]",
+      "titleEnglish": "Swift Cho Hee-dae impeachment trial: hints today, all 9 Constitutional Court justices attend first justices' meeting [World&]",
+      "url": "https://biz.heraldcorp.com/article/10968303",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-14T00:41:59Z",
+      "seenAt": "2026-12-14T00:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-f8ec9d0478b974",
+      "title": "강원 대학가 “대법원장 탄핵은 사법부 독립성·삼권분리 훼손”",
+      "titleEnglish": "Gangwon University Campuses: \"Impeachment of the Chief Justice Undermines Judicial Independence and Separation of Powers\"",
+      "url": "https://biz.heraldcorp.com/article/10970299",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-15T07:25:00Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-07f370ea6d96ab",
+      "title": "이스라엘 새 정부, ‘10·7 하마스 기습’ 국가조사위 설치…네타냐후 책임 정조준",
+      "titleEnglish": "Israel's new government sets up national inquiry into Hamas's October 7 surprise attack, targeting Netanyahu's responsibility",
+      "url": "https://www.hani.co.kr/arti/international/international_general/1292014.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-14T21:38:00Z",
+      "seenAt": "2026-12-14T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-ea8e7a66bbfeff",
+      "title": "Israel aprueba crear una comisión para investigar los ataques del 7 de octubre de 2023",
+      "titleEnglish": "Israel approves creating a commission to investigate the October 7, 2023 attacks",
+      "url": "https://www.eluniversal.com.co/mundo/2026/12/14/israel-aprueba-crear-una-comision-para-investigar-los-ataques-del-7-de-octubre/",
+      "publisher": "www.eluniversal.com.co",
+      "publisherDomain": "eluniversal.com.co",
+      "publishedAt": "2026-12-14T16:09:23Z",
+      "seenAt": "2026-12-14T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-1fbde21bec0544",
+      "title": "En Israël, une Commission d’enquête sur le 7 octobre pour délégitimer Netanyahou",
+      "titleEnglish": "In Israel, an Inquiry Commission on October 7 to Delegitimize Netanyahu",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-mardi-15-decembre-2026-9605985",
+      "publisher": "France Inter",
+      "publisherDomain": "radiofrance.fr",
+      "publishedAt": "2026-12-15T07:17:10Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-e8f643775fe7ff",
+      "title": "El general que bajó del pedestal a Netanyahu",
+      "titleEnglish": "The general who knocked Netanyahu off his pedestal",
+      "url": "https://www.elcolombiano.com/opinion/editoriales/el-general-que-bajo-del-pedestal-a-netanyahu-BK44821321",
+      "publisher": "El Colombiano",
+      "publisherDomain": "elcolombiano.com",
+      "publishedAt": "2026-12-15T07:34:06Z",
+      "seenAt": "2026-12-15T07:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-af89624f2f1df8",
+      "title": "Video: CONGRESO: CENSURA A ESPÁ, SUSPENSIÓN DE PÉREZ MALLQUI Y FIN DEL REINFO TQH por EL COMERCIO",
+      "titleEnglish": "Video: CONGRESS: CENSURE OF ESPÁ, SUSPENSION OF PÉREZ MALLQUI AND END OF THE REINFO TQH by EL COMERCIO",
+      "url": "https://www.deperu.com/tv/EkEWwLNAuzM.congreso-censura-a-espa-suspension-de-perez-mallqui-y-fin-del-reinfo-tqh.UCLtGUPjKLqa3zgdmhKCZONg.html",
+      "publisher": "deperu.com",
+      "publisherDomain": "deperu.com",
+      "publishedAt": "2026-12-12T05:02:00Z",
+      "seenAt": "2026-12-12T05:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Peru",
+      "sourceCountryCode": "PE",
+      "sourceRegion": "Latin America",
+      "sourceLat": -10,
+      "sourceLon": -76,
+      "language": "es"
+    },
+    {
+      "id": "n-bd1ada5434f95a",
+      "title": "Video: CENSURA A ESPÁ EVIDENCIA LA FALTA DE ESTRUCTURA PARTIDARIA DE JUNTOS POR EL PERÚ por Bethel Noticias",
+      "titleEnglish": "Video: CENSORSHIP IN ESPÁ SHOWS LACK OF PARTY STRUCTURE OF JUNTOS POR EL PERÚ by Bethel Noticias",
+      "url": "https://www.deperu.com/tv/DRdIe3vyKsE.censura-a-espa-evidencia-la-falta-de-estructura-partidaria-de-juntos-por-el-peru.UCG0lLqXlvd3QsemIzmMOSiw.html",
+      "publisher": "deperu.com",
+      "publisherDomain": "deperu.com",
+      "publishedAt": "2026-12-15T06:32:00Z",
+      "seenAt": "2026-12-15T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Peru",
+      "sourceCountryCode": "PE",
+      "sourceRegion": "Latin America",
+      "sourceLat": -10,
+      "sourceLon": -76,
+      "language": "es"
+    },
+    {
+      "id": "n-0d99f4724ad208",
+      "title": "Senate ready to secure impeach court, judges",
+      "titleEnglish": "Senate ready to secure impeach court, judges",
+      "url": "https://www.philstar.com/headlines/2026/12/12/2576249/senate-ready-secure-impeach-court-judges",
+      "publisher": "Philstar.com",
+      "publisherDomain": "philstar.com",
+      "publishedAt": "2026-12-11T17:02:00Z",
+      "seenAt": "2026-12-11T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Philippines",
+      "sourceCountryCode": "PH",
+      "sourceRegion": "Asia",
+      "sourceLat": 12,
+      "sourceLon": 122,
+      "language": "en"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261202T075857-el-nino-season-arrives-2",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261124T025350-chip-penalties-land-abroad-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261124T025350-bystanders-move-war-off-territory-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261124T025350-cheaper-fuel-on-a-contested-pause-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261130T152443-backers-limit-their-own-side-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261130T152443-former-rulers-and-their-judges-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261130T152443-rental-rules-shift-costs-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261210T193947-whose-votes-count-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "deals-made-in-person",
+      "line": "Access to the US market and its weapons is now granted in person by the president, and a written permit no longer settles it.",
+      "kicker": "PERSONAL RULE / EXPORT CONTROLS / BARGAINING",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "Trump announces an extension of the US-China tariff truce before either government publishes written terms.",
+          "by": "2026-12-31",
+          "because": "If terms are now set in person and written up later, the truce discussed at the G20 should be extended by announcement before any text appears.",
+          "id": "20261215T073913-deals-made-in-person-1"
+        },
+        {
+          "what": "A Turkish minister says the S-400s will stay in Turkey or that the terms of handing them over are not agreed.",
+          "by": "2027-01-12",
+          "because": "Deals announced by the host alone, like India's 'interim' reading of its trade text, tend to be described differently by the other side once leaders go home.",
+          "id": "20261215T073913-deals-made-in-person-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is ZTE in 2018. The Commerce Department cut the Chinese firm off from US parts in April, Trump said in May he was working with Xi to keep it in business, and by June a fine of about $1 billion had replaced the ban, while a Senate attempt to restore it was dropped. Turkey's S-400 dispute ended the other way, with removal from the F-35 programme in July 2019 and sanctions in December 2020. The present differs because the bargains are announced in a batch at a summit the president hosts, and reach a company that already held a licence.",
+        "paths": [
+          {
+            "name": "Deals stay interim and personal",
+            "weight": "favoured",
+            "text": "Over the next three to six months the India and Vietnam texts remain frameworks, the China truce is extended by announcement, and Nvidia's China sales resume or stay halted according to statements from the White House rather than a new rule. Governments and firms adapt by keeping their own commitments provisional. This is favoured because every event in the join was announced by one side before the paper existed, and nothing in the headlines shows Congress or a court taking the decisions back.",
+            "sign": "A trade or chip decision affecting a named country or firm is announced by Trump before the agency concerned publishes it."
+          },
+          {
+            "name": "Congress writes the chip rules down",
+            "weight": "possible",
+            "text": "The insider-trading probe that ETtoday reports grows into hearings early in 2027, and Congress requires that AI chip export licences be granted or withdrawn only by published decision. This is possible because the Congress elected at the midterms may want the power back, but tariffs and arms deals would still be settled by the president.",
+            "sign": "A congressional committee schedules a hearing on the Nvidia halt or a bill on AI chip export licences."
+          },
+          {
+            "name": "Partners demand full treaties",
+            "weight": "unlikely",
+            "text": "India, Vietnam or Turkey refuse further steps until a signed and ratified text exists. This is unlikely because each gains more from a quick announcement with the US president than from a slow treaty he might not honour.",
+            "sign": "India's commerce ministry says it will not cut tariffs until a full agreement is signed."
+          }
+        ],
+        "decade": "Over ten years, deals made in person with one president tend to lapse with him, so governments and firms will keep them interim and spread their bets across other markets and suppliers."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "At the G20 summit hosted by Trump, with a reception at Mar-a-Lago, Nvidia halted four China-bound chips it had permission to sell after what Taiwan's ETtoday calls Trump's intervention, the US signed trade documents with India and Vietnam, Trump said Turkey would hand over its S-400s in a deal on F-35s, Saudi Arabia agreed a fighter jet deal and the China tariff truce was said to be heading for extension. In each, the terms were settled with the president in person and announced by him, while the written instrument came later, was read differently by the other side, or, in Nvidia's case, did not decide the outcome. Access to US markets and weapons now depends less on rules a firm or government can read than on its standing with the man in office.",
+      "events": [
+        {
+          "label": "Nvidia halts licensed chip shipments to China",
+          "articleIds": [
+            "n-96b104126da719",
+            "n-6b35b301d8ece3",
+            "n-9c0efcac93b5c4",
+            "n-689073f38a4527",
+            "n-3ba948efaec3e0",
+            "n-c833844401d96a",
+            "n-2ce4f9dc7f4b23"
+          ]
+        },
+        {
+          "label": "US trade texts with India and Vietnam",
+          "articleIds": [
+            "n-1e56139f324dfe",
+            "n-e7861c7cb8b414",
+            "n-414f2f64b41fed",
+            "n-9b7502fc9c21f4",
+            "n-79d41e1b6ea183"
+          ]
+        },
+        {
+          "label": "Turkey's S-400 and F-35 bargain",
+          "articleIds": [
+            "n-8bdb4129034612",
+            "n-dc7db2065bf5bd",
+            "n-c6b54592720141",
+            "n-ba88c555b694e5"
+          ]
+        },
+        {
+          "label": "Saudi-US fighter jet deal",
+          "articleIds": [
+            "n-67f1566f22d8bb"
+          ]
+        },
+        {
+          "label": "US-China tariff truce near expiry",
+          "articleIds": [
+            "n-7ffb03cc68d760",
+            "n-221efe9e62c9eb",
+            "n-1b02e90aa43102",
+            "n-d1b2deeb4edddc"
+          ]
+        },
+        {
+          "label": "Summit held at the president's resort",
+          "articleIds": [
+            "n-f465bd8c606611",
+            "n-984e354373a774"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-r1",
+          "kind": "observation",
+          "label": "The chip halt",
+          "fragments": [
+            {
+              "id": "a-r1-f1",
+              "label": "Shipments stopped despite a licence",
+              "text": "Japan's 47NEWS carried as breaking news that Nvidia had halted semiconductor shipments to China. Taiwan's TVBS and ETtoday said four chips that met US rules were suspended and that an order worth 35 billion dollars was at risk. Bangladesh's bdnews24 stressed that the shipment was blocked despite permission.",
+              "articleIds": [
+                "n-96b104126da719",
+                "n-6b35b301d8ece3",
+                "n-9c0efcac93b5c4",
+                "n-689073f38a4527"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r1-f2",
+              "label": "Taipei asks who decided",
+              "text": "ETtoday Finance reports that details of Trump's intervention have come out and that members of Congress want an insider-trading probe, as the rally in Nvidia's shares disappeared. Two storm.mg columnists read it as politics: one says those meant to oversee Jensen Huang are afraid of losing him, the other links it to settling scores after the midterms.",
+              "articleIds": [
+                "n-3ba948efaec3e0",
+                "n-c833844401d96a",
+                "n-2ce4f9dc7f4b23"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r2",
+          "kind": "observation",
+          "label": "Deals at the summit",
+          "fragments": [
+            {
+              "id": "a-r2-f1",
+              "label": "Trade texts with India and Vietnam",
+              "text": "Al Jazeera and CNA report Trump signing deals with India and Vietnam on the G20 sidelines, and iefimerida reports the Vietnam agreement signed. The Hindu adds that Trump calls the Indian document a trade deal while India calls it a statement on negotiations for an interim deal. Amar Ujala lists Indian clothes, shoes and medicines that would become cheaper in America.",
+              "articleIds": [
+                "n-1e56139f324dfe",
+                "n-414f2f64b41fed",
+                "n-9b7502fc9c21f4",
+                "n-e7861c7cb8b414",
+                "n-79d41e1b6ea183"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r2-f2",
+              "label": "Arms and the China truce",
+              "text": "iefimerida and Die Welt quote Trump saying Turkey will hand over its S-400s and that F-35s are agreed; Hürriyet had listed the F-35, the S-400 and the US sanctions law as the agenda, and Lenta reports Indonesia answering rumours that it would buy S-400s from Turkey. Masrawy reports a Saudi-US fighter jet deal. The Straits Times and ANSA say Trump plans to extend the trade truce with China, while Beijing's foreign ministry says it will release details 'at an appropriate time'.",
+              "articleIds": [
+                "n-8bdb4129034612",
+                "n-dc7db2065bf5bd",
+                "n-c6b54592720141",
+                "n-ba88c555b694e5",
+                "n-67f1566f22d8bb",
+                "n-7ffb03cc68d760",
+                "n-221efe9e62c9eb",
+                "n-1b02e90aa43102"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r3",
+          "kind": "interpretation",
+          "label": "One counterpart for every deal",
+          "fragments": [
+            {
+              "id": "a-r3-f1",
+              "label": "The host sets the terms",
+              "text": "Asahi describes the summit as held at Trump's resort with Trump asserting himself as its star, Youm7 shows Sisi at his Mar-a-Lago reception, and storm.mg reports him praising TSMC's Arizona plant while defending tariffs. In each joined event the other party's access to US goods, markets or weapons was settled with the president and announced by him. The written instrument came second, was read differently by the partner, or, for Nvidia, was overridden.",
+              "articleIds": [
+                "n-f465bd8c606611",
+                "n-984e354373a774",
+                "n-d1b2deeb4edddc"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r3-f2",
+              "label": "Who is exposed",
+              "text": "Those exposed are those holding paper: a firm with a licence, a government with a signed statement, an Indonesian ministry asked about weapons that may change owner. A permit from an agency used to be the thing a company planned around. In these headlines it marks only where bargaining with the White House begins.",
+              "articleIds": [
+                "n-689073f38a4527",
+                "n-e7861c7cb8b414",
+                "n-ba88c555b694e5"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-r4-f1",
+              "label": "Different machinery",
+              "text": "These events part at the point of decision. The Nvidia halt may be the company's own compliance call, which is how bdnews24 frames it; the India and Vietnam texts were negotiated by trade officials over months; the S-400 question has been a NATO and sanctions matter since 2019 and any F-35 sale needs Congress. Summits have always produced sideline deals announced by the host, as the Osaka G20 produced a Trump-Xi truce in June 2019.",
+              "articleIds": [
+                "n-689073f38a4527",
+                "n-c6b54592720141"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-r4-f2",
+              "label": "The view from Taipei",
+              "text": "Most of the Nvidia reporting comes from Taiwanese outlets with a stake in the chip trade and a habit of political readings. One ETtoday report carries the intervention claim, and no US agency is quoted. If the halt proves to be Nvidia's own caution, the join loses its clearest case and becomes a list of ordinary summit deals.",
+              "articleIds": [
+                "n-3ba948efaec3e0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "EXPORT CONTROLS / CHIPS / TARIFFS",
+          "text": "The rules the Nvidia halt sits inside were written in this decade. On 7 October 2022 the US Commerce Department barred exports of the most advanced AI chips to China, and Nvidia answered with slower chips made for that market, the A800 and H800 and then the H20. Each tightening, in October 2023 and April 2025, was followed by a new China-only part. In August 2025 the administration let H20 sales resume in return for 15 per cent of the revenue, an arrangement made between the White House and the company rather than set out in a regulation. Tariffs took the same route: the April 2025 tariffs were imposed by executive order, and the one-year truce Trump and Xi agreed at Busan in October 2025 is the one The Straits Times and ANSA now report nearing expiry. The launch of ChatGPT in November 2022 made the chips worth the fight. By these headlines, both the permission and the halt now run through the same office.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "STATE CAPITALISM / SANCTIONS / SUPPLY CHAINS",
+          "text": "After 2008 China became the second economy, in 2010, and its Made in China 2025 plan of 2015 named chips as a goal. The crisis also left manufacturing concentrated where it was cheapest, which for leading chips meant TSMC in Taiwan; the Arizona plant Trump praised at the G20 is the attempt to bring some of it back. The precedent that matters most here is ZTE. In April 2018 the Commerce Department cut the Chinese firm off from US parts; in May Trump wrote that he was working with Xi to get it back into business, and by June a fine of about $1 billion had replaced the ban. Huawei was added to the Entity List in May 2019 and was not reprieved. The two cases showed that a company's access to US technology could be granted or withdrawn as part of a leaders' bargain, which is how the storm.mg columnists in Taipei now read the Nvidia halt.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "WTO / RULES / ALLIANCES",
+          "text": "The years after 1989 built the opposite expectation: that access to markets would be set by treaties and judged by panels. The World Trade Organization opened in 1995 with a binding dispute system, the US granted China permanent normal trade relations in 2000, and China joined the WTO on 11 December 2001. Export controls were made multilateral in the Wassenaar Arrangement of 1996, which replaced the Cold War CoCom list. Turkey's place in the Western arms market rested on NATO membership and on a partner's share in building the F-35. That system weakened before this decade began: the WTO's Appellate Body stopped working in December 2019 when the US blocked appointments, and Turkey took delivery of the S-400 in July 2019 and was removed from the F-35 programme that month. The Hindu's report that India calls its signed text a statement on negotiations for an interim deal shows the distance between that treaty culture and the present one.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "OIL / PROTECTION / CONGRESS",
+          "text": "The order of 1945 had two habits that these headlines combine. One was written: the GATT of 1947 and, for arms, the Arms Export Control Act of 1976, which gives Congress a period to object to large foreign sales. The other was personal. On 14 February 1945 Roosevelt and Ibn Saud agreed protection for oil aboard a cruiser in the Great Bitter Lake, and the bargain was never written down. Saudi Arabia's fighter jet deal, reported by Masrawy, belongs to that second line. After Suez in 1956 governments in the region learned that the outside power underwriting them could change its mind, and that the surest relations were with whoever held office in Washington. What has changed is that the personal habit, once kept for oil and arms, now covers a listed company's chip sales and the tariff schedules of India and Vietnam, while Congress, by ETtoday's report, is left asking for an insider-trading probe.",
+          "trajectoryIds": [
+            "quincy-1945",
+            "suez-1956"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-96b104126da719",
+        "n-6b35b301d8ece3",
+        "n-9c0efcac93b5c4",
+        "n-689073f38a4527",
+        "n-3ba948efaec3e0",
+        "n-c833844401d96a",
+        "n-2ce4f9dc7f4b23",
+        "n-1e56139f324dfe",
+        "n-414f2f64b41fed",
+        "n-9b7502fc9c21f4",
+        "n-e7861c7cb8b414",
+        "n-79d41e1b6ea183",
+        "n-8bdb4129034612",
+        "n-dc7db2065bf5bd",
+        "n-c6b54592720141",
+        "n-ba88c555b694e5",
+        "n-67f1566f22d8bb",
+        "n-7ffb03cc68d760",
+        "n-221efe9e62c9eb",
+        "n-1b02e90aa43102",
+        "n-f465bd8c606611",
+        "n-984e354373a774",
+        "n-d1b2deeb4edddc"
+      ]
+    },
+    {
+      "id": "borrowing-follows-the-dollar",
+      "line": "Fuel is getting cheaper, yet borrowing outside the US is getting dearer, because central banks there now move with the dollar.",
+      "kicker": "CURRENCIES / MONETARY POLICY / DEBTORS",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Bank Indonesia raises its policy rate or announces currency intervention, naming the dollar or the Federal Reserve.",
+          "by": "2026-12-31",
+          "because": "If the dollar rather than local prices now sets rates, the central bank whose currency fell furthest in these headlines should act next and say why.",
+          "id": "20261215T073913-borrowing-follows-the-dollar-1"
+        },
+        {
+          "what": "Japan's finance ministry intervenes to support the yen, or warns that it may, after the Bank of Japan's rise to 1.5 per cent.",
+          "by": "2027-01-08",
+          "because": "The join says rate rises abroad are chasing the dollar; if a rise does not hold the yen, the government must act on the currency directly.",
+          "id": "20261215T073913-borrowing-follows-the-dollar-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the taper tantrum of 2013. After Ben Bernanke hinted in May that the Fed would slow its bond buying, the rupiah and rupee fell, Bank Indonesia raised its rate from 5.75 to 7.5 per cent by November and the Reserve Bank of India raised rates in September and October, though prices at home had not changed. Then oil was near $100 and rising rates were confined to emerging markets. Now oil is falling, and Japan and Britain are raising too.",
+        "paths": [
+          {
+            "name": "Asian central banks keep defending",
+            "weight": "favoured",
+            "text": "Through January, Indonesia and possibly India and the Philippines raise rates or spend reserves to slow their currencies' fall, and the Bank of England raises to 4.25 per cent. Floating-rate borrowers in India, Japan and Britain pay more from the first quarter of 2027. This is favoured because the rupiah and yen headlines tie the pressure to the dollar and the Fed, and in 2013 defenders moved within weeks.",
+            "sign": "A central bank in Asia raises its rate and names currency stability as the reason."
+          },
+          {
+            "name": "The Fed turns and pressure eases",
+            "weight": "possible",
+            "text": "If US data weaken, the Federal Reserve signals cuts early in 2027, the dollar falls back, and the Bank of England and the Bank of Japan pause. This is possible because Newspim already reports Treasury yields falling, which would let the dollar fall once the demand for safety fades.",
+            "sign": "The dollar falls for a week after a Federal Reserve official speaks of rate cuts."
+          },
+          {
+            "name": "Oil sets rates again",
+            "weight": "unlikely",
+            "text": "A new Gulf disruption, such as a Houthi strike on Saudi oil, sends crude back up, and inflation rather than the dollar becomes the reason for rate rises. This is unlikely in the coming months because the oil market reports in these headlines point to oversupply and rising hopes of peace.",
+            "sign": "Brent rises more than ten per cent in a week after an attack on a Gulf facility."
+          }
+        ],
+        "decade": "If the dollar keeps setting the price of money abroad, central banks outside the US will raise rates to hold their currencies even when prices are calm, and people with floating-rate loans will carry the cost."
+      },
+      "continues": "household-loans-after-rate-peak",
+      "change": "The previous edition read rates as at their peak and followed money from borrowers to savers. Today's headlines show rates still rising, with the Bank of Japan at 1.5 per cent, a Bank of England rise to 4.25 per cent expected and higher lending rates at State Bank of India. The cause now in view is a dollar near a 21-month high, while oil falls.",
+      "claim": "The rupiah fell to 18,438 per dollar on expectations of an aggressive Federal Reserve, the dollar neared a 21-month high, the Bank of Japan's rise to 1.5 per cent has not stopped the yen weakening, the Bank of England is expected to raise to 4.25 per cent and State Bank of India has raised its lending rates, while oil fell on fears of oversupply. In 2022 rates rose with fuel prices; here they rise as fuel gets cheaper, and the common factor is the dollar. A falling currency makes imports dearer, so central banks outside the US raise rates to hold it, and households with floating loans pay for a pressure their own governments did not create.",
+      "events": [
+        {
+          "label": "Fed seen aggressive, dollar near high",
+          "articleIds": [
+            "n-9b8e91b8b6a01c",
+            "n-270b52b220e15d"
+          ]
+        },
+        {
+          "label": "Bank of Japan rise as yen weakens",
+          "articleIds": [
+            "n-5dd7566a861eee"
+          ]
+        },
+        {
+          "label": "Bank of England expected to raise",
+          "articleIds": [
+            "n-65fda676491b3e"
+          ]
+        },
+        {
+          "label": "State Bank of India raises lending rates",
+          "articleIds": [
+            "n-524604d8e58e9b"
+          ]
+        },
+        {
+          "label": "Oil falls on oversupply fears",
+          "articleIds": [
+            "n-e4dd81e9c5d783",
+            "n-ab1f06ad1f21c6"
+          ]
+        },
+        {
+          "label": "Brazilian and Taiwanese markets fall",
+          "articleIds": [
+            "n-150c2fd2aaa60e",
+            "n-b1094d67102ac7"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-r1",
+          "kind": "observation",
+          "label": "Borrowing costs rising",
+          "fragments": [
+            {
+              "id": "b-r1-f1",
+              "label": "Central banks and a lender",
+              "text": "Nikkan Gendai says a Bank of Japan rise from 1.25 to 1.5 per cent is priced in but the yen keeps weakening, and that price rises will hit households from the new year. This is Oxfordshire reports the Bank of England expected to raise to 4.25 per cent. The Economic Times reports State Bank of India raising its EBLR, RLLR and MCLR rates, which means higher monthly instalments.",
+              "articleIds": [
+                "n-5dd7566a861eee",
+                "n-65fda676491b3e",
+                "n-524604d8e58e9b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-r1-f2",
+              "label": "Currencies against the dollar",
+              "text": "Liputan6 ties the rupiah's fall to 18,438 per dollar to expectations of an aggressive Federal Reserve. Newspim reports the dollar near a 21-month high as investors seek safety, and reports Brazil's shares and real falling. United Daily News reports Taiwan's index down 926 points as funds sell.",
+              "articleIds": [
+                "n-9b8e91b8b6a01c",
+                "n-270b52b220e15d",
+                "n-150c2fd2aaa60e",
+                "n-b1094d67102ac7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r2",
+          "kind": "observation",
+          "label": "Oil going the other way",
+          "fragments": [
+            {
+              "id": "b-r2-f1",
+              "label": "Cheaper crude",
+              "text": "Al-Anbaa reports oil prices falling on fears of oversupply, and Leadership in Nigeria reports the International Energy Agency seeing a mixed outlook as hopes for peace in the Middle East rise. In 2022 rates and fuel prices rose together; in these headlines they move apart.",
+              "articleIds": [
+                "n-e4dd81e9c5d783",
+                "n-ab1f06ad1f21c6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r3",
+          "kind": "interpretation",
+          "label": "The dollar as common cause",
+          "fragments": [
+            {
+              "id": "b-r3-f1",
+              "label": "Why rates rise as oil falls",
+              "text": "The joined events share one input, a strong dollar. A falling currency raises the price of everything imported, so a central bank facing one raises rates even when fuel is getting cheaper; the Japanese report makes that link when it ties the yen to household prices. The rupiah headline names the Fed outright.",
+              "articleIds": [
+                "n-5dd7566a861eee",
+                "n-9b8e91b8b6a01c",
+                "n-270b52b220e15d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-r3-f2",
+              "label": "Who pays",
+              "text": "The cost arrives fastest where loans float. Indian home loans have been tied to external benchmarks since 2019, so SBI's change reaches instalments directly, and most Japanese mortgages carry variable rates. Savers gain, as the previous edition found, but the pressure now comes from abroad, and a household's own government can do little to lower it.",
+              "articleIds": [
+                "n-524604d8e58e9b",
+                "n-5dd7566a861eee"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-r4-f1",
+              "label": "Domestic reasons",
+              "text": "Each rate move has a home cause the join leaves out. The Bank of Japan has been leaving near-zero rates since 2024, the Bank of England faces its own inflation, and SBI prices loans off its deposit costs. In the same collection Bangladesh's central bank eased lending limits for state banks and Norway's power price reached a four-year high, so neither tighter money nor cheaper energy is universal.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-r4-f2",
+              "label": "Safety, not rates",
+              "text": "Newspim says Treasury yields fell while the dollar rose, which points to investors buying dollars for safety rather than to higher US rates. If the dollar's strength comes from fear about the wars, it can reverse quickly, and these rate moves would then look like local choices that fell in the same week. A currency, a bank's loan pricing and an expected central bank decision are different kinds of event.",
+              "articleIds": [
+                "n-270b52b220e15d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INFLATION / RATE CYCLES / FLOATING LOANS",
+          "text": "The pandemic and the war in Ukraine produced the first general inflation in forty years, and the rate rises that answered it. The Federal Reserve took its rate from near zero in March 2022 to 5.25-5.5 per cent by July 2023. India's central bank raised its repo rate from 4 to 6.5 per cent between May 2022 and February 2023, and because Indian home loans have been tied to external benchmarks since October 2019, borrowers' instalments rose within months; SBI's new rise, reported by The Economic Times, passes through the same way. Japan stayed out. The yen fell past 150 to the dollar in October 2022 and the finance ministry spent heavily to support it, and the Bank of Japan ended negative rates only in March 2024. That cycle was driven by prices, with oil above $100 in 2022. By these headlines the present rises continue while oil falls, which is why the currency now carries more of the explanation.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "DOLLAR / SWAP LINES / EMERGING MARKETS",
+          "text": "Adam Tooze's account of 2008 shows a crisis in American mortgages becoming a worldwide shortage of dollars, eased only when the Federal Reserve lent dollars to foreign central banks through swap lines. The dollar's place grew in a crisis that began in the US. In May 2013 Ben Bernanke's hint at slowing bond purchases set off the taper tantrum: the rupiah, rupee and real fell, and Bank Indonesia and the Reserve Bank of India raised rates to defend them, though prices at home had not changed. Analysts named Brazil, India, Indonesia, Turkey and South Africa the fragile five. Three appear in today's headlines: liputan6 links the rupiah's fall to 18,438 directly to an aggressive Fed, Newspim reports the real retreating, and State Bank of India raises its lending rates. The pattern of 2013, rates abroad following a signal from Washington, is the one these headlines repeat.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "ASIAN CRISIS / RESERVES / ZERO RATES",
+          "text": "In July 1997 Thailand let the baht float and the crisis spread through Asia. The rupiah went from about 2,400 to the dollar to beyond 16,000 by mid-1998, the IMF lent on condition of high rates and budget cuts, and in May 1998 Suharto resigned after thirty-one years. The governments that came through drew one conclusion: hold enough dollars never to need the IMF again. Asian reserves grew for two decades, and Indonesia's central bank has treated the rupiah's level as its first concern since. Japan drew a different lesson from its own collapse after 1990: the Bank of Japan cut rates to zero by 1999 and kept them near there for a generation. Nikkan Gendai's report that a rise to 1.5 per cent has not stopped the yen falling is the end of that long experiment meeting the dollar. A rupiah at 18,438, as liputan6 reports, is weaker in nominal terms than at the worst of 1998.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "BRETTON WOODS / VOLCKER / DEBT",
+          "text": "The order of 1945 made the dollar the currency others were priced against: under the Bretton Woods agreement of 1944 currencies were pegged to the dollar and the dollar to gold. When Nixon closed the gold window on 15 August 1971 the peg went but the dollar's place did not. The 1970s then showed rates following oil: the Arab embargo of October 1973 quadrupled the price and inflation followed. The order reversed at the end of the decade. Paul Volcker took the Federal Reserve's rate close to 20 per cent in 1980 and 1981, the dollar rose, and in August 1982 Mexico could not pay its dollar debts; Brazil and much of Latin America followed into a lost decade. Since then the sharpest danger to borrowers outside the US has come from the Fed rather than from fuel. The Lebanese and Nigerian reports of falling oil beside the Korean report of a dollar near its 21-month high fit the 1980s pattern more than the 1973 one.",
+          "trajectoryIds": [
+            "oil-embargo-1973"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-5dd7566a861eee",
+        "n-65fda676491b3e",
+        "n-524604d8e58e9b",
+        "n-9b8e91b8b6a01c",
+        "n-270b52b220e15d",
+        "n-150c2fd2aaa60e",
+        "n-b1094d67102ac7",
+        "n-e4dd81e9c5d783",
+        "n-ab1f06ad1f21c6"
+      ]
+    },
+    {
+      "id": "breach-losses-reach-shelves",
+      "line": "Attacks on company systems now leave shelves empty, yet the remedy offered is still one each customer or household must arrange.",
+      "kicker": "SHARED SYSTEMS / LIABILITY / SELF-RELIANCE",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A retailer, food supplier or logistics firm outside Australia reports empty shelves or halted deliveries after a cyberattack.",
+          "by": "2027-01-12",
+          "because": "If attacks on shared systems now produce physical shortages as a recurring pattern rather than one firm's bad luck, a second case should appear within weeks.",
+          "id": "20261215T073913-breach-losses-reach-shelves-1"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Britain in April and May 2025, when attacks on Marks & Spencer and the Co-op stopped online orders and left some shelves empty; M&S put the cost at about £300 million, relied partly on insurance, and no customer or supplier was compensated by the state. Colonial Pipeline in May 2021 showed the same shape with petrol. The present differs because Australia already counts food and grocery as critical infrastructure under a 2021 law, so its government has powers to require more of the firm if it chooses.",
+        "paths": [
+          {
+            "name": "Firms recover, others absorb",
+            "weight": "favoured",
+            "text": "Woolworths restores deliveries within days or weeks, suppliers lose the sales of the outage, and customers of breached firms elsewhere receive notices and advice. No government compensates or penalises in the coming months. This is favoured because every case in these headlines ends in advice, private purchases or a change of personnel, not redress.",
+            "sign": "Woolworths declares the outage over and gives a cost figure with no compensation for suppliers."
+          },
+          {
+            "name": "Food retail given duties",
+            "weight": "possible",
+            "text": "Australia's government uses its critical infrastructure powers early in 2027 to demand a report and new standards from supermarkets, and another government follows with rules for food logistics. This is possible because an empty shelf is visible to voters in a way a leaked record is not.",
+            "sign": "An Australian minister orders a review of supermarket cyber security under critical infrastructure law."
+          },
+          {
+            "name": "Attackers caught, losses recovered",
+            "weight": "unlikely",
+            "text": "Police in several countries trace the Woolworths attackers and recover funds. This is unlikely because joint operations, like the one Singapore's police joined, so far produce single arrests.",
+            "sign": "Police announce arrests linked to the Woolworths attack."
+          }
+        ],
+        "decade": "As more food, power and payments run through a few software systems, attacks will cause more physical shortages, and the argument will move from advising customers towards duties on the firms that run them."
+      },
+      "continues": "",
+      "change": "On 12 December the narrative found governments auditing their own systems while breached firms' customers were told to guard themselves. Since then an attack has reached physical goods, emptying Woolworths shelves in Australia, and a Japanese firm's president has left over a leak. Canadians are again given advice rather than redress.",
+      "claim": "A hack left Woolworths shelves empty in Australia as suppliers lost products, the Japanese car-park operator Park24 changed its president after drivers' licence images leaked, Canadians were given a guide to protecting their money as breaches spread, and the Norwegian retailer Kondomeriet was breached, while Dutch households bought home batteries after a power cut and Meta apologised for an outage. In nearly every case the practical remedy falls to customers, suppliers or households, and only in Japan did anyone at the top of the firm leave. An attack on one firm's computers now produces a shortage of goods, but the way the loss is shared has not changed since breaches meant leaked passwords.",
+      "events": [
+        {
+          "label": "Woolworths hack empties shelves",
+          "articleIds": [
+            "n-8453ddb7f60a5a",
+            "n-a53857619e219e"
+          ]
+        },
+        {
+          "label": "Park24 president replaced after licence leak",
+          "articleIds": [
+            "n-b396dce4e0313b"
+          ]
+        },
+        {
+          "label": "Retail data breaches in Canada and Norway",
+          "articleIds": [
+            "n-12c77c1ef6ff88",
+            "n-c97e76cbee8747"
+          ]
+        },
+        {
+          "label": "Outages send households to own backup",
+          "articleIds": [
+            "n-8af19c51d2caa2",
+            "n-cfdddc095596e3",
+            "n-d3be9d5aac5440"
+          ]
+        },
+        {
+          "label": "Police operations against ransomware and fraud",
+          "articleIds": [
+            "n-db37c7304f3eea",
+            "n-2f6b979d0536ca",
+            "n-d9b989480495c4"
+          ]
+        },
+        {
+          "label": "Firms rate suppliers' exposure to attack",
+          "articleIds": [
+            "n-03f7d7bec3cf3f"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-r1",
+          "kind": "observation",
+          "label": "An attack that reached goods",
+          "fragments": [
+            {
+              "id": "c-r1-f1",
+              "label": "Empty shelves in Australia",
+              "text": "The Sydney Morning Herald reports that a hack has left shelves empty at Woolworths, and ABC Australia that the chain warns of a 'difficult few days' as suppliers lose products. This is a computer attack whose effect is a shortage in shops, not a leak of records.",
+              "articleIds": [
+                "n-8453ddb7f60a5a",
+                "n-a53857619e219e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-r1-f2",
+              "label": "Leaks in Japan, Canada and Norway",
+              "text": "47NEWS reports that Park24, whose driver's licence images leaked, is changing its president. The Niagara Falls Review asks 'Is your money safe?' and tells readers what to do as breaches spread across Canada. NRK reports the Norwegian retailer Kondomeriet hit by a breach.",
+              "articleIds": [
+                "n-b396dce4e0313b",
+                "n-12c77c1ef6ff88",
+                "n-c97e76cbee8747"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r2",
+          "kind": "observation",
+          "label": "Outages and the police response",
+          "fragments": [
+            {
+              "id": "c-r2-f1",
+              "label": "Households buy their own backup",
+              "text": "NOS reports Dutch households buying home batteries after a power cut, one saying 'you don't want to be surprised at night'. NZ Herald and the Katherine Times report Meta apologising for an outage that disrupted thousands of users.",
+              "articleIds": [
+                "n-8af19c51d2caa2",
+                "n-cfdddc095596e3",
+                "n-d3be9d5aac5440"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-r2-f2",
+              "label": "Policing case by case",
+              "text": "The Straits Times reports Singapore police joining an international operation against a ransomware group, with one arrest abroad, and NOS reports a crypto fraud network with 2,600 European victims taken apart in Cyprus. The Tribune says Haryana leads Indian states in recovering money from cyber fraud. Corriere reports a Bologna start-up selling ratings of firms' and their suppliers' exposure to attack.",
+              "articleIds": [
+                "n-db37c7304f3eea",
+                "n-2f6b979d0536ca",
+                "n-d9b989480495c4",
+                "n-03f7d7bec3cf3f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r3",
+          "kind": "interpretation",
+          "label": "Who is left to cope",
+          "fragments": [
+            {
+              "id": "c-r3-f1",
+              "label": "The remedy is private",
+              "text": "In these cases the response to a failed system that many depend on is arranged by those outside the firm. Shoppers wait and suppliers lose stock, Canadians are given a checklist, Dutch households buy batteries, and firms pay for ratings of their suppliers. Only Park24's change of president puts any cost on a firm's leadership, and the police operations reach individuals rather than the losses.",
+              "articleIds": [
+                "n-a53857619e219e",
+                "n-12c77c1ef6ff88",
+                "n-8af19c51d2caa2",
+                "n-b396dce4e0313b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-r3-f2",
+              "label": "What is new",
+              "text": "Breaches handled by notices are old. What Woolworths adds is an attack that produces a shortage of food in a rich country, the kind of loss postwar governments treated as theirs to prevent. The sharing of that loss has not yet changed to match.",
+              "articleIds": [
+                "n-8453ddb7f60a5a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-r4-f1",
+              "label": "Unlike failures",
+              "text": "These events do not share a cause. Woolworths is an attack on one retailer, Park24 a theft of images, the Meta outage a fault the company says it has explained, and the Dutch power cut a grid failure. The police operations in Singapore, Cyprus and Haryana are public action, which cuts against the claim that the state leaves the loss to others.",
+              "articleIds": [
+                "n-cfdddc095596e3",
+                "n-db37c7304f3eea"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-r4-f2",
+              "label": "One shortage, one day",
+              "text": "Woolworths is the only case of empty shelves, reported only by Australian outlets, and the collection leans on English-language business news. Fines and compensation usually come months after a breach, so one day's headlines cannot show that none will follow.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "RANSOMWARE / CRITICAL INFRASTRUCTURE / PRIVACY LAW",
+          "text": "In May 2021 a ransomware attack shut the Colonial Pipeline and left petrol stations in the US south-east dry; the company paid $4.4 million. Weeks later the meat processor JBS paid $11 million after its plants stopped in the US and Australia. Australia had its own lesson in 2022, when breaches at Optus in September and Medibank in October exposed the records of millions, and parliament raised the maximum privacy penalty to A$50 million that December. The Security of Critical Infrastructure Act had already been extended in 2021 to cover food and grocery, so the Woolworths hack, by these headlines leaving shelves empty, falls inside a regime written for this case. In Britain in April and May 2025 attacks on Marks & Spencer and the Co-op stopped online orders and emptied some shelves. In each case the fines and the insurance claims were the firm's business, while the empty shelf and the lost sale were left with customers and suppliers.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / CLOUD / PERSONAL DATA",
+          "text": "After 2008 the cheapest place for a company's computing became someone else's data centre, and the cheapest way to run a supermarket or a car park became one software system for every branch. Park24, whose leaked driver's licence images cost its president his post by 47NEWS's report, is a car-park company that became a holder of identity data when payment and registration moved onto apps. Shoshana Zuboff called the model that grew from this surveillance capitalism: firms collect more personal data than their service needs because the data has value of its own. The bill for holding it arrived as breaches. Equifax lost the records of about 147 million people in 2017 and settled in 2019 for up to $700 million, much of it credit monitoring that customers had to claim themselves. Europe's GDPR of 2018 required notice within 72 hours. The Niagara Falls Review's guide telling Canadians what to do is the form that settlement still takes.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / RETAIL LOGISTICS / POLICING",
+          "text": "The commercial internet opened in the early 1990s and was given a market price when Netscape went public in August 1995. Retail changed with it: chains replaced stock in back rooms with data flowing from tills to warehouses to suppliers, so that a shelf is refilled because a computer orders it. The design is efficient while the computer works and leaves little to fall back on when it does not; Woolworths' warning, reported by ABC Australia, that suppliers are losing products shows that design under attack. Policing moved more slowly. The Council of Europe's Budapest Convention on cybercrime of 2001 set terms for countries to cooperate, but arrests across borders stayed rare. The Straits Times' report of a single arrest abroad after a joint operation against a ransomware group, and NOS's account of a fraud network in Cyprus with 2,600 victims across Europe, show that cooperation still working at the scale of individuals.",
+          "trajectoryIds": [
+            "netscape-1995"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "SOCIAL INSURANCE / PUBLIC UTILITIES / RISK",
+          "text": "The postwar settlement pooled risks households could not carry alone. Britain nationalised electricity in 1948, and in the Netherlands power was supplied by municipal and provincial companies, so a cut was a public failure with a public remedy. Social insurance did the same for illness and lost work. Ulrich Beck argued in 1986 that modern societies produce risks no one can insure and then argue over who should bear them. The Dutch demand for home batteries after an outage, reported by NOS, is a household buying for itself the security the grid was built to supply. David Edgerton's point that most of what matters in technology is the upkeep of old systems applies here: the supermarket, the car park and the power network are old services now run through software few of their users can see. The question in these headlines is the postwar one, who pools the risk, answered this time by each household.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "risk-society",
+            "shock-of-the-old"
+          ]
+        }
+      ],
+      "resumes": "20261212T081253/breach-costs-left-with-customers",
+      "builds": "",
+      "articleIds": [
+        "n-8453ddb7f60a5a",
+        "n-a53857619e219e",
+        "n-b396dce4e0313b",
+        "n-12c77c1ef6ff88",
+        "n-c97e76cbee8747",
+        "n-8af19c51d2caa2",
+        "n-cfdddc095596e3",
+        "n-d3be9d5aac5440",
+        "n-db37c7304f3eea",
+        "n-2f6b979d0536ca",
+        "n-d9b989480495c4",
+        "n-03f7d7bec3cf3f"
+      ]
+    },
+    {
+      "id": "removal-votes-against-top-officials",
+      "line": "Six days of removal votes and inquiries show that tenure now protects judges and leaders only while their own side holds the majority.",
+      "kicker": "IMPEACHMENT / ALTERNATION / INDEPENDENCE",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Netanyahu or Likud announces a boycott of, or a court petition against, Israel's 7 October inquiry commission.",
+          "by": "2027-01-05",
+          "because": "If these procedures are now the first business of a new majority, the side they target will treat them as partisan and refuse them, as Korea's conservatives already have.",
+          "id": "20261215T073913-removal-votes-against-top-officials-1"
+        },
+        {
+          "what": "A parliament outside Korea, Israel, Peru and the Philippines opens an impeachment, censure or removal vote against a judge.",
+          "by": "2027-01-12",
+          "because": "The join is a shape repeating across unrelated countries; if it holds, a fifth country should produce a case within weeks.",
+          "id": "20261215T073913-removal-votes-against-top-officials-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Poland. The Law and Justice government replaced constitutional tribunal judges from late 2015, and after Donald Tusk's coalition took office in December 2023 it moved against officials appointed under its predecessor, replacing public media managers and the national prosecutor and setting up inquiries into the Pegasus spyware and the 2020 postal election. Each side called the other's measures unconstitutional, and the courts themselves split. The present differs because Korea has gone further, to a formal impeachment of the chief justice, and because the pattern appears in four countries at once.",
+        "paths": [
+          {
+            "name": "Procedures run, read by side",
+            "weight": "favoured",
+            "text": "Korea's Constitutional Court hears Cho's case into the spring of 2027, Israel's commission starts work with Likud refusing to accept it, and Peru's Congress keeps censuring officials before the 2028 election. Each outcome is accepted by the side that started it and rejected by the other. This is favoured because in every joined case the target's allies already describe the procedure as an attack on independence or legitimacy.",
+            "sign": "Likud or the People Power Party announces a boycott of the inquiry or the impeachment hearings."
+          },
+          {
+            "name": "The court throws it out",
+            "weight": "possible",
+            "text": "Korea's Constitutional Court rejects the impeachment, as it rejected the case against acting president Han Duck-soo in March 2025, and the episode becomes a warning against removing judges over disputes. This is possible because the court has shown it will not simply follow the Assembly's majority.",
+            "sign": "Korea's Constitutional Court dismisses the impeachment of Chief Justice Cho Hee-dae."
+          },
+          {
+            "name": "Rules on removal agreed",
+            "weight": "unlikely",
+            "text": "Parties in Korea or Peru agree higher thresholds or narrower grounds for removing judges and officials. This is unlikely because the majority now using the power gains from keeping it.",
+            "sign": "A cross-party bill to raise the threshold for impeaching judges is tabled."
+          }
+        ],
+        "decade": "Over ten years, if each new majority removes or investigates the last one's office holders, courts and commissions will in effect be staffed for the term of a parliament, and their rulings read as acts of a party."
+      },
+      "continues": "",
+      "change": "On 4 December parliaments had turned removal powers on judges and a prize jury. Since then Korea's National Assembly impeached Chief Justice Cho Hee-dae on 10 December and the Constitutional Court opened his trial on 14 December, Peru's Congress censured Espá and the Philippine Senate prepared an impeachment court on 12 December. Today Israel's new government has set up an inquiry aimed at its predecessor.",
+      "claim": "Since 10 December South Korea's Constitutional Court has opened the first impeachment trial of a chief justice, Peru's Congress has censured Espá, the Philippine Senate has readied an impeachment court, and Israel's new government under Eisenkot has created a national inquiry into 7 October aimed at Netanyahu's responsibility. In each a majority in parliament or government has turned a formal procedure of accountability on an office holder tied to the other side, and the target's defenders call it an attack on independence or legitimacy. One at a time these are national stories; across six days and four countries they show removal and inquiry becoming the ordinary first business of a majority rather than a last resort.",
+      "events": [
+        {
+          "label": "Korea's chief justice impeached and tried",
+          "articleIds": [
+            "n-f2d163add63fdd",
+            "n-2bfd2587f5b646",
+            "n-bf80bc30990b0e",
+            "n-83223791a24dc1",
+            "n-a5e7eda55c6115",
+            "n-f8ec9d0478b974"
+          ]
+        },
+        {
+          "label": "Israel's 7 October inquiry targets Netanyahu",
+          "articleIds": [
+            "n-07f370ea6d96ab",
+            "n-ea8e7a66bbfeff",
+            "n-1fbde21bec0544",
+            "n-e8f643775fe7ff"
+          ]
+        },
+        {
+          "label": "Peru's Congress censures Espá",
+          "articleIds": [
+            "n-af89624f2f1df8",
+            "n-bd1ada5434f95a"
+          ]
+        },
+        {
+          "label": "Philippine Senate readies impeachment court",
+          "articleIds": [
+            "n-0d99f4724ad208"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "d-r1",
+          "kind": "observation",
+          "label": "Korea's first chief justice trial",
+          "fragments": [
+            {
+              "id": "d-r1-f1",
+              "label": "Impeachment and trial",
+              "text": "On 10 December Hankyoreh reported Korea's chief justice impeached for the first time, with one side calling it a 'historic sense of duty' and the other naming a 'sinner of history'. Newspim reported Cho Hee-dae suspended as the Constitutional Court began the trial, and Herald Business quoted the People Power Party saying the resolution had 'halted democracy'. On 14 December all nine justices held their first meeting on the case.",
+              "articleIds": [
+                "n-f2d163add63fdd",
+                "n-2bfd2587f5b646",
+                "n-bf80bc30990b0e",
+                "n-83223791a24dc1",
+                "n-a5e7eda55c6115"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-r1-f2",
+              "label": "Campus objection",
+              "text": "Today Herald Business reports statements from Gangwon University campuses that impeaching the chief justice undermines judicial independence and the separation of powers.",
+              "articleIds": [
+                "n-f8ec9d0478b974"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r2",
+          "kind": "observation",
+          "label": "Inquiry, censure and impeachment elsewhere",
+          "fragments": [
+            {
+              "id": "d-r2-f1",
+              "label": "Israel's commission",
+              "text": "Hankyoreh reports that Israel's new government has set up a national inquiry into the 7 October attack aimed at Netanyahu's responsibility, and El Universal reports its approval. France Inter says the commission is meant to 'delegitimise' Netanyahu, and El Colombiano profiles the general who knocked him off his pedestal.",
+              "articleIds": [
+                "n-07f370ea6d96ab",
+                "n-ea8e7a66bbfeff",
+                "n-1fbde21bec0544",
+                "n-e8f643775fe7ff"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-r2-f2",
+              "label": "Peru and the Philippines",
+              "text": "On 12 December El Comercio, carried by deperu, reported Peru's Congress censuring Espá and suspending Pérez Mallqui; today Bethel Noticias says the censure shows Juntos por el Perú lacks a party structure. On 12 December Philstar reported the Philippine Senate ready to secure an impeachment court and its judges.",
+              "articleIds": [
+                "n-af89624f2f1df8",
+                "n-bd1ada5434f95a",
+                "n-0d99f4724ad208"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r3",
+          "kind": "interpretation",
+          "label": "Accountability as first business",
+          "fragments": [
+            {
+              "id": "d-r3-f1",
+              "label": "The same move by a majority",
+              "text": "In each case a majority opens a formal procedure against an office holder tied to the other side: a chief justice appointed under the previous president, a former prime minister, a member of a rival party. The defenders answer in the same terms, independence in Korea and legitimacy in France Inter's reading of Israel. The procedures were built as last resorts and are being used as opening moves.",
+              "articleIds": [
+                "n-bf80bc30990b0e",
+                "n-f8ec9d0478b974",
+                "n-1fbde21bec0544",
+                "n-bd1ada5434f95a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-r3-f2",
+              "label": "What the six days add",
+              "text": "Any one of these is a national story. Seen together from 10 to 15 December, they show that the security of tenure judges and leaders relied on to finish a term now depends on who wins the next vote.",
+              "articleIds": [
+                "n-a5e7eda55c6115",
+                "n-07f370ea6d96ab"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "d-r4-f1",
+              "label": "Accountability is not revenge",
+              "text": "Israel's inquiry answers a demand families have made since 2023 and concerns the worst security failure in the state's history; calling it partisan accepts Netanyahu's own framing. Peru's Congress censures officials routinely, and the Philippine headline does not name a target. The events part sharply: one is a court trial of a sitting judge, one a commission into a war, one a censure that involves no court at all.",
+              "articleIds": [
+                "n-ea8e7a66bbfeff"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-r4-f2",
+              "label": "Old practice, one heavy case",
+              "text": "Korea impeached presidents in 2004, 2016 and 2024, Peru's Congress has removed presidents repeatedly, and Israel has run state commissions since 1974. The new element is narrow, a chief justice. Most of the evidence is Korean outlets reporting one case on several days, which inflates its weight.",
+              "articleIds": [
+                "n-2bfd2587f5b646"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "MARTIAL LAW / WAR / REMOVAL",
+          "text": "In Korea President Yoon Suk Yeol declared martial law on 3 December 2024, was impeached on 14 December and was removed by the Constitutional Court on 4 April 2025; Lee Jae-myung won the election that June. The same court now hears the case against the chief justice, a first that Hankyoreh reported on 10 December 2026. In Israel the Hamas attack of 7 October 2023 was followed by repeated demands from bereaved families for a state commission of inquiry, which Netanyahu's government refused, offering its own panel instead; by these headlines Eisenkot's government has now created one. In Peru Congress removed Pedro Castillo in December 2022 and Dina Boluarte in October 2025. In the Philippines the House impeached Vice-President Sara Duterte in February 2025 and the Supreme Court voided the case that July. In each country the removal procedure has been used more than once in five years, and each use was read by the losing side as partisan.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "POLARISATION / FORBEARANCE / IMPEACHMENT",
+          "text": "Steven Levitsky and Daniel Ziblatt argued in 2018 that democracies depend on forbearance: majorities declining to use every power they legally hold. The decade after 2008 tested that rule with removal powers. Brazil's Congress removed Dilma Rousseff in August 2016 over budget accounting. Korea's National Assembly impeached Park Geun-hye in December 2016 and the Constitutional Court removed her in March 2017. Peru's Congress used its clause on permanent moral incapacity against Pedro Pablo Kuczynski, who resigned in March 2018, and against Martín Vizcarra, removed in November 2020. In those years removal was aimed at presidents. These headlines show it reaching a chief justice in Korea and, in Peru, continuing down to members of Congress, with Bethel Noticias reading the censure of Espá as a sign that Juntos por el Perú lacks a party structure. The People Power Party's complaint on 10 December that the impeachment 'halted democracy' borrows that argument's language.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "how-democracies-die"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "CONSTITUTIONAL COURTS / TRANSITION / TRUTH",
+          "text": "Korea's 1987 constitution created the Constitutional Court, which opened in 1988 with the power to decide impeachments the Assembly passes. The country's first reckoning with a past regime came through ordinary courts: in August 1996 Chun Doo-hwan and Roh Tae-woo were sentenced for the 1979 coup and Gwangju, then pardoned in 1997. South Africa's Truth and Reconciliation Commission, from 1996, offered another route, testimony in exchange for amnesty, and became a model for commissions that judge a past without a trial. Peru took both routes: Alberto Fujimori dissolved Congress in April 1992, the 1993 constitution created the single chamber that now censures officials, and after his fall a truth commission reported in 2003. The Israeli commission on 7 October that El Universal and Hankyoreh report belongs to the commission route; the Korean trial of Cho Hee-dae belongs to the court route. Both were designed after 1989 to settle a past, and are now used soon after a change of government.",
+          "trajectoryIds": [
+            "chun-1996",
+            "trc-1996"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "COMMISSIONS / TRIBUNALS / PARLIAMENTS",
+          "text": "The idea that those who held power answer to a formal body for the failures of the state took its modern form in 1945, when the Nuremberg tribunal tried a regime's leaders. Israel built a domestic version: the Commissions of Inquiry Law of 1968 lets the government order a state commission whose members are chosen by the president of the Supreme Court. The Agranat Commission on the 1973 war was followed by Golda Meir's resignation in April 1974, and the Kahan Commission of 1983 found Ariel Sharon indirectly responsible for Sabra and Shatila, after which he left the defence ministry. Those commissions followed wars, not changes of government. Argentina in 1985 showed a new elected government trying the rulers it replaced in its own courts. France Inter's headline that the 7 October commission is meant to delegitimise Netanyahu sits between those two precedents: an inquiry into a war failure, set up by the government that replaced the man it will examine.",
+          "trajectoryIds": [
+            "nuremberg-1945",
+            "juntas-1985"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261204T085629/removal-powers-contested",
+      "builds": "removal-votes-against-top-officials",
+      "built": {
+        "key": "removal-votes-against-top-officials",
+        "subject": "Parliaments using impeachment and censure against judges, vice-presidents and other office holders",
+        "firstSeen": "2026-12-10",
+        "days": 3
+      },
+      "articleIds": [
+        "n-f2d163add63fdd",
+        "n-2bfd2587f5b646",
+        "n-bf80bc30990b0e",
+        "n-83223791a24dc1",
+        "n-a5e7eda55c6115",
+        "n-f8ec9d0478b974",
+        "n-07f370ea6d96ab",
+        "n-ea8e7a66bbfeff",
+        "n-1fbde21bec0544",
+        "n-e8f643775fe7ff",
+        "n-af89624f2f1df8",
+        "n-bd1ada5434f95a",
+        "n-0d99f4724ad208"
+      ]
+    }
+  ]
+}
