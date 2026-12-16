@@ -1,0 +1,1586 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-16T04:52:56Z",
+  "newsGeneratedAt": "2026-12-16T04:45:03Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-15T07:39:13Z",
+  "usage": {
+    "input": 103424,
+    "output": 83058,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads.",
+    "One or more narratives in this edition were refused by the site's own rules (a tile line that listed its evidence or named a publisher, no stated firmness, no usable expectation or no favoured path ahead) and are not shown; the ids and reasons are kept in this file under 'refused'."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-0332dd820a75ba",
+      "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+      "titleEnglish": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high",
+      "url": "https://www.wsls.com/business/2026/12/15/producer-prices-dropped-01-last-month-on-plunging-energy-prices-but-inflation-remains-high/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-12-15T13:32:08Z",
+      "seenAt": "2026-12-15T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-5c9bfae1b0e537",
+      "title": "Falling gas prices ease inflation risks, but pressures remain: Macklem",
+      "titleEnglish": "Falling gas prices ease inflation risks, but pressures remain: Macklem",
+      "url": "https://www.niagarafallsreview.ca/business/falling-gas-prices-ease-inflation-risks-but-pressures-remain-macklem/article_319cb311-e6f4-53e7-9152-28bddd31b3a6.html",
+      "publisher": "Niagara Falls Review",
+      "publisherDomain": "niagarafallsreview.ca",
+      "publishedAt": "2026-12-16T01:32:00Z",
+      "seenAt": "2026-12-16T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-64f6c6e266e305",
+      "title": "ערב הסעודית מוזילה את מחיר הנפט ומנסה לבלום את האמריקאים",
+      "titleEnglish": "Saudi Arabia cuts oil price and tries to curb the Americans",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567399",
+      "publisher": "גלובס",
+      "publisherDomain": "globes.co.il",
+      "publishedAt": "2026-12-15T12:07:00Z",
+      "seenAt": "2026-12-15T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-d3f67b0f53f1a8",
+      "title": "أحمد موسى: معادلة عجيبة رفعت البترول محليًا رغم إنخفاضه عالميًا | مصراوي",
+      "titleEnglish": "Ahmed Moussa: a strange equation raised domestic petroleum prices despite global declines | Masrawy",
+      "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/15/3094732/-%D8%A3%D8%AD%D9%85%D8%AF-%D9%85%D9%88%D8%B3%D9%89-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D8%B9%D8%AC%D9%8A%D8%A8%D8%A9-",
+      "publisher": "مصراوي.كوم",
+      "publisherDomain": "masrawy.com",
+      "publishedAt": "2026-12-15T22:32:00Z",
+      "seenAt": "2026-12-15T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-17e7d169b7179a",
+      "title": "Cedi depreciation expected to push petrol and LPG prices up despite lower global prices – COMAC - MyJoyOnline",
+      "titleEnglish": "Cedi depreciation expected to push petrol and LPG prices up despite lower global prices – COMAC - MyJoyOnline",
+      "url": "https://www.myjoyonline.com/cedi-depreciation-expected-to-push-petrol-and-lpg-prices-up-despite-lower-global-prices-comac/",
+      "publisher": "MyJoyOnline",
+      "publisherDomain": "myjoyonline.com",
+      "publishedAt": "2026-12-15T17:00:00Z",
+      "seenAt": "2026-12-15T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ghana",
+      "sourceCountryCode": "GH",
+      "sourceRegion": "Africa",
+      "sourceLat": 8,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-f452ca58e33f4a",
+      "title": "Petrol price unchanged at Rs311 per litre, diesel cut to Rs319",
+      "titleEnglish": "Petrol price unchanged at Rs311 per litre, diesel cut to Rs319",
+      "url": "https://www.samaa.tv/2087362245-petrol-price-unchanged-at-rs311-per-litre-diesel-cut-to-rs319-pakistan-news",
+      "publisher": "SAMAA TV",
+      "publisherDomain": "samaa.tv",
+      "publishedAt": "2026-12-15T17:27:04Z",
+      "seenAt": "2026-12-15T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-52f5ca93b6fb7d",
+      "title": "Govt cuts diesel rate by Rs4 per litre, petrol price unchanged",
+      "titleEnglish": "Govt cuts diesel rate by Rs4 per litre, petrol price unchanged",
+      "url": "https://www.dawn.com/news/2051441/govt-cuts-diesel-rate-by-rs4-per-litre-petrol-price-unchanged",
+      "publisher": "Dawn",
+      "publisherDomain": "dawn.com",
+      "publishedAt": "2026-12-15T17:01:29Z",
+      "seenAt": "2026-12-15T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-83c4f6e91a2405",
+      "title": "Senate passes bill making non-payment of petroleum levy criminal offence punishable by 3 years in prison",
+      "titleEnglish": "Senate passes bill making non-payment of petroleum levy criminal offence punishable by 3 years in prison",
+      "url": "https://www.dawn.com/news/2051444/senate-passes-bill-making-non-payment-of-petroleum-levy-criminal-offence-punishable-by-3-years-in-prison",
+      "publisher": "Dawn",
+      "publisherDomain": "dawn.com",
+      "publishedAt": "2026-12-15T17:27:37Z",
+      "seenAt": "2026-12-15T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-f0ffe0ac385cd9",
+      "title": "Fuel subsidy scheme delivers Rs72bn in relief to over 20m people: PM",
+      "titleEnglish": "Fuel subsidy scheme delivers Rs72bn in relief to over 20m people: PM",
+      "url": "https://www.samaa.tv/2087362248-fuel-subsidy-scheme-delivers-rs72bn-in-relief-to-over-20m-people-pm",
+      "publisher": "SAMAA TV",
+      "publisherDomain": "samaa.tv",
+      "publishedAt": "2026-12-15T18:23:31Z",
+      "seenAt": "2026-12-15T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-d60b548ada5bb7",
+      "title": "Sénégal : le FMI pourrait examiner un prêt de 2,2 milliards de dollars le 22 décembre - Le Soleil",
+      "titleEnglish": "Senegal: IMF could review a $2.2 billion loan on December 22 - Le Soleil",
+      "url": "https://lesoleil.sn/actualites/economie/senegal-le-fmi-pourrait-examiner-un-pret-de-22-milliards-de-dollars-le-22-decembre/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-12-15T18:21:29Z",
+      "seenAt": "2026-12-15T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    },
+    {
+      "id": "n-6f994b86232a38",
+      "title": "Somalia seeks IMF programme extension as revenue falls $64m below target - Channel Africa",
+      "titleEnglish": "Somalia seeks IMF programme extension as revenue falls $64m below target - Channel Africa",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/somalia-seeks-imf-programme-extension-as-revenue-falls-64m-below-target/",
+      "publisher": "Channel Africa",
+      "publisherDomain": "channelafrica.co.za",
+      "publishedAt": "2026-12-15T19:32:00Z",
+      "seenAt": "2026-12-15T19:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-d131b9c8b9d277",
+      "title": "Zimbabwe targets March 2027 debt arrears clearance as IMF backs reform progress - Channel Africa",
+      "titleEnglish": "Zimbabwe targets March 2027 debt arrears clearance as IMF backs reform progress - Channel Africa",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/zimbabwe-targets-march-2027-debt-arrears-clearance-as-imf-backs-reform-progress/",
+      "publisher": "Channel Africa",
+      "publisherDomain": "channelafrica.co.za",
+      "publishedAt": "2026-12-15T19:32:00Z",
+      "seenAt": "2026-12-15T19:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-06f2acb45a4bfa",
+      "title": "ABD Başkanı Trump, Çin Devlet Başkanı Şi ile Miami'de görüştü",
+      "titleEnglish": "US President Trump Meets Chinese President Xi in Miami",
+      "url": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-cin-devlet-baskani-si-ile-miamide-gorustu/4160744",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-16T05:50:51Z",
+      "seenAt": "2026-12-16T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-dd727e83d803f8",
+      "title": "[속보] 트럼프 “美, 중국에 더 많은 반도체 수출 용의”",
+      "titleEnglish": "[Breaking] Trump: \"US willing to export more semiconductors to China\"",
+      "url": "https://biz.heraldcorp.com/article/10971315",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-16T04:16:52Z",
+      "seenAt": "2026-12-16T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-f68c4adee97ea4",
+      "title": "[속보] “미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의”",
+      "titleEnglish": "[Breaking] \"US and China agree to cooperate on semiconductors and realize mutual benefit and win-win\"",
+      "url": "https://biz.heraldcorp.com/article/10971320",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-16T04:18:46Z",
+      "seenAt": "2026-12-16T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-375d5d5d4f6ec8",
+      "title": "[속보] 시진핑 “美中, 상호 핵심이익·중대 우려 존중해야”",
+      "titleEnglish": "[Breaking] Xi Jinping: \"US and China should respect each other's core interests and major concerns\"",
+      "url": "https://biz.heraldcorp.com/article/10971322",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-16T04:21:46Z",
+      "seenAt": "2026-12-16T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-c491626422542c",
+      "title": "India agrees to spend $500 billion to buy American products: Trump",
+      "titleEnglish": "India agrees to spend $500 billion to buy American products: Trump",
+      "url": "https://www.thehindu.com/news/international/india-agrees-to-spend-500-billion-to-buy-american-products-says-trump/article71820808.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-16T02:54:30Z",
+      "seenAt": "2026-12-16T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-ca398b6e57da22",
+      "title": "India-US trade deal opens door for auto parts makers; Harley gains, Tesla left out",
+      "titleEnglish": "India-US trade deal opens door for auto parts makers; Harley gains, Tesla left out",
+      "url": "https://www.thehindubusinessline.com/companies/india-us-trade-deal-opens-door-for-auto-parts-makers-harley-gains-tesla-left-out/article71818005.ece",
+      "publisher": "BusinessLine",
+      "publisherDomain": "thehindubusinessline.com",
+      "publishedAt": "2026-12-15T13:15:28Z",
+      "seenAt": "2026-12-15T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-f5501658ffd574",
+      "title": "ATMA hails India-US trade deal, sees fresh momentum for Indian tyre exports",
+      "titleEnglish": "ATMA hails India-US trade deal, sees fresh momentum for Indian tyre exports",
+      "url": "https://www.thehindubusinessline.com/companies/atma-hails-india-us-trade-deal-sees-fresh-momentum-for-indian-tyre-exports/article71818006.ece",
+      "publisher": "BusinessLine",
+      "publisherDomain": "thehindubusinessline.com",
+      "publishedAt": "2026-12-15T13:10:03Z",
+      "seenAt": "2026-12-15T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-477622dca68df0",
+      "title": "‘Completely off track’: Piyush Goyal rebuts Rahul Gandhi’s 5 questions on India-US trade deal - The Tribune",
+      "titleEnglish": "‘Completely off track’: Piyush Goyal rebuts Rahul Gandhi’s 5 questions on India-US trade deal - The Tribune",
+      "url": "https://www.tribuneindia.com/news/india/completely-off-track-piyush-goyal-rebuts-rahul-gandhis-5-questions-on-india-us-trade-deal/",
+      "publisher": "The Tribune",
+      "publisherDomain": "tribuneindia.com",
+      "publishedAt": "2026-12-15T13:03:39Z",
+      "seenAt": "2026-12-15T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-22b155bf15dd50",
+      "title": "Trump: Türkiye F-35'ler için S-400'lerden kurtuldu - BBC News Türkçe",
+      "titleEnglish": "Trump: Türkiye freed itself from S-400s for F-35s - BBC News Türkçe",
+      "url": "https://www.bbc.com/turkce/watch/c3n0l4147qzno",
+      "publisher": "BBC News Türkçe",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-15T11:51:36Z",
+      "seenAt": "2026-12-15T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "tr"
+    },
+    {
+      "id": "n-4050957aac69b0",
+      "title": "بعد سنوات من العقوبات.. مقاتلات \"إف 35\" الأمريكية تقترب من سماء تركيا",
+      "titleEnglish": "After years of sanctions.. US F-35 fighter jets approach Turkey's skies",
+      "url": "https://www.aljazeera.net/news/2026/12/15/%D8%A8%D8%B9%D8%AF-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A7%D8%AA-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%A5%D9%81-35",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-15T20:02:00Z",
+      "seenAt": "2026-12-15T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-bc7e170849e37d",
+      "title": "李대통령, 19일 트럼프와 정상회담…안보는 '핵잠', 경제는 '조선'",
+      "titleEnglish": "President Lee to hold summit with Trump on the 19th; security: nuclear-powered submarines, economy: shipbuilding",
+      "url": "https://www.fnnews.com/news/202612161143548904",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-16T02:54:27Z",
+      "seenAt": "2026-12-16T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-97716037612df3",
+      "title": "[속보] 이 대통령, 19일 마러라고서 트럼프와 정상회담",
+      "titleEnglish": "[Breaking] President Lee to hold summit with Trump at Mar-a-Lago on the 19th",
+      "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292219.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-16T00:42:00Z",
+      "seenAt": "2026-12-16T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-5fc515a67dc60c",
+      "title": "Scott Bessent confirmó la renovación del swap por US$20.000 millones y anunció un viaje a la Argentina",
+      "titleEnglish": "Scott Bessent confirms renewal of the US$20,000 million swap and announces a trip to Argentina",
+      "url": "https://www.minutouno.com/economia/scott-bessent-confirmo-la-renovacion-del-swap-us20000-millones-y-anuncio-un-viaje-la-argentina-n6356314",
+      "publisher": "Minuto Uno",
+      "publisherDomain": "minutouno.com",
+      "publishedAt": "2026-12-16T01:32:00Z",
+      "seenAt": "2026-12-16T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-a8ac567d308aad",
+      "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm kết thúc tốt đẹp chuyến công tác tại Hoa Kỳ",
+      "titleEnglish": "General Secretary and State President To Lam concludes successful working trip to the United States",
+      "url": "https://anninhthudo.vn/tong-bi-thu-chu-tich-nuoc-to-lam-ket-thuc-tot-dep-chuyen-cong-tac-tai-hoa-ky-post680516.antd",
+      "publisher": "Báo Điện tử An ninh Thủ đô",
+      "publisherDomain": "anninhthudo.vn",
+      "publishedAt": "2026-12-16T01:53:48Z",
+      "seenAt": "2026-12-16T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-472e692ca43073",
+      "title": "PM Modi leaves for Brussels after concluding U.S. visit",
+      "titleEnglish": "PM Modi leaves for Brussels after concluding U.S. visit",
+      "url": "https://www.thehindu.com/news/national/pm-modi-leaves-for-brussels-after-concluding-us-visit/article71820797.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-16T02:46:05Z",
+      "seenAt": "2026-12-16T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-2c6a1038130913",
+      "title": "Mexico, Brazil, Canada agree on new trilateral cooperation framework",
+      "titleEnglish": "Mexico, Brazil, Canada agree on new trilateral cooperation framework",
+      "url": "https://english.news.cn/northamerica/20261216/b917c429dc484689b9bf4522dd750a17/c.html",
+      "publisher": "english.news.cn",
+      "publisherDomain": "english.news.cn",
+      "publishedAt": "2026-12-16T04:32:00Z",
+      "seenAt": "2026-12-16T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "en"
+    },
+    {
+      "id": "n-74b6d7e42371fa",
+      "title": "Cumbre del G20: Brasil, Canadá y México arman un frente común ante los desafíos arancelarios de Donald Trump",
+      "titleEnglish": "G20 summit: Brazil, Canada and Mexico form common front against Donald Trump's tariff challenges",
+      "url": "https://www.clarin.com/mundo/cumbre-g20-brasil-canada-mexico-arman-frente-comun-desafios-arancelarios-donald-trump_0_eDva9INWhX.html",
+      "publisher": "Clarín",
+      "publisherDomain": "clarin.com",
+      "publishedAt": "2026-12-15T19:10:48Z",
+      "seenAt": "2026-12-15T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-70045f9710420e",
+      "title": "Canada’s Carney says he won’t make ‘bad deal’ with US",
+      "titleEnglish": "Canada’s Carney says he won’t make ‘bad deal’ with US",
+      "url": "https://www.arabnews.com/world/canadas-carney-says-he-wont-make-bad-deal-with-us-3016602",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-12-15T19:27:12Z",
+      "seenAt": "2026-12-15T19:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-64d8641596fb08",
+      "title": "Lula criticizes Trump for not acknowledging his election victory",
+      "titleEnglish": "Lula criticizes Trump for not acknowledging his election victory",
+      "url": "https://www.arabnews.com/world/lula-criticizes-trump-for-not-acknowledging-his-election-victory-3016645",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-12-16T04:01:11Z",
+      "seenAt": "2026-12-16T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-29e4aaed2f46ba",
+      "title": "Anthropic CEO Amodei puts AI risk of human extinction ‘much lower’ than 10% | The Jerusalem Post",
+      "titleEnglish": "Anthropic CEO Amodei puts AI risk of human extinction ‘much lower’ than 10% | The Jerusalem Post",
+      "url": "https://www.jpost.com/international/article-918173",
+      "publisher": "The Jerusalem Post | JPost.com",
+      "publisherDomain": "jpost.com",
+      "publishedAt": "2026-12-15T01:32:00Z",
+      "seenAt": "2026-12-15T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-863182827b5d58",
+      "title": "Anthropic-topman Amodei: collega's als Huang en Zuckerberg zien risico's AI niet",
+      "titleEnglish": "Anthropic Chief Amodei: Colleagues Like Huang and Zuckerberg Do Not See AI Risks",
+      "url": "https://nos.nl/artikel/2643870-anthropic-topman-amodei-collega-s-als-huang-en-zuckerberg-zien-risico-s-ai-niet",
+      "publisher": "nos.nl",
+      "publisherDomain": "nos.nl",
+      "publishedAt": "2026-12-14T22:32:00Z",
+      "seenAt": "2026-12-14T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-e0af871cf2ca93",
+      "title": "Dario Amodei keeps saying he doesn’t know how AI really works. He’s not the only AI CEO saying it | Fortune",
+      "titleEnglish": "Dario Amodei keeps saying he doesn’t know how AI really works. He’s not the only AI CEO saying it | Fortune",
+      "url": "https://fortune.com/2026/12/14/dario-amodei-60-minutes-dont-know-how-ai-works-sam-altman-sundar-pichai/",
+      "publisher": "Fortune",
+      "publisherDomain": "fortune.com",
+      "publishedAt": "2026-12-14T19:32:00Z",
+      "seenAt": "2026-12-14T19:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-367410e0e61f49",
+      "title": "Stubbs varning om AI-katastrof är en signal till G20-ledarna, säger forskare",
+      "titleEnglish": "Stubbs Warns of AI Catastrophe as a Signal to G20 Leaders, Says Researcher",
+      "url": "https://yle.fi/a/7-10110520",
+      "publisher": "Svenska Yle",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-12-15T13:11:38Z",
+      "seenAt": "2026-12-15T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "sv"
+    },
+    {
+      "id": "n-4ae385a50eed5b",
+      "title": "Papa Leão XIV pede a proibição de armas autônomas letais e regras globais sobre IA - Diário do Grande ABC",
+      "titleEnglish": "Pope Leo XIV Calls for Ban on Lethal Autonomous Weapons and Global Rules on AI - Diário do Grande ABC",
+      "url": "https://www.dgabc.com.br/Noticia/4374468/papa-leao-xiv-pede-a-proibicao-de-armas-autonomas-letais-e-regras-globais-sobre-ia",
+      "publisher": "Jornal Diário do Grande ABC",
+      "publisherDomain": "dgabc.com.br",
+      "publishedAt": "2026-12-15T13:03:00Z",
+      "seenAt": "2026-12-15T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-ccdeffac4730c6",
+      "title": "“全球治理之友小组”强调人工智能应服务于人类福祉",
+      "titleEnglish": "'Friends of Global Governance' Group Stresses AI Should Serve Human Well-being",
+      "url": "https://k.sina.com.cn/article_1699432410_654b47da02001ykz6.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-16T06:27:16Z",
+      "seenAt": "2026-12-15T22:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-2a86018d8412e0",
+      "title": "صحيفة عمون : الأمم المتحدة تحذر من تعميق الذكاء الاصطناعي الفجوات الرقمية وتدعو إلى حوكمة شاملة",
+      "titleEnglish": "Amon newspaper: UN warns that AI deepens digital gaps and calls for comprehensive governance",
+      "url": "https://www.ammonnews.net/article/1052887",
+      "publisher": "وكالة عمون الاخبارية",
+      "publisherDomain": "ammonnews.net",
+      "publishedAt": "2026-12-15T20:02:00Z",
+      "seenAt": "2026-12-15T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Jordan",
+      "sourceCountryCode": "JO",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31,
+      "sourceLon": 36,
+      "language": "ar"
+    },
+    {
+      "id": "n-e3371ae36ffa4c",
+      "title": "Bộ Công an cảnh báo 4 rủi ro khi thường xuyên xem phim AI",
+      "titleEnglish": "Ministry of Public Security warns of 4 risks from frequently watching AI films",
+      "url": "https://anninhthudo.vn/bo-cong-an-canh-bao-4-rui-ro-khi-thuong-xuyen-xem-phim-ai-post680524.antd",
+      "publisher": "Báo Điện tử An ninh Thủ đô",
+      "publisherDomain": "anninhthudo.vn",
+      "publishedAt": "2026-12-16T01:51:47Z",
+      "seenAt": "2026-12-16T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-49f948a7164cd2",
+      "title": "Trump: Yhdysvallat torjuu tekoälyn vahvan sääntelyn",
+      "titleEnglish": "Trump: United States rejects strong regulation of artificial intelligence",
+      "url": "https://yle.fi/uutiset/lyhyesti/74-20262575",
+      "publisher": "Yle Uutiset",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-12-15T16:50:42Z",
+      "seenAt": "2026-12-15T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-17f6f9ba0e9647",
+      "title": "EU、AIによる解雇禁止へ 働き手の｢脳データ｣集めた労務管理も：朝日新聞",
+      "titleEnglish": "EU to Ban Dismissals by AI; Labour Management Using Workers' Brain Data Also Collected: Asahi Shimbun",
+      "url": "https://www.asahi.com/articles/ASVDH51JMVDHUHBI02GM.html",
+      "publisher": "朝日新聞",
+      "publisherDomain": "asahi.com",
+      "publishedAt": "2026-12-15T15:38:10Z",
+      "seenAt": "2026-12-15T19:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261118T225647-interceptors-used-faster-than-made-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261118T225647-trade-deals-while-powers-bargain-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261125T004245-trade-deals-among-middle-powers-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261120T224019-students-blockades-and-arrests-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261120T224019-neighbours-fortify-after-declaration-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261127T003426-blockades-outlast-ceasefires-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261127T003426-officials-forged-credentials-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "cheap-oil-kept-by-currency-and-levy",
+      "line": "Cheaper oil reaches drivers where the currency is strong. Elsewhere a weak currency or a fuel levy the state needs takes the saving.",
+      "kicker": "EXCHANGE RATES / PUBLIC REVENUE / IMPORTERS",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "Ghana's petroleum regulator or its oil marketers raise petrol or LPG pump prices in a pricing window, citing the cedi, while world prices are lower.",
+          "by": "2027-01-05",
+          "because": "The join says a weak currency takes the fall in crude before drivers see it, so Ghana's next windows should bring a rise rather than a cut.",
+          "id": "20261216T044503-cheap-oil-kept-by-currency-and-levy-1"
+        },
+        {
+          "what": "Pakistan keeps petrol at Rs311 a litre or higher in its next fortnightly price review although world oil prices have fallen.",
+          "by": "2027-01-02",
+          "because": "If the treasury keeps a fall in crude as levy revenue, the regulated petrol price should not follow crude down.",
+          "id": "20261216T044503-cheap-oil-kept-by-currency-and-levy-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the oil collapse from mid-2014 to January 2016, when Brent fell from about $110 to under $30. India raised fuel excise nine times and Egypt and Indonesia cut subsidies, so drivers in importing countries saw a fraction of the fall and treasuries kept most of it. The difference now is that the dollar is strong and several importers are inside IMF programmes, so the currency takes part of the fall before any treasury can.",
+        "paths": [
+          {
+            "name": "Pump prices held into January",
+            "weight": "favoured",
+            "text": "Egypt, Ghana, Pakistan and similar importers keep pump prices flat or raise them through January, citing the currency or the budget, with any relief aimed at chosen groups as in Pakistan's subsidy scheme. IMF reviews due in late December, including Senegal's on 22 December, push the same way. This is favoured because the levy and the currency both work against a cut, and neither changes within weeks.",
+            "sign": "A fuel pricing authority in an importing country announces unchanged or higher January prices while noting that world prices are lower."
+          },
+          {
+            "name": "Cuts before elections",
+            "weight": "possible",
+            "text": "Governments facing votes, such as Nigeria before its 2027 elections or Bangladesh, cut pump prices in the first months of 2027 and absorb the cost, against IMF advice. This is less likely in the short run because the governments with the weakest currencies are the ones under review by lenders.",
+            "sign": "A government cuts petrol prices and names living costs or an approaching election rather than world prices."
+          },
+          {
+            "name": "Currencies recover and prices follow",
+            "weight": "unlikely",
+            "text": "A Federal Reserve cut weakens the dollar early in 2027, the cedi and the Egyptian pound recover, and pump prices fall with crude. Unlikely because the previous edition found central banks outside the US still raising or holding rates to follow the dollar.",
+            "sign": "Ghana's or Egypt's currency is reported at a multi-month high and pump prices are cut in the same week."
+          }
+        ],
+        "decade": "Over ten years fuel levies will become a larger share of revenue for indebted importers, and pump prices there will follow exchange rates and IMF reviews more than crude. Cheap electric cars will then erode that tax base, and those governments will look for a charge on electricity or road use to replace it."
+      },
+      "continues": "",
+      "change": "On 10 December the narrative was about importers short of dollars rationing or pricing up fuel. Since then the fall in crude has shown up in US and Canadian price data and Saudi Arabia has cut its selling price, yet Egyptian pump prices have risen, Ghana's marketers expect rises, and Pakistan has made non-payment of its petroleum levy a crime.",
+      "claim": "Saudi Arabia has cut its oil price and US producer prices fell on plunging energy costs, while an Egyptian presenter complains that domestic fuel rose despite the global fall, Ghana's oil marketers expect the weak cedi to push petrol and gas up, and Pakistan held petrol at Rs311 and made non-payment of its petroleum levy punishable by three years in prison. The same fall in crude is being divided according to the currency a country earns and the state of its treasury. Where the currency is weak or a lender is reviewing the budget, the saving goes to the exchange rate or to fuel revenue, and the driver sees little of it.",
+      "events": [
+        {
+          "label": "Saudi price cut and cheaper North American energy",
+          "articleIds": [
+            "n-64f6c6e266e305",
+            "n-0332dd820a75ba",
+            "n-5c9bfae1b0e537"
+          ]
+        },
+        {
+          "label": "Egyptian fuel prices rise despite global fall",
+          "articleIds": [
+            "n-d3f67b0f53f1a8"
+          ]
+        },
+        {
+          "label": "Ghana's marketers expect cedi-driven fuel rises",
+          "articleIds": [
+            "n-17e7d169b7179a"
+          ]
+        },
+        {
+          "label": "Pakistan holds petrol and enforces its levy",
+          "articleIds": [
+            "n-f452ca58e33f4a",
+            "n-52f5ca93b6fb7d",
+            "n-83c4f6e91a2405",
+            "n-f0ffe0ac385cd9"
+          ]
+        },
+        {
+          "label": "IMF reviews and arrears in three African states",
+          "articleIds": [
+            "n-d60b548ada5bb7",
+            "n-6f994b86232a38",
+            "n-d131b9c8b9d277"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-obs-1",
+          "kind": "observation",
+          "label": "Pump prices against crude",
+          "fragments": [
+            {
+              "id": "a-obs-1-f1",
+              "label": "Falling where currencies hold",
+              "text": "WSLS in the US reports producer prices fell 0.1 per cent last month on plunging energy prices. The Niagara Falls Review quotes the Bank of Canada's governor Macklem saying falling gas prices ease inflation risks. Globes in Israel reports that Saudi Arabia has cut its oil price as it tries to curb American producers.",
+              "articleIds": [
+                "n-0332dd820a75ba",
+                "n-5c9bfae1b0e537",
+                "n-64f6c6e266e305"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-obs-1-f2",
+              "label": "Rising or held where they do not",
+              "text": "Masrawy in Egypt quotes the presenter Ahmed Moussa calling it a strange equation that domestic petroleum prices rose despite global declines. MyJoyOnline reports Ghana's oil marketers' chamber, COMAC, expecting the cedi's fall to push petrol and LPG prices up despite lower world prices. Dawn and Samaa TV report Pakistan cut diesel by Rs4 a litre and left petrol unchanged at Rs311.",
+              "articleIds": [
+                "n-d3f67b0f53f1a8",
+                "n-17e7d169b7179a",
+                "n-f452ca58e33f4a",
+                "n-52f5ca93b6fb7d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-obs-2",
+          "kind": "observation",
+          "label": "Treasuries short of money",
+          "fragments": [
+            {
+              "id": "a-obs-2-f1",
+              "label": "A levy enforced by prison",
+              "text": "Dawn reports that Pakistan's Senate passed a bill making non-payment of the petroleum levy a criminal offence punishable by three years in prison. On the same day Samaa TV quotes the prime minister saying a fuel subsidy scheme delivered Rs72bn in relief to more than 20 million people.",
+              "articleIds": [
+                "n-83c4f6e91a2405",
+                "n-f0ffe0ac385cd9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-obs-2-f2",
+              "label": "Loans under review",
+              "text": "Le Soleil reports the IMF could review a $2.2 billion loan to Senegal on 22 December. Channel Africa reports Somalia seeking an extension of its IMF programme as revenue falls $64m below target, and Zimbabwe aiming to clear its debt arrears by March 2027 with IMF backing.",
+              "articleIds": [
+                "n-d60b548ada5bb7",
+                "n-6f994b86232a38",
+                "n-d131b9c8b9d277"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-int-1",
+          "kind": "interpretation",
+          "label": "Where the saving goes",
+          "fragments": [
+            {
+              "id": "a-int-1-f1",
+              "label": "The currency takes the first share",
+              "text": "Crude is bought in dollars. When the cedi or the Egyptian pound falls faster than the dollar price of oil, a cheaper barrel becomes a dearer litre at home, which Ghana's marketers say outright and the Cairo complaint describes from the pump. In Canada and the United States the fall arrives whole, because no currency loss stands between the world price and the local one.",
+              "articleIds": [
+                "n-17e7d169b7179a",
+                "n-d3f67b0f53f1a8",
+                "n-5c9bfae1b0e537"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-int-1-f2",
+              "label": "The treasury takes the rest",
+              "text": "Pakistan shows the second route. A fixed levy on petrol keeps revenue when crude falls, the new prison penalty shows how much the state depends on it, and part of the money returns as a targeted subsidy rather than a lower price for everyone. Governments with IMF reviews ahead, Senegal on 22 December and Somalia below its revenue target, have the same reason to keep a fall in crude as income.",
+              "articleIds": [
+                "n-83c4f6e91a2405",
+                "n-f0ffe0ac385cd9",
+                "n-d60b548ada5bb7",
+                "n-6f994b86232a38"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-break-f1",
+              "label": "Different causes on one day",
+              "text": "Egypt's rise may be a subsidy cut scheduled long ago under its IMF programme rather than a currency effect, and the headline is one presenter's complaint. Ghana's is a forecast by the marketers who sell the fuel and gain from higher margins. Pakistan cut diesel, the fuel its lorries and farms run on, so part of the fall was passed on. The three do not share an event: one is a reported rise, one a prediction, one a hold on one fuel and a cut on another.",
+              "articleIds": [
+                "n-d3f67b0f53f1a8",
+                "n-17e7d169b7179a",
+                "n-52f5ca93b6fb7d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-break-f2",
+              "label": "Lags and unrelated shortfalls",
+              "text": "Pump prices follow crude with a lag of weeks and pricing committees meet on fixed dates, so one day can catch countries at different points of the same cycle. Somalia's revenue shortfall and Zimbabwe's arrears have little to do with fuel; their place here rests on the idea of a treasury under a lender, not on anything the headlines say about petrol.",
+              "articleIds": [
+                "n-6f994b86232a38",
+                "n-d131b9c8b9d277"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "OIL / CURRENCY / LENDERS",
+          "text": "In April 2020 a US crude contract briefly traded below zero; two years later, after Russia invaded Ukraine, Brent passed $120 and the Federal Reserve began its fastest rate rises since the 1980s. The dollar rose with them, and countries that import fuel with borrowed dollars paid twice. Ghana defaulted on most of its external debt in December 2022 and took a $3 billion IMF programme in 2023. Egypt let the pound fall from about 15.7 to the dollar in early 2022 to about 50 by March 2024, under a programme enlarged to $8 billion. Pakistan's standby deal of mid-2023 required it to raise its petroleum levy. Each of these programmes treats fuel as a revenue line as much as a consumer good. That is the setting in which petrol can stay at Rs311 while Saudi Arabia cuts its selling price, and in which Ghana's marketers watch the cedi before they watch Brent.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "DOLLAR FUNDING / COMMODITIES / FUEL TAX",
+          "text": "The answer to the crisis that began with Lehman's failure in September 2008 was near-zero interest rates and dollar swap lines that the Federal Reserve extended to fourteen central banks only. Cheap dollars reached frontier borrowers outside that circle through bond markets: Ghana sold its first eurobond in 2007 and Senegal its first in 2009. Then oil fell from about $110 a barrel in mid-2014 to under $30 in January 2016, and importing governments learned that a price fall is the cheapest moment to raise fuel taxes, because drivers see no rise. India raised excise duty on petrol and diesel nine times between November 2014 and January 2016, Indonesia ended its petrol subsidy in January 2015, and Egypt began cutting fuel subsidies in 2014. Adam Tooze describes a dollar system that gave some central banks a backstop and left the rest to the market. Pakistan's levy, now enforced with a prison term, applies the 2014 lesson.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "ADJUSTMENT / PEGS / PROTEST",
+          "text": "After 1989 the lending programmes known as the Washington Consensus made the removal of fuel subsidies a standard condition for countries in debt. In January 1994 the CFA franc, which Senegal uses, was devalued by half overnight, and the local price of every import, fuel included, rose sharply; Argentina's peg to the dollar ended in January 2002 with the same result. Fuel price rises became the commonest trigger of street protest in importing countries: Nigeria removed its petrol subsidy on 1 January 2012 and partly restored it within two weeks after a general strike. That record explains why governments now prefer to hold a price, as Pakistan does with petrol, rather than raise it openly, and why a fall abroad is kept quietly rather than passed on and later taken back. The Senegal review on 22 December and Somalia's request for an extension belong to a line of programmes that began in these years.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "DOLLAR / OIL / DECOLONISATION",
+          "text": "Oil has been priced in dollars for most of the period since 1945. In February 1945 Roosevelt and Ibn Saud traded American protection for Saudi oil without a written treaty. After the 1973 embargo quadrupled prices, a 1974 arrangement had Saudi Arabia place its surplus in US Treasury debt, which kept oil sales in dollars and made the dollar the currency every importer needed. The states that became independent in those decades, Ghana in 1957, Senegal in 1960, entered that system as fuel importers whose own currencies were not wanted abroad. Daniel Yergin's history follows how a fuel became the organising fact of alliances; for importers it also became the organising fact of their foreign debt. The Saudi price cut reported by Globes reaches Accra and Cairo through this arrangement: lower in dollars, and lower at home only if the local currency holds.",
+          "trajectoryIds": [
+            "quincy-1945",
+            "oil-embargo-1973"
+          ],
+          "bookIds": [
+            "the-prize"
+          ]
+        }
+      ],
+      "resumes": "20261210T193947/fuel-priced-by-reserves",
+      "builds": "",
+      "articleIds": [
+        "n-0332dd820a75ba",
+        "n-5c9bfae1b0e537",
+        "n-64f6c6e266e305",
+        "n-d3f67b0f53f1a8",
+        "n-17e7d169b7179a",
+        "n-f452ca58e33f4a",
+        "n-52f5ca93b6fb7d",
+        "n-83c4f6e91a2405",
+        "n-f0ffe0ac385cd9",
+        "n-d60b548ada5bb7",
+        "n-6f994b86232a38",
+        "n-d131b9c8b9d277"
+      ]
+    },
+    {
+      "id": "access-priced-in-purchases",
+      "line": "Access to the American market now costs a pledge to buy American, from allies as well as rivals, and some are trading around it.",
+      "kicker": "LEVERAGE / PROCUREMENT / REALIGNMENT",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Korea and the US announce after the 19 December Mar-a-Lago meeting a Korean pledge to buy or invest a stated dollar sum in the US.",
+          "by": "2026-12-23",
+          "because": "If access is priced in purchases for allies too, an ally's summit should end with a dollar figure and not only with security terms.",
+          "id": "20261216T044503-access-priced-in-purchases-1"
+        },
+        {
+          "what": "Canada, Brazil or Mexico opens formal trade talks with another of the three, or with a fourth country, naming US tariffs as a reason.",
+          "by": "2027-01-13",
+          "because": "The join says those who will not pay the price organise around it, so the Miami framework should produce a concrete negotiation.",
+          "id": "20261216T044503-access-priced-in-purchases-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Phase One deal of January 2020, in which China pledged $200 billion of extra US purchases over two years in return for a tariff pause; it bought about 58 per cent of that, and the shortfall was lost in the pandemic. Before it, the 1986 US-Japan semiconductor agreement set a target share for foreign chips in Japan. The difference now is that allies pledge alongside rivals, and weapons and chip licences are part of the price.",
+        "paths": [
+          {
+            "name": "More pledges, partial delivery",
+            "weight": "favoured",
+            "text": "Korea and other partners announce dollar figures at summits through early 2027, and delivery falls short, with disputes over the gap beginning in the second half of 2027. Allies prefer a headline figure to a tariff fight, and the president prefers a figure he can announce. This repeats the Phase One pattern across many partners at once.",
+            "sign": "Korea's presidential office announces a dollar figure for purchases or investment in the US after the Mar-a-Lago meeting."
+          },
+          {
+            "name": "The refusers build a bloc",
+            "weight": "possible",
+            "text": "Brazil, Mexico and Canada turn the Miami framework into trade negotiations among themselves and with Europe in the first half of 2027. It is less likely soon because Mexico and Canada still send most of their exports to the United States and cannot afford an open break.",
+            "sign": "Canada and Brazil or Mexico announce formal trade negotiations under the new framework."
+          },
+          {
+            "name": "Pledges written into treaties",
+            "weight": "unlikely",
+            "text": "The pledges are ratified as binding agreements with enforcement. Unlikely because neither side wants to be held to the figures, and the president's method depends on terms he can change.",
+            "sign": "A partner parliament ratifies a written agreement containing a US purchase commitment."
+          }
+        ],
+        "decade": "Over ten years access to the American market will be negotiated leader by leader and paid for in purchases and alignment, and the rule that a tariff offered to one is offered to all will survive mainly in agreements that leave the United States out."
+      },
+      "continues": "deals-made-in-person",
+      "change": "Yesterday's narrative was about permits and access granted in person by the president. Since then the Miami summit has ended with Trump promising Xi more chip exports, naming a $500 billion purchase figure for India and saying Turkey traded its S-400s for F-35s, while Brazil, Mexico and Canada formed a framework of their own against his tariffs.",
+      "claim": "At and around the G20 in Miami, Trump said India would spend $500 billion on American products, told Xi the US would export more chips to China, said Turkey had given up its S-400s for F-35s, and set a Mar-a-Lago summit with Korea's President Lee on shipbuilding and submarines, while his Treasury secretary confirmed Argentina's $20 billion swap. In each case something only Washington grants, a tariff rate, an export licence, a fighter jet or dollar credit, is traded for a purchase or a political choice announced by the president. Brazil, Mexico and Canada, whose leaders have quarrelled with Trump, formed a common framework against his tariffs at the same summit. What was once a single deal with a rival is now the price asked of allies, and the countries unwilling to pay it have started to organise around it.",
+      "events": [
+        {
+          "label": "Trump and Xi agree on chip exports",
+          "articleIds": [
+            "n-06f2acb45a4bfa",
+            "n-dd727e83d803f8",
+            "n-f68c4adee97ea4",
+            "n-375d5d5d4f6ec8"
+          ]
+        },
+        {
+          "label": "India's $500 billion purchase pledge",
+          "articleIds": [
+            "n-c491626422542c",
+            "n-ca398b6e57da22",
+            "n-f5501658ffd574",
+            "n-477622dca68df0"
+          ]
+        },
+        {
+          "label": "Turkey trades S-400s for F-35s",
+          "articleIds": [
+            "n-22b155bf15dd50",
+            "n-4050957aac69b0"
+          ]
+        },
+        {
+          "label": "Summits and credit for four partners",
+          "articleIds": [
+            "n-bc7e170849e37d",
+            "n-97716037612df3",
+            "n-a8ac567d308aad",
+            "n-472e692ca43073",
+            "n-5fc515a67dc60c"
+          ]
+        },
+        {
+          "label": "Brazil, Mexico and Canada form a front",
+          "articleIds": [
+            "n-2c6a1038130913",
+            "n-74b6d7e42371fa",
+            "n-70045f9710420e",
+            "n-64d8641596fb08"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-obs-1",
+          "kind": "observation",
+          "label": "Pledges and permissions in Miami",
+          "fragments": [
+            {
+              "id": "b-obs-1-f1",
+              "label": "Chips for China",
+              "text": "Herald Business in Korea reports Trump saying the US is willing to export more semiconductors to China and the two sides agreeing to cooperate on chips for mutual benefit. The same paper quotes Xi asking that each side respect the other's core interests, and Anadolu reports the meeting in Miami.",
+              "articleIds": [
+                "n-06f2acb45a4bfa",
+                "n-dd727e83d803f8",
+                "n-f68c4adee97ea4",
+                "n-375d5d5d4f6ec8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-obs-1-f2",
+              "label": "India's figure and its critics",
+              "text": "The Hindu reports that India has agreed to spend $500 billion on American products, a figure attributed to Trump. BusinessLine reports the deal opening the door for auto parts makers, with Harley gaining and Tesla left out, and the tyre makers' association welcoming it. The Tribune reports the commerce minister Piyush Goyal rebutting Rahul Gandhi's five questions about the deal.",
+              "articleIds": [
+                "n-c491626422542c",
+                "n-ca398b6e57da22",
+                "n-f5501658ffd574",
+                "n-477622dca68df0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-obs-1-f3",
+              "label": "Weapons, swaps and summits",
+              "text": "BBC Turkish quotes Trump saying Türkiye freed itself from the S-400s for F-35s, and Al Jazeera reports the jets approaching Turkish skies after years of sanctions. Financial News and Hankyoreh report Lee meeting Trump at Mar-a-Lago on 19 December, with nuclear-powered submarines and shipbuilding on the agenda. Minuto Uno reports Scott Bessent confirming the renewal of Argentina's $20 billion swap; Vietnamese and Indian papers report To Lam and Modi ending US visits.",
+              "articleIds": [
+                "n-22b155bf15dd50",
+                "n-4050957aac69b0",
+                "n-bc7e170849e37d",
+                "n-97716037612df3",
+                "n-5fc515a67dc60c",
+                "n-a8ac567d308aad",
+                "n-472e692ca43073"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-obs-2",
+          "kind": "observation",
+          "label": "Those organising around it",
+          "fragments": [
+            {
+              "id": "b-obs-2-f1",
+              "label": "A three-country framework",
+              "text": "Xinhua reports Mexico, Brazil and Canada agreeing a new trilateral cooperation framework, and Clarín describes it as a common front against Trump's tariff challenges. Arab News quotes Canada's Carney saying he will not make a bad deal with the US and Lula criticising Trump for not acknowledging his election victory.",
+              "articleIds": [
+                "n-2c6a1038130913",
+                "n-74b6d7e42371fa",
+                "n-70045f9710420e",
+                "n-64d8641596fb08"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-int-1",
+          "kind": "interpretation",
+          "label": "What is being bought",
+          "fragments": [
+            {
+              "id": "b-int-1-f1",
+              "label": "Access traded for purchases",
+              "text": "Each deal pairs something only Washington grants with a commitment from the other side, usually to buy and sometimes to drop a rival supplier, as Turkey drops Russia's S-400. The terms are announced by the president, often before the partner confirms them, which is why India's minister spent the same day defending a figure Trump had named.",
+              "articleIds": [
+                "n-c491626422542c",
+                "n-477622dca68df0",
+                "n-22b155bf15dd50",
+                "n-5fc515a67dc60c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-int-1-f2",
+              "label": "Why allies pay as rivals do",
+              "text": "China receives looser export controls on the same terms an ally receives lower tariffs: by offering something the president can announce. The countries that formed a front in Miami are the US's two neighbours and South America's largest economy, all heavily exposed to US tariffs and none led by a president with a personal bargain in hand.",
+              "articleIds": [
+                "n-dd727e83d803f8",
+                "n-c491626422542c",
+                "n-2c6a1038130913",
+                "n-74b6d7e42371fa"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-break-f1",
+              "label": "Old practice, unlike bargains",
+              "text": "Managed trade with purchase targets is not new: the 1986 US-Japan chip agreement set a foreign market share, and the 2020 Phase One deal had China pledge $200 billion of purchases. The deals also part ways: China gains looser controls, India pays for lower tariffs, Turkey changes its weapons, Argentina gets credit tied to a friendly government, and Korea's terms are not yet set. The Brazil-Mexico-Canada framework is so far a statement, and Carney's refusal of a bad deal may be a bargaining position, so trading around the US may remain talk.",
+              "articleIds": [
+                "n-2c6a1038130913",
+                "n-70045f9710420e",
+                "n-bc7e170849e37d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "TARIFFS / PLEDGES / SUMMITS",
+          "text": "The Phase One deal signed with China in January 2020 set the template: tariffs paused in return for a pledge of $200 billion in extra purchases over two years, of which China bought roughly 58 per cent by the Peterson Institute's count. The pandemic then turned supply chains into a security question, and the following administration answered with subsidies, the CHIPS Act and the Inflation Reduction Act of 2022, and export controls on advanced chips to China from October 2022. After April 2025 tariffs were set country by country, and deals followed in the Phase One form: Japan pledged $550 billion of investment, the European Union $750 billion of energy purchases, Korea $350 billion. By these headlines India's $500 billion, the chip exports promised to Xi and the F-35s for Turkey extend the form to weapons and technology licences. What was a single deal with a rival in 2020 is now the standard price for partners.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "MULTILATERALISM / CHINA / SANCTIONS",
+          "text": "After 2008 the multilateral route to market access stalled. The WTO's Doha Round, opened in 2001, was in effect abandoned at Nairobi in December 2015, and China, the second-largest economy from 2010, became the main subject of American trade complaints. The United States signed the Trans-Pacific Partnership in February 2016 and withdrew in January 2017; in 2018 it applied national-security tariffs on steel and aluminium to its allies, and from December 2019 its refusal to appoint judges left the WTO's appeal body unable to rule. Access to American weapons became conditional in the same years: Turkey's purchase of the Russian S-400 in 2019 led to its removal from the F-35 programme and to sanctions in December 2020 under a 2017 law. The F-35s that Al Jazeera now reports approaching Turkish skies close that episode by a presidential statement rather than by any change in the law.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "WTO / OPENING / EQUAL TREATMENT",
+          "text": "The trading world these deals are leaving was built after 1989. India opened its economy in the balance-of-payments crisis of 1991; NAFTA joined Mexico and Canada to the US market in 1994; the WTO opened in 1995 on the principle that a tariff offered to one member is offered to all; China joined in December 2001. Under that principle market access was not bought country by country with purchase pledges, and disputes went to panels rather than summits. Brazil used those panels against US cotton subsidies and won on appeal in 2005. The framework Mexico, Brazil and Canada agreed in Miami is an attempt by three countries that gained much from that order to keep some of it among themselves. The India-US auto parts terms reported by BusinessLine, favouring Harley and leaving out Tesla, are the kind of selective treatment the 1995 rules were written to prevent.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "ALLIANCE / MARKET / LEVERAGE",
+          "text": "After 1945 the United States opened its market to allies as part of the Cold War. The 1947 General Agreement on Tariffs and Trade and the Marshall Plan let Western Europe and Japan rebuild by selling to American consumers, and South Korea and Taiwan later grew the same way; access came with the alliance, not with a bill for purchases. The exceptions showed that access could be withdrawn: in 1956 Eisenhower withheld support for sterling until Britain left Suez, and Britain left. Korea's export economy, from the shipyards of the 1970s to its chipmakers, was built inside that open market. Lee's meeting at Mar-a-Lago, reported by the Financial News with shipbuilding and nuclear-powered submarines on the agenda, shows how far that arrangement has changed: an ally now arrives with offers to build and buy, and the summit, not a rule, sets the terms.",
+          "trajectoryIds": [
+            "suez-1956"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-06f2acb45a4bfa",
+        "n-dd727e83d803f8",
+        "n-f68c4adee97ea4",
+        "n-375d5d5d4f6ec8",
+        "n-c491626422542c",
+        "n-ca398b6e57da22",
+        "n-f5501658ffd574",
+        "n-477622dca68df0",
+        "n-22b155bf15dd50",
+        "n-4050957aac69b0",
+        "n-bc7e170849e37d",
+        "n-97716037612df3",
+        "n-5fc515a67dc60c",
+        "n-a8ac567d308aad",
+        "n-472e692ca43073",
+        "n-2c6a1038130913",
+        "n-74b6d7e42371fa",
+        "n-70045f9710420e",
+        "n-64d8641596fb08"
+      ]
+    },
+    {
+      "id": "ai-risk-stated-by-leaders",
+      "line": "AI warnings come from those who cannot bind its makers, while binding rules arrive field by field, from bodies already in charge.",
+      "kicker": "RISK / JURISDICTION / ENFORCEMENT",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "The EU, a national government or a court adopts a binding AI rule limited to one field, such as hiring, policing, health care or weapons.",
+          "by": "2027-01-13",
+          "because": "The join says binding limits arrive through bodies that already govern a field rather than through general AI agreements or summit statements.",
+          "id": "20261216T044503-ai-risk-stated-by-leaders-1"
+        },
+        {
+          "what": "The US government objects to, or threatens trade measures over, a foreign or US state AI rule, naming competition or innovation.",
+          "by": "2027-01-13",
+          "because": "If the government with power over most AI makers refuses to bind them, it should also resist rules written by others that reach its firms.",
+          "id": "20261216T044503-ai-risk-stated-by-leaders-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is data protection. The EU's 1995 directive and its 2016 General Data Protection Regulation bound American platforms through European law on a defined field, while the United States passed no federal privacy law and warnings from inside the industry changed little. The difference now is that the makers themselves publish odds of human extinction, and the US government is arguing against rules at summits it hosts.",
+        "paths": [
+          {
+            "name": "Field rules, no general treaty",
+            "weight": "favoured",
+            "text": "Through 2027 binding limits appear in employment, health, policing and elections, mostly in the EU and some national and state laws, while the G20 and UN produce statements without enforcement. This is favoured because the bodies that already govern those fields need no new mandate, and the US refusal blocks anything wider.",
+            "sign": "A government adopts an AI rule written into an existing labour, health or police law."
+          },
+          {
+            "name": "Washington pushes back on others' rules",
+            "weight": "possible",
+            "text": "In the deals made leader by leader, the US names foreign AI rules as trade barriers and partners delay or soften them during 2027. This is possible because the same week shows access to the US market being traded for concessions.",
+            "sign": "A partner government delays or softens an AI rule after US pressure in trade talks."
+          },
+          {
+            "name": "A binding international AI treaty",
+            "weight": "unlikely",
+            "text": "Governments open negotiations on a binding treaty with enforcement, including the United States. Unlikely because the home government of the largest makers rejects strong regulation, and the autonomous weapons talks have produced no treaty in over a decade.",
+            "sign": "Governments open formal negotiations on a binding AI treaty with US participation."
+          }
+        ],
+        "decade": "Over ten years AI will be governed mainly through the laws of the fields it enters, employment, medicine, policing and war, rather than through any law about AI itself, and people under EU law will hold protections that people in the United States do not."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "On 15 December Anthropic's Dario Amodei put the risk of human extinction from AI at much lower than 10 per cent and said peers such as Huang and Zuckerberg do not see the risks; since then Finland's President Stubb has warned the G20 of an AI catastrophe, Pope Leo XIV has called for a ban on lethal autonomous weapons and global rules, China's 'Friends of Global Governance' group and a UN report have asked for governance, Vietnam's police have warned of the risks of AI films, and Trump has said the United States rejects strong regulation. The only binding step reported over the two days is the EU's move to ban dismissals decided by AI and the use of workers' brain data in labour management. The people warning loudest have no power over the companies, and the government with power over most of them refuses to use it. Binding limits are arriving through bodies that already govern a field, here European employment law, rather than through any rule for AI as such.",
+      "events": [
+        {
+          "label": "Amodei and Stubb put odds on harm",
+          "articleIds": [
+            "n-29e4aaed2f46ba",
+            "n-863182827b5d58",
+            "n-e0af871cf2ca93",
+            "n-367410e0e61f49"
+          ]
+        },
+        {
+          "label": "Pope asks to ban autonomous weapons",
+          "articleIds": [
+            "n-4ae385a50eed5b"
+          ]
+        },
+        {
+          "label": "China's group and the UN seek governance",
+          "articleIds": [
+            "n-ccdeffac4730c6",
+            "n-2a86018d8412e0"
+          ]
+        },
+        {
+          "label": "Vietnam's police warn about AI films",
+          "articleIds": [
+            "n-e3371ae36ffa4c"
+          ]
+        },
+        {
+          "label": "US rejects strong AI regulation",
+          "articleIds": [
+            "n-49f948a7164cd2"
+          ]
+        },
+        {
+          "label": "EU moves to ban dismissal by AI",
+          "articleIds": [
+            "n-17f6f9ba0e9647"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "d-obs-1",
+          "kind": "observation",
+          "label": "Warnings without power",
+          "fragments": [
+            {
+              "id": "d-obs-1-f1",
+              "label": "A lab chief, a president, a pope",
+              "text": "On 15 December the Jerusalem Post reported Amodei putting extinction risk much lower than 10 per cent, NOS reported him saying Huang and Zuckerberg do not see AI's risks, and Fortune noted that he and other AI chiefs keep saying they do not know how it works. Svenska Yle reports a researcher reading Stubb's warning of an AI catastrophe as a signal to G20 leaders. Diário do Grande ABC reports Pope Leo XIV calling for a ban on lethal autonomous weapons and global rules on AI.",
+              "articleIds": [
+                "n-29e4aaed2f46ba",
+                "n-863182827b5d58",
+                "n-e0af871cf2ca93",
+                "n-367410e0e61f49",
+                "n-4ae385a50eed5b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-obs-1-f2",
+              "label": "Calls for governance",
+              "text": "Sina reports the 'Friends of Global Governance' group stressing that AI should serve human well-being. Ammon reports the UN warning that AI deepens digital gaps and calling for comprehensive governance. An Ninh Thu Do reports Vietnam's Ministry of Public Security warning of four risks from watching AI films often.",
+              "articleIds": [
+                "n-ccdeffac4730c6",
+                "n-2a86018d8412e0",
+                "n-e3371ae36ffa4c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-obs-2",
+          "kind": "observation",
+          "label": "One refusal and one rule",
+          "fragments": [
+            {
+              "id": "d-obs-2-f1",
+              "label": "Washington declines, Brussels writes",
+              "text": "Yle reports Trump saying the United States rejects strong regulation of artificial intelligence. Asahi Shimbun reports the EU moving to ban dismissals by AI and the collection of workers' brain data for labour management.",
+              "articleIds": [
+                "n-49f948a7164cd2",
+                "n-17f6f9ba0e9647"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-int-1",
+          "kind": "interpretation",
+          "label": "Where binding rules come from",
+          "fragments": [
+            {
+              "id": "d-int-1-f1",
+              "label": "Rules follow existing authority",
+              "text": "The EU step is not a law about AI in general; it extends labour protection, which Brussels already governs, to a new tool used by employers. The Pope's demand concerns weapons, where states already negotiate. Limits that bind arrive through an authority that already rules the field the machine enters.",
+              "articleIds": [
+                "n-17f6f9ba0e9647",
+                "n-4ae385a50eed5b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-int-1-f2",
+              "label": "Warnings in place of a regulator",
+              "text": "A lab chief giving the public his own odds and faulting rivals sets the terms of risk where no regulator does, and Trump's refusal leaves those statements as the only standard for the largest US firms. The warnings and the refusal fit together: those who speak of catastrophe do not control the companies, and the government that could has chosen not to.",
+              "articleIds": [
+                "n-29e4aaed2f46ba",
+                "n-863182827b5d58",
+                "n-49f948a7164cd2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "d-break-f1",
+              "label": "Not one conversation",
+              "text": "Stubb's warning reaches us through a researcher's reading of it, and the EU item comes through a Japanese paper and may describe a proposal rather than an adopted rule. China's group is positioning against the United States, and Vietnam's police warning is about viewers, not makers. The events share no occasion or audience: G20 speeches, a church statement, a business interview. And the EU's AI Act of 2024 is already a general AI law, which cuts against the claim that binding rules come only field by field.",
+              "articleIds": [
+                "n-367410e0e61f49",
+                "n-17f6f9ba0e9647",
+                "n-e3371ae36ffa4c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "LABORATORIES / SUMMITS / LABOUR LAW",
+          "text": "ChatGPT reached a hundred million users within two months of its release in November 2022, and in May 2023 the heads of OpenAI, Google DeepMind and Anthropic signed a one-sentence statement that extinction risk from AI should be a global priority. Governments answered with summits rather than laws: Bletchley Park in November 2023, Seoul in May 2024, Paris in February 2025, where the United States and Britain declined to sign the final declaration. The EU adopted its AI Act in 2024, the one general AI law among large economies, and has since argued over delaying parts of it. The new US administration revoked its predecessor's AI executive order in January 2025. By these headlines the pattern holds at the Miami G20: Amodei's percentage, Stubb's warning and the Pope's appeal on one side, Trump's rejection of strong regulation on the other, and a binding step only in European rules on dismissals.",
+          "trajectoryIds": [
+            "chatgpt-2022",
+            "extinction-statement-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / DATA / WEAPONS",
+          "text": "After 2008 the platforms became the largest companies in the world, and the rules that bound them came from European law applied to a field, not from any law about the internet as such. The General Data Protection Regulation, adopted in 2016 and in force from May 2018, gave European regulators power over American firms' use of personal data, and its Article 22 already gave people a right not to be subject to decisions made solely by automated processing. The Cambridge Analytica revelations of March 2018 made such rules popular, and Shoshana Zuboff's 2019 book named the business model being regulated. On weapons, states began talks on lethal autonomous systems under the UN Convention on Certain Conventional Weapons in 2014 and have produced no treaty; the Holy See has asked for a ban in those talks. The EU ban on dismissal by AI reported by Asahi follows the GDPR route: an existing right extended to a new tool.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / SELF-REGULATION / THREE MODELS",
+          "text": "The American choice to leave a new technology to its makers was made in the 1990s. Netscape's listing in August 1995 priced the internet before it earned; Section 230 of the 1996 Communications Decency Act protected platforms from liability for what users posted; the Clinton administration's 1997 Framework for Global Electronic Commerce said the private sector should lead and governments should avoid undue restrictions. Europe went the other way with its 1995 Data Protection Directive. China, connected to the internet from 1994, built a third model in which the state licenses, filters and directs. The split has lasted thirty years. Trump's statement at the G20, as Yle reports it, is the 1997 position applied to AI, and the 'Friends of Global Governance' group reported by Sina argues at the UN in the language of the third model, governance and well-being rather than rights.",
+          "trajectoryIds": [
+            "netscape-1995"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "STATE SCIENCE / LAWS OF WAR / CHURCH",
+          "text": "For three decades after 1945 the technologies that could change the world were built by states: the bomb tested at Trinity in July 1945 after a physicist checked whether it could ignite the atmosphere, computers paid for by defence budgets, and the field named artificial intelligence at Dartmouth in 1956 with foundation money. Because the builders were states, the limits were agreements among states: the Partial Test Ban Treaty of 1963, and the 1977 Additional Protocol I to the Geneva Conventions, whose Article 36 requires states to review new weapons before use. The Catholic Church entered the argument with John XXIII's encyclical Pacem in Terris in 1963, which called for nuclear weapons to be banned. Leo XIV's call for a ban on lethal autonomous weapons stands in that line, but the builders are now companies, and the treaties of that era bind states rather than the firms that write the code.",
+          "trajectoryIds": [
+            "trinity-1945",
+            "dartmouth-1956",
+            "protocol-1977"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "ai-risk-stated-by-leaders",
+      "built": {
+        "key": "ai-risk-stated-by-leaders",
+        "subject": "Heads of state and AI lab chiefs stating AI risk in public",
+        "firstSeen": "2026-12-15",
+        "days": 1
+      },
+      "articleIds": [
+        "n-29e4aaed2f46ba",
+        "n-863182827b5d58",
+        "n-e0af871cf2ca93",
+        "n-367410e0e61f49",
+        "n-4ae385a50eed5b",
+        "n-ccdeffac4730c6",
+        "n-2a86018d8412e0",
+        "n-e3371ae36ffa4c",
+        "n-49f948a7164cd2",
+        "n-17f6f9ba0e9647"
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "id": "security-posts-in-new-governments",
+      "reasons": [
+        "line is a list; it should say what the join shows, not list the evidence"
+      ]
+    }
+  ]
+}
