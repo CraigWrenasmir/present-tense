@@ -1,0 +1,1520 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-17T02:32:56Z",
+  "newsGeneratedAt": "2026-12-17T02:22:50Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-16T04:45:03Z",
+  "usage": {
+    "input": 107108,
+    "output": 73158,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-5db6810fe40b16",
+      "title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says",
+      "titleEnglish": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says",
+      "url": "https://www.niagarafallsreview.ca/business/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer-grid-agency-says/article_8db8e638-40bf-53d4-b466-da12fec1737c.html",
+      "publisher": "Niagara Falls Review",
+      "publisherDomain": "niagarafallsreview.ca",
+      "publishedAt": "2026-12-17T01:17:00Z",
+      "seenAt": "2026-12-17T01:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-e9b737537c6dcd",
+      "title": "Data centres face tighter location rules",
+      "titleEnglish": "Data centres face tighter location rules",
+      "url": "https://www.bangkokpost.com/business/general/3373871/data-centres-face-tighter-location-rules",
+      "publisher": "https://www.bangkokpost.com",
+      "publisherDomain": "bangkokpost.com",
+      "publishedAt": "2026-12-16T23:17:00Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Thailand",
+      "sourceCountryCode": "TH",
+      "sourceRegion": "Asia",
+      "sourceLat": 15,
+      "sourceLon": 101,
+      "language": "da"
+    },
+    {
+      "id": "n-8b6196d0bdc1af",
+      "title": "電價凍漲至明年3月底！95無鉛33.9元封頂 2類用電大戶仍有變 | ETtoday財經雲 | ETtoday新聞雲",
+      "titleEnglish": "Electricity prices frozen until end of March next year! 95 unleaded capped at 33.9 yuan; two categories of heavy electricity users still face changes | ETtoday Finance Cloud | ETtoday News Cloud",
+      "url": "https://finance.ettoday.net/news/3290133",
+      "publisher": "ETtoday財經雲",
+      "publisherDomain": "finance.ettoday.net",
+      "publishedAt": "2026-12-17T02:17:00Z",
+      "seenAt": "2026-12-17T02:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-7bc35aa2196a3c",
+      "title": "FBR imposes Rs5 per-unit sales tax on electricity used by steel mills",
+      "titleEnglish": "FBR imposes Rs5 per-unit sales tax on electricity used by steel mills",
+      "url": "https://www.samaa.tv/2087362324-fbr-imposes-rs5-per-unit-sales-tax-on-electricity-used-by-steel-mills-pakistan-news",
+      "publisher": "SAMAA TV",
+      "publisherDomain": "samaa.tv",
+      "publishedAt": "2026-12-16T18:39:05Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-39cc9a41b36587",
+      "title": "IMF says Pakistan must cut electricity costs as Middle East tensions pose economic risks",
+      "titleEnglish": "IMF says Pakistan must cut electricity costs as Middle East tensions pose economic risks",
+      "url": "https://www.samaa.tv/2087362314-imf-says-pakistan-must-cut-electricity-costs-as-middle-east-tensions-pose-economic-risks",
+      "publisher": "SAMAA TV",
+      "publisherDomain": "samaa.tv",
+      "publishedAt": "2026-12-16T14:28:06Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-3e1658c10b0bdd",
+      "title": "Not in our backyard: WA government moves to ban data centres from residential areas",
+      "titleEnglish": "Not in our backyard: WA government moves to ban data centres from residential areas",
+      "url": "https://www.smh.com.au/national/western-australia/not-in-our-backyard-wa-government-moves-to-ban-data-centres-from-residential-areas-20261215-p61mns.html",
+      "publisher": "The Sydney Morning Herald",
+      "publisherDomain": "smh.com.au",
+      "publishedAt": "2026-12-15T04:19:51Z",
+      "seenAt": "2026-12-15T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-5a02de31e91be5",
+      "title": "No pause on data centres in Wales, says minister Adam Price",
+      "titleEnglish": "No pause on data centres in Wales, says minister Adam Price",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1ngy2xgeo",
+      "publisher": "BBC News",
+      "publisherDomain": "bbc.co.uk",
+      "publishedAt": "2026-12-15T20:02:00Z",
+      "seenAt": "2026-12-15T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-698e55f32c8f1e",
+      "title": "Bernie Sanders Says 'We Need a Moratorium' as $11M AI Data Centre Ad Campaign Rolls Out",
+      "titleEnglish": "Bernie Sanders Says 'We Need a Moratorium' as $11M AI Data Centre Ad Campaign Rolls Out",
+      "url": "https://www.ibtimes.co.uk/bernie-sanders-ai-data-centre-moratorium-11m-ad-campaign-1839198",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2026-12-16T17:09:57Z",
+      "seenAt": "2026-12-16T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-8ed0326dc068b7",
+      "title": "張忠謀點出電力不足 台電回應：全力支持台積電及相關供應鏈 | ETtoday財經雲 | ETtoday新聞雲",
+      "titleEnglish": "Morris Chang points to power shortage; Taipower responds: fully supports TSMC and related supply chain | ETtoday Finance Cloud | ETtoday News Cloud",
+      "url": "https://finance.ettoday.net/news/3286806",
+      "publisher": "ETtoday財經雲",
+      "publisherDomain": "finance.ettoday.net",
+      "publishedAt": "2026-12-10T16:32:00Z",
+      "seenAt": "2026-12-10T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-788c8ef33ddd1a",
+      "title": "Finanzierung: Nscale stoppt Bauarbeiten von KI-Rechenzentrum für Anthropic",
+      "titleEnglish": "Financing: Nscale halts construction work on AI data centre for Anthropic",
+      "url": "https://www.handelsblatt.com/technik/it-internet/finanzierung-nscale-stoppt-bauarbeiten-von-ki-rechenzentrum-fuer-anthropic/100276886.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-12-10T17:40:53Z",
+      "seenAt": "2026-12-10T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-35f679cccac5c6",
+      "title": "HD건설기계, AI 전력 특수에 발전용 엔진 수주 1조원 육박",
+      "titleEnglish": "HD Hyundai Construction Equipment wins nearly 1 trillion won in orders for power generation engines amid AI power boom",
+      "url": "https://www.ddaily.co.kr:443/page/view/2026121610234211268",
+      "publisher": "디지털데일리",
+      "publisherDomain": "ddaily.co.kr",
+      "publishedAt": "2026-12-16T01:32:00Z",
+      "seenAt": "2026-12-16T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-426d80df6dd826",
+      "title": "Fed高官示警AI融資風險 恐致市場崩跌及信貸緊縮 | 聯合新聞網",
+      "titleEnglish": "Fed official warns of AI financing risks that could trigger market crash and credit tightening | UDN",
+      "url": "https://udn.com/news/story/6811/9944990",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-16T19:42:12Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-1a82683bb688d1",
+      "title": "Cuatro muertos en ataque “por error” de Israel contra puesto de Naciones Unidas",
+      "titleEnglish": "Four dead in Israel's \"mistaken\" attack on United Nations post",
+      "url": "https://www.ellitoral.com/internacionales/israel-undof-nacionesunidas-fuerzasdedefensadeisrael-siria-cascosazules-altosdelgolan-nepal-antonioguterres-yairlapid_0_HlGisms9Kx.html",
+      "publisher": "El Litoral",
+      "publisherDomain": "ellitoral.com",
+      "publishedAt": "2026-12-17T02:02:22Z",
+      "seenAt": "2026-12-17T02:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-20f2923a471fbd",
+      "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
+      "titleEnglish": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
+      "url": "https://bdnews24.com/world/middle-east/y8xdpi5501",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2026-12-16T17:44:31Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-4081a78da5b76a",
+      "title": "התקרית בסוריה: שתי נשים מכוח האו\"ם פונו לרמב\"ם, אחת מהן במצב קשה | וואלה חדשות",
+      "titleEnglish": "The Syria incident: two women from the UN force evacuated to Rambam, one of them in serious condition | Walla News",
+      "url": "https://www.walla.co.il:443/news/breaking-news/383966384",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-12-16T17:47:00Z",
+      "seenAt": "2026-12-16T17:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-0f8610311688e3",
+      "title": "Roundup: Israeli strike in Syria kills Nepalese UN personnel, drawing condemnation from Syria",
+      "titleEnglish": "Roundup: Israeli strike in Syria kills Nepalese UN personnel, drawing condemnation from Syria",
+      "url": "https://english.news.cn/20261217/fb883cf991844447820dc1c11ca7cef1/c.html",
+      "publisher": "english.news.cn",
+      "publisherDomain": "english.news.cn",
+      "publishedAt": "2026-12-16T20:17:00Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "en"
+    },
+    {
+      "id": "n-d44a052d8de96c",
+      "title": "4 قتلى في سوريا بقذيفة إسرائيلية.. وآيزنكوت يطلب تحقيقاً شاملاً",
+      "titleEnglish": "4 killed in Syria by Israeli shell.. Eisenkot orders comprehensive investigation",
+      "url": "https://www.dw.com/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-4-%D9%82%D8%AA%D9%84%D9%89-%D8%A8%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D9%85%D9%8A-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%B9%D8%B1%D8%A8-%D8%B9%D9%86-%D8%A3%D8%B3%D9%81%D9%87/live-80235265",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-16T23:17:00Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "ar"
+    },
+    {
+      "id": "n-eced408fd75503",
+      "title": "Shefi i OKB-së shpreh pikëllim për vrasjen e paqeruajtësve nepalezë nga Izraeli në Golanin sirian",
+      "titleEnglish": "Head of the OSCE says he is saddened by the killing of Nepalese peacekeepers by Israel in Syria's Golan",
+      "url": "https://www.aa.com.tr/sq/politik%c3%ab/shefi-i-okb-s%c3%ab-shpreh-pik%c3%abllim-p%c3%abr-vrasjen-e-paqeruajt%c3%absve-nepalez%c3%ab-nga-izraeli-n%c3%ab-golanin-sirian/4161764",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-16T19:39:37Z",
+      "seenAt": "2026-12-16T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "sq"
+    },
+    {
+      "id": "n-4dc258d6827be5",
+      "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
+      "titleEnglish": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
+      "url": "https://www.arabnews.com/world/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time-3016770",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-12-16T21:34:30Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-70f88a655cd313",
+      "title": "La ONU camina hacia un liderazgo interino tras fracasar la undécima votación para sustituir a Guterres",
+      "titleEnglish": "UN moves toward interim leadership after eleventh vote to replace Guterres fails",
+      "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
+      "publisher": "El País",
+      "publisherDomain": "elpais.com",
+      "publishedAt": "2026-12-16T19:59:09Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-12bb64118fb892",
+      "title": "الأمم المتحدة مهددة بفراغ قيادى لأول مرة منذ أكثر من 60 عامًا | المصري اليوم",
+      "titleEnglish": "United Nations faces leadership vacuum for first time in more than 60 years | Al-Masry Al-Youm",
+      "url": "https://www.almasryalyoum.com/news/details/4440444",
+      "publisher": "المصري اليوم",
+      "publisherDomain": "almasryalyoum.com",
+      "publishedAt": "2026-12-17T02:43:11Z",
+      "seenAt": "2026-12-17T02:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-42af38c87604da",
+      "title": "BM Genel Kurulu, Filistin'in kendi kaderini tayin etme hakkını 9'a karşı 163 oyla kabul etti",
+      "titleEnglish": "UN General Assembly adopts Palestinian right to self-determination by 163 votes to 9",
+      "url": "https://www.aa.com.tr/tr/dunya/bm-genel-kurulu-filistinin-kendi-kaderini-tayin-etme-hakkini-9a-karsi-163-oyla-kabul-etti/4162061",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-17T01:55:58Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-d6df92c0fa407f",
+      "title": "Liberia urges UN Security Council to prioritise lasting peace beyond peacekeeping missions - Channel Africa",
+      "titleEnglish": "Liberia urges UN Security Council to prioritise lasting peace beyond peacekeeping missions - Channel Africa",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/liberia-urges-un-security-council-to-prioritise-lasting-peace-beyond-peacekeeping-missions/",
+      "publisher": "Channel Africa",
+      "publisherDomain": "channelafrica.co.za",
+      "publishedAt": "2026-12-16T23:17:00Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-ae4e937d09431a",
+      "title": "Hezbollah rejects US-led Lebanon initiative, warns it would be considered an ‘occupation’",
+      "titleEnglish": "Hezbollah rejects US-led Lebanon initiative, warns it would be considered an ‘occupation’",
+      "url": "https://www.arabnews.com/middle-east/hezbollah-rejects-us-led-lebanon-initiative-warns-it-would-be-considered-an-occupation-3016757",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-12-16T21:21:49Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-784c3a5dcd3de0",
+      "title": "منسق «المنظمات الأهلية»: مليون خيمة لن تحل أزمة الإيواء في غزة | المصري اليوم",
+      "titleEnglish": "Coordinator of 'civil organisations': one million tents will not solve the shelter crisis in Gaza | Al-Masry Al-Youm",
+      "url": "https://www.almasryalyoum.com/news/details/4440445",
+      "publisher": "المصري اليوم",
+      "publisherDomain": "almasryalyoum.com",
+      "publishedAt": "2026-12-17T02:43:36Z",
+      "seenAt": "2026-12-17T02:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-b300aef1660f54",
+      "title": "Gazze'de diyaliz hastaları İsrail ablukası nedeniyle hayati tehlikeyle karşı karşıya",
+      "titleEnglish": "Dialysis patients in Gaza face life-threatening danger due to the Israeli blockade",
+      "url": "https://www.aa.com.tr/tr/dunya/gazzede-diyaliz-hastalari-israil-ablukasi-nedeniyle-hayati-tehlikeyle-karsi-karsiya/4161581",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-16T17:25:22Z",
+      "seenAt": "2026-12-16T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-e85c59cb00ed00",
+      "title": "Australian retail giant Woolworths says hacked websites will be down until next year - MyJoyOnline",
+      "titleEnglish": "Australian retail giant Woolworths says hacked websites will be down until next year - MyJoyOnline",
+      "url": "https://www.myjoyonline.com/australian-retail-giant-woolworths-says-hacked-websites-will-be-down-until-next-year-2/",
+      "publisher": "MyJoyOnline",
+      "publisherDomain": "myjoyonline.com",
+      "publishedAt": "2026-12-16T23:49:00Z",
+      "seenAt": "2026-12-17T01:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ghana",
+      "sourceCountryCode": "GH",
+      "sourceRegion": "Africa",
+      "sourceLat": 8,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-8a2a8f8a28c1c3",
+      "title": "Woolworths NZ announces DoorDash delivery partnership as cyber attack disruptions drag on",
+      "titleEnglish": "Woolworths NZ announces DoorDash delivery partnership as cyber attack disruptions drag on",
+      "url": "https://www.rnz.co.nz/news/business/3248393/woolworths-nz-announces-doordash-delivery-partnership-as-cyber-attack-disruptions-drag-on",
+      "publisher": "RNZ",
+      "publisherDomain": "rnz.co.nz",
+      "publishedAt": "2026-12-16T23:17:00Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-c760b64b24d571",
+      "title": "Lege schappen en geen bezorging: hack bij de grootste supermarkt van Australië",
+      "titleEnglish": "Empty Shelves and No Deliveries: Hack at Australia's Largest Supermarket",
+      "url": "https://nos.nl/artikel/2643998-lege-schappen-en-geen-bezorging-hack-bij-de-grootste-supermarkt-van-australie",
+      "publisher": "nos.nl",
+      "publisherDomain": "nos.nl",
+      "publishedAt": "2026-12-15T13:32:00Z",
+      "seenAt": "2026-12-15T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-2ef2338ae94d1d",
+      "title": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
+      "titleEnglish": "Bank of Spain calls for a \"rapid and proportionate\" response from institutions after cyberattack on Redsys",
+      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-16T19:53:37Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-9fe076c3503f19",
+      "title": "Regional health services canceling STI test over possible data breach",
+      "titleEnglish": "Regional Health Services Cancel STI Test Over Possible Data Breach",
+      "url": "https://nltimes.nl/2026/12/16/regional-health-services-canceling-sti-test-possible-data-breach",
+      "publisher": "NL Times",
+      "publisherDomain": "nltimes.nl",
+      "publishedAt": "2026-12-16T08:57:44Z",
+      "seenAt": "2026-12-16T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-c4f8f1dd909d7b",
+      "title": "Dữ liệu cá nhân của 80.000 khách hàng hãng lữ hành lớn ở Singapore bị lộ do tấn công mạng",
+      "titleEnglish": "Personal data of 80,000 customers of a major Singapore travel agency leaked in cyberattack",
+      "url": "https://anninhthudo.vn/du-lieu-ca-nhan-cua-80000-khach-hang-hang-lu-hanh-lon-o-singapore-bi-lo-do-tan-cong-mang-post680577.antd",
+      "publisher": "Báo Điện tử An ninh Thủ đô",
+      "publisherDomain": "anninhthudo.vn",
+      "publishedAt": "2026-12-16T14:19:31Z",
+      "seenAt": "2026-12-16T17:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-9cde2c74142259",
+      "title": "Justice Department breached as part of AI-powered hacking wave",
+      "titleEnglish": "Justice Department breached as part of AI-powered hacking wave",
+      "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
+      "publisher": "CNBC",
+      "publisherDomain": "cnbc.com",
+      "publishedAt": "2026-12-16T21:58:51Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-bbae595728a557",
+      "title": "Several Tasmanian government websites go offline",
+      "titleEnglish": "Several Tasmanian government websites go offline",
+      "url": "https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636",
+      "publisher": "abc.net.au",
+      "publisherDomain": "abc.net.au",
+      "publishedAt": "2026-12-17T00:13:20Z",
+      "seenAt": "2026-12-17T01:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-0d9fa8f6bf5624",
+      "title": "« Des insanités » et des « indications de vol » : un homme de 19 ans interpellé pour avoir piraté les fréquences radio des avions de Pau et Tarbes",
+      "titleEnglish": "\"Insanities\" and \"flight indications\": 19-year-old man arrested for hacking radio frequencies of aircraft at Pau and Tarbes",
+      "url": "https://www.sudouest.fr:443/pyrenees-atlantiques/pau/des-insanites-et-des-indications-de-vol-un-homme-de-19-ans-interpelle-pour-avoir-pirate-les-frequences-radio-des-avions-de-pau-et-tarbes-31940555.php",
+      "publisher": "SudOuest.fr",
+      "publisherDomain": "sudouest.fr",
+      "publishedAt": "2026-12-16T20:11:06Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-efe72cb75fa70c",
+      "title": "Energy giant latest victim of cyberattacks onslaught",
+      "titleEnglish": "Energy giant latest victim of cyberattacks onslaught",
+      "url": "https://www.irrigator.com.au/story/9410167/energy-giant-latest-victim-of-cyberattacks-onslaught/",
+      "publisher": "irrigator.com.au",
+      "publisherDomain": "irrigator.com.au",
+      "publishedAt": "2026-12-16T03:38:03Z",
+      "seenAt": "2026-12-16T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-041a8062143a27",
+      "title": "Австралия расследует серию кибератак на крупные предприятия страны",
+      "titleEnglish": "Australia investigates a series of cyberattacks on major domestic companies",
+      "url": "https://www.kommersant.ru/doc/9186001",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-16T03:28:50Z",
+      "seenAt": "2026-12-16T03:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261216T044503-cheap-oil-kept-by-currency-and-levy-2",
+      "status": "failed",
+      "how": "headline"
+    },
+    {
+      "id": "20261118T225647-ai-boom-sold-before-profit-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261118T225647-ai-boom-sold-before-profit-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261118T225647-trade-deals-while-powers-bargain-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261118T225647-ai-found-flaws-patched-into-outages-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261125T004245-civilian-places-readied-for-strikes-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "data-centres-short-of-power-and-money",
+      "line": "For a week, data centres that governments courted have been named first in line to be cut, moved or paused when power runs short.",
+      "kicker": "GRID / PRIORITY / HEAVY LOAD",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A grid operator or energy regulator outside Canada proposes curtailing data centres' power at peak times to protect supply to other users.",
+          "by": "2027-01-10",
+          "because": "If governments share one ranking of users, a second grid should name data centres first; one Canadian agency alone would only be a local warning.",
+          "id": "20261217T022250-data-centres-short-of-power-and-money-1"
+        },
+        {
+          "what": "A government in Asia or Europe requires new data centres to bring their own generation or accept supply that can be cut.",
+          "by": "2027-01-14",
+          "because": "If data centres now rank last for power, connecting them on interruptible terms is the cheapest way to act on that ranking, as Ireland did in 2021.",
+          "id": "20261217T022250-data-centres-short-of-power-and-money-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Netherlands and Ireland. In July 2019 Amsterdam and Haarlemmermeer paused new data centre approvals for a year, and in November 2021 Ireland's energy regulator ruled that new data centres around Dublin must bring generation of their own or accept cuts when the grid is strained, which in practice stopped new Dublin connections for years. Building moved elsewhere rather than stopping. The present differs because several grids are reaching the same rule at once, and because the money behind the sites, unlike in 2021, is dear and doubted.",
+        "paths": [
+          {
+            "name": "Connections on interruptible terms",
+            "weight": "favoured",
+            "text": "Over the next six months grid operators and regulators in Canada, Asia and Europe connect new data centres only if they bring their own generation or accept cuts at peak times, following Ireland's 2021 rule, while homes keep frozen or capped prices. The join points here because governments are already ranking users rather than refusing them outright, and a ranking is easiest to enforce through connection terms.",
+            "sign": "A regulator publishes a rule that new data-centre connections must accept interruptible supply or bring on-site generation."
+          },
+          {
+            "name": "Outright local bans",
+            "weight": "possible",
+            "text": "Cities and regions pause all new approvals, as Amsterdam did in 2019 and as Western Australia has begun to do for residential areas, and building shifts to countries with spare power. This is likeliest where elections are near, since the sites bring few local jobs.",
+            "sign": "A city or regional government announces a pause on all new data-centre approvals."
+          },
+          {
+            "name": "Grids grow fast enough",
+            "weight": "unlikely",
+            "text": "Grid spending, such as Mexico's 72 billion pesos for its distribution network, adds capacity quickly enough that no curtailment is needed next summer. Transmission lines take years to permit and build, so this is unlikely within a year.",
+            "sign": "A grid operator withdraws its warning of summer cuts, citing new lines or plants."
+          }
+        ],
+        "decade": "Over the next ten years access to power, more than chips or capital, will decide where AI is built, and large users will either make their own electricity or accept being cut when homes need it."
+      },
+      "continues": "",
+      "change": "Since 14 December the argument has moved from permits and neighbours to who gets power when it is short. A Canadian grid agency now says cutting data centres may be the only way to avoid summer outages, Thailand tightens where they may be built and Bernie Sanders calls for a moratorium, while Wales's minister refused a pause on 16 December.",
+      "claim": "A Canadian grid agency says cutting power to data centres may be the only way to avoid rolling summer outages, Thailand tightens where data centres may be built, Taiwan freezes electricity prices to March while two groups of heavy users face changes, and Pakistan puts a new sales tax on the power steel mills use. Since 10 December reports from Germany, Taiwan, Australia and Britain have shown data centre building held up by money, power and local opposition; this week the question has become who goes without when power is short. Governments are answering it the same way: homes are shielded, and the newest large users, data centres above all, are first in line to be cut, moved or charged.",
+      "events": [
+        {
+          "label": "Grid agency plans to cut data centres first",
+          "articleIds": [
+            "n-5db6810fe40b16"
+          ]
+        },
+        {
+          "label": "Thailand tightens data centre location rules",
+          "articleIds": [
+            "n-e9b737537c6dcd"
+          ]
+        },
+        {
+          "label": "Residential ban, moratorium call, refused pause",
+          "articleIds": [
+            "n-698e55f32c8f1e",
+            "n-3e1658c10b0bdd",
+            "n-5a02de31e91be5"
+          ]
+        },
+        {
+          "label": "Taiwan freezes prices, heavy users excepted",
+          "articleIds": [
+            "n-8b6196d0bdc1af",
+            "n-8ed0326dc068b7"
+          ]
+        },
+        {
+          "label": "Pakistan taxes steel mills' electricity",
+          "articleIds": [
+            "n-7bc35aa2196a3c",
+            "n-39cc9a41b36587"
+          ]
+        },
+        {
+          "label": "AI building short of money",
+          "articleIds": [
+            "n-788c8ef33ddd1a",
+            "n-426d80df6dd826",
+            "n-35f679cccac5c6"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-obs-1",
+          "kind": "observation",
+          "label": "Rules made this week",
+          "fragments": [
+            {
+              "id": "a-f1",
+              "label": "Canada and Thailand",
+              "text": "The Niagara Falls Review, carrying a Canadian report, says a grid agency has concluded that cutting power to data centres may be the only way to prevent rolling outages next summer. The Bangkok Post reports that data centres in Thailand face tighter rules on where they may be built. In both, the data centre is the user singled out, not industry in general.",
+              "articleIds": [
+                "n-5db6810fe40b16",
+                "n-e9b737537c6dcd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-f2",
+              "label": "Taiwan and Pakistan",
+              "text": "ETtoday reports that Taiwan's electricity prices are frozen until the end of March and 95-octane petrol capped at 33.9 Taiwan dollars, while two categories of heavy electricity users still face changes. SAMAA reports that Pakistan's Federal Board of Revenue now charges a sales tax of Rs5 a unit on electricity used by steel mills, on the same day the IMF said the country must cut its electricity costs. Both governments hold the general price and put the change on the largest consumers.",
+              "articleIds": [
+                "n-8b6196d0bdc1af",
+                "n-7bc35aa2196a3c",
+                "n-39cc9a41b36587"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-obs-2",
+          "kind": "observation",
+          "label": "The week before",
+          "fragments": [
+            {
+              "id": "a-f3",
+              "label": "Bans, refusals and a pause call",
+              "text": "On 15 December the Sydney Morning Herald reported Western Australia's government moving to ban data centres from residential areas. On 16 December BBC News reported Wales's minister Adam Price ruling out a pause, and International Business Times UK reported Bernie Sanders saying 'we need a moratorium' as an $11 million advertising campaign for AI data centres began in the US.",
+              "articleIds": [
+                "n-3e1658c10b0bdd",
+                "n-5a02de31e91be5",
+                "n-698e55f32c8f1e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-f4",
+              "label": "Power and money behind the sites",
+              "text": "On 10 December ETtoday reported Morris Chang pointing to a power shortage, with Taipower replying that it fully supports TSMC and its suppliers, and Handelsblatt reported that Nscale had halted work on an AI data centre for Anthropic over financing. On 16 December Digital Daily reported HD Hyundai winning nearly 1 trillion won of orders for generating engines to power AI sites, and UDN carried a Federal Reserve official's warning that AI financing could trigger a market crash and tighter credit.",
+              "articleIds": [
+                "n-8ed0326dc068b7",
+                "n-788c8ef33ddd1a",
+                "n-35f679cccac5c6",
+                "n-426d80df6dd826"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-int-1",
+          "kind": "interpretation",
+          "label": "A queue for scarce power",
+          "fragments": [
+            {
+              "id": "a-f5",
+              "label": "Who is cut first",
+              "text": "What these reports share is a ranking. When there is not enough power, or not enough public money to keep power cheap, governments decide who goes without, and homes come first while the newest large users come last. A week ago the argument was about permits and neighbours; by 17 December a grid agency is naming data centres as the load to cut. The steel mills in Pakistan show that the ranking follows size and political weight, not AI as such.",
+              "articleIds": [
+                "n-5db6810fe40b16",
+                "n-8b6196d0bdc1af",
+                "n-7bc35aa2196a3c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-f6",
+              "label": "Why data centres rank low",
+              "text": "A data centre draws as much power as a town but employs few people, so it has fewer defenders than a factory when a grid must choose. The location rules in Thailand and Western Australia and the moratorium call in the US treat it as something to be placed or held back, not an industry to be supplied. That leaves its owners weaker than national AI strategies suggested, and puts the cost of a short grid on projects already financed with borrowed money, as the Nscale halt shows.",
+              "articleIds": [
+                "n-e9b737537c6dcd",
+                "n-698e55f32c8f1e",
+                "n-3e1658c10b0bdd",
+                "n-788c8ef33ddd1a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-f7",
+              "label": "Different shortages",
+              "text": "The events part on what is actually short. Canada's warning is about summer peaks on one grid; Thailand's rules concern where buildings go and may be about land or water rather than power; Pakistan's tax is a revenue measure under IMF pressure; Taiwan's changes for heavy users may simply pass on Taipower's losses. Nscale stopped for lack of money, not power, and Wales refused a pause. A physical shortage, a fiscal need and a siting rule are not one mechanism.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-f8",
+              "label": "An old practice, a thin sample",
+              "text": "Grids have cut large industrial users first for decades through interruptible tariffs for smelters and steel works, so naming the biggest load is normal practice rather than a turn against data centres. The sample is also thin: one Canadian agency's warning and one Thai report, both summarised in English, carry most of the weight.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "AI / ENERGY PRICES / FREEZES",
+          "text": "The pandemic years ended with an energy shock. After Russia invaded Ukraine in February 2022, European gas prices rose several times over, and governments held household bills down by decree: Britain's Energy Price Guarantee from October 2022, and in Taiwan public money put into Taipower to keep tariffs from rising. Households learned to expect a cap, and utilities learned to recover losses from business users. Then demand changed shape. ChatGPT, launched in November 2022, turned AI into a building programme, and the International Energy Agency estimated in 2025 that data centres used about 415 terawatt-hours in 2024 and could more than double that by 2030. The decade therefore set two commitments side by side: a political promise to shield homes, and a new kind of customer that wants as much power as a city. ETtoday's report that Taiwan freezes prices to March while two categories of heavy users face changes, and the Canadian grid agency's warning about summer outages, show those two commitments meeting on the same network.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CLOUD / CHEAP MONEY / SITING",
+          "text": "After Lehman Brothers failed in September 2008, central banks held rates near zero for most of a decade, and the cheapest money in modern history went into assets that promised steady rent: warehouses, towers and the server halls of the cloud. Governments competed for them. Ireland and the Netherlands offered cool climates, fibre and favourable tax, and by 2023 data centres used about a fifth of all metered electricity in Ireland. The first limits came there. Amsterdam and Haarlemmermeer paused approvals in July 2019, and Ireland's energy regulator ruled in November 2021 that new connections around Dublin must bring their own generation or reduce demand when asked. Those were rules for small grids. This week's reports carry the same choice to larger ones, while the money behind the building is no longer cheap: Handelsblatt's 10 December report of Nscale halting a site for lack of finance, and the Fed official's warning about AI financing carried by UDN, belong to the end of the zero-rate era rather than its middle.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "LIBERALISATION / NETWORKS / CAPACITY",
+          "text": "The years after 1989 took electricity out of ministries. Britain's Electricity Act of 1989 privatised generation and supply, and the European Union's 1996 directive began the same separation across the continent: networks became regulated monopolies obliged to connect paying customers, and the building of new plants was left to prices. Pakistan reached a similar place by another route. Its 1994 power policy brought in private producers on long contracts with guaranteed capacity payments, leaving the state owing for power whether or not it was used, a debt that has recurred ever since. These systems were designed for demand that grew slowly across many users; none planned for single customers asking for hundreds of megawatts within two years. The internet whose commercial life began with Netscape's listing in 1995 is why such customers exist. SAMAA's report that Pakistan's tax office now charges steel mills Rs5 a unit, on the day the IMF told the country to cut power costs, shows the cost of that design being moved onto the largest industrial users.",
+          "trajectoryIds": [
+            "netscape-1995"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "ELECTRIFICATION / RATIONING / PUBLIC DUTY",
+          "text": "The postwar state treated electricity as a public duty. France nationalised its power companies into EDF in 1946 and Britain created the British Electricity Authority in 1948, and both were told to supply everyone at a common price. That duty came with a ranking for shortages, which became visible when supply failed. After the 1973 oil embargo and the miners' dispute that followed, Britain put industry on a three-day week from January to March 1974 while homes kept power for most hours, and many countries wrote interruptible tariffs for aluminium smelters and steel works, which accepted cuts in return for cheaper electricity. The rule that homes are the last to be cut is therefore old. What the Canadian grid agency's warning adds is a new name at the front of the queue: the data centre, a customer that brings few local jobs per megawatt and so has fewer defenders than a smelter town when the ranking is drawn up.",
+          "trajectoryIds": [
+            "oil-embargo-1973"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261214T095902/data-centre-permits-contested",
+      "builds": "data-centres-short-of-power-and-money",
+      "built": {
+        "key": "data-centres-short-of-power-and-money",
+        "subject": "Data centre building held up by power supply, grid permits and financing",
+        "firstSeen": "2026-12-10",
+        "days": 3
+      },
+      "articleIds": [
+        "n-5db6810fe40b16",
+        "n-e9b737537c6dcd",
+        "n-8b6196d0bdc1af",
+        "n-7bc35aa2196a3c",
+        "n-39cc9a41b36587",
+        "n-3e1658c10b0bdd",
+        "n-5a02de31e91be5",
+        "n-698e55f32c8f1e",
+        "n-8ed0326dc068b7",
+        "n-788c8ef33ddd1a",
+        "n-35f679cccac5c6",
+        "n-426d80df6dd826"
+      ]
+    },
+    {
+      "id": "un-exposed-and-leaderless",
+      "line": "UN peacekeepers have been killed by a member's fire before. What is new is a UN with no chosen head, its missions handed to others.",
+      "kicker": "MULTILATERALISM / SUCCESSION / PROTECTION",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "The UN appoints an acting or interim Secretary-General to serve from 1 January because no successor to António Guterres has been chosen.",
+          "by": "2027-01-02",
+          "because": "If the failure to protect its soldiers and the failure to choose its head come from the same split among members, the split should still hold at the deadline.",
+          "id": "20261217T022250-un-exposed-and-leaderless-1"
+        },
+        {
+          "what": "Israel's army reports findings of its own inquiry into the strike on the UN post in Syria, with no joint inquiry involving the UN.",
+          "by": "2027-01-14",
+          "because": "If the UN is weak on every front at once, the investigation of its soldiers' deaths should stay with the army that fired.",
+          "id": "20261217T022250-un-exposed-and-leaderless-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is September 1961, when Dag Hammarskjöld died in a plane crash near Ndola during the UN's Congo operation, in which UN troops were fighting. The Soviet Union demanded a three-person leadership, and after six weeks the members settled on U Thant as acting Secretary-General, confirming him in 1962. The difference is that in 1961 both superpowers wanted the UN to survive as a meeting place, while now the United States is arranging Lebanon through its own initiative and the Council is split three ways rather than two.",
+        "paths": [
+          {
+            "name": "An acting chief from January",
+            "weight": "favoured",
+            "text": "No candidate wins the Council's recommendation before 31 December, and an acting Secretary-General takes office for the first months of 2027 while selection goes on. Israel's inquiry into the Syria deaths stays inside its own army. The join points this way because eleven failed rounds show no bloc is ready to give way, and nothing in the week's other stories gives any member a reason to.",
+            "sign": "The General Assembly or Security Council names an acting Secretary-General to take office on 1 January."
+          },
+          {
+            "name": "A late compromise candidate",
+            "weight": "possible",
+            "text": "The permanent members agree on a compromise in the last days of December, as they did with Kofi Annan in December 1996 after the US vetoed Boutros Boutros-Ghali. That would close the vacancy but not the handing of missions to single powers.",
+            "sign": "The Security Council recommends a candidate to the General Assembly before the end of December."
+          },
+          {
+            "name": "Troop contributors pull out",
+            "weight": "unlikely",
+            "text": "Nepal or another contributor withdraws from the Golan force or refuses new deployments after the deaths. Contributors depend on peacekeeping pay and standing and have stayed after past losses, which is why this is unlikely.",
+            "sign": "Nepal announces it will withdraw its soldiers from the UN force in the Golan Heights."
+          }
+        ],
+        "decade": "Over ten years the UN is likely to keep its Assembly and agencies but lose most field missions to coalitions led by one power, so the safety of foreign soldiers in a war zone will depend on which capital sent them."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Israeli fire killed Nepalese peacekeepers at a UN post in Syria, the UN's members failed for an eleventh time to choose a successor to António Guterres, the General Assembly voted 163 to 9 for Palestinian self-determination, Liberia asked the Security Council to look beyond peacekeeping and Hezbollah rejected a US-led plan for Lebanon. The UN is the actor in all of these, and in each it has the least say. Its soldiers are exposed in the same weeks that its members leave it without a chosen head from 1 January and the work of its missions passes to plans led by single powers.",
+      "events": [
+        {
+          "label": "Israeli fire kills UN peacekeepers in Syria",
+          "articleIds": [
+            "n-1a82683bb688d1",
+            "n-0f8610311688e3",
+            "n-20f2923a471fbd",
+            "n-d44a052d8de96c",
+            "n-eced408fd75503",
+            "n-4081a78da5b76a"
+          ]
+        },
+        {
+          "label": "Eleventh failed vote for Guterres's successor",
+          "articleIds": [
+            "n-4dc258d6827be5",
+            "n-70f88a655cd313",
+            "n-12bb64118fb892"
+          ]
+        },
+        {
+          "label": "Assembly backs Palestinian self-determination",
+          "articleIds": [
+            "n-42af38c87604da"
+          ]
+        },
+        {
+          "label": "Liberia asks Council to look beyond peacekeeping",
+          "articleIds": [
+            "n-d6df92c0fa407f"
+          ]
+        },
+        {
+          "label": "Hezbollah rejects US-led Lebanon plan",
+          "articleIds": [
+            "n-ae4e937d09431a"
+          ]
+        },
+        {
+          "label": "Gaza relief beyond the agencies' reach",
+          "articleIds": [
+            "n-784c3a5dcd3de0",
+            "n-b300aef1660f54"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-obs-1",
+          "kind": "observation",
+          "label": "The deaths in Syria",
+          "fragments": [
+            {
+              "id": "b-f1",
+              "label": "What was reported",
+              "text": "El Litoral in Argentina reports four dead in what Israel calls a 'mistaken' attack on a UN post; bdnews24 in Bangladesh, citing the UN, reports two Nepalese peacekeepers killed; Walla in Israel says two women from the UN force were taken to Rambam hospital, one in serious condition. Xinhua's roundup reports Syria condemning the strike. The count differs from outlet to outlet, a sign that no single authority issued it.",
+              "articleIds": [
+                "n-1a82683bb688d1",
+                "n-20f2923a471fbd",
+                "n-4081a78da5b76a",
+                "n-0f8610311688e3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f2",
+              "label": "Who investigates",
+              "text": "DW Arabic reports that Israel's prime minister, Gadi Eisenkot, ordered a comprehensive investigation. Anadolu reports the head of the OSCE saying he is saddened by the killings. The inquiry belongs to the army that fired, and the most prominent outside statement in these headlines comes from a European security body rather than the UN's own leadership.",
+              "articleIds": [
+                "n-d44a052d8de96c",
+                "n-eced408fd75503"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-obs-2",
+          "kind": "observation",
+          "label": "Votes and plans elsewhere",
+          "fragments": [
+            {
+              "id": "b-f3",
+              "label": "No successor",
+              "text": "Arab News reports the UN failing for the eleventh time to agree on a successor to António Guterres, with time running out. El País says the organisation is moving toward interim leadership, and Al-Masry Al-Youm says it faces a leadership vacuum for the first time in more than 60 years.",
+              "articleIds": [
+                "n-4dc258d6827be5",
+                "n-70f88a655cd313",
+                "n-12bb64118fb892"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f4",
+              "label": "Assembly, Council, Lebanon, Gaza",
+              "text": "Anadolu reports the General Assembly adopting the Palestinian right to self-determination by 163 votes to 9. Channel Africa reports Liberia urging the Security Council to prioritise lasting peace beyond peacekeeping missions. Arab News reports Hezbollah rejecting a US-led initiative for Lebanon as an 'occupation'. In Egypt a coordinator of civil organisations says a million tents will not solve Gaza's shelter crisis, and Anadolu reports dialysis patients in Gaza in danger under the blockade.",
+              "articleIds": [
+                "n-42af38c87604da",
+                "n-d6df92c0fa407f",
+                "n-ae4e937d09431a",
+                "n-784c3a5dcd3de0",
+                "n-b300aef1660f54"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-int-1",
+          "kind": "interpretation",
+          "label": "One organisation, weak at once",
+          "fragments": [
+            {
+              "id": "b-f5",
+              "label": "The same actor in each story",
+              "text": "The UN appears in each of these stories, and in each it is the party with least control. Its soldiers are killed by a member's fire and the member investigates; its members cannot choose its head; its Assembly votes by a wide majority on a matter its votes do not settle. The vacancy matters most for the soldiers, because the Secretary-General is the one official who speaks for peacekeepers to the governments whose forces fire on them.",
+              "articleIds": [
+                "n-1a82683bb688d1",
+                "n-4dc258d6827be5",
+                "n-42af38c87604da"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f6",
+              "label": "Work passing to others",
+              "text": "Where the UN once arranged things on the ground, others now propose to. In Lebanon the plan Hezbollah rejects is led by the United States; in Gaza the shelter effort is described by civil organisations; Liberia, which once hosted a UN mission, asks the Council for something other than peacekeeping. The organisation is being bypassed in the same weeks it is left without a head.",
+              "articleIds": [
+                "n-ae4e937d09431a",
+                "n-d6df92c0fa407f",
+                "n-784c3a5dcd3de0"
+              ],
+              "bookIds": [
+                "new-and-old-wars"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-f7",
+              "label": "Different causes",
+              "text": "The strike on the post is a targeting error by one army in a zone the UN has patrolled since 1974; the failed votes are a contest between permanent members' vetoes; the Assembly resolution is a text that passes by similar margins most years; Liberia's statement is a routine Council debate. What they do not share is a cause: one is a mistake under fire, one is great-power bargaining, one is ritual. Peacekeepers have been killed by Israeli fire before, at Qana in 1996 and at Khiam in 2006, when the UN had a head.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f8",
+              "label": "Wire copy and a formal gap",
+              "text": "Many of the reports on the Syria deaths are the same wire copy repeated across a dozen outlets, which makes one incident look larger in the collection than it is. An acting chief from January may change little in practice, since agencies and missions run on their own budgets and mandates.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "VETO / ARREARS / SUCCESSION",
+          "text": "The Security Council that cannot agree on a Secretary-General is the one Russia's invasion of Ukraine split in February 2022. Russia vetoed a resolution on its own war that month, and in April 2022 the General Assembly answered by requiring itself to meet within ten days of any veto, which gave the Assembly a voice but no power. Money then thinned. The United States cut and delayed its contributions in 2025, and the Secretariat began its UN80 review that year, cutting posts and merging offices to fit a smaller budget. The contest to succeed António Guterres, whose second term ends on 31 December 2026, has been run inside that Council and that budget. By these headlines it has failed eleven times, and El País describes the organisation moving toward interim leadership. The same month is when the Council's final extension of the UN force in southern Lebanon, voted in August 2025, runs out, which is the background to the US-led Lebanon initiative Hezbollah rejected this week.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "LIBYA / SYRIA / GOLAN",
+          "text": "The Council's present habits were set in 2011. Resolution 1973 authorised the protection of civilians in Libya in March that year; Russia and China abstained and then accused NATO of using it to change the government. From October 2011 Russia, often with China, vetoed draft after draft on Syria, more than a dozen over the following decade. The Golan force was caught in that war. The UN Disengagement Observer Force, which has watched the line between Israel and Syria since 1974, lost its positions on the Syrian side in 2014, when armed groups seized 45 Fijian peacekeepers, and moved most troops to the Israeli-held side until a gradual return from 2018. After Assad fell in December 2024, Israeli forces moved into the buffer zone the observers were meant to patrol. The Nepalese soldiers whom Xinhua and bdnews24 report killed by Israeli fire were serving in a mission whose terms date from 1974 and whose ground has been redrawn without the Council.",
+          "trajectoryIds": [
+            "tahrir-2011"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "PEACEKEEPING / INTERVENTION / WITHDRAWAL",
+          "text": "The end of the Cold War made the Council usable, and it used peacekeeping. The number of blue helmets rose from about 10,000 in 1989 to roughly 78,000 by 1993, in Cambodia, Somalia and the former Yugoslavia. Failures followed quickly: the force in Rwanda was cut in April 1994 as the genocide began, and Dutch peacekeepers stood aside at Srebrenica in July 1995. In 1996 the United States vetoed a second term for Boutros Boutros-Ghali and Kofi Annan was chosen that December, a reminder that a Secretary-General serves with the consent of the five permanent members. The invasion of Iraq in 2003, launched without a Council mandate, showed the strongest member would act without it. Later missions shrank or were sent home by their hosts, as Mali did in 2023. Liberia, which hosted a UN mission from 2003 to 2018, now asks the Council to look beyond peacekeeping, a request from a country the old model served.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": [
+            "new-and-old-wars"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CHARTER / ARMISTICE / DECOLONISATION",
+          "text": "The Charter signed in San Francisco in June 1945 gave the five victors a veto because the League of Nations, created at Versailles in 1919, had collapsed when great powers walked out of it. Peacekeeping was not in the Charter. It was invented for this region: observers in Palestine from 1948, then the first armed force in Sinai after Suez in 1956, proposed by Canada's Lester Pearson and run by Dag Hammarskjöld. When Hammarskjöld died near Ndola in September 1961, the members settled on U Thant as acting Secretary-General that November. Decolonisation filled the Assembly, which grew from 51 members to 193 and became the place where the majority speaks without binding anyone. The 163 to 9 vote on Palestinian self-determination reported by Anadolu is that majority in its familiar form, passed in the same week that the organisation's soldiers died near a line it drew in 1974.",
+          "trajectoryIds": [
+            "suez-1956",
+            "versailles-1919"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-1a82683bb688d1",
+        "n-20f2923a471fbd",
+        "n-4081a78da5b76a",
+        "n-0f8610311688e3",
+        "n-d44a052d8de96c",
+        "n-eced408fd75503",
+        "n-4dc258d6827be5",
+        "n-70f88a655cd313",
+        "n-12bb64118fb892",
+        "n-42af38c87604da",
+        "n-d6df92c0fa407f",
+        "n-ae4e937d09431a",
+        "n-784c3a5dcd3de0",
+        "n-b300aef1660f54"
+      ]
+    },
+    {
+      "id": "cyberattacks-on-essential-firms",
+      "line": "When attacks reach the firms and the government at once, the fallback for customers is another private firm, not the state.",
+      "kicker": "RESILIENCE / DEPENDENCE / PUBLIC DUTY",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A retailer, bank or health provider outside Australia hit by an attack says it is serving customers through another company's systems or platform.",
+          "by": "2027-01-14",
+          "because": "If recovery now runs through a second private firm rather than public help, the Woolworths NZ arrangement with DoorDash should recur elsewhere.",
+          "id": "20261217T022250-cyberattacks-on-essential-firms-1"
+        },
+        {
+          "what": "Another government agency in Europe, Asia or Australasia reports its systems breached or taken offline by an attack.",
+          "by": "2027-01-07",
+          "because": "The join says the wave reaches the authorities alongside the firms they oversee, so government victims should keep appearing beside company ones.",
+          "id": "20261217T022250-cyberattacks-on-essential-firms-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is NotPetya in June 2017, a destructive program spread through Ukrainian accounting software that halted Maersk, Merck and Mondelez; Maersk rebuilt its network in about ten days, and Britain and the United States named Russia's military intelligence in February 2018. Insurers then refused some claims under war exclusions, and Merck later won in a New Jersey court. The present differs in that no state has been named, the attacks are described as built with AI, and governments are among the victims rather than standing outside to attribute and assist.",
+        "paths": [
+          {
+            "name": "Fallback duties for essential firms",
+            "weight": "favoured",
+            "text": "Over the next six to twelve months governments in Australia and Europe extend to large retailers, payment firms and health providers the duty banks already have to keep tested backup arrangements, such as the EU's Digital Operational Resilience Act in force since January 2025. The join points here because the visible recovery is private and slow, which is the gap such rules are written to close.",
+            "sign": "A government announces rules requiring supermarkets or health providers to keep backup systems or report outages within set hours."
+          },
+          {
+            "name": "A state is named",
+            "weight": "possible",
+            "text": "Australia or another victim names a foreign state behind the wave, which moves the matter into national security and lets insurers invoke war exclusions. That would put more of the loss on firms and customers, not less.",
+            "sign": "A government names a foreign intelligence service as responsible for attacks on companies in two countries."
+          },
+          {
+            "name": "Arrests end the wave",
+            "weight": "unlikely",
+            "text": "Police arrest a group responsible for the Woolworths and Redsys attacks and the series stops. Waves that reach this many sectors in several countries are rarely the work of one group, which is why this is unlikely.",
+            "sign": "Police in Australia or Spain announce arrests linked to the Woolworths or Redsys attacks."
+          }
+        ],
+        "decade": "Over ten years governments are likely to require supermarkets, payment firms and clinics to keep a tested fallback with a second provider, as banks in Europe already must, so the duty to keep supply going returns to law without returning to the state."
+      },
+      "continues": "",
+      "change": "Since 15 December Woolworths has said its hacked websites stay down until next year, and Woolworths NZ has turned to DoorDash for deliveries. The wave has reached government: Tasmanian state websites went offline and the US Justice Department was breached, while Spain's central bank called for a response to the attack on the card processor Redsys.",
+      "claim": "Woolworths says its hacked websites will stay down until next year and its New Zealand arm has turned to DoorDash for deliveries, Tasmanian government websites went offline, the US Justice Department was breached in what CNBC calls an AI-powered hacking wave, the Bank of Spain called for a response to the attack on the card processor Redsys, and Dutch health services cancelled an STI test over a possible breach. The attacks reach firms and the authorities that oversee them in the same weeks. Where service comes back at all, it comes through another private company rather than any public reserve.",
+      "events": [
+        {
+          "label": "Woolworths offline into next year",
+          "articleIds": [
+            "n-e85c59cb00ed00",
+            "n-8a2a8f8a28c1c3",
+            "n-c760b64b24d571"
+          ]
+        },
+        {
+          "label": "Tasmanian government and an energy firm hit",
+          "articleIds": [
+            "n-bbae595728a557",
+            "n-efe72cb75fa70c",
+            "n-041a8062143a27"
+          ]
+        },
+        {
+          "label": "US Justice Department breached",
+          "articleIds": [
+            "n-9cde2c74142259"
+          ]
+        },
+        {
+          "label": "Spain's card processor Redsys attacked",
+          "articleIds": [
+            "n-2ef2338ae94d1d"
+          ]
+        },
+        {
+          "label": "Health test and travel data exposed",
+          "articleIds": [
+            "n-9fe076c3503f19",
+            "n-c4f8f1dd909d7b"
+          ]
+        },
+        {
+          "label": "Aircraft radio hijacked in France",
+          "articleIds": [
+            "n-0d9fa8f6bf5624"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-obs-1",
+          "kind": "observation",
+          "label": "Firms knocked offline",
+          "fragments": [
+            {
+              "id": "c-f1",
+              "label": "Woolworths",
+              "text": "MyJoyOnline in Ghana reports Woolworths saying its hacked websites will be down until next year. RNZ reports Woolworths NZ announcing a delivery partnership with DoorDash as the disruption drags on. On 16 December NOS in the Netherlands reported empty shelves and no deliveries at Australia's largest supermarket.",
+              "articleIds": [
+                "n-e85c59cb00ed00",
+                "n-8a2a8f8a28c1c3",
+                "n-c760b64b24d571"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-f2",
+              "label": "Payments, health and travel",
+              "text": "El Mundo reports the Bank of Spain calling for a 'rapid and proportionate' response from institutions after a cyberattack on Redsys, which processes card payments. NL Times reports regional health services in the Netherlands cancelling an STI test over a possible data breach, and An ninh Thủ đô in Vietnam reports the personal data of 80,000 customers of a large Singapore travel agency leaked in an attack.",
+              "articleIds": [
+                "n-2ef2338ae94d1d",
+                "n-9fe076c3503f19",
+                "n-c4f8f1dd909d7b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-obs-2",
+          "kind": "observation",
+          "label": "Governments hit as well",
+          "fragments": [
+            {
+              "id": "c-f3",
+              "label": "Agencies breached",
+              "text": "CNBC reports the US Justice Department breached as part of an AI-powered hacking wave. ABC reports several Tasmanian government websites offline. SudOuest reports a 19-year-old arrested in France for hijacking radio frequencies used by aircraft at Pau and Tarbes.",
+              "articleIds": [
+                "n-9cde2c74142259",
+                "n-bbae595728a557",
+                "n-0d9fa8f6bf5624"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-f4",
+              "label": "Australia's run of attacks",
+              "text": "On 16 December irrigator.com.au reported an energy company as the latest victim of a run of attacks, and Kommersant reported that Australia was investigating a series of cyberattacks on large domestic companies. Tasmania's outage a day later sits inside that run.",
+              "articleIds": [
+                "n-efe72cb75fa70c",
+                "n-041a8062143a27",
+                "n-bbae595728a557"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-int-1",
+          "kind": "interpretation",
+          "label": "Who restores the service",
+          "fragments": [
+            {
+              "id": "c-f5",
+              "label": "Recovery through other firms",
+              "text": "The join lies in how service comes back. When a supermarket's systems are down, its New Zealand arm buys delivery from DoorDash; when a card processor is hit, the central bank asks institutions to respond; the Justice Department, which would prosecute attackers, is itself among the breached. In none of these reports does a public body supply a working system in place of the broken one. The customer's fallback is a second company, which helps only if that company was not hit in the same wave.",
+              "articleIds": [
+                "n-8a2a8f8a28c1c3",
+                "n-2ef2338ae94d1d",
+                "n-9cde2c74142259"
+              ],
+              "bookIds": [
+                "risk-society"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-f6",
+              "label": "Different incidents",
+              "text": "The incidents part on what was done. Woolworths lost its systems; the Singapore travel agency lost data but not service; the Dutch test was cancelled as a precaution; the French case is a young man with a radio transmitter, not a network intrusion; the headline does not say why Tasmania's websites went down. The DoorDash deal may be a commercial arrangement that would have come anyway, and one retailer's workaround is a thin base for a claim about how services now recover.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-f7",
+              "label": "Not new",
+              "text": "Weeks-long outages and government breaches are not new. Marks and Spencer stopped online sales for about seven weeks in 2025, and the Justice Department's email was reached through SolarWinds in 2020. What this week adds may be only the clustering of reports on one day in English-language outlets.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "RANSOMWARE / AI / DISCLOSURE",
+          "text": "The attacks of this decade moved from stealing data to stopping operations. In May 2021 a ransomware gang shut Colonial Pipeline, which carries much of the fuel on the US east coast, for several days. Australia had its own lessons in 2022, when Optus and Medibank lost the records of millions of customers, and Parliament passed a Cyber Security Act in 2024 requiring large firms to report ransom payments. In Britain in 2025 Marks and Spencer stopped online orders for about seven weeks after an April attack, and Jaguar Land Rover halted its factories for more than a month from September. The tools then changed: in November 2025 Anthropic reported that a state-backed group had used its coding model to carry out most steps of an intrusion campaign. CNBC's description of the Justice Department breach as part of an AI-powered hacking wave, and Woolworths saying its sites stay down until next year, are where that trajectory has reached by these headlines.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CLOUD / OUTSOURCING / CONCENTRATION",
+          "text": "After 2008, firms under pressure to cut costs moved their computing to a few cloud providers and managed-service firms, and governments followed under 'cloud first' policies, Britain's from 2013 among them. The savings came with concentration. In December 2020 it emerged that attackers had placed code in SolarWinds software updates used by thousands of organisations, and the US Justice Department later said intruders had reached part of its email. In July 2024 a faulty CrowdStrike update crashed about 8.5 million Windows machines and grounded flights and disrupted hospitals in a day. Both times one supplier took many unrelated services down at once, and recovery meant rebuilding machines one by one. Woolworths NZ's turn to DoorDash, reported by RNZ, is the reverse movement: a firm whose own systems are down borrowing another platform's. David Edgerton's argument that most of what matters in technology is use and maintenance rather than invention fits a week in which the news is how long repairs take.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "shock-of-the-old"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "NETWORKS / PRIVATISATION / PAYMENTS",
+          "text": "The years after 1989 connected private systems to a public network built without security in mind. The web was proposed at CERN in 1989, Netscape's listing in 1995 made it a market, and the bubble that burst in 2000 left behind the habit of putting every service online first. In the same decade governments sold or corporatised the firms that ran telephones, power and payments, so the systems people depend on daily became private networks overseen by regulators. Card payments in Spain came to rest on a small number of shared processors owned by the banks, Redsys foremost among them, so an attack on one exposes every shop that takes cards. The Bank of Spain's call, reported by El Mundo, for a rapid and proportionate response from institutions is a supervisor speaking to the firms it oversees, which is the arrangement this period produced: the state writes the rules, and the firms run and repair the machines.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CIVIL DEFENCE / STOCKS / SUPPLY",
+          "text": "After 1945 keeping supply going in a crisis was the state's job. Britain kept food rationing until 1954 and, like most of Europe, held strategic stocks and civil defence plans for feeding cities if war cut the roads. The oil embargo of 1973 led to the International Energy Agency in 1974, whose members must hold oil stocks equal to 90 days of net imports, a public duty imposed because markets would not pay to hold idle stock. Ulrich Beck argued in 1986 that modern societies produce risks they cannot insure and then argue over who should carry them. Food and health are where that argument is now plain: supermarkets run on stock that arrives daily and ordering systems that cannot be run by hand, and no state keeps a reserve of either. Woolworths' empty shelves reported by NOS on 16 December, and the Dutch regional health services cancelling an STI test over a possible breach, show services the postwar state would have backed now left to the operator and its contractors.",
+          "trajectoryIds": [
+            "oil-embargo-1973"
+          ],
+          "bookIds": [
+            "risk-society"
+          ]
+        }
+      ],
+      "resumes": "20261215T073913/breach-losses-reach-shelves",
+      "builds": "cyberattacks-on-essential-firms",
+      "built": {
+        "key": "cyberattacks-on-essential-firms",
+        "subject": "Cyberattacks on supermarkets, energy firms, payment processors and airlines in several countries at once",
+        "firstSeen": "2026-12-16",
+        "days": 1
+      },
+      "articleIds": [
+        "n-e85c59cb00ed00",
+        "n-8a2a8f8a28c1c3",
+        "n-c760b64b24d571",
+        "n-2ef2338ae94d1d",
+        "n-9fe076c3503f19",
+        "n-c4f8f1dd909d7b",
+        "n-9cde2c74142259",
+        "n-bbae595728a557",
+        "n-0d9fa8f6bf5624",
+        "n-efe72cb75fa70c",
+        "n-041a8062143a27"
+      ]
+    }
+  ]
+}
