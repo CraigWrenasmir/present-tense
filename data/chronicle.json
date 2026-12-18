@@ -1,31 +1,29 @@
 {
   "schemaVersion": 1,
-  "editionStamp": "20261217T022250",
-  "asOf": "2026-12-17T02:22:50Z",
-  "generatedAt": "2026-12-17T02:37:32Z",
+  "editionStamp": "20261218T012925",
+  "asOf": "2026-12-18T01:29:25Z",
+  "generatedAt": "2026-12-18T01:41:26Z",
   "model": "claude-opus-5-5",
   "promptVersion": "chronicle-2",
   "usage": {
-    "input": 56734,
-    "output": 34555,
+    "input": 56496,
+    "output": 32309,
     "tier": "standard"
   },
-  "previousVersion": "20261216T044503",
+  "previousVersion": "20261217T022250",
   "notes": [
     "A running account of where things stand by these headlines, revised after each edition rather than added to. Every version is kept.",
     "Written by the model from the narratives, not from the headlines. It is a reading, not a record."
   ],
-  "standing": "On 17 December a Canadian grid agency said cutting power to data centres may be the only way to avoid summer outages, Thailand tightened where they may be built, Taiwan froze electricity prices to March with heavy users excepted and Pakistan put a sales tax on the power steel mills use. Woolworths says its hacked websites stay down until next year and its New Zealand arm has turned to DoorDash for deliveries, Tasmanian government websites went offline, the US Justice Department was breached in what CNBC called an AI-powered hacking wave and the Bank of Spain called for a response to the attack on the card processor Redsys. Israeli fire killed Nepalese peacekeepers at a UN post in Syria, the UN's members failed for an eleventh time to choose António Guterres's successor before 1 January and the General Assembly voted 163 to 9 for Palestinian self-determination. Pakistan cut petrol by Rs5 and diesel by Rs4 a litre, while Egypt's rise and the weak cedi in Ghana are still reported keeping cheaper crude from drivers there. Standing from 16 December and not carried today: Trump's 19 December Mar-a-Lago summit with Korea's President Lee, India's $500 billion purchase pledge and the Brazil, Mexico and Canada framework against his tariffs.",
+  "standing": "On 18 December Russia said its Christmas and New Year truce with Ukraine would extend to the Black Sea, more tankers struck mines in the Strait of Hormuz, a Saudi-linked tanker sank off Djibouti with seven people missing and Germany allowed the boarding of Russian shadow-fleet tankers. New Zealand told households to stock up on essentials during a spike in cyberattacks, the US State Department took systems offline and leaks were reported at Booking.com and an SBI subsidiary, a day after Woolworths, Tasmania's government and the US Justice Department were reported hit. The EU fined TikTok about two billion dollars over addictive design and Italy banned social media for children under 13, while Sicily offers young people 500 euros a month to stay and Vietnam stops citizens with tax debts from leaving. Standing from 17 December and not carried today: a Canadian grid agency naming data centres as the load to cut, the UN's eleventh failure to choose Guterres's successor before 1 January, Pakistan's Rs5 cut on petrol and Trump's 19 December Mar-a-Lago meeting with Korea's President Lee.",
   "moved": [
-    "The data centre thread was resumed after two editions and turned from permits and neighbours to who goes without when power is short: a Canadian grid agency named data centres as the load to cut, while Taiwan froze prices for homes and Pakistan taxed steel mills' power.",
-    "The breach thread was resumed and reached government: Tasmanian state websites went offline and the US Justice Department was breached, while Woolworths stays offline into next year and its New Zealand arm restored deliveries through DoorDash, another private firm.",
-    "The importers' fuel thread lost one of its three cases within a day: on 17 December SAMAA reported Pakistan cutting petrol by Rs5 and diesel by Rs4 a litre, failing the 16 December expectation that petrol would stay at Rs311 or higher. The reading that a levy takes the saving no longer holds for Pakistan.",
-    "A new thread began on the UN itself: peacekeepers killed by Israeli fire in Syria, an eleventh failed vote for Guterres's successor and Hezbollah's rejection of a US-led plan for Lebanon."
+    "The cyberattacks thread was carried on for a second day and reached households: on 18 December New Zealand advised citizens to stock up on essentials while its police had no finished cybercrime plan, Hürriyet explained 72 hours of home preparation and the US State Department took systems offline.",
+    "After twelve editions without a narrative the blockades thread was revived by the Chronicle as the sea became a front of its own: Russia said its holiday truce would extend to the Black Sea, more tankers hit mines in Hormuz and Germany allowed boarding of shadow-fleet tankers. A 21 November expectation of safe passage in the Ukraine or Iran talks was kept when Peskov named a condition for the Black Sea extension.",
+    "Two threads began on 18 December: regulators judging apps by how they are built, with the EU's fine on TikTok and Italy's ban on social media under 13, and governments paying people to stay or charging those who leave, from Sicily to Vietnam."
   ],
   "silent": [
-    "The thread on Europe fixing its own defence and sanctions and the thread on budgets under debt costs fell silent by the three-edition rule, each last carried on 14 December. The Netherlands' Patriot order on 16 December came in another thread, and December budget stories tend to cluster, so this is as likely the collection's sample as the world moving on.",
-    "Iran and the Gulf have now been absent from seven editions; the UN narrative of 17 December touches Syria and Hezbollah but names neither Iran nor the Gulf. That may be a quieter Gulf or a collection looking at the G20 and its aftermath.",
-    "Expectations from November narratives never given a thread failed on 16 and 17 December with nothing reported: no student convicted over November protests in France, Greece or Indonesia, no third Colombian lawmaker's degree case, and no Gulf government ordering protection for office towers after the Riyadh attacks."
+    "The thread on former rulers and removal votes and the household loans thread fell silent by the three-edition rule, each last carried on 15 December. The loans thread's own expectation was kept on 18 December through Habertürk's report that Turkish loans can be restructured, so its events are still being reported; this looks more like the collection's sample than the world moving on.",
+    "Expectations from November narratives never given a thread failed on 18 December with nothing reported: no date for Japan-Russia talks, no index entry for Anthropic or a fast-entry rule allowing it, and no request by Colombia's government for Congress to authorise US troops."
   ],
   "threads": [
     {
@@ -109,10 +107,10 @@
     },
     {
       "key": "blockades-outlast-ceasefires",
-      "label": "Blockades, Iran's oil and dearer diesel and gas",
-      "status": "silent",
+      "label": "Blockades, and the sea as a front of its own",
+      "status": "live",
       "since": "20261127T003426",
-      "lastSeen": "20261203T123525",
+      "lastSeen": "20261218T012925",
       "narratives": [
         {
           "stamp": "20261127T003426",
@@ -129,15 +127,19 @@
         {
           "stamp": "20261203T123525",
           "id": "fuel-relief-ends-distillates-dear"
+        },
+        {
+          "stamp": "20261218T012925",
+          "id": "sea-fought-as-its-own-front"
         }
       ],
-      "text": "Begun on 27 November with blockades left in place by truces: Iranian drones were reported killing two Italians in Kuwait, the Houthis struck the Jazan refinery and Iraq closed its crossings with Iran. On 28 November Reuters reported Washington urging Iraq and Venezuela to leave OPEC. Resumed on 2 December: about a billion dollars of Iranian oil was reported moving past the blockade and three tankers exploded in Hormuz. On 3 December, marked tentative, Chile cut petrol but held diesel, Bangladesh raised the 12kg cooking gas cylinder by Tk 75 and Japan began cutting its petrol subsidy. No narrative has carried it since 3 December, so it is silent. On 16 December its 27 November expectation failed: no strike by Iran or the Houthis on a Gulf facility or ship was reported as an answer to the blockade, while cheaper crude came in the importers' fuel thread.",
-      "direction": "It has moved from blockades left in place by truces, to Washington choosing which producers sell oil, to a blockade that Iran's oil gets past, and by 3 December to petrol relief ending while diesel and bottled gas stay dear."
+      "text": "Begun on 27 November with blockades left in place by truces; on 2 December about a billion dollars of Iranian oil was reported moving past the US blockade, and on 3 December diesel and bottled gas stayed dear as petrol relief ended. After twelve editions without a narrative, and a failed 27 November expectation on 16 December, the Chronicle revived it on 18 December with a narrative marked firm that continues nothing: Russia said its Christmas and New Year truce with Ukraine would extend to the Black Sea, more tankers struck mines in Hormuz, a Saudi-linked tanker sank off Djibouti with seven missing and Germany allowed boarding of Russian shadow-fleet tankers. The join moved to the sea as a front with its own truce terms in both wars. The same day a 21 November expectation was kept when Peskov named a condition for the Black Sea extension. Its case against cites the 1980s tanker war and the 2022 grain deal.",
+      "direction": "It has moved from blockades left in place by truces, through Iran's oil getting past the US blockade and dearer diesel, to the sea handled as a front with its own truce terms and boarding rules in both the Russian and the Iran wars."
     },
     {
       "key": "former-rulers-and-their-judges",
       "label": "Former rulers tried, and removal votes on office holders",
-      "status": "live",
+      "status": "silent",
       "since": "20261130T152443",
       "lastSeen": "20261215T073913",
       "narratives": [
@@ -154,23 +156,8 @@
           "id": "removal-votes-against-top-officials"
         }
       ],
-      "text": "Begun on 30 November, marked plausible: a Paris appeal court upheld Sarkozy's sentence, Duterte pleaded not guilty at the ICC and Korea's judges opposed the move to impeach Chief Justice Cho Hee-dae. On 4 December, marked tentative, parliaments turned removal powers on judges in Korea and Chile and Norway denied the Nobel committee's chair a second term. On 10 December, as a kept expectation, Korea's assembly impeached Cho with 169 votes. After eight editions without a narrative it was resumed on 15 December, marked plausible and built from a subject the site's notebook had kept for six days: the Constitutional Court opened Cho's trial, Peru's Congress censured Espá, the Philippine Senate readied an impeachment court and Israel's new government set up a 7 October inquiry aimed at Netanyahu. The same day a 30 November expectation failed: no French figure attacked Sarkozy's judges. No narrative carried it on 16 or 17 December.",
+      "text": "Begun on 30 November, marked plausible: a Paris appeal court upheld Sarkozy's sentence, Duterte pleaded not guilty at the ICC and Korea's judges opposed the move to impeach Chief Justice Cho Hee-dae. On 4 December, marked tentative, parliaments turned removal powers on judges in Korea and Chile and Norway denied the Nobel committee's chair a second term. On 10 December, as a kept expectation, Korea's assembly impeached Cho with 169 votes. After eight editions without a narrative it was resumed on 15 December, marked plausible and built from a subject the site's notebook had kept for six days: the Constitutional Court opened Cho's trial, Peru's Congress censured Espá, the Philippine Senate readied an impeachment court and Israel's new government set up a 7 October inquiry aimed at Netanyahu. The same day a 30 November expectation failed: no French figure attacked Sarkozy's judges. No narrative carried it on 16, 17 or 18 December, so it is silent.",
       "direction": "It has moved from trials of former rulers to legislatures turning removal powers on judges, and by 15 December to removal votes and inquiries used by new majorities against office holders tied to the other side."
-    },
-    {
-      "key": "pre-election-violence-and-forces",
-      "label": "Killings before votes, and the forces' neutrality",
-      "status": "silent",
-      "since": "20261202T075857",
-      "lastSeen": "20261202T075857",
-      "narratives": [
-        {
-          "stamp": "20261202T075857",
-          "id": "pre-election-political-violence"
-        }
-      ],
-      "text": "Begun on 2 December with a narrative marked plausible, built from a subject the site's notebook had kept since about 20 November, so the story is older than its first narrative. Bangladeshi papers report homes torched in Narail after two BNP men were killed, petrol bombs and border guard deployment rising to 120 platoons; Nigerian papers report four opposition supporters killed in Delta State and the army and police warning their own personnel against voter intimidation; Jagbani reports a Congress leader shot dead in Punjab. The join is that the warnings have moved from party gangs to whether soldiers and police stay neutral. Its case against says Nigerian chiefs give such warnings before every election. On 3 December an expectation that Nigeria's INEC would reverse or be sued over its Warri ward changes failed. No narrative carried it on 3, 4 or 5 December, so it is silent; on 5 December INEC's electronic result forms came in the seat rules thread.",
-      "direction": ""
     },
     {
       "key": "frontline-states-arm-themselves",
@@ -434,7 +421,7 @@
           "id": "ai-risk-stated-by-leaders"
         }
       ],
-      "text": "Begun on 8 December, marked plausible: Anthropic banned the use of Claude for password cracking, five US states asked for Anthropic's Nasdaq-100 entry to be delayed and Greek police arrested two pupils for AI photos of classmates; the join was limits drawn by firms, plaintiffs, police and shareholders rather than statutes written for AI. After five editions without a narrative the Chronicle revived it on 16 December with a narrative marked tentative that continues nothing, built from a subject the site's notebook had kept for some days: Dario Amodei, Finland's Stubb at the G20 and Pope Leo XIV warned of AI's dangers, Trump said the US rejects strong regulation, and the only binding step reported was an EU move to ban dismissals decided by AI. Both cases against cite the EU's 2024 AI Act. No narrative carried it on 17 December.",
+      "text": "Begun on 8 December, marked plausible: Anthropic banned the use of Claude for password cracking, five US states asked for Anthropic's Nasdaq-100 entry to be delayed and Greek police arrested two pupils for AI photos of classmates; the join was limits drawn by firms, plaintiffs, police and shareholders rather than statutes written for AI. After five editions without a narrative the Chronicle revived it on 16 December with a narrative marked tentative that continues nothing, built from a subject the site's notebook had kept for some days: Dario Amodei, Finland's Stubb at the G20 and Pope Leo XIV warned of AI's dangers, Trump said the US rejects strong regulation, and the only binding step reported was an EU move to ban dismissals decided by AI. Both cases against cite the EU's 2024 AI Act. No narrative carried it on 17 or 18 December.",
       "direction": "It has moved from limits set by companies, courts and shareholders to warnings from those with no power over AI's makers, with Washington refusing to regulate and the one binding step coming through European employment rules."
     },
     {
@@ -454,10 +441,10 @@
     },
     {
       "key": "ai-makers-asked-to-defend",
-      "label": "Cyberattacks on firms and states, recovery left private",
+      "label": "Cyberattacks on firms and states, coping left to households",
       "status": "live",
       "since": "20261210T193947",
-      "lastSeen": "20261217T022250",
+      "lastSeen": "20261218T012925",
       "narratives": [
         {
           "stamp": "20261210T193947",
@@ -474,10 +461,14 @@
         {
           "stamp": "20261217T022250",
           "id": "cyberattacks-on-essential-firms"
+        },
+        {
+          "stamp": "20261218T012925",
+          "id": "households-told-to-prepare"
         }
       ],
-      "text": "Begun on 10 December, marked tentative: AI-driven attacks hit 17 US state unemployment systems and Changi Airport passengers' records were stolen; the join was a few AI firms supplying both attack tools and defence. On 12 December it turned to who carries the loss, as Washington ordered audits and Ryanair, Saxo Bank and others disclosed breaches. On 15 December a hack emptied Woolworths shelves in Australia. Resumed on 17 December after one edition, marked tentative and built from a notebook subject: Woolworths said its websites stay down until next year and its New Zealand arm turned to DoorDash, Tasmanian government websites went offline, the US Justice Department was breached in what CNBC called an AI-powered hacking wave and the Bank of Spain called for a response to the attack on Redsys. Its case against cites Marks and Spencer's seven weeks offline in 2025 and SolarWinds in 2020.",
-      "direction": "It has moved from governments asking AI firms to help defend, to customers told to guard themselves, to attacks that empty shelves and reach government, with service restored, where it is, through another private firm."
+      "text": "Begun on 10 December, marked tentative: AI-driven attacks hit 17 US state unemployment systems; the join was a few AI firms supplying both attack tools and defence. On 12 December it turned to who carries the loss as Ryanair, Saxo Bank and others disclosed breaches; on 15 December a hack emptied Woolworths shelves in Australia; on 17 December Woolworths New Zealand turned to DoorDash, Tasmanian government sites went offline and the US Justice Department was breached. On 18 December, marked plausible, New Zealand told households to stock up on essentials while its police had no finished cybercrime plan, Hürriyet explained 72 hours of home preparation, the US State Department took systems offline and leaks were reported at Booking.com and an SBI subsidiary. It repeats the 14 November narrative in the silent shared-systems thread, where backup was left to households. Its case against notes New Zealand has long told households to prepare for earthquakes.",
+      "direction": "It has moved from governments asking AI firms to help defend, to customers told to guard themselves, to attacks reaching shelves and government, and by 18 December to households told to keep food and cash at home."
     },
     {
       "key": "fuel-priced-by-reserves",
@@ -495,7 +486,7 @@
           "id": "cheap-oil-kept-by-currency-and-levy"
         }
       ],
-      "text": "Begun on 10 December, marked plausible: Egypt raised fuel prices, saying it carries EGP 1 billion a day in petroleum subsidy, Bangladesh's banks reported foreign assets below $3 billion and Malawi fought shortages; the join was that reserves and creditors set the pump price where dollars are short. Resumed on 16 December, marked firm: Saudi Arabia cut its selling price, yet Egyptian pump prices rose, Ghana's marketers expected the weak cedi to raise petrol and gas, and Pakistan held petrol at Rs311 while making non-payment of its petroleum levy punishable by prison. On 17 December that narrative's own expectation failed: SAMAA reported Pakistan cutting petrol by Rs5 and diesel by Rs4 a litre in its next review. That leaves Egypt's rise and Ghana's forecast, and is a reason to doubt the direction. No narrative carried it on 17 December.",
+      "text": "Begun on 10 December, marked plausible: Egypt raised fuel prices, saying it carries EGP 1 billion a day in petroleum subsidy, Bangladesh's banks reported foreign assets below $3 billion and Malawi fought shortages; the join was that reserves and creditors set the pump price where dollars are short. Resumed on 16 December, marked firm: Saudi Arabia cut its selling price, yet Egyptian pump prices rose, Ghana's marketers expected the weak cedi to raise petrol and gas, and Pakistan held petrol at Rs311 while making non-payment of its petroleum levy punishable by prison. On 17 December that narrative's own expectation failed: SAMAA reported Pakistan cutting petrol by Rs5 and diesel by Rs4 a litre in its next review. That leaves Egypt's rise and Ghana's forecast, and is a reason to doubt the direction. No narrative carried it on 17 or 18 December.",
       "direction": "It moved from importers short of dollars pricing up fuel to the saving from cheaper crude being taken by a weak currency or a levy, but Pakistan's cut on 17 December puts that second step in doubt."
     },
     {
@@ -570,13 +561,13 @@
           "id": "ai-claims-before-listing"
         }
       ],
-      "text": "Begun on 13 December with a narrative marked tentative that continues nothing. Chinese financial sites reported on 12 December that OpenAI released twelve mathematics papers, including a claimed new proof of the Riemann hypothesis, said its Codex agent works through multi-step tasks alone, and may seek a listing in early 2027; Elon Musk warned common protocols are no longer secure. The join is that claims of AI's abilities come from firms preparing to sell shares, and others act before anyone checks. Its case against says the Riemann headline may have lost precision in translation. On 14 December two expectations from a 22 November narrative on AI listings, never given a thread, failed, and on 17 December two from an 18 November one: no second AI lab or data-centre operator announced a US listing and no regulator other than the ECB warned of AI debt held off balance sheets. No narrative has carried it since 13 December, so it is silent.",
+      "text": "Begun on 13 December with a narrative marked tentative that continues nothing. Chinese financial sites reported on 12 December that OpenAI released twelve mathematics papers, including a claimed new proof of the Riemann hypothesis, said its Codex agent works through multi-step tasks alone, and may seek a listing in early 2027; Elon Musk warned common protocols are no longer secure. The join is that claims of AI's abilities come from firms preparing to sell shares, and others act before anyone checks. Its case against says the Riemann headline may have lost precision in translation. On 14 December two expectations from a 22 November narrative on AI listings failed, on 17 December two from an 18 November one, and on 18 December one from 19 November: no index provider announced Anthropic's entry to a major US index. No narrative has carried it since 13 December, so it is silent.",
       "direction": ""
     },
     {
       "key": "household-loans-after-rate-peak",
       "label": "Household borrowing dearer as rates follow the dollar",
-      "status": "live",
+      "status": "silent",
       "since": "20261214T095902",
       "lastSeen": "20261215T073913",
       "narratives": [
@@ -589,7 +580,7 @@
           "id": "borrowing-follows-the-dollar"
         }
       ],
-      "text": "Begun on 14 December with a narrative marked plausible, built from a subject the site's notebook had kept since 5 December, so the story is older than its first narrative: households in Portugal, Canada, Poland, Ukraine and elsewhere were reported falling behind or borrowing for food and Christmas, Taiwan's average new mortgage term reached 27 years and Turkish banks courted pensioners; the join was rates past their peak moving income from borrowers to savers. On 15 December, marked plausible, it turned: rates are still rising outside the US as the dollar nears a 21-month high, with the rupiah at 18,438, the Bank of Japan at 1.5 per cent, a Bank of England rise to 4.25 per cent expected and State Bank of India raising lending rates, while oil fell. Its case against says each move has a home cause. No narrative carried it on 16 or 17 December.",
+      "text": "Begun on 14 December with a narrative marked plausible, built from a subject the site's notebook had kept since 5 December: households in Portugal, Canada, Poland and Ukraine were reported falling behind or borrowing for food and Christmas, and Turkish banks courted pensioners; the join was rates past their peak moving income from borrowers to savers. On 15 December, marked plausible, it turned: rates are still rising outside the US as the dollar nears a 21-month high, with the rupiah at 18,438, the Bank of Japan at 1.5 per cent and State Bank of India raising lending rates, while oil fell. No narrative carried it on 16, 17 or 18 December, so it is silent, but on 18 December its 14 December expectation was kept: Habertürk reported that Turkish credit card and needs-based loans can now be restructured.",
       "direction": "It has moved from rates read as past their peak to rates still rising outside the US with the dollar, paid by households with floating loans while fuel gets cheaper."
     },
     {
@@ -608,7 +599,7 @@
           "id": "data-centres-short-of-power-and-money"
         }
       ],
-      "text": "Begun on 14 December, marked tentative and built from a subject the site's notebook had kept for some days: Musk's planned wall round a Mississippi data centre, Bologna's 21-year-old permit, São Paulo's promised rules and an Australian moratorium call; the join was rules written after the buildings stand. Resumed on 17 December after two editions, marked plausible and again built from a notebook subject: a Canadian grid agency said cutting data centres may be the only way to avoid summer outages, Thailand tightened siting rules, Taiwan froze power prices to March with heavy users excepted, Pakistan taxed steel mills' electricity and Wales refused a pause. The join moved to who goes without when power is short. Its case against says grids have cut smelters first for decades and Nscale stopped for lack of money, not power.",
+      "text": "Begun on 14 December, marked tentative and built from a subject the site's notebook had kept for some days: Musk's planned wall round a Mississippi data centre, Bologna's 21-year-old permit, São Paulo's promised rules and an Australian moratorium call; the join was rules written after the buildings stand. Resumed on 17 December after two editions, marked plausible and again built from a notebook subject: a Canadian grid agency said cutting data centres may be the only way to avoid summer outages, Thailand tightened siting rules, Taiwan froze power prices to March with heavy users excepted, Pakistan taxed steel mills' electricity and Wales refused a pause. The join moved to who goes without when power is short. Its case against says grids have cut smelters first for decades and Nscale stopped for lack of money, not power. No narrative carried it on 18 December.",
       "direction": "It has moved from permits and neighbours' complaints after the buildings stand to data centres named first in line to be cut, moved or charged when power is short, with homes shielded."
     },
     {
@@ -627,7 +618,7 @@
           "id": "access-priced-in-purchases"
         }
       ],
-      "text": "Begun on 15 December, marked firm: at the G20 Trump hosted, Nvidia halted four licensed China-bound chips after what ETtoday called Trump's intervention, trade texts were signed with India and Vietnam and Trump said Turkey would give up its S-400s for F-35s. On 16 December, marked plausible, the join moved to purchase pledges: India's $500 billion, more chips promised to Xi, a 19 December Mar-a-Lago summit with Korea's President Lee and Argentina's $20 billion swap. Brazil, Mexico and Canada formed a framework against his tariffs, keeping two November expectations from narratives never given a thread, though on 17 December a third, that Canada would open talks with ASEAN, failed. No narrative carried it on 17 December. Its case against cites the 1986 US-Japan chip pact and the 2020 Phase One deal.",
+      "text": "Begun on 15 December, marked firm: at the G20 Trump hosted, Nvidia halted four licensed China-bound chips after what ETtoday called Trump's intervention, trade texts were signed with India and Vietnam and Trump said Turkey would give up its S-400s for F-35s. On 16 December, marked plausible, the join moved to purchase pledges: India's $500 billion, more chips promised to Xi, a 19 December Mar-a-Lago summit with Korea's President Lee and Argentina's $20 billion swap. Brazil, Mexico and Canada formed a framework against his tariffs, keeping two November expectations from narratives never given a thread, though on 17 December a third, that Canada would open talks with ASEAN, failed. No narrative carried it on 17 or 18 December. Its case against cites the 1986 US-Japan chip pact and the 2020 Phase One deal.",
       "direction": "It has moved from permits and arms granted by the president in person to access priced in purchase pledges asked of allies as well as rivals, with Brazil, Mexico and Canada organising against the tariffs."
     },
     {
@@ -642,7 +633,37 @@
           "id": "un-exposed-and-leaderless"
         }
       ],
-      "text": "Begun on 17 December with a narrative marked plausible that continues nothing. Israeli fire killed Nepalese peacekeepers at a UN post in Syria, the UN's members failed for an eleventh time to choose a successor to António Guterres, the General Assembly voted 163 to 9 for Palestinian self-determination, Liberia asked the Security Council to look beyond peacekeeping and Hezbollah rejected a US-led plan for Lebanon. The join is a UN that is the actor in each but has the least say, with no chosen head from 1 January and its missions' work passing to plans led by single powers. Its case against says the events share no cause, peacekeepers were killed by Israeli fire at Qana in 1996 and Khiam in 2006, and much of the Syria coverage is one wire report repeated. It sits near the Syria thread, kept apart because its join is the UN.",
+      "text": "Begun on 17 December with a narrative marked plausible that continues nothing. Israeli fire killed Nepalese peacekeepers at a UN post in Syria, the UN's members failed for an eleventh time to choose a successor to António Guterres, the General Assembly voted 163 to 9 for Palestinian self-determination, Liberia asked the Security Council to look beyond peacekeeping and Hezbollah rejected a US-led plan for Lebanon. The join is a UN that is the actor in each but has the least say, with no chosen head from 1 January and its missions' work passing to plans led by single powers. Its case against says the events share no cause, peacekeepers were killed by Israeli fire at Qana in 1996 and Khiam in 2006, and much of the Syria coverage is one wire report repeated. No narrative carried it on 18 December.",
+      "direction": ""
+    },
+    {
+      "key": "apps-judged-by-design",
+      "label": "Apps judged for addictive design and by age",
+      "status": "live",
+      "since": "20261218T012925",
+      "lastSeen": "20261218T012925",
+      "narratives": [
+        {
+          "stamp": "20261218T012925",
+          "id": "apps-judged-by-design"
+        }
+      ],
+      "text": "Begun on 18 December with a narrative marked plausible that continues nothing. The EU fined TikTok a record of about two billion dollars over features it called addictive, Italy banned social media for children under 13, France discussed networks for under-15s, China's internet finance association named Douyin, Kuaishou and eight other apps for predatory loan marketing and Portugal's parliament reopened online gambling. The join is that what is judged is how a product is built to keep people scrolling, borrowing or betting, not what is posted, moving the argument from free speech to product safety. Its case against says half the headlines are one fine reported in several countries, Australia set an age limit earlier and a bookmaker extended a Spanish football sponsorship to 2030 the same week.",
+      "direction": ""
+    },
+    {
+      "key": "leaving-priced-by-states",
+      "label": "States paying people to stay, charging those who leave",
+      "status": "live",
+      "since": "20261218T012925",
+      "lastSeen": "20261218T012925",
+      "narratives": [
+        {
+          "stamp": "20261218T012925",
+          "id": "leaving-priced-by-states"
+        }
+      ],
+      "text": "Begun on 18 December with a narrative marked tentative that continues nothing. Sicily offers young people 500 euros a month not to leave, New Zealand reports its ten largest student-loan debtors all live overseas, Vietnam has suspended departure for citizens with tax debts, Senegalese officials court the money and skills of emigrants, and US census data show more people leaving the United States than arriving. The join is departure treated as something to be counted, paid for or charged rather than a private choice. Its case against says the US figure reflects immigrants leaving or removed under a crackdown, four of nine headlines come from one Senegalese paper on one day, and exit taxes and travel bans on debtors are old instruments.",
       "direction": ""
     }
   ],
@@ -841,9 +862,14 @@
       "held": "In Pakistan the saving from cheaper crude was being kept from drivers by a petroleum levy the treasury needs, with petrol held at Rs311 a litre.",
       "undone": "On 17 December SAMAA reported Pakistan's government cutting petrol by Rs5 and diesel by Rs4 a litre in its next review, failing the 16 December expectation that petrol would stay at Rs311 or higher. Part of the saving reached drivers within a day.",
       "stamp": "20261217T022250"
+    },
+    {
+      "held": "Iran and the Gulf had been absent from these headlines for seven editions, which might mean a quieter Gulf rather than the collection's sample.",
+      "undone": "On 18 December more tankers were reported struck by mines in the Strait of Hormuz and a Saudi-linked tanker sank off Djibouti with seven people missing. The Gulf's sea lanes are back in these headlines and are not reported as quiet.",
+      "stamp": "20261218T012925"
     }
   ],
-  "caseAgainst": "This Chronicle rests on the editions since 26 October, with none stamped 28 October, 9 November, 15 and 16 November, 23 November, 29 November, 1 December, 9 December or 11 December, and two stamped 28 November; today's three narratives come from whichever publishers the collection reads, capped in how many headlines each may supply. Two of today's three resume earlier narratives, which is what the brief asks the writer to look for, and both were built from notebook subjects, so the continuity of the data centre and breach threads is partly produced by the method. Keeping the data centre thread apart from the silent thread begun on 29 October is my choice, made in an earlier version and pulling on this one; today's narrative also names a data centre builder stopped for lack of money, which belongs as much to the old thread. Its weight rests on one Canadian agency's warning and one Thai report, both summarised in English, and its own case against notes that grids have cut the biggest industrial loads first for decades. The breach narrative is marked tentative and its cases range from a lost system to a man with a radio transmitter. The UN narrative joins a targeting error, a veto contest and a yearly resolution, and much of its Syria coverage is one wire report repeated. The firm fuel narrative of 16 December had its Pakistan expectation fail within a day, which shows how quickly these readings can turn. Failed expectations are recorded when nothing appeared in these collections, which may say as much about the sample as the world.",
-  "line": "On 17 December 2026 a Canadian grid agency said cutting data centres may be the only way to avoid summer outages, and the UN failed again to pick Guterres's successor.",
-  "revision": "A new thread was begun on the UN without a chosen head, the data centre permits thread and the breach thread were resumed and relabelled, and the thread on Europe's defence and the budgets thread fell silent by the three-edition rule. The standing was rewritten, and the reading that Pakistan's levy kept cheaper crude from its drivers was withdrawn after its petrol cut, which puts the fuel thread's direction in doubt."
+  "caseAgainst": "This Chronicle rests on the editions since 26 October, with none stamped 28 October, 9 November, 15 and 16 November, 23 November, 29 November, 1 December, 9 December or 11 December, and two stamped 28 November; today's four narratives come from whichever publishers the collection reads, capped in how many headlines each may supply. Only one of today's four continues an earlier narrative, but reviving the blockades thread for the sea narrative is my choice, not the writer's, made because its join on truces that leave blockades in place reads close to today's sea truce; the pull of my own earlier threads may have done the joining. The sea narrative is marked firm, yet its own case against says the Black Sea offer, the Hormuz mines, the Djibouti sinking and Germany's boarding rule share no cause and Brent's four per cent rise is unexplained. The cyberattacks thread's step to households rests largely on New Zealand, which has long told households to prepare for earthquakes, and a Turkish explainer about outages of every kind. The apps narrative leans on one TikTok fine reported in several countries, and the emigration narrative is tentative, with four of nine headlines from one Senegalese paper on one day. Failed expectations, three more today, are recorded when nothing appeared in these collections, which may say as much about the sample as the world.",
+  "line": "On 18 December 2026 Russia said its holiday truce with Ukraine would cover the Black Sea, as more tankers hit mines in Hormuz.",
+  "revision": "The blockades thread was revived after twelve editions and relabelled for the sea as a front of its own, the cyberattacks thread was carried to households told to stock up, and two threads were begun, on apps judged by design and on states pricing departure. The former rulers and household loans threads fell silent, the standing was rewritten, and the earlier reading of a quiet Gulf was withdrawn."
 }

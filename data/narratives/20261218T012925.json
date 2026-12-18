@@ -1,0 +1,1743 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-18T01:37:33Z",
+  "newsGeneratedAt": "2026-12-18T01:29:25Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-17T02:22:50Z",
+  "usage": {
+    "input": 98531,
+    "output": 78283,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-52c664ec2ba7d7",
+      "title": "EU fines TikTok US$2 billion for 'harmful impact' on users",
+      "titleEnglish": "EU fines TikTok US$2 billion for 'harmful impact' on users",
+      "url": "https://www.channelnewsasia.com/world/eu-fines-tiktok-harmful-impact-6723076",
+      "publisher": "CNA",
+      "publisherDomain": "channelnewsasia.com",
+      "publishedAt": "2026-12-17T16:47:00Z",
+      "seenAt": "2026-12-17T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-54ec690360bd6a",
+      "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+      "titleEnglish": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+      "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-17T13:47:00Z",
+      "seenAt": "2026-12-17T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-d75eb28e8363f5",
+      "title": "EU imposes record €1.91 billion fine on TikTok over addictive design features",
+      "titleEnglish": "EU imposes record €1.91 billion fine on TikTok over addictive design features",
+      "url": "https://kenya-today.com/report-eu-imposes-record-191-billion-fine-on-tiktok-over-addictive-design-features-44566/",
+      "publisher": "Kenya Today",
+      "publisherDomain": "kenya-today.com",
+      "publishedAt": "2026-12-17T15:41:15Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Kenya",
+      "sourceCountryCode": "KE",
+      "sourceRegion": "Africa",
+      "sourceLat": 0.1,
+      "sourceLon": 38,
+      "language": "en"
+    },
+    {
+      "id": "n-a35e9dd1e3645e",
+      "title": "TikTok Hit With Record $2 Billion EU Fine Over Features That Keep Users Hooked",
+      "titleEnglish": "TikTok Hit With Record $2 Billion EU Fine Over Features That Keep Users Hooked",
+      "url": "https://www.ibtimes.co.uk/eu-fines-tiktok-over-compulsive-scrolling-features-1839429",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2026-12-17T16:06:07Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-e45ec909281f7b",
+      "title": "BE-ja gjobit TikTok-un me 1.91 miliardë euro për dizajnin që krijon varësi",
+      "titleEnglish": "Belgium fines TikTok 1.91 billion euros over addictive design",
+      "url": "https://www.aa.com.tr/sq/bota/be-ja-gjobit-tiktok-un-me-191-miliard%c3%ab-euro-p%c3%abr-dizajnin-q%c3%ab-krijon-var%c3%absi/4162803",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-17T16:19:15Z",
+      "seenAt": "2026-12-17T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "sq"
+    },
+    {
+      "id": "n-97840cfebb7d71",
+      "title": "Italien förbjuder sociala medier för under 13-åringar",
+      "titleEnglish": "Italy bans social media for under-13s",
+      "url": "https://yle.fi/a/7-10110678",
+      "publisher": "Svenska Yle",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-12-17T12:54:08Z",
+      "seenAt": "2026-12-17T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "sv"
+    },
+    {
+      "id": "n-802ad76e389847",
+      "title": "Hommage à Ginette Kolinka, F. Bayrou innocenté, les réseaux pour les moins de 15 ans... Les informations à retenir à 17h",
+      "titleEnglish": "Tribute to Ginette Kolinka, F. Bayrou cleared, networks for under-15s... The information to remember at 5pm",
+      "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-17h00/hommage-a-ginette-kolinka-f-bayrou-innocente-les-reseaux-pour-les-moins-de-15-ans-les-informations-a-retenir-a-17h-9710964",
+      "publisher": "franceinfo",
+      "publisherDomain": "radiofrance.fr",
+      "publishedAt": "2026-12-17T16:00:00Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-8cbc7f7a8d4bc0",
+      "title": "诱导借贷营销乱象仍在，抖音、快手等8款应用遭互金协会点名",
+      "titleEnglish": "Predatory lending marketing problems persist; Douyin, Kuaishou and 8 other apps named by internet finance association",
+      "url": "https://www.yicai.com/news/103493980.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-17T16:17:00Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-f13ff85448f644",
+      "title": "Parlamento volta a debater jogo online após recuo do PSD e anúncio do Governo",
+      "titleEnglish": "Parliament debates online gambling again after PSD backtracking and government announcement",
+      "url": "https://observador.pt/2026/12/17/parlamento-volta-a-debater-jogo-online-apos-recuo-do-psd-e-anuncio-do-governo/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-17T13:17:00Z",
+      "seenAt": "2026-12-17T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-827b0d62edd9cf",
+      "title": "Luckia consolida su liderazgo en el patrocinio deportivo con una alianza estratégica junto a la RFEF hasta 2030",
+      "titleEnglish": "Luckia strengthens its leadership in sports sponsorship with a strategic alliance with the RFEF until 2030",
+      "url": "https://www.marca.com/apuestas-deportivas/predicciones/2026/12/17/luckia-consolida-liderazgo-patrocinio-deportivo-alianza-estrategica-rfef-2030.html",
+      "publisher": "MARCA",
+      "publisherDomain": "marca.com",
+      "publishedAt": "2026-12-17T16:08:08Z",
+      "seenAt": "2026-12-17T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-f4d9a882925f1c",
+      "title": "Кремль передумал: Рождественское и новогоднее перемирие с Украиной распространится и на Черное море.",
+      "titleEnglish": "Kremlin changes its mind: Christmas and New Year truce with Ukraine will extend to the Black Sea.",
+      "url": "https://www.dw.com/ru/peskov-utocnil-peremirie-s-ukrainoj-ohvatit-i-cernoe-more/a-80255036",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-17T22:17:00Z",
+      "seenAt": "2026-12-17T22:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "ru"
+    },
+    {
+      "id": "n-4dc7675d7b5911",
+      "title": "Песков назвал условие распространения перемирия с Украиной на Черное море",
+      "titleEnglish": "Peskov named the condition for extending the ceasefire with Ukraine to the Black Sea",
+      "url": "https://www.kommersant.ru/doc/9187588",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-17T13:44:59Z",
+      "seenAt": "2026-12-17T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-4072c29dcde2a5",
+      "title": "More tankers hit mines in Hormuz; child casualties in Yemen’s fighting",
+      "titleEnglish": "More tankers hit mines in Hormuz; child casualties in Yemen’s fighting",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?update=5254536",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-17T13:47:00Z",
+      "seenAt": "2026-12-17T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-9bf050ec08bb30",
+      "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+      "titleEnglish": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+      "url": "https://www.niagarafallsreview.ca/business/a-saudi-linked-oil-tanker-sank-off-djibouti-and-7-people-are-missing/article_c8344fe3-e4c0-50c3-b2a2-de702c23f3ea.html",
+      "publisher": "Niagara Falls Review",
+      "publisherDomain": "niagarafallsreview.ca",
+      "publishedAt": "2026-12-17T10:17:00Z",
+      "seenAt": "2026-12-17T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-527535c23844dc",
+      "title": "Глава МВД Германии Добриндт допускает абордаж судов \"теневого флота\" России при отсутствии кооперации",
+      "titleEnglish": "German Interior Minister Dobrindt allows boarding of Russia's 'shadow fleet' vessels in absence of cooperation",
+      "url": "https://www.dw.com/ru/glava-mvd-germanii-dopuskaet-abordaz-sudov-tenevogo-flota-rf/a-80260034",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-17T22:17:00Z",
+      "seenAt": "2026-12-17T22:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "ru"
+    },
+    {
+      "id": "n-1ed1905759d386",
+      "title": "俄方：采取一切措施保护加里宁格勒",
+      "titleEnglish": "Russian side: taking all measures to protect Kaliningrad",
+      "url": "https://www.yicai.com/brief/103495904.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-17T16:17:00Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-3bd80710376c99",
+      "title": "Россия может перебросить часть Африканского корпуса в Калининград, – премьер Литвы",
+      "titleEnglish": "Russia may move part of the African Corps to Kaliningrad, says Lithuanian prime minister",
+      "url": "https://www.unian.net/world/rossiya-mozhet-perebrosit-chast-afrikanskogo-korpusa-v-kaliningrad-premer-litvy-13594683.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-17T16:47:00Z",
+      "seenAt": "2026-12-17T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-572956251b5caa",
+      "title": "ICL takes on shipping risks in Chinese potash deal",
+      "titleEnglish": "ICL takes on shipping risks in Chinese potash deal",
+      "url": "https://en.globes.co.il/en/article-icl-takes-on-shipping-risks-in-chinese-potash-deal-1001567935",
+      "publisher": "en.globes.co.il",
+      "publisherDomain": "en.globes.co.il",
+      "publishedAt": "2026-12-17T13:24:41Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-1f3fcf9480da3a",
+      "title": "Cotaçao do Brent para entrega em fevereiro sobe 4,04% e 'cola-se' aos 90 dólares | Jornal Económico",
+      "titleEnglish": "Brent crude for February delivery rises 4.04% and 'sticks' to $90 | Jornal Económico",
+      "url": "https://jornaleconomico.sapo.pt/noticias/cotacao-do-brent-para-entrega-em-fevereiro-sobe-404-e-cola-se-aos-90-dolares/",
+      "publisher": "Jornal Económico",
+      "publisherDomain": "jornaleconomico.sapo.pt",
+      "publishedAt": "2026-12-17T22:00:00Z",
+      "seenAt": "2026-12-17T22:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-7be23a8b69c267",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "titleEnglish": "Sicily to offer €500 a month to stop young people leaving",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
+      "publisher": "BBC News",
+      "publisherDomain": "bbc.co.uk",
+      "publishedAt": "2026-12-17T16:47:00Z",
+      "seenAt": "2026-12-17T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-f4aacc88dec6c3",
+      "title": "Top 10 student loan borrowers owe $5.4m combined – all of them are living overseas",
+      "titleEnglish": "Top 10 student loan borrowers owe $5.4m combined – all of them are living overseas",
+      "url": "https://www.nzherald.co.nz/nz/education/student-loans-10-biggest-borrowers-owe-54m-after-years-overseas/VVBAKKAAFJHWNJ4UCJFUJM4RAI/",
+      "publisher": "NZ Herald",
+      "publisherDomain": "nzherald.co.nz",
+      "publishedAt": "2026-12-17T16:47:00Z",
+      "seenAt": "2026-12-17T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-aea120b0f3cae7",
+      "title": "Hoãn xuất cảnh vì nợ thuế: Chính phủ trấn an, Việt kiều vẫn hoang mang - BBC News Tiếng Việt",
+      "titleEnglish": "Departure suspended over tax debt: Government reassures, overseas Vietnamese still anxious - BBC News Tiếng Việt",
+      "url": "https://www.bbc.com/vietnamese/watch/cqzjrrdjlwypo",
+      "publisher": "BBC News Tiếng Việt",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-17T03:22:25Z",
+      "seenAt": "2026-12-17T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "vi"
+    },
+    {
+      "id": "n-915d5e346fdf0a",
+      "title": "More people left the US than moved into it amid Trump’s immigration crackdown, census data show",
+      "titleEnglish": "More people left the US than moved into it amid Trump’s immigration crackdown, census data show",
+      "url": "https://www.arabnews.com/world/more-people-left-the-us-than-moved-into-it-amid-trumps-immigration-crackdown-census-data-show-3016897",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-12-17T19:04:18Z",
+      "seenAt": "2026-12-17T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-257e3e485c5dea",
+      "title": "Cheikh Tidiane Thiongane met en avant la compétence des ouvriers Sénégalais établis en Afrique du Nord - Le Soleil",
+      "titleEnglish": "Cheikh Tidiane Thiongane highlights the skills of Senegalese workers based in North Africa - Le Soleil",
+      "url": "https://lesoleil.sn/actualites/cheikh-tidiane-thiongane-met-en-avant-la-competence-des-ouvriers-senegalais-etablis-en-afrique-du-nord/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-12-17T13:13:18Z",
+      "seenAt": "2026-12-17T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    },
+    {
+      "id": "n-e002920302d9e1",
+      "title": "Diaspora sénégalaise en Chine : Abdou Salam Sall plaide pour des investissements productifs - Le Soleil",
+      "titleEnglish": "Senegalese diaspora in China: Abdou Salam Sall calls for productive investment - Le Soleil",
+      "url": "https://lesoleil.sn/actualites/diaspora-senegalaise-en-chine-abdou-salam-sall-plaide-pour-des-investissements-productifs/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-12-17T12:24:14Z",
+      "seenAt": "2026-12-17T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    },
+    {
+      "id": "n-ddcd19a93594ba",
+      "title": "Circonscription Europe : Abdou Karim Seck plaide pour une meilleure prise en compte du potentiel économique - Le Soleil",
+      "titleEnglish": "European constituency: Abdou Karim Seck calls for better consideration of economic potential - Le Soleil",
+      "url": "https://lesoleil.sn/actualites/circonscription-europe-abdou-karim-seck-plaide-pour-une-meilleure-prise-en-compte-du-potentiel-economique/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-12-17T12:44:15Z",
+      "seenAt": "2026-12-17T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    },
+    {
+      "id": "n-65abc395c09231",
+      "title": "Matam : Les émigrés, pilier essentiel du développement des terroirs - Le Soleil",
+      "titleEnglish": "Matam: Emigrants, essential pillar of local development - Le Soleil",
+      "url": "https://lesoleil.sn/actualites/economie/matam-les-emigres-pilier-essentiel-du-developpement-des-terroirs/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-12-17T11:30:34Z",
+      "seenAt": "2026-12-17T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    },
+    {
+      "id": "n-bdc1670aa27644",
+      "title": "Steuern: Welche Länder sind aktuell besonders attraktiv für Auswanderer?",
+      "titleEnglish": "Taxes: Which countries are currently especially attractive for emigrants?",
+      "url": "https://www.handelsblatt.com/finanzen/steuern-recht/steuern-welche-laender-sind-aktuell-besonders-attraktiv-fuer-auswanderer/100133033.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-12-17T13:01:00Z",
+      "seenAt": "2026-12-17T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-053c51f5d38f8f",
+      "title": "New Zealand advises citizens to stock up on essentials amid spike in cyberattacks",
+      "titleEnglish": "New Zealand advises citizens to stock up on essentials amid spike in cyberattacks",
+      "url": "https://www.channelnewsasia.com/world/new-zealand-stockpile-essentials-amid-cyberattacks-6722006",
+      "publisher": "CNA",
+      "publisherDomain": "channelnewsasia.com",
+      "publishedAt": "2026-12-17T07:17:00Z",
+      "seenAt": "2026-12-17T07:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-c4546be076ba40",
+      "title": "Police yet to finalise cybercrime response plan",
+      "titleEnglish": "Police yet to finalise cybercrime response plan",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3254277/police-yet-to-finalise-cybercrime-response-plan",
+      "publisher": "RNZ",
+      "publisherDomain": "rnz.co.nz",
+      "publishedAt": "2026-12-17T16:17:00Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-5d3ff70e0f9de1",
+      "title": "Siber risklerden kesintilere: '72 saatlik hazırlık' ne anlama geliyor?",
+      "titleEnglish": "From cyber risks to outages: what does '72-hour preparation' mean?",
+      "url": "https://www.hurriyet.com.tr/mahmure/yazarlar/selin-irmak-kacmaz/siber-risklerden-kesintilere-72-saatlik-hazirlik-ne-anlama-geliyor-43417299",
+      "publisher": "Hürriyet",
+      "publisherDomain": "hurriyet.com.tr",
+      "publishedAt": "2026-12-17T10:17:00Z",
+      "seenAt": "2026-12-17T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-554d68b4f3c023",
+      "title": "Up to 900 schools affected by plagiarism detection service hack",
+      "titleEnglish": "Up to 900 schools affected by plagiarism detection service hack",
+      "url": "https://www.rnz.co.nz/news/education/3254278/up-to-900-schools-affected-by-plagiarism-detection-service-hack",
+      "publisher": "RNZ",
+      "publisherDomain": "rnz.co.nz",
+      "publishedAt": "2026-12-17T16:17:00Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-b7794850a7dc2d",
+      "title": "Kopieën paspoorten gebruikers Booking.com mogelijk gelekt",
+      "titleEnglish": "Copies of Booking.com users' passports possibly leaked",
+      "url": "https://nieuws.nl/economie/kopieen-paspoorten-gebruikers-bookingcom-mogelijk-gelekt",
+      "publisher": "Nieuws.nl",
+      "publisherDomain": "nieuws.nl",
+      "publishedAt": "2026-12-17T16:12:01Z",
+      "seenAt": "2026-12-17T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-c1d3c8fa7d4b8e",
+      "title": "SBI子会社が情報漏えい 不正アクセス、地銀影響",
+      "titleEnglish": "SBI subsidiary leaks information: unauthorised access, impact on regional banks",
+      "url": "https://www.47news.jp/15394790.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-12-17T13:47:00Z",
+      "seenAt": "2026-12-17T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-964a6d4bc0cacd",
+      "title": "الخارجية الأمريكية تعطل بعض أنظمتها بسبب \"حادث أمني محتمل\"",
+      "titleEnglish": "US State Department Disables Some Systems Due to 'Possible Security Incident'",
+      "url": "https://www.aljazeera.net/news/2026/12/17/%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B7%D9%84-%D8%A8%D8%B9%D8%B6-%D8%A3%D9%86%D8%B8%D9%85%D8%AA%D9%87%D8%A7",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-17T19:17:00Z",
+      "seenAt": "2026-12-17T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-6f8d6ea3c53a27",
+      "title": "North Korean Hackers Linked to $7.4B in Crypto Theft as Their Share Hits 83%, Report Says",
+      "titleEnglish": "North Korean Hackers Linked to $7.4B in Crypto Theft as Their Share Hits 83%, Report Says",
+      "url": "https://www.ibtimes.co.uk/north-korea-crypto-theft-2026-trm-labs-report-1839393",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2026-12-17T16:01:05Z",
+      "seenAt": "2026-12-17T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261121T213836-ships-struck-after-summit-2",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261214T095902-household-loans-after-rate-peak-2",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261119T230231-allies-seek-own-talks-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261119T230231-ai-listing-gains-before-savers-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261119T230231-crime-fought-as-war-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "apps-judged-by-design",
+      "line": "Regulators now punish apps for how they are built to keep people using them, not for what is posted on them.",
+      "kicker": "ATTENTION / PRODUCT SAFETY / MINORS",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A regulator outside the EU fines a named app or orders it to change autoplay, endless scroll or similar features, calling them addictive.",
+          "by": "2027-01-15",
+          "because": "If design itself is now the offence, the TikTok decision gives regulators elsewhere a ready case to copy, whatever the app's content.",
+          "id": "20261218T012925-apps-judged-by-design-1"
+        },
+        {
+          "what": "A European government besides Italy and France announces or passes a legal minimum age for opening social media accounts.",
+          "by": "2027-01-15",
+          "because": "When the harm is placed in the product rather than the post, keeping children away from it is the cheapest remedy, so age limits should spread fastest.",
+          "id": "20261218T012925-apps-judged-by-design-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is tobacco. The US Master Settlement Agreement of 1998 and the WHO Framework Convention on Tobacco Control of 2003 moved the argument from the smoker's choice to how cigarettes were made and sold, with children protected first through advertising and age rules, and within a decade most rich countries had both. The difference is that a cigarette stayed the same product for years, while an app can be changed overnight and served from another jurisdiction, so a fine lands on a version that may already be gone.",
+        "paths": [
+          {
+            "name": "Age limits spread first",
+            "weight": "favoured",
+            "text": "Through 2027 more governments copy Italy and set a minimum age for accounts, enforced through app stores and identity checks, because an age line is easy to legislate and to explain to parents. Rules on design itself move more slowly, case by case, through proceedings against single firms. The join points this way because one week already shows age limits in two countries and a design fine in only one case.",
+            "sign": "A third European parliament votes a minimum age for social media accounts."
+          },
+          {
+            "name": "Design rules become general",
+            "weight": "possible",
+            "text": "Within a year the EU turns the TikTok decision into guidance for all very large platforms, naming endless scroll, autoplay and streaks, and lending and betting regulators in China and southern Europe write their own design rules. This needs more than one fine, which is why it is less likely in the coming months.",
+            "sign": "The EU opens proceedings against a second platform over addictive design, citing the TikTok case."
+          },
+          {
+            "name": "Washington forces a retreat",
+            "weight": "unlikely",
+            "text": "The US government treats the fine as a tax on American business and threatens trade measures, and Brussels slows further cases. Age limits, which are national, would survive, but design rules would stall.",
+            "sign": "A US official threatens tariffs or retaliation over the TikTok fine."
+          }
+        ],
+        "decade": "Over ten years the design of feeds, loan offers and betting screens is likely to be inspected and licensed as a product, with age as the first line, so what a user sees will depend more on what their country permits than on what the company wants."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "The EU fined TikTok a record of about two billion dollars over features it called addictive, in the same week that Italy banned social media for children under 13, France discussed networks for under-15s, China's internet finance association named Douyin, Kuaishou and eight other apps for predatory loan marketing, and Portugal's parliament reopened online gambling. In each case what is being judged is not what is posted but how the product is built to keep people scrolling, borrowing or betting. That moves the argument away from free speech, where platforms have usually won, to product safety, where states have old powers and face fewer objections.",
+      "events": [
+        {
+          "label": "EU fines TikTok over addictive design",
+          "articleIds": [
+            "n-52c664ec2ba7d7",
+            "n-e45ec909281f7b",
+            "n-a35e9dd1e3645e",
+            "n-d75eb28e8363f5",
+            "n-54ec690360bd6a"
+          ]
+        },
+        {
+          "label": "Italy bans social media under 13",
+          "articleIds": [
+            "n-97840cfebb7d71"
+          ]
+        },
+        {
+          "label": "France weighs networks for under-15s",
+          "articleIds": [
+            "n-802ad76e389847"
+          ]
+        },
+        {
+          "label": "China names apps for predatory loan ads",
+          "articleIds": [
+            "n-8cbc7f7a8d4bc0"
+          ]
+        },
+        {
+          "label": "Portugal reopens online gambling debate",
+          "articleIds": [
+            "n-f13ff85448f644"
+          ]
+        },
+        {
+          "label": "Bookmaker extends Spanish football sponsorship",
+          "articleIds": [
+            "n-827b0d62edd9cf"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "A design fine and two age lines",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "The TikTok fine",
+              "text": "Singapore's CNA, Al Jazeera, Kenya Today and International Business Times UK report the EU's fine on TikTok of about two billion dollars, the largest of its kind. All name the reason as addictive design or a harmful impact on users, not any particular content. Anadolu's Albanian service gives the figure as 1.91 billion euros and attributes the fine to Belgium.",
+              "articleIds": [
+                "n-52c664ec2ba7d7",
+                "n-54ec690360bd6a",
+                "n-d75eb28e8363f5",
+                "n-a35e9dd1e3645e",
+                "n-e45ec909281f7b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Children kept off",
+              "text": "Svenska Yle in Finland reports that Italy has banned social media for children under 13, and franceinfo lists networks for under-15s among the main French news of the afternoon. Neither restriction depends on what children would see; both treat holding the account as the risk.",
+              "articleIds": [
+                "n-97840cfebb7d71",
+                "n-802ad76e389847"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Loans and bets sold through screens",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Loan ads on video apps",
+              "text": "Yicai reports that China's internet finance association named Douyin, Kuaishou and eight other apps over persistent predatory lending marketing. The complaint is about how loans are pushed to viewers inside entertainment apps, not only about the loans' terms.",
+              "articleIds": [
+                "n-8cbc7f7a8d4bc0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Betting in parliament and on shirts",
+              "text": "Observador reports that Portugal's parliament is debating online gambling again after the PSD changed course and the government made an announcement. On the same day MARCA reports that the bookmaker Luckia has extended its alliance with the Spanish football federation until 2030.",
+              "articleIds": [
+                "n-f13ff85448f644",
+                "n-827b0d62edd9cf"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "The product, not the post",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "One target in four places",
+              "text": "What joins a European fine, two age limits, a Chinese warning and a Portuguese debate is the thing regulated: the design that keeps a person on a screen, whether the screen shows videos, loan offers or odds. The TikTok decision makes design itself a breach, and the age limits treat the product as unsafe for a class of user, as alcohol and tobacco have long been treated.",
+              "articleIds": [
+                "n-54ec690360bd6a",
+                "n-97840cfebb7d71",
+                "n-8cbc7f7a8d4bc0",
+                "n-f13ff85448f644"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f6",
+              "label": "Why this suits governments",
+              "text": "Regulating content forces a government to say which speech is harmful, a fight it often loses in court and in public. Regulating design lets it say it is protecting children and borrowers from a product, which is a familiar power. That is why the same week produces fines, age bans and marketing warnings in systems as different as the EU's and China's.",
+              "articleIds": [
+                "n-a35e9dd1e3645e",
+                "n-97840cfebb7d71",
+                "n-8cbc7f7a8d4bc0"
+              ],
+              "bookIds": [
+                "surveillance-capitalism"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "Different laws, different harms",
+              "text": "The TikTok fine enforces an existing EU law against one firm after a long investigation, and its timing says nothing about Italy, France or China. Italy's ban is an age rule of a kind Australia adopted earlier, China's warning applies credit marketing rules, and Portugal's debate is about gambling licences. What they do not share is a regulator, a law or a harm: one is a fine, one an age line, one consumer credit and one gambling.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f8",
+              "label": "Old rules, and money flowing the other way",
+              "text": "Age limits and curbs on betting advertising are decades old, and China limited minors' online gaming time in 2021. The Luckia sponsorship running to 2030 shows betting firms widening their reach in the same week. Half of the headlines are one fine reported in several countries, so the pattern leans heavily on a single decision.",
+              "articleIds": [
+                "n-827b0d62edd9cf"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "LOCKDOWN / CHILDHOOD / ENFORCEMENT",
+          "text": "Lockdowns in 2020 moved school, friendship and shopping onto phones, and TikTok became the most downloaded app in the world that year. The years after produced the powers these headlines use. The EU adopted its Digital Services Act in 2022, allowing fines of up to six per cent of global turnover on very large platforms that fail to manage systemic risks, including risks to minors. China limited online gaming for minors to three hours a week in 2021. Australia passed a ban on social media accounts for under-16s in 2024. In September 2025 Nepal's ban on 26 platforms set off protests that brought down the government, a warning that cutting access has a price. Books such as Jonathan Haidt's The Anxious Generation of 2024 argued that the phone itself had changed childhood. By these headlines, the fine on TikTok and Italy's under-13 rule are the first large uses of these arguments against design rather than content.",
+          "trajectoryIds": [
+            "kathmandu-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "SMARTPHONE / FEED / CREDIT",
+          "text": "The iPhone arrived in 2007 and the app store in 2008, and over the next decade the business of free apps came to rest on time spent. Facebook added the like button in 2009 and moved to a ranked feed; endless scroll and autoplay became standard. Shoshana Zuboff called the result surveillance capitalism, behaviour captured and sold as prediction. After the 2008 crash, low interest rates paid for growth before profit. In China the same years brought a boom in online peer-to-peer lending that collapsed between 2018 and 2020, leaving millions of small lenders with losses, and Beijing's later rules on online consumer credit are the background to the warning about loan advertising on Douyin and Kuaishou. Short video joined attention and credit: the screen that holds a viewer can also sell a loan, and in Europe a bet.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "LIABILITY / IMMUNITY / LIBERALISATION",
+          "text": "The rules platforms grew up under were written in the 1990s, when the internet was opened to commerce. In 1996 section 230 of the US Communications Decency Act made online services broadly immune for what users posted, and the EU's e-Commerce Directive of 2000 gave hosts a similar shield. That settlement made content the main legal question and left the design of services largely outside the law. The same years liberalised gambling: Britain's Gambling Act of 2005 opened broadcast advertising to bookmakers, and Portugal regulated online betting in 2015, the regime its parliament is now debating again. Football clubs and federations became leading buyers of betting money, as the Luckia deal with Spain's federation shows. The TikTok fine works around the 1990s settlement rather than against it: it leaves immunity for posts in place and finds the fault in the product.",
+          "trajectoryIds": [
+            "netscape-1995"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CONSUMER PROTECTION / CHILDHOOD / REGULATION",
+          "text": "The postwar state took on the duty of making products safe for the people who used them. Thalidomide, withdrawn in 1961, led to drug testing laws; Ralph Nader's Unsafe at Any Speed in 1965 was followed a year later by the US motor vehicle safety act; the European Community's product liability directive of 1985 made producers answerable for defects. Tobacco was the long case, from warnings in the 1960s to advertising bans and a duty to keep the product from children. Karl Polanyi argued that when markets are pulled loose from society, society moves to pull them back, and the record of consumer law fits that: each new product had a period of freedom and then of rules. The TikTok fine and the age bans in Italy and France place apps in that line, as products to be made safe, rather than in the line of the press, which postwar democracies chose to shield from the state.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "great-transformation"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-52c664ec2ba7d7",
+        "n-54ec690360bd6a",
+        "n-d75eb28e8363f5",
+        "n-a35e9dd1e3645e",
+        "n-e45ec909281f7b",
+        "n-97840cfebb7d71",
+        "n-802ad76e389847",
+        "n-8cbc7f7a8d4bc0",
+        "n-f13ff85448f644",
+        "n-827b0d62edd9cf"
+      ]
+    },
+    {
+      "id": "sea-fought-as-its-own-front",
+      "line": "The sea is now a front with its own truce terms, because attacks on ships raise prices for countries that are not at war.",
+      "kicker": "MARITIME RISK / NEGOTIATION / COMMODITIES",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "A report on the US-Iran talks names safe passage through Hormuz, mine clearance or a ban on attacking tankers as a demand or an offer.",
+          "by": "2027-01-15",
+          "because": "If the sea is now its own front in both wars, the Iran talks should grow a sea clause as the Russian truce has, rather than treat mines as a side issue.",
+          "id": "20261218T012925-sea-fought-as-its-own-front-1"
+        },
+        {
+          "what": "A second European coastal state besides Germany authorises its police, navy or coastguard to board or inspect shadow-fleet tankers.",
+          "by": "2027-01-15",
+          "because": "If ships are where the wars reach bystanders, coastal states will act at sea themselves rather than wait for sanctions lists.",
+          "id": "20261218T012925-sea-fought-as-its-own-front-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the tanker war of 1984 to 1988, when Iran and Iraq attacked more than 400 merchant ships in the Gulf and the United States reflagged and escorted Kuwaiti tankers from 1987 until the ceasefire of August 1988. The other is the Black Sea Grain Initiative of July 2022, brokered by Turkey and the UN, a sea-only agreement inside a war that went on, which Russia left a year later. The difference now is that two such sea fronts run at once, with mines and drones rather than aircraft, and that bystander states such as Germany are writing their own boarding rules.",
+        "paths": [
+          {
+            "name": "Sea clauses enter both talks",
+            "weight": "favoured",
+            "text": "Over the next one to three months the Black Sea part of the Russian truce becomes the model for a separate sea arrangement, and the US-Iran talks add passage through Hormuz and mine clearance as named terms. Both sides in each war export by ship, so a sea truce is easier to agree than one on land. The join points here because Moscow moved on the sea in the same days that mines were hitting tankers in the Gulf.",
+            "sign": "A report says Iran or the United States has proposed terms for passage through Hormuz."
+          },
+          {
+            "name": "Coastal states board, Russia escorts",
+            "weight": "possible",
+            "text": "Germany's boarding rule is copied by Baltic and Nordic states, Russia answers by escorting tankers with warships, and the first standoff at sea comes within months. Kaliningrad, supplied across the Baltic, makes that sea the likeliest place for it.",
+            "sign": "Russia announces naval escorts for tankers in the Baltic."
+          },
+          {
+            "name": "The sea truce lasts",
+            "weight": "unlikely",
+            "text": "Russia and Ukraine keep the Black Sea quiet after the New Year, separate from any deal on land. Unlikely because Peskov has already attached a condition and attacks on oil cargo are each side's main pressure on the other.",
+            "sign": "Both governments say the Black Sea ceasefire continues after the holidays."
+          }
+        ],
+        "decade": "Over the coming decade, wars between states with coasts are likely to be bargained over in two parts, land and sea, with neutral coastal states policing ships near their shores, so the price of fuel and fertiliser will depend on agreements that countries at peace do not sign."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Russia said its Christmas and New Year truce with Ukraine would extend to the Black Sea, more tankers struck mines in the Strait of Hormuz, a Saudi-linked tanker sank off Djibouti with seven people missing, and Germany's interior minister allowed the boarding of Russian shadow-fleet tankers that do not cooperate. In both wars the sea is now handled as a separate front, with its own truce terms and its own enforcement, because ships are where the fighting reaches the trade of countries outside it. That is why the sea, and not only the line on land, has become a subject of bargaining, and why sellers of oil and fertiliser are pricing the risk themselves.",
+      "events": [
+        {
+          "label": "Christmas truce extended to the Black Sea",
+          "articleIds": [
+            "n-f4d9a882925f1c",
+            "n-4dc7675d7b5911"
+          ]
+        },
+        {
+          "label": "More tankers mined in Hormuz",
+          "articleIds": [
+            "n-4072c29dcde2a5"
+          ]
+        },
+        {
+          "label": "Saudi-linked tanker sinks off Djibouti",
+          "articleIds": [
+            "n-9bf050ec08bb30"
+          ]
+        },
+        {
+          "label": "Germany allows boarding of shadow-fleet tankers",
+          "articleIds": [
+            "n-527535c23844dc"
+          ]
+        },
+        {
+          "label": "Russia moves to guard Kaliningrad",
+          "articleIds": [
+            "n-1ed1905759d386",
+            "n-3bd80710376c99"
+          ]
+        },
+        {
+          "label": "Oil and cargo priced for sea risk",
+          "articleIds": [
+            "n-1f3fcf9480da3a",
+            "n-572956251b5caa"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Truces and mines at sea",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "A truce extended to the Black Sea",
+              "text": "DW's Russian service reports that the Kremlin changed its mind and will let the Christmas and New Year truce with Ukraine extend to the Black Sea. Kommersant reports that Peskov named a condition for that extension. The sea is being negotiated as a distinct part of the truce, with its own terms.",
+              "articleIds": [
+                "n-f4d9a882925f1c",
+                "n-4dc7675d7b5911"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Ships hit in Hormuz and off Djibouti",
+              "text": "Al Jazeera reports that more tankers have hit mines in the Strait of Hormuz. The Niagara Falls Review, carrying an agency report, says a Saudi-linked oil tanker sank off Djibouti with seven people missing; the headline gives no cause.",
+              "articleIds": [
+                "n-4072c29dcde2a5",
+                "n-9bf050ec08bb30"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Bystanders and sellers at sea",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Boarding in German waters, guards for Kaliningrad",
+              "text": "DW reports that Germany's interior minister Alexander Dobrindt has allowed the boarding of Russian shadow-fleet vessels that refuse to cooperate. Yicai reports Russia saying it will take all measures to protect Kaliningrad, and Unian quotes Lithuania's prime minister saying Russia may move part of its Africa Corps there. Kaliningrad is reached from Russia across the Baltic or overland through Lithuania.",
+              "articleIds": [
+                "n-527535c23844dc",
+                "n-1ed1905759d386",
+                "n-3bd80710376c99"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Cargo and oil priced for risk",
+              "text": "Globes reports that the Israeli fertiliser maker ICL is taking on the shipping risks in a potash deal with Chinese buyers. Jornal Económico reports Brent for February delivery up 4.04 per cent at about 90 dollars. Neither headline names a war, but both show sellers and traders carrying the cost of moving goods by sea.",
+              "articleIds": [
+                "n-572956251b5caa",
+                "n-1f3fcf9480da3a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Why the sea has its own terms",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "Where the wars reach outsiders",
+              "text": "On land each war is fought by its parties. At sea it touches the tankers, fertiliser cargoes and coasts of states outside it, which is why the Black Sea needs its own clause, why Germany writes a boarding rule and why a seller like ICL takes on shipping risk. The sea is the part of these wars that others pay for, and so the part that others now act on.",
+              "articleIds": [
+                "n-f4d9a882925f1c",
+                "n-527535c23844dc",
+                "n-572956251b5caa",
+                "n-4072c29dcde2a5"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f6",
+              "label": "A truce both sides can use",
+              "text": "A sea truce is easier to agree than a land truce because both parties to each war export by ship. That shared interest explains why Moscow moved on the sea in the same days that mines were hitting tankers in the Gulf, and why the Iran talks have the most to gain from a sea clause of their own.",
+              "articleIds": [
+                "n-4dc7675d7b5911",
+                "n-4072c29dcde2a5"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "Different events at sea",
+              "text": "The joined events do not share a cause. The Black Sea extension is a holiday offer from Moscow that may mainly protect its own tankers and ports; the Hormuz mines belong to the Iran war; the Djibouti sinking has no stated cause and may be an accident; and Germany's boarding rule enforces sanctions and guards against old tankers spilling oil in its waters. Brent's four per cent rise is not explained in the headline at all.",
+              "articleIds": [
+                "n-9bf050ec08bb30",
+                "n-1f3fcf9480da3a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f8",
+              "label": "An old pattern",
+              "text": "Sea fronts with their own deals are not new: the tanker war of the 1980s and the Black Sea grain deal of 2022 both had them. What may be new is only that two run at once, and one week of headlines cannot show that the Iran talks will follow the Russian example.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "SEA DRONES / SANCTIONS / SHADOW FLEET",
+          "text": "The invasion of Ukraine in February 2022 made the Black Sea a front of its own. The Black Sea Grain Initiative, signed in Istanbul in July 2022, let grain out by ship while the land war went on, until Russia left it in July 2023. Ukraine's sea drones then pushed much of Russia's fleet away from Sevastopol, and drones launched from parked lorries in June 2025 showed how far the cheapest machine could reach. The G7 price cap on Russian oil from December 2022 produced the shadow fleet of old, thinly insured tankers that Germany now lets its police board. From November 2023 the Houthis attacked shipping in the Red Sea and sent traffic round the Cape. In June 2025 American bombers struck Fordow; by these headlines the Iran war has since moved to mines in Hormuz, the waters through which much of the world's seaborne oil passes.",
+          "trajectoryIds": [
+            "spiderweb-2025",
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PIRACY / BASES / CHOKEPOINTS",
+          "text": "In December 2008 the EU launched Operation Atalanta against Somali piracy, and for a decade navies from Europe, China, India and the Gulf patrolled the waters off the Horn of Africa. Djibouti, where the Saudi-linked tanker sank, became host to American, French, Japanese and, from 2017, Chinese bases, the densest cluster of foreign navies anywhere. Russia's annexation of Crimea in 2014 gave it Sevastopol. Iran learned in these years that pressure on shipping was its strongest card: after the United States left the 2015 nuclear deal in 2018, tankers were attacked in the Gulf of Oman in 2019, and that September drones and missiles halved Saudi output at Abqaiq for days. The mines in Hormuz reported by Al Jazeera continue that line, from harassment of ships to damage, at the point where the 2015 agreement's collapse left the sea as the field of pressure.",
+          "trajectoryIds": [
+            "jcpoa-2015",
+            "abqaiq-2019"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "LAW OF THE SEA / FLAGS / EXCLAVES",
+          "text": "The UN Convention on the Law of the Sea entered into force in 1994 and set out freedom of navigation and the rights of coastal states, the frame within which Germany must justify boarding a foreign tanker. The opening of China and the founding of the WTO in 1995 made the sea the route for most world trade, carried on ships flagged in Panama, Liberia or the Marshall Islands rather than in the countries that own or use them, a system the shadow fleet uses to hide ownership and insurance. The end of the Soviet Union in 1991 left Kaliningrad cut off from Russia by independent Lithuania and, after 2004, by EU territory on every land side, so its supply depends on the Baltic. Moscow's promise, reported by Yicai, to take all measures to protect it rests on that geography, which a German boarding rule now touches.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "OIL / CHOKEPOINTS / PROTECTION",
+          "text": "On 14 February 1945 Roosevelt and Ibn Saud agreed, on a cruiser in the Great Bitter Lake, that American power would protect the flow of Gulf oil. The Suez crisis of 1956 showed that a canal could be closed by a war between others, and the Arab embargo of 1973 showed that a regional conflict could become a world price within weeks. Daniel Yergin's history of oil traces how this made the shipping lanes of the Gulf a standing concern of every importing state. The tanker war of the 1980s added the lesson that attacks on ships can run beside a land war for years. Brent near 90 dollars in the same week as mine and sinking reports, and an Israeli seller taking on shipping risk in a Chinese potash deal, belong to that order: the sea lanes are guarded by others, and when the guard fails, buyers and sellers pay.",
+          "trajectoryIds": [
+            "quincy-1945",
+            "suez-1956",
+            "oil-embargo-1973"
+          ],
+          "bookIds": [
+            "the-prize"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-f4d9a882925f1c",
+        "n-4dc7675d7b5911",
+        "n-4072c29dcde2a5",
+        "n-9bf050ec08bb30",
+        "n-527535c23844dc",
+        "n-1ed1905759d386",
+        "n-3bd80710376c99",
+        "n-572956251b5caa",
+        "n-1f3fcf9480da3a"
+      ]
+    },
+    {
+      "id": "leaving-priced-by-states",
+      "line": "Governments that let people leave freely now try to keep them, by paying them to stay or tying them to taxes and loans owed at home.",
+      "kicker": "EXIT / OBLIGATION / DIASPORA",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A national or regional government offers cash, tax relief or debt relief on condition that young people stay in or return to it.",
+          "by": "2027-01-15",
+          "because": "If governments now treat departure as a loss to be priced, Sicily's payment should be one of a kind rather than a regional oddity.",
+          "id": "20261218T012925-leaving-priced-by-states-1"
+        },
+        {
+          "what": "A government announces travel bans, foreign collection or new charges aimed at citizens abroad who owe taxes, student loans or fines.",
+          "by": "2027-01-15",
+          "because": "The other half of the same shape is holding leavers to what they owe, which Vietnam and New Zealand already show in one week.",
+          "id": "20261218T012925-leaving-priced-by-states-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is southern Europe after the euro crisis. Italy offered tax breaks to returning workers from 2015 and Portugal, which lost hundreds of thousands of young people after 2011, launched its Programa Regressar in 2019, halving income tax for returning emigrants; both brought back some thousands but did not reverse the outflow. The older case is the Soviet education tax on emigrants of 1972, dropped under American pressure through the Jackson-Vanik amendment of 1974. The present differs in that the payments and charges are aimed at people free to leave, and at their money abroad as much as their return.",
+        "paths": [
+          {
+            "name": "Incentives and collection both grow",
+            "weight": "favoured",
+            "text": "Over 2027 more regions and states with ageing populations offer payments or tax breaks to stay or return, while states with large diasporas tighten collection of taxes and debts from citizens abroad. Both are cheap to announce and need no agreement with another country. The join points this way because one week shows both forms across five countries.",
+            "sign": "Another European region or country announces a monthly payment or tax relief for young people who stay."
+          },
+          {
+            "name": "Exit checks harden",
+            "weight": "possible",
+            "text": "Departure bans for debtors spread from Vietnam to other states short of revenue, with airports checking tax status. Less likely because it alarms diasporas whose remittances governments rely on, as BBC Vietnamese's report of overseas anxiety shows.",
+            "sign": "A second government announces departure bans for citizens with tax or loan debts."
+          },
+          {
+            "name": "Payments to stay are dropped",
+            "weight": "unlikely",
+            "text": "Stay-at-home payments are withdrawn within a year as too costly for too few results, and governments return to debating only arrivals. Unlikely because ageing makes every working-age departure visible in pension and budget figures.",
+            "sign": "Sicily or another region withdraws or cuts a payment to young people who stay."
+          }
+        ],
+        "decade": "Over ten years, as working-age populations shrink in Europe and East Asia and diasporas send more money home, a citizen's taxes, debts and benefits are likely to follow them abroad more closely than their vote, and the choice to emigrate will be priced by both countries."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Sicily is offering young people 500 euros a month not to leave, New Zealand reports that its ten largest student-loan debtors all live overseas, Vietnam has suspended departure for citizens with tax debts, Senegalese officials are courting the money and skills of emigrants from China to North Africa, and American census data show more people leaving the United States than arriving. Across these cases governments treat departure as something to be counted, paid for or charged, rather than a private choice. For anyone deciding whether to go, what they are offered and what they owe at home now goes with them.",
+      "events": [
+        {
+          "label": "Sicily pays young people to stay",
+          "articleIds": [
+            "n-7be23a8b69c267"
+          ]
+        },
+        {
+          "label": "New Zealand's top loan debtors live abroad",
+          "articleIds": [
+            "n-f4aacc88dec6c3"
+          ]
+        },
+        {
+          "label": "Vietnam suspends departure over tax debts",
+          "articleIds": [
+            "n-aea120b0f3cae7"
+          ]
+        },
+        {
+          "label": "Senegal courts its emigrants' money",
+          "articleIds": [
+            "n-65abc395c09231",
+            "n-e002920302d9e1",
+            "n-ddcd19a93594ba",
+            "n-257e3e485c5dea"
+          ]
+        },
+        {
+          "label": "More people leave the US than arrive",
+          "articleIds": [
+            "n-915d5e346fdf0a"
+          ]
+        },
+        {
+          "label": "Germans compare tax terms for emigrating",
+          "articleIds": [
+            "n-bdc1670aa27644"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Paying, pursuing and stopping",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "A payment and a debt list",
+              "text": "The BBC reports that Sicily will offer 500 euros a month to stop young people leaving. The NZ Herald reports that New Zealand's ten largest student-loan borrowers owe 5.4 million dollars between them and that all ten live overseas.",
+              "articleIds": [
+                "n-7be23a8b69c267",
+                "n-f4aacc88dec6c3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Departure held for tax",
+              "text": "BBC News Vietnamese reports that departures have been suspended for people with tax debts, and that while the government offers reassurance, overseas Vietnamese remain anxious. The rule ties the right to travel to the state of a person's tax account.",
+              "articleIds": [
+                "n-aea120b0f3cae7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Counting and courting",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "A count of leavers",
+              "text": "Arab News reports census data showing that more people left the United States than moved into it, amid the immigration crackdown. Departure is measured as a national total and reported as news.",
+              "articleIds": [
+                "n-915d5e346fdf0a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Emigrants as an asset",
+              "text": "Senegal's Le Soleil runs four pieces in one day on emigrants: an official praising Senegalese workers in North Africa, a call for the diaspora in China to invest productively, a deputy for the European constituency asking that its economic weight be recognised, and Matam's emigrants described as a pillar of local development. Handelsblatt in Germany asks which countries are now most attractive to emigrants on tax grounds.",
+              "articleIds": [
+                "n-257e3e485c5dea",
+                "n-e002920302d9e1",
+                "n-ddcd19a93594ba",
+                "n-65abc395c09231",
+                "n-bdc1670aa27644"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Leaving treated as a loss",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "One shape in five places",
+              "text": "In each case the state treats a departure as a loss to its budget or workforce and acts on it: paying people to stay, following their debts, stopping them at the border or asking for their savings. The decision to leave stays with the person, but what they are paid or owe for it is now set at home.",
+              "articleIds": [
+                "n-7be23a8b69c267",
+                "n-f4aacc88dec6c3",
+                "n-aea120b0f3cae7",
+                "n-e002920302d9e1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f6",
+              "label": "Why ageing and revenue drive it",
+              "text": "Where populations are ageing, as in southern Italy, each young person who goes is a missing taxpayer and carer. Where revenue is short, an unpaid debt is easiest to collect before the debtor boards a plane, as Vietnam's rule shows. Senegal's courting of its diaspora is the same arithmetic from the sending side, with remittances in place of the return.",
+              "articleIds": [
+                "n-7be23a8b69c267",
+                "n-aea120b0f3cae7",
+                "n-65abc395c09231"
+              ],
+              "bookIds": [
+                "exit-voice-loyalty"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "Opposite directions",
+              "text": "The events share no policy and no cause. The US figure reflects immigrants leaving or being removed under a crackdown, the opposite of keeping people; Senegal wants its emigrants' money, not their return; Handelsblatt's piece is personal-finance advice, not policy; New Zealand's loan figure restates an old problem. Vietnam's ban is tax enforcement, while Sicily's payment is a welfare measure.",
+              "articleIds": [
+                "n-915d5e346fdf0a",
+                "n-bdc1670aa27644"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f8",
+              "label": "A sample effect",
+              "text": "Four of the nine headlines come from one Senegalese paper on one day, and two from BBC services. Exit taxes, returnee tax breaks and travel bans on debtors are old instruments, so the pattern may be a week of reporting rather than a change in policy.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "REMOTE WORK / DEPOPULATION / DEPORTATION",
+          "text": "The pandemic showed governments how much of their workforce could work from elsewhere, and in 2020 southern Italian towns briefly gained young people who kept jobs in the north or abroad while working from home. When borders reopened, departures resumed: New Zealand recorded record numbers of its own citizens leaving, mostly for Australia, in 2023 and 2024, the background to the NZ Herald's list of loan debtors overseas. From January 2025 the second Trump administration made removing and deterring immigrants a central policy, and by the census figures Arab News reports the United States now loses more people than it gains. Inflation after 2021 and higher interest rates raised the cost of public debt everywhere, which made a state's claims on its own citizens' taxes and loans, of the kind Vietnam now enforces at the border, more worth collecting.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / YOUTH / MEDITERRANEAN",
+          "text": "The euro crisis that followed 2008 turned southern Europe back into a region of emigration. Young Italians, Spaniards, Portuguese and Greeks left in their hundreds of thousands for Germany, Britain and further, and Sicily, already losing people to northern Italy, lost them abroad as well. Adam Tooze describes how a crisis in American mortgages became a decade of politics everywhere; one of its forms was a generation that left. Italy answered from 2015 with tax breaks for returning workers, and Portugal from 2019 with its Regressar programme, the forerunners of Sicily's monthly payment. In the same years the route across the Sahara and the Mediterranean grew for West Africans, and Senegal began to treat its diaspora as a source of investment and votes, giving emigrants their own deputies from the 2017 legislative election, which is why a deputy for the European constituency speaks in Le Soleil.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "FREE MOVEMENT / REMITTANCES / STUDENT DEBT",
+          "text": "The end of the Cold War opened exits that had been shut. Schengen from 1995 and the EU's enlargement in 2004 let tens of millions move for work without visas, and remittances to poorer countries grew until they exceeded foreign aid. Vietnam's reforms from 1986 and its later opening to travel built a diaspora that now sends billions home a year, and whose unease about tax checks at departure BBC News Vietnamese reports. In the same decades states moved the cost of higher education onto students. New Zealand introduced student loans in 1992 and in 2006 made them interest-free for borrowers living in the country, while borrowers abroad still pay interest and are hard to reach, which is why its largest debtors are overseas. Free movement made leaving easy, and debt that stays behind made the leaver someone the state still has a claim on.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "RIGHTS / EXIT / LABOUR MIGRATION",
+          "text": "Article 13 of the Universal Declaration of Human Rights of 1948 says that everyone has the right to leave any country, including their own. The Cold War tested it: the Soviet bloc closed its exits, East Germany built the Berlin Wall in 1961, and when Moscow charged emigrants an education tax in 1972 the United States answered with the Jackson-Vanik amendment of 1974. Albert Hirschman's Exit, Voice, and Loyalty of 1970 set out the choice a member faces when an organisation or a country is failing: leave, complain or stay. Western states of that era sent and received workers freely, from Sicily to Turin and Germany and from Senegal to France, and seldom tried to hold their own. The Sicilian payment and the Vietnamese departure checks sit inside the 1948 right: neither forbids leaving, and both try to change what leaving costs.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "exit-voice-loyalty"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-7be23a8b69c267",
+        "n-f4aacc88dec6c3",
+        "n-aea120b0f3cae7",
+        "n-915d5e346fdf0a",
+        "n-257e3e485c5dea",
+        "n-e002920302d9e1",
+        "n-ddcd19a93594ba",
+        "n-65abc395c09231",
+        "n-bdc1670aa27644"
+      ]
+    },
+    {
+      "id": "households-told-to-prepare",
+      "line": "Households are now told to keep three days of food and cash against cyberattacks, as they are against floods and war.",
+      "kicker": "RESILIENCE / RESPONSIBILITY / NETWORKS",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A government besides New Zealand and Turkey advises households to store food, water or cash for several days and names cyberattacks as a reason.",
+          "by": "2027-01-15",
+          "because": "If the household is now the fallback for network failures, the advice should spread with the attacks rather than stay with one government.",
+          "id": "20261218T012925-households-told-to-prepare-1"
+        },
+        {
+          "what": "A bank, payment firm or central bank in Europe or Asia advises customers to keep some cash in case card or app payments fail during an attack.",
+          "by": "2027-01-15",
+          "because": "Keeping cash at home is the financial form of the same shift, and the leaks at an SBI unit and Booking.com put payments next in line.",
+          "id": "20261218T012925-households-told-to-prepare-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Cold War civil defence. Britain's Protect and Survive leaflets of 1980, and Sweden's If Crisis or War Comes, posted to every household in 2018 and again in 2024 with cyberattacks named, asked families to keep supplies and plan for days without services. Another is the Y2K warnings of 1999, when several governments told citizens to hold cash and water for a computer failure that mostly did not come. The present differs in that the attacks are already happening, often by criminals rather than states, and arrive weekly rather than on one date.",
+        "paths": [
+          {
+            "name": "Home preparation becomes standard advice",
+            "weight": "favoured",
+            "text": "Through 2027 more governments in Europe and the Asia-Pacific publish 72-hour advice that names cyberattacks beside floods and war, as the EU recommended in its 2025 preparedness strategy, while firms go on notifying breaches after the fact. Advice costs governments little, which is why it spreads faster than new duties on firms. The join points here because a government and a major newspaper gave such advice in one day while the police plan in the same country is unfinished.",
+            "sign": "A government campaign tells households to store three days of supplies and names cyberattacks."
+          },
+          {
+            "name": "States set restore duties on firms",
+            "weight": "possible",
+            "text": "After a large outage, a government sets legal deadlines for banks, grocers or utilities to restore service after an attack, making firms rather than households the fallback. This is more likely after a serious incident than before one.",
+            "sign": "A law or regulation sets a maximum time for a bank or utility to restore service after a cyberattack."
+          },
+          {
+            "name": "The spike passes",
+            "weight": "unlikely",
+            "text": "Attacks fall back after the holidays and the advice is quietly withdrawn. Unlikely because the North Korean theft figures and the spread of targets point to a steady business rather than a burst.",
+            "sign": "New Zealand's government says the cyber threat level has returned to normal."
+          }
+        ],
+        "decade": "Over ten years, households are likely to be asked to keep a standing reserve of supplies and cash against network failure, as they are against weather, while the firms that run those networks are held to notifying rather than preventing."
+      },
+      "continues": "cyberattacks-on-essential-firms",
+      "change": "The previous edition found customers of attacked firms being sent to another private firm. Today a government goes further: New Zealand tells citizens to stock up on essentials and Turkey's Hürriyet explains 72 hours of home preparation, while New Zealand's police still have no finished cybercrime plan. New leaks are reported at Booking.com, an SBI subsidiary serving Japanese regional banks and a plagiarism checker used by up to 900 schools.",
+      "claim": "New Zealand has advised its citizens to stock up on essentials during a spike in cyberattacks while its police have yet to finish a cybercrime response plan, Turkey's Hürriyet explains what 72 hours of preparation means for cyber risks and outages, and attacks or leaks are reported at Booking.com, an SBI subsidiary serving Japanese regional banks, a plagiarism service used by up to 900 New Zealand schools and the US State Department. When governments cannot stop or quickly repair attacks on the systems people depend on, the advice they give is the advice for a storm: keep food, water and cash at home. The burden of coping is placed on households, which can store supplies but cannot secure the networks.",
+      "events": [
+        {
+          "label": "New Zealand tells households to stock up",
+          "articleIds": [
+            "n-053c51f5d38f8f",
+            "n-c4546be076ba40"
+          ]
+        },
+        {
+          "label": "Turkey explains 72-hour home preparation",
+          "articleIds": [
+            "n-5d3ff70e0f9de1"
+          ]
+        },
+        {
+          "label": "Plagiarism checker hack reaches 900 schools",
+          "articleIds": [
+            "n-554d68b4f3c023"
+          ]
+        },
+        {
+          "label": "Passport and bank data leaked",
+          "articleIds": [
+            "n-b7794850a7dc2d",
+            "n-c1d3c8fa7d4b8e"
+          ]
+        },
+        {
+          "label": "US State Department takes systems offline",
+          "articleIds": [
+            "n-964a6d4bc0cacd"
+          ]
+        },
+        {
+          "label": "North Korean crypto theft reaches $7.4bn",
+          "articleIds": [
+            "n-6f8d6ea3c53a27"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Advice to households",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Stock up, says Wellington",
+              "text": "CNA in Singapore reports that New Zealand has advised citizens to stock up on essentials amid a spike in cyberattacks. RNZ reports on the same day that New Zealand's police have yet to finalise a cybercrime response plan.",
+              "articleIds": [
+                "n-053c51f5d38f8f",
+                "n-c4546be076ba40"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Seventy-two hours in Turkey",
+              "text": "Hürriyet explains to its readers what 72-hour preparation means, covering cyber risks through to outages. The unit of readiness is the household and the length of time it can manage on its own.",
+              "articleIds": [
+                "n-5d3ff70e0f9de1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Where the attacks landed",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Schools, travel and banks",
+              "text": "RNZ reports that up to 900 schools were affected by a hack of a plagiarism detection service. Nieuws.nl reports that copies of Booking.com users' passports may have leaked, and 47NEWS reports unauthorised access at an SBI subsidiary with effects on regional banks.",
+              "articleIds": [
+                "n-554d68b4f3c023",
+                "n-b7794850a7dc2d",
+                "n-c1d3c8fa7d4b8e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "A foreign ministry and a state thief",
+              "text": "Al Jazeera reports that the US State Department disabled some systems after a possible security incident. International Business Times UK reports a finding that North Korean hackers are linked to 7.4 billion dollars of crypto theft, 83 per cent of the total.",
+              "articleIds": [
+                "n-964a6d4bc0cacd",
+                "n-6f8d6ea3c53a27"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "The household as the fallback",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "From another firm to the home",
+              "text": "Yesterday's edition found customers of attacked firms sent to other firms. Today a government names the household itself as the backup: if services fail, people should have their own food and supplies. That advice fits a state whose police plan is unfinished and whose schools rely on a private service that was breached.",
+              "articleIds": [
+                "n-053c51f5d38f8f",
+                "n-c4546be076ba40",
+                "n-554d68b4f3c023"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f6",
+              "label": "Why advice rather than defence",
+              "text": "In one day the attacks reach a travel site, a bank group's unit, a school service and a foreign ministry, run by firms and states in different countries. No single government can secure all of them, but every government can tell its citizens to prepare, at almost no cost to itself. It is the answer states already give to weather they cannot stop.",
+              "articleIds": [
+                "n-b7794850a7dc2d",
+                "n-c1d3c8fa7d4b8e",
+                "n-964a6d4bc0cacd",
+                "n-5d3ff70e0f9de1"
+              ],
+              "bookIds": [
+                "risk-society"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "No common attacker or target",
+              "text": "The events share neither attacker nor target. North Korea's thefts are state crime for revenue, the Booking.com and SBI cases are leaks of unstated cause, the State Department incident is only a possible one, and Hürriyet's 72-hour piece covers outages of every kind, not only attacks. New Zealand's advice may reflect a local spike rather than a general change.",
+              "articleIds": [
+                "n-6f8d6ea3c53a27",
+                "n-964a6d4bc0cacd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f8",
+              "label": "Old advice with a new item",
+              "text": "Governments have told households to keep supplies for decades, and New Zealand, which lives with earthquakes, has long done so. Adding cyberattacks to an existing list is a small change, and it sits beside, not in place of, the national cyber agencies that exist in every country named.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "RANSOMWARE / WAR / PREPAREDNESS",
+          "text": "The pandemic moved work, school and payment online within weeks and widened what attackers could reach. In May 2021 ransomware shut the Colonial Pipeline on the US east coast, and the invasion of Ukraine in February 2022 opened with an attack on the Viasat satellite network that cut connections across Europe. North Korea turned theft into state revenue: in February 2025 hackers linked to it took about 1.5 billion dollars from the Bybit exchange, part of the pattern behind the 7.4 billion dollar figure reported today. In March 2025 the EU's preparedness strategy asked citizens to be able to manage alone for 72 hours, the number Hürriyet now explains to Turkish readers. Since ChatGPT's release in November 2022, earlier editions have reported AI making flaws cheaper to find. By these headlines New Zealand now ties its stock-up advice directly to a spike in attacks.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CLOUD / SABOTAGE / OUTSOURCING",
+          "text": "After the 2008 crisis governments and firms cut costs by moving systems to shared cloud providers and outside contractors, so that a school's plagiarism checker or a bank's back office now runs on another company's servers. The same years made attacks on systems a tool of states: Stuxnet, found in 2010, damaged Iranian centrifuges; WannaCry in 2017, attributed to North Korea, shut parts of Britain's health service; NotPetya that year stopped the shipping firm Maersk. Ulrich Beck argued that modern societies produce risks they cannot insure and then dispute who should carry them, and the settlement that followed fits him: the EU's GDPR from 2018 made firms report breaches, but the losses stayed with customers. The SBI and Booking.com leaks reported today follow that rule, notified after the fact, with the customer left to guard against misuse.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "risk-society"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / Y2K / IDENTITY",
+          "text": "The commercial internet of the 1990s connected banks, travel and government to the public through systems built for convenience rather than defence. The year 2000 problem was the first time governments asked households to prepare for a computer failure: in 1999 several advised citizens to keep cash, water and paper records in case systems failed at midnight, and very little did. The dot-com crash of 2000 left a few large firms holding much of the infrastructure that survived. After 2001, rules against money laundering and terrorism required banks and travel firms to collect identity documents, which is why a leak at Booking.com now means copies of passports rather than only email addresses. The cybercrime plan New Zealand's police have yet to finish is a late answer to a public dependence on private networks that took shape in that decade.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CIVIL DEFENCE / UTILITIES / CIVILIAN PROTECTION",
+          "text": "Postwar governments built civil defence for a nuclear age: Britain's Civil Defence Corps from 1949 to 1968, Sweden's household leaflet first issued in 1943 and revised since, shelters in Switzerland and Finland. In the same decades states ran or owned the utilities households depended on, so preparing for disaster and restoring service were both public work. The Geneva Additional Protocol of 1977 forbade attacks on objects indispensable to the survival of civilians, a rule written for bombs and now argued over for code. From the 1980s privatisation moved power, telephones and payments into private hands while civil defence shrank. New Zealand's advice to stock up and Hürriyet's 72-hour guide revive the household half of civil defence without the state half, at a time when the services likely to fail mostly belong to firms.",
+          "trajectoryIds": [
+            "protocol-1977"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-053c51f5d38f8f",
+        "n-c4546be076ba40",
+        "n-5d3ff70e0f9de1",
+        "n-554d68b4f3c023",
+        "n-b7794850a7dc2d",
+        "n-c1d3c8fa7d4b8e",
+        "n-964a6d4bc0cacd",
+        "n-6f8d6ea3c53a27"
+      ]
+    }
+  ]
+}

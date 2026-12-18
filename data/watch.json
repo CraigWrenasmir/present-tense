@@ -3251,8 +3251,14 @@
    "what": "Japan and Russia announce leaders' or foreign ministers' talks, or set a date for them.",
    "by": "2026-12-17",
    "because": "If Tokyo's call to Moscow is part of the same move by left-out allies, it should lead to further talks, not stay a single courtesy contact.",
-   "status": "open",
-   "resolved": null
+   "status": "failed",
+   "resolved": {
+    "stamp": "20261218T012925",
+    "asOf": "2026-12-18T01:29:25Z",
+    "how": "expired",
+    "note": "Nothing in the collections up to 2026-12-18 reported it.",
+    "headlines": []
+   }
   },
   {
    "id": "20261119T230231-ai-listing-gains-before-savers-1",
@@ -3265,8 +3271,14 @@
    "what": "An index provider announces Anthropic's entry to a major US share index, or a fast-entry rule that allows it.",
    "by": "2026-12-17",
    "because": "If the public is being let into the AI boom one very large company at a time, index funds are the main route by which ordinary savings will be moved into it.",
-   "status": "open",
-   "resolved": null
+   "status": "failed",
+   "resolved": {
+    "stamp": "20261218T012925",
+    "asOf": "2026-12-18T01:29:25Z",
+    "how": "expired",
+    "note": "Nothing in the collections up to 2026-12-18 reported it.",
+    "headlines": []
+   }
   },
   {
    "id": "20261119T230231-ai-listing-gains-before-savers-2",
@@ -3299,8 +3311,14 @@
    "what": "Colombia's government formally asks Congress to authorise US troops on Colombian soil.",
    "by": "2026-12-17",
    "because": "If governments are bringing foreign militaries into their fight against armed criminal groups, Colombia's talk of a request should become a formal one.",
-   "status": "open",
-   "resolved": null
+   "status": "failed",
+   "resolved": {
+    "stamp": "20261218T012925",
+    "asOf": "2026-12-18T01:29:25Z",
+    "how": "expired",
+    "note": "Nothing in the collections up to 2026-12-18 reported it.",
+    "headlines": []
+   }
   },
   {
    "id": "20261119T230231-crime-fought-as-war-2",
@@ -3511,8 +3529,31 @@
    "what": "A proposal in the Ukraine or Iran talks is reported to include safe passage for merchant ships or a ban on attacking them.",
    "by": "2026-12-19",
    "because": "If attacks on ships have become the fighting that a settlement drawn on land misses, negotiators in both wars will have to add terms for the sea.",
-   "status": "open",
-   "resolved": null
+   "status": "kept",
+   "resolved": {
+    "stamp": "20261218T012925",
+    "asOf": "2026-12-18T01:29:25Z",
+    "how": "headline",
+    "note": "The Kremlin says its Christmas and New Year truce with Ukraine will extend to the Black Sea, and Peskov named a condition for that extension.",
+    "headlines": [
+     {
+      "id": "n-f4d9a882925f1c",
+      "title": "Кремль передумал: Рождественское и новогоднее перемирие с Украиной распространится и на Черное море.",
+      "titleEnglish": "Kremlin changes its mind: Christmas and New Year truce with Ukraine will extend to the Black Sea.",
+      "url": "https://www.dw.com/ru/peskov-utocnil-peremirie-s-ukrainoj-ohvatit-i-cernoe-more/a-80255036",
+      "publisher": "dw.com",
+      "sourceCountry": "Germany"
+     },
+     {
+      "id": "n-4dc7675d7b5911",
+      "title": "Песков назвал условие распространения перемирия с Украиной на Черное море",
+      "titleEnglish": "Peskov named the condition for extending the ceasefire with Ukraine to the Black Sea",
+      "url": "https://www.kommersant.ru/doc/9187588",
+      "publisher": "Коммерсантъ",
+      "sourceCountry": "Russia"
+     }
+    ]
+   }
   },
   {
    "id": "20261121T213836-personal-data-breaches-1",
@@ -5745,8 +5786,23 @@
    "what": "A lender or government in Europe or Asia offers mortgages longer than 30 years, or lets struggling borrowers extend their loan terms.",
    "by": "2027-01-11",
    "because": "The join says the cost is being moved later into borrowers' lives by lengthening loans rather than by default, as Taiwan's 27-year average shows.",
-   "status": "open",
-   "resolved": null
+   "status": "kept",
+   "resolved": {
+    "stamp": "20261218T012925",
+    "asOf": "2026-12-18T01:29:25Z",
+    "how": "headline",
+    "note": "Habertürk reports that credit card and needs-based loans in Turkey can now be restructured, letting struggling borrowers stretch their repayments.",
+    "headlines": [
+     {
+      "id": "n-3324d901f56c21",
+      "title": "Kredi kartı ve ihtiyaç kredileri yapılandırılabilecek",
+      "titleEnglish": "Credit card and needs-based loans can be restructured",
+      "url": "https://www.haberturk.com/ekonomi/kredi-karti-ve-ihtiyac-kredileri-yapilandirilabilecek-3935864",
+      "publisher": "Habertürk",
+      "sourceCountry": "Turkey"
+     }
+    ]
+   }
   },
   {
    "id": "20261214T095902-interest-outgrows-revenue-1",
@@ -6082,6 +6138,118 @@
    "what": "Another government agency in Europe, Asia or Australasia reports its systems breached or taken offline by an attack.",
    "by": "2027-01-07",
    "because": "The join says the wave reaches the authorities alongside the firms they oversee, so government victims should keep appearing beside company ones.",
+   "status": "open",
+   "resolved": null
+  },
+  {
+   "id": "20261218T012925-apps-judged-by-design-1",
+   "stamp": "20261218T012925",
+   "asOf": "2026-12-18T01:29:25Z",
+   "narrativeId": "apps-judged-by-design",
+   "kicker": "ATTENTION / PRODUCT SAFETY / MINORS",
+   "line": "Regulators now punish apps for how they are built to keep people using them, not for what is posted on them.",
+   "firmness": "plausible",
+   "what": "A regulator outside the EU fines a named app or orders it to change autoplay, endless scroll or similar features, calling them addictive.",
+   "by": "2027-01-15",
+   "because": "If design itself is now the offence, the TikTok decision gives regulators elsewhere a ready case to copy, whatever the app's content.",
+   "status": "open",
+   "resolved": null
+  },
+  {
+   "id": "20261218T012925-apps-judged-by-design-2",
+   "stamp": "20261218T012925",
+   "asOf": "2026-12-18T01:29:25Z",
+   "narrativeId": "apps-judged-by-design",
+   "kicker": "ATTENTION / PRODUCT SAFETY / MINORS",
+   "line": "Regulators now punish apps for how they are built to keep people using them, not for what is posted on them.",
+   "firmness": "plausible",
+   "what": "A European government besides Italy and France announces or passes a legal minimum age for opening social media accounts.",
+   "by": "2027-01-15",
+   "because": "When the harm is placed in the product rather than the post, keeping children away from it is the cheapest remedy, so age limits should spread fastest.",
+   "status": "open",
+   "resolved": null
+  },
+  {
+   "id": "20261218T012925-sea-fought-as-its-own-front-1",
+   "stamp": "20261218T012925",
+   "asOf": "2026-12-18T01:29:25Z",
+   "narrativeId": "sea-fought-as-its-own-front",
+   "kicker": "MARITIME RISK / NEGOTIATION / COMMODITIES",
+   "line": "The sea is now a front with its own truce terms, because attacks on ships raise prices for countries that are not at war.",
+   "firmness": "firm",
+   "what": "A report on the US-Iran talks names safe passage through Hormuz, mine clearance or a ban on attacking tankers as a demand or an offer.",
+   "by": "2027-01-15",
+   "because": "If the sea is now its own front in both wars, the Iran talks should grow a sea clause as the Russian truce has, rather than treat mines as a side issue.",
+   "status": "open",
+   "resolved": null
+  },
+  {
+   "id": "20261218T012925-sea-fought-as-its-own-front-2",
+   "stamp": "20261218T012925",
+   "asOf": "2026-12-18T01:29:25Z",
+   "narrativeId": "sea-fought-as-its-own-front",
+   "kicker": "MARITIME RISK / NEGOTIATION / COMMODITIES",
+   "line": "The sea is now a front with its own truce terms, because attacks on ships raise prices for countries that are not at war.",
+   "firmness": "firm",
+   "what": "A second European coastal state besides Germany authorises its police, navy or coastguard to board or inspect shadow-fleet tankers.",
+   "by": "2027-01-15",
+   "because": "If ships are where the wars reach bystanders, coastal states will act at sea themselves rather than wait for sanctions lists.",
+   "status": "open",
+   "resolved": null
+  },
+  {
+   "id": "20261218T012925-leaving-priced-by-states-1",
+   "stamp": "20261218T012925",
+   "asOf": "2026-12-18T01:29:25Z",
+   "narrativeId": "leaving-priced-by-states",
+   "kicker": "EXIT / OBLIGATION / DIASPORA",
+   "line": "Governments that let people leave freely now try to keep them, by paying them to stay or tying them to taxes and loans owed at home.",
+   "firmness": "tentative",
+   "what": "A national or regional government offers cash, tax relief or debt relief on condition that young people stay in or return to it.",
+   "by": "2027-01-15",
+   "because": "If governments now treat departure as a loss to be priced, Sicily's payment should be one of a kind rather than a regional oddity.",
+   "status": "open",
+   "resolved": null
+  },
+  {
+   "id": "20261218T012925-leaving-priced-by-states-2",
+   "stamp": "20261218T012925",
+   "asOf": "2026-12-18T01:29:25Z",
+   "narrativeId": "leaving-priced-by-states",
+   "kicker": "EXIT / OBLIGATION / DIASPORA",
+   "line": "Governments that let people leave freely now try to keep them, by paying them to stay or tying them to taxes and loans owed at home.",
+   "firmness": "tentative",
+   "what": "A government announces travel bans, foreign collection or new charges aimed at citizens abroad who owe taxes, student loans or fines.",
+   "by": "2027-01-15",
+   "because": "The other half of the same shape is holding leavers to what they owe, which Vietnam and New Zealand already show in one week.",
+   "status": "open",
+   "resolved": null
+  },
+  {
+   "id": "20261218T012925-households-told-to-prepare-1",
+   "stamp": "20261218T012925",
+   "asOf": "2026-12-18T01:29:25Z",
+   "narrativeId": "households-told-to-prepare",
+   "kicker": "RESILIENCE / RESPONSIBILITY / NETWORKS",
+   "line": "Households are now told to keep three days of food and cash against cyberattacks, as they are against floods and war.",
+   "firmness": "plausible",
+   "what": "A government besides New Zealand and Turkey advises households to store food, water or cash for several days and names cyberattacks as a reason.",
+   "by": "2027-01-15",
+   "because": "If the household is now the fallback for network failures, the advice should spread with the attacks rather than stay with one government.",
+   "status": "open",
+   "resolved": null
+  },
+  {
+   "id": "20261218T012925-households-told-to-prepare-2",
+   "stamp": "20261218T012925",
+   "asOf": "2026-12-18T01:29:25Z",
+   "narrativeId": "households-told-to-prepare",
+   "kicker": "RESILIENCE / RESPONSIBILITY / NETWORKS",
+   "line": "Households are now told to keep three days of food and cash against cyberattacks, as they are against floods and war.",
+   "firmness": "plausible",
+   "what": "A bank, payment firm or central bank in Europe or Asia advises customers to keep some cash in case card or app payments fail during an attack.",
+   "by": "2027-01-15",
+   "because": "Keeping cash at home is the financial form of the same shift, and the leaks at an SBI unit and Booking.com put payments next in line.",
    "status": "open",
    "resolved": null
   }
