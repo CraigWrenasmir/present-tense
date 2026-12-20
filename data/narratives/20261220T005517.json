@@ -1,0 +1,1849 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-20T01:03:54Z",
+  "newsGeneratedAt": "2026-12-20T00:55:17Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-19T01:16:33Z",
+  "usage": {
+    "input": 91142,
+    "output": 86714,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-c1bd6a7c4ef9a0",
+      "title": "Israel’s new PM plans sweeping changes at the top of Mossad and Shin Bet | The Jerusalem Post",
+      "titleEnglish": "Israel’s new PM plans sweeping changes at the top of Mossad and Shin Bet | The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-918703",
+      "publisher": "The Jerusalem Post | JPost.com",
+      "publisherDomain": "jpost.com",
+      "publishedAt": "2026-12-19T18:47:00Z",
+      "seenAt": "2026-12-19T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-344961e29c0e7e",
+      "title": "‏مكتب آيزنكوت: رئيس الوزراء يعقد حاليا أولى المشاورات الأمنية - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Office of Eisenkot: Prime Minister currently holding first security consultations - Al-Anba Online",
+      "url": "https://anbaaonline.com/news/352282",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-13T17:55:57Z",
+      "seenAt": "2026-12-13T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-5f59cefcff17b2",
+      "title": "Nuevo ministro de Seguridad israelí prometió combatir violencia col...",
+      "titleEnglish": "New Israeli Security Minister promised to combat violence col...",
+      "url": "https://www.lanacion.cl/nuevo-ministro-de-seguridad-israeli-prometio-combatir-violencia-colona-en-cisjordania/",
+      "publisher": "La Nación",
+      "publisherDomain": "lanacion.cl",
+      "publishedAt": "2026-12-11T19:39:51Z",
+      "seenAt": "2026-12-11T20:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-b1e342a73f43b6",
+      "title": "השב\"כ: יותר מאלף פיגועים משמעותיים סוכלו ביהודה ושומרון מתחילת השנה | וואלה חדשות",
+      "titleEnglish": "Shin Bet: more than a thousand significant attacks foiled in Judea and Samaria since start of year | Walla News",
+      "url": "https://www.walla.co.il:443/news/breaking-news/383966708",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-12-19T13:17:00Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-08668fd2074b8a",
+      "title": "مظاهرات حاشدة ضد حكومة إسرائيل الجديدة | مصراوي",
+      "titleEnglish": "Massive protests against Israel's new government | Masrawy",
+      "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/19/3096428/%D8%A8%D8%B9%D8%AF-%D8%A3%D9%88%D9%84-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%AD%D8%A7%D8%B4%D8%AF%D8%A9-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8",
+      "publisher": "مصراوي.كوم",
+      "publisherDomain": "masrawy.com",
+      "publishedAt": "2026-12-19T18:47:00Z",
+      "seenAt": "2026-12-19T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-fd006baa9acfc0",
+      "title": "מפגינים חסמו את דרכו של מתן כהנא, כוחות יס\"מ סייעו בחילוצו | וואלה חדשות",
+      "titleEnglish": "Protesters blocked the path of Matan Kahana; YAMAM forces helped extract him | Walla News",
+      "url": "https://www.walla.co.il:443/news/breaking-news/383966735",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-12-19T18:47:00Z",
+      "seenAt": "2026-12-19T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-4751b30e9840b7",
+      "title": "בצל האיומים: נבחנת האפשרות להצמיד מאבטחים לילדיו של איזנקוט | וואלה חדשות",
+      "titleEnglish": "In the shadow of threats: considering assigning bodyguards to Eisenkot's children | Walla News",
+      "url": "https://www.walla.co.il/news/politics/383966337",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-12-16T14:17:00Z",
+      "seenAt": "2026-12-16T14:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-4c1d7801aeeac0",
+      "title": "AfD-geführte Regierung: Siegmunds Mann für innere Sicherheit – und warum er die CDU in Nöte stürzt - WELT",
+      "titleEnglish": "AfD-Led Government: Siegmund's Man for Internal Security – and Why He Is Plunging the CDU into Trouble - WELT",
+      "url": "https://www.welt.de/politik/deutschland/plus6b19086db5206dfde8616cd8/afd-gefuehrte-regierung-siegmunds-mann-fuer-innere-sicherheit-und-warum-er-die-cdu-in-noete-stuerzt.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-12T07:02:00Z",
+      "seenAt": "2026-12-12T07:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-c621c2c6405315",
+      "title": "Que poderes tem o primeiro governador da ultradireita na Alemanha?",
+      "titleEnglish": "What powers does the first far-right governor in Germany have?",
+      "url": "https://www.dw.com/pt-br/que-poderes-tem-o-primeiro-governador-da-ultradireita-na-alemanha/a-80262889",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-18T22:02:00Z",
+      "seenAt": "2026-12-18T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "pt"
+    },
+    {
+      "id": "n-9dbb22bada014c",
+      "title": "중수청, 출범 두 달 만에 첫 전국 지휘부 회의…'책임수사제'·조직 안착 논의",
+      "titleEnglish": "Central Investigation Agency Holds First Nationwide Command Meeting Two Months After Launch; Discusses 'Responsibility Investigation System' and Organizational Stabilization",
+      "url": "https://www.newspim.com/news/view/20261218001131",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-18T09:52:00Z",
+      "seenAt": "2026-12-18T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-503d71d01e2f8c",
+      "title": "De la Espriella lanza ultimátum a grupos criminales: “Estamos en guerra”",
+      "titleEnglish": "De la Espriella issues ultimatum to criminal groups: \"We are at war\"",
+      "url": "https://www.eluniversal.com.co/colombia/2026/12/14/de-la-espriella-lanza-ultimatum-a-grupos-criminales-estamos-en-guerra/",
+      "publisher": "www.eluniversal.com.co",
+      "publisherDomain": "eluniversal.com.co",
+      "publishedAt": "2026-12-14T15:58:12Z",
+      "seenAt": "2026-12-14T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-cd0eac33be4f84",
+      "title": "Los grupos armados duplicaron sus filas en Colombia, según informe del Gobierno",
+      "titleEnglish": "Armed groups doubled their ranks in Colombia, according to government report",
+      "url": "https://www.eluniversal.com.co/colombia/2026/12/14/los-grupos-armados-duplicaron-sus-filas-en-colombia-segun-informe-del-gobierno/",
+      "publisher": "www.eluniversal.com.co",
+      "publisherDomain": "eluniversal.com.co",
+      "publishedAt": "2026-12-14T16:27:37Z",
+      "seenAt": "2026-12-14T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-2ec0a636f368a6",
+      "title": "رئيس الحكومة نواف سلام يتفقّد العناصر الأمنية المولجة حماية السراي الحكومي ويشاركهم مأدبة العشاء - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Prime Minister Nawaf Salam inspects security personnel guarding the Government Serail and joins them for dinner - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/352279",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-13T17:08:04Z",
+      "seenAt": "2026-12-13T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-97c9e9ecdeab6a",
+      "title": "مناصرو \"حزب الله\" يطلقون مفرقعات نارية باتجاه مدخل السراي الحكومي - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Hezbollah supporters set off fireworks toward the entrance of the government Serail - Al-Anba Online",
+      "url": "https://anbaaonline.com/news/352284",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-13T18:09:17Z",
+      "seenAt": "2026-12-13T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-f30c4b7976a543",
+      "title": "Стали известны подробности о проходившем в загоревшемся ресторане в Москве мероприятии",
+      "titleEnglish": "Details emerge about the event held in the burning restaurant in Moscow",
+      "url": "https://lenta.ru/news/2026/12/19/stali-izvestny-podrobnosti-o-prohodivshem-v-zagorevshemsya-restorane-v-moskve-meropriyatii/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-19T13:17:00Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-7bca5ea748155f",
+      "title": "Загоревшийся в Москве ресторан не поделили два бизнесмена",
+      "titleEnglish": "Two businessmen could not divide a restaurant that caught fire in Moscow",
+      "url": "https://lenta.ru/news/2026/12/19/ne-podelili/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-19T13:17:00Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-e0dd401d174f23",
+      "title": "Безопасность ресторана на Патриарших прудах проверят после пожара",
+      "titleEnglish": "Safety of restaurant at Patriarch's Ponds to be checked after fire",
+      "url": "https://lenta.ru/news/2026/12/19/bezopasnost-restorana-na-patriarshih-prudah-proveryat-posle-pozhara/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-19T13:17:00Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-d0a7da67525b1b",
+      "title": "Появились подробности о пожаре на детском празднике в московском ресторане",
+      "titleEnglish": "Details emerge about fire at children's party in Moscow restaurant",
+      "url": "https://lenta.ru/news/2026/12/19/poyavilis-podrobnosti-o-pozhare-na-detskom-prazdnike-v-moskovskom-restorane/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-19T13:17:00Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-1ab50590b916b8",
+      "title": "Семь контрактников погибли при пожаре в госпитале в Волгограде",
+      "titleEnglish": "Seven contract servicemen killed in hospital fire in Volgograd",
+      "url": "https://www.kommersant.ru/doc/9203616",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-19T13:05:30Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-c81df8d2d9a753",
+      "title": "7 killed in hospital fire in Russia's Volgograd",
+      "titleEnglish": "7 killed in hospital fire in Russia's Volgograd",
+      "url": "https://english.news.cn/europe/20261219/37eedbc3bfca47939ac4aefa023fda7e/c.html",
+      "publisher": "english.news.cn",
+      "publisherDomain": "english.news.cn",
+      "publishedAt": "2026-12-19T13:17:00Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "en"
+    },
+    {
+      "id": "n-df2598dd77726c",
+      "title": "Tragiczny pożar szpitala na południu Rosji. Leczono tam żołnierzy",
+      "titleEnglish": "Tragic fire at hospital in southern Russia. Soldiers were treated there",
+      "url": "https://wiadomosci.onet.pl/swiat/w-wolgogradzie-splonal-szpital-wojskowy-nie-zyje-siedmiu-zolnierzy/nkbzz3g",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-19T15:47:00Z",
+      "seenAt": "2026-12-19T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-85bc1efb03dc66",
+      "title": "ENQUÊTE. Amiante à Jarry : sept ans d’alertes et de mises en demeure des sociétés Gaddarkhan (1/2) - Outre-mer La 1ère",
+      "titleEnglish": "INVESTIGATION. Asbestos at Jarry: seven years of alerts and formal notices to Gaddarkhan companies (1/2) - Outre-mer La 1ère",
+      "url": "https://la1ere.franceinfo.fr/guadeloupe/enquete-amiante-a-jarry-sept-ans-d-alertes-et-de-mises-en-demeure-des-societes-gaddarkhan-1-2-1768190.html",
+      "publisher": "Guadeloupe La 1ère",
+      "publisherDomain": "la1ere.franceinfo.fr",
+      "publishedAt": "2026-12-19T16:17:00Z",
+      "seenAt": "2026-12-19T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-bd559f39e878fd",
+      "title": "SMA ordena paralizar por 10 días la faena Los Bronces de Anglo American tras nuevo derrame - La Tercera",
+      "titleEnglish": "SMA orders 10-day halt to work at Anglo American's Los Bronces after new spill - La Tercera",
+      "url": "https://www.latercera.com/nacional/noticia/sma-ordena-paralizar-por-10-dias-la-faena-los-bronces-de-anglo-american-tras-nuevo-derrame/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-19T15:33:42Z",
+      "seenAt": "2026-12-19T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-a256f1bfcbb70a",
+      "title": "Gobierno declara alerta sanitaria tras nueva descarga de material contaminante al río San Francisco - La Tercera",
+      "titleEnglish": "Government declares health alert after new discharge of contaminating material into San Francisco River - La Tercera",
+      "url": "https://www.latercera.com/nacional/noticia/minsal-declara-alerta-sanitaria-tras-nueva-descarga-de-material-contaminante-al-rio-san-francisco/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-19T15:47:56Z",
+      "seenAt": "2026-12-19T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-70c93e7f50a261",
+      "title": "New Zealand police lay manslaughter charges over deaths of 29 Pike River miners",
+      "titleEnglish": "New Zealand police lay manslaughter charges over deaths of 29 Pike River miners",
+      "url": "https://english.news.cn/20261216/4a4d15c562154ef6a10b278eb65b96e0/c.html",
+      "publisher": "english.news.cn",
+      "publisherDomain": "english.news.cn",
+      "publishedAt": "2026-12-16T04:32:00Z",
+      "seenAt": "2026-12-16T04:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "en"
+    },
+    {
+      "id": "n-ceedb1bcc412bc",
+      "title": "'It's not a disaster, it's not a tragedy... this is now a crime,' Pike River families say as charges laid",
+      "titleEnglish": "'It's not a disaster, it's not a tragedy... this is now a crime,' Pike River families say as charges laid",
+      "url": "https://www.rnz.co.nz/news/crime-and-justice/3232377/it-s-not-a-disaster-it-s-not-a-tragedy-this-is-now-a-crime-pike-river-families-say-as-charges-laid",
+      "publisher": "RNZ",
+      "publisherDomain": "rnz.co.nz",
+      "publishedAt": "2026-12-16T01:32:00Z",
+      "seenAt": "2026-12-16T01:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-9dcfaf4fd07c96",
+      "title": "Gilmar Mendes marca audiência sobre reparação em Brumadinho para o dia em que tragédia completa oito anos",
+      "titleEnglish": "Gilmar Mendes schedules hearing on Brumadinho reparation for the day the tragedy completes eight years",
+      "url": "https://noticias.r7.com/brasilia/gilmar-mendes-marca-audiencia-sobre-reparacao-em-brumadinho-para-o-dia-em-que-tragedia-completa-oito-anos-19122026/",
+      "publisher": "R7 Notícias",
+      "publisherDomain": "noticias.r7.com",
+      "publishedAt": "2026-12-19T14:01:13Z",
+      "seenAt": "2026-12-19T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-7b162436266626",
+      "title": "Эквадор и Перу объявили режим ЧП на 90 дней из-за Эль-Ниньо",
+      "titleEnglish": "Ecuador and Peru declare 90-day state of emergency due to El Niño",
+      "url": "https://iz.ru/2219402/2026-12-14/ekvador-i-peru-obiavili-rezhim-chp-na-90-dnei-iz-za-el-nino",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-14T19:42:12Z",
+      "seenAt": "2026-12-14T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-8051405c409518",
+      "title": "Video: Fenómeno El Niño: BCP entrega equipos a la Marina para atender el norte del Perú por Peru21 TV",
+      "titleEnglish": "El Niño phenomenon: BCP delivers equipment to the Navy to serve northern Peru by Peru21 TV",
+      "url": "https://www.deperu.com/tv/gOtN_tPMJAA.fenomeno-el-nino-bcp-entrega-equipos-a-la-marina-para-atender-el-norte-del-peru.UCNd09h2GugrdeT_80LxOFMw.html",
+      "publisher": "deperu.com",
+      "publisherDomain": "deperu.com",
+      "publishedAt": "2026-12-15T06:32:00Z",
+      "seenAt": "2026-12-15T06:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Peru",
+      "sourceCountryCode": "PE",
+      "sourceRegion": "Latin America",
+      "sourceLat": -10,
+      "sourceLon": -76,
+      "language": "es"
+    },
+    {
+      "id": "n-571981d547ccfa",
+      "title": "Video: MINISTRO VINELLI: LIMA ES LA CIUDAD DE MAYOR RIESGO ANTE EL FENÓMENO EL NIÑO HORA PUNTA por Bethel Noticias",
+      "titleEnglish": "Video: MINISTER VINELLI: LIMA IS THE CITY OF HIGHEST RISK FROM EL NIÑO PHENOMENON PEAK HOUR by Bethel Noticias",
+      "url": "https://www.deperu.com/tv/kDY394ZbgFQ.ministro-vinelli-lima-es-la-ciudad-de-mayor-riesgo-ante-el-fenomeno-el-nino-hora-punta.UCG0lLqXlvd3QsemIzmMOSiw.html",
+      "publisher": "deperu.com",
+      "publisherDomain": "deperu.com",
+      "publishedAt": "2026-12-16T23:17:00Z",
+      "seenAt": "2026-12-16T23:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Peru",
+      "sourceCountryCode": "PE",
+      "sourceRegion": "Latin America",
+      "sourceLat": -10,
+      "sourceLon": -76,
+      "language": "es"
+    },
+    {
+      "id": "n-babd6448d14f3d",
+      "title": "Senapred establece criterios para enfrentar el calor extremo: sobre 40°C se activará alerta roja - La Tercera",
+      "titleEnglish": "Senapred sets criteria for dealing with extreme heat: above 40°C a red alert will be activated - La Tercera",
+      "url": "https://www.latercera.com/nacional/noticia/senapred-establece-criterios-para-enfrentar-el-calor-extremo-sobre-40c-se-activara-alerta-roja/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-16T17:37:03Z",
+      "seenAt": "2026-12-16T17:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-461e449f11b8f8",
+      "title": "Subsecretaria de Salud Pública por dengue: “El riesgo existe, porque el mosquito está en nuestro país” - La Tercera",
+      "titleEnglish": "Deputy Minister of Public Health on Dengue: \"The Risk Exists, Because the Mosquito Is in Our Country\" - La Tercera",
+      "url": "https://www.latercera.com/nacional/noticia/subsecretaria-de-salud-publica-por-dengue-el-riesgo-existe-porque-el-mosquito-esta-en-nuestro-pais/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-17T19:00:00Z",
+      "seenAt": "2026-12-17T19:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-5aee1e6811d91f",
+      "title": "Deslizamiento de tierra en Perú deja 13 muertos, diez heridos y cuatro desaparecidos | Puranoticia.cl",
+      "titleEnglish": "Landslide in Peru leaves 13 dead, ten injured and four missing | Puranoticia.cl",
+      "url": "https://puranoticia.pnt.cl/internacional/deslizamiento-de-tierra-en-peru-deja-13-muertos-diez-heridos-y-cuatro",
+      "publisher": "puranoticia.pnt.cl",
+      "publisherDomain": "puranoticia.pnt.cl",
+      "publishedAt": "2026-12-17T16:47:00Z",
+      "seenAt": "2026-12-17T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-5916d5453ebd25",
+      "title": "Video: Huancavelica: trece fallecidos tras deslizamiento Nacional en la Noticia Radio Nacional EN VIVO por Radio Nacional",
+      "titleEnglish": "Video: Huancavelica: thirteen dead after landslide National in the News Radio Nacional LIVE by Radio Nacional",
+      "url": "https://www.deperu.com/tv/zfmFPeJSeEo.huancavelica-trece-fallecidos-tras-deslizamiento-nacional-en-la-noticia-radio-nacional-en-vivo.UCVW7J-lF26d3G3X8i2zmKow.html",
+      "publisher": "deperu.com",
+      "publisherDomain": "deperu.com",
+      "publishedAt": "2026-12-18T13:32:00Z",
+      "seenAt": "2026-12-18T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Peru",
+      "sourceCountryCode": "PE",
+      "sourceRegion": "Latin America",
+      "sourceLat": -10,
+      "sourceLon": -76,
+      "language": "es"
+    },
+    {
+      "id": "n-4629fed26659c3",
+      "title": "EN IMAGES. \"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
+      "titleEnglish": "IN PICTURES. \"The situation is catastrophic\": torrential rains caused by El Niño ravage western Ecuador",
+      "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html",
+      "publisher": "franceinfo",
+      "publisherDomain": "franceinfo.fr",
+      "publishedAt": "2026-12-19T17:15:49Z",
+      "seenAt": "2026-12-19T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-ff7e25ca2c7222",
+      "title": "La crecida del Paraná podría ser récord y en Corrientes construyen defensas para frenar el agua y ruegan que no llueva",
+      "titleEnglish": "Paraná River flood could hit a record, and in Corrientes they build defences to hold back the water and pray it does not rain",
+      "url": "https://www.clarin.com/sociedad/crecida-parana-podria-record-corrientes-construyen-defensas-frenar-agua-ruegan-llueva_0_8e6KUIp2iD.html",
+      "publisher": "Clarín",
+      "publisherDomain": "clarin.com",
+      "publishedAt": "2026-12-16T18:01:52Z",
+      "seenAt": "2026-12-16T20:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-f0d75a98636b38",
+      "title": "El Paraná avanza sobre Corrientes: preocupación en Paso de la Patria e Itatí por las inundaciones",
+      "titleEnglish": "Paraná Advances Over Corrientes: Concern in Paso de la Patria and Itatí Over Flooding",
+      "url": "https://www.ellitoral.com/nacionales/parana-corrientes-pasodelapatria-inundaciones-itati-institutonacionaldelagua-evacuaciones-rioparana-policiadecorrientes-ina-prefecturanavalargentina_0_LhyBCpkhlu.html",
+      "publisher": "El Litoral",
+      "publisherDomain": "ellitoral.com",
+      "publishedAt": "2026-12-19T15:57:36Z",
+      "seenAt": "2026-12-19T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-e49fe0671ccdab",
+      "title": "Karawang Jadi Andalan Kejar Target Tanam Padi Nasional, Wamentan Soroti Dampak El Nino",
+      "titleEnglish": "Karawang Becomes Key to Meeting National Rice Planting Target, Deputy Agriculture Minister Highlights El Niño Impact",
+      "url": "https://purwasuka.viva.co.id/news/22801-karawang-jadi-andalan-kejar-target-tanam-padi-nasional-wamentan-soroti-dampak-el-nino",
+      "publisher": "purwasuka.viva.co.id",
+      "publisherDomain": "purwasuka.viva.co.id",
+      "publishedAt": "2026-12-19T22:28:21Z",
+      "seenAt": "2026-12-19T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-d5e2b7f3d798d0",
+      "title": "AS Menambah 47 Entitas dan Individu Masuk Daftar Hitam Ekspor",
+      "titleEnglish": "AS Adds 47 Entities and Individuals to Export Blacklist",
+      "url": "https://www.liputan6.com/bisnis/read/8357216/as-menambah-47-entitas-dan-individu-masuk-daftar-hitam-ekspor",
+      "publisher": "liputan6.com",
+      "publisherDomain": "liputan6.com",
+      "publishedAt": "2026-12-19T15:54:41Z",
+      "seenAt": "2026-12-19T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-daaaff87688cb5",
+      "title": "英文名遭列美出口管制名單！智邦急發重訊澄清：非屬列管實體",
+      "titleEnglish": "English name placed on US export control list! Accton urgently issues material information to clarify: not a listed entity",
+      "url": "https://news.tvbs.com.tw/money/4067746",
+      "publisher": "TVBS新聞網",
+      "publisherDomain": "news.tvbs.com.tw",
+      "publishedAt": "2026-12-19T11:49:47Z",
+      "seenAt": "2026-12-19T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-95e5c4af3826d5",
+      "title": "В ООН поддержали российский проект резолюции по искусственному интеллекту",
+      "titleEnglish": "Russian Draft Resolution on Artificial Intelligence Backed at UN",
+      "url": "https://iz.ru/2222467/v-oon-podderzhali-rossiiskii-proekt-rezoliutcii-po-iskusstvennomu-intellektu-izi",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-19T16:09:49Z",
+      "seenAt": "2026-12-19T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-9a07de3284a387",
+      "title": "肯尼亚外长穆达瓦迪：中国倡议成立的世界人工智能合作组织意义重大",
+      "titleEnglish": "Kenyan Foreign Minister Mudavadi: China-proposed World AI Cooperation Organization is of great significance",
+      "url": "https://k.sina.com.cn/article_5953740931_162dee08306704823m.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-20T00:05:01Z",
+      "seenAt": "2026-12-19T16:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-67123e69ebbbd3",
+      "title": "UN internet governance forum ends with call for sound use of AI",
+      "titleEnglish": "UN internet governance forum ends with call for sound use of AI",
+      "url": "https://english.news.cn/20261219/cf8bd5377a9449eb81609ad7b2d79426/c.html",
+      "publisher": "english.news.cn",
+      "publisherDomain": "english.news.cn",
+      "publishedAt": "2026-12-19T13:17:00Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "en"
+    },
+    {
+      "id": "n-32fccc63131542",
+      "title": "UN warns AI risks widening digital divide as 2 billion people remain offline - Channel Africa",
+      "titleEnglish": "UN warns AI risks widening digital divide as 2 billion people remain offline - Channel Africa",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/un-warns-ai-risks-widening-digital-divide-as-2-billion-people-remain-offline/",
+      "publisher": "Channel Africa",
+      "publisherDomain": "channelafrica.co.za",
+      "publishedAt": "2026-12-19T13:17:00Z",
+      "seenAt": "2026-12-19T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-8a9a62d40987eb",
+      "title": "華電網搶攻主權AI、後量子資安 標案進度未定、審慎看明年 | ETtoday財經雲 | ETtoday新聞雲",
+      "titleEnglish": "Chunghwa Telecom Network races to seize sovereign AI and post-quantum security; tender progress undetermined, cautious view until next year | ETtoday Finance Cloud | ETtoday News Cloud",
+      "url": "https://finance.ettoday.net/news/3291696",
+      "publisher": "ETtoday財經雲",
+      "publisherDomain": "finance.ettoday.net",
+      "publishedAt": "2026-12-19T15:47:00Z",
+      "seenAt": "2026-12-19T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261128T222921-energy-at-home-backed-by-vote-and-court-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261121T213836-hedges-fall-with-shares-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261121T213836-reservoirs-and-rivers-contested-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261121T213836-reservoirs-and-rivers-contested-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261128T000158-militaries-on-rented-systems-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261128T222921-strikes-abroad-left-unclaimed-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261205T131850-key-security-doubted-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261205T131850-interception-beyond-borders-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261205T131850-seat-rules-rewritten-before-votes-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "security-posts-in-new-governments",
+      "line": "Police and spy chiefs now change when governments do, so the services meant to stand apart from elections are decided by them.",
+      "kicker": "INTELLIGENCE / ALTERNATION / NEUTRALITY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Israel's government names a new director of the Shin Bet or of Mossad.",
+          "by": "2027-01-15",
+          "because": "If command of the security services is the first business of a new government, Eisenkot will fill these posts in his first weeks, before budget fights.",
+          "id": "20261220T005517-security-posts-in-new-governments-1"
+        },
+        {
+          "what": "Saxony-Anhalt's AfD-led government replaces the head of its state police or of its office for the protection of the constitution.",
+          "by": "2027-01-17",
+          "because": "The join holds that a party new to power treats internal security posts as part of its mandate, and this office classified the party itself as extremist.",
+          "id": "20261220T005517-security-posts-in-new-governments-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Poland. Law and Justice, in power from November 2015, put the secret services under a coordinator from its own ranks and took control of the prosecutors and public media within months; the government Donald Tusk formed in December 2023 took the public media and the national prosecutor's office back within weeks, and President Andrzej Duda contested each step. The present differs in that the changes now come from several directions at once: a centrist government in Israel undoing its predecessor's appointments, and a far-right party in a German state taking an interior ministry for the first time.",
+        "paths": [
+          {
+            "name": "Chiefs replaced, then challenged in court",
+            "weight": "favoured",
+            "text": "Israel names new heads for the Shin Bet or Mossad within weeks, and Saxony-Anhalt replaces senior people in its police or intelligence office early in 2027. In both places the opposition goes to court, in Israel's Supreme Court and Germany's administrative courts, by spring. The join points here because the posts are being treated as part of the mandate and filled before budgets, while the defeated side still has the courts.",
+            "sign": "Israel's cabinet approves a new Shin Bet director and a petition against the appointment is filed."
+          },
+          {
+            "name": "Courts keep the old chiefs",
+            "weight": "possible",
+            "text": "Judges freeze dismissals, as Israel's Supreme Court did in 2025, and the new governments work around chiefs they did not choose. This is less likely because new governments in their first months hold majorities that can change the appointment rules themselves.",
+            "sign": "A court suspends the dismissal of a police or intelligence chief by a new government."
+          },
+          {
+            "name": "Fixed terms written into law",
+            "weight": "unlikely",
+            "text": "Parliaments agree cross-party rules giving security chiefs fixed terms longer than a government's. Nothing in these headlines shows the sides talking to each other about it.",
+            "sign": "A parliament passes a law giving an intelligence or police chief a fixed term beyond the next election."
+          }
+        ],
+        "decade": "Over ten years more democracies will treat police and intelligence chiefs as posts that change with the government, and the fixed, professional terms written after 1989 will survive mainly where courts enforce them."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Israel's new prime minister plans sweeping changes at the top of Mossad and the Shin Bet while police extract one of his ministers from protesters; since 12 December Saxony-Anhalt's AfD-led government has chosen its own man for internal security, Korea's new Central Investigation Agency has held its first command meeting, Colombia's De la Espriella has declared war on armed groups and Lebanon's prime minister has shown himself among the guards of his own office. Across nine days and reports from thirteen countries, the first thing governments new to power have done is decide who commands police, prisons and intelligence. Posts that were meant to stay fixed while governments changed are now among the things an election changes, and the losing side treats the services accordingly.",
+      "events": [
+        {
+          "label": "Israel's new PM moves on security chiefs",
+          "articleIds": [
+            "n-c1bd6a7c4ef9a0",
+            "n-344961e29c0e7e",
+            "n-b1e342a73f43b6",
+            "n-5f59cefcff17b2"
+          ]
+        },
+        {
+          "label": "Protests and guards around Israel's new ministers",
+          "articleIds": [
+            "n-08668fd2074b8a",
+            "n-fd006baa9acfc0",
+            "n-4751b30e9840b7"
+          ]
+        },
+        {
+          "label": "AfD takes internal security in Saxony-Anhalt",
+          "articleIds": [
+            "n-4c1d7801aeeac0",
+            "n-c621c2c6405315"
+          ]
+        },
+        {
+          "label": "Korea's new investigation agency starts work",
+          "articleIds": [
+            "n-9dbb22bada014c"
+          ]
+        },
+        {
+          "label": "Colombia declares war on armed groups",
+          "articleIds": [
+            "n-503d71d01e2f8c",
+            "n-cd0eac33be4f84"
+          ]
+        },
+        {
+          "label": "Lebanon's PM among his office guards",
+          "articleIds": [
+            "n-2ec0a636f368a6",
+            "n-97c9e9ecdeab6a"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-r1",
+          "kind": "observation",
+          "label": "Israel's new government and its services",
+          "fragments": [
+            {
+              "id": "a-f1",
+              "label": "Changes at Mossad and Shin Bet",
+              "text": "The Jerusalem Post reports that Israel's new prime minister plans sweeping changes at the top of Mossad and the Shin Bet. On 14 December Lebanon's Al-Anbaa reported Eisenkot's office holding his first security consultations, and on 12 December Chile's La Nación reported the new security minister's promise to combat violence. On the same day as the Post's report, Walla carries the Shin Bet's own count of more than a thousand significant attacks foiled in Judea and Samaria since the start of the year, a record made public as its leadership comes under review.",
+              "articleIds": [
+                "n-c1bd6a7c4ef9a0",
+                "n-344961e29c0e7e",
+                "n-5f59cefcff17b2",
+                "n-b1e342a73f43b6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-f2",
+              "label": "Protest and protection",
+              "text": "Egypt's Masrawy reports massive protests against Israel's new government. Walla reports that protesters blocked the path of minister Matan Kahana and that the YAMAM police unit helped extract him, and on 17 December it reported that bodyguards were being considered for Eisenkot's children. The new government relies on police to protect its own ministers from crowds opposed to it in the same weeks it plans to change who commands the services.",
+              "articleIds": [
+                "n-08668fd2074b8a",
+                "n-fd006baa9acfc0",
+                "n-4751b30e9840b7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r2",
+          "kind": "observation",
+          "label": "The same first move elsewhere",
+          "fragments": [
+            {
+              "id": "a-f3",
+              "label": "Germany, Korea, Colombia, Lebanon",
+              "text": "On 12 December WELT reported the AfD-led government's choice for internal security in Saxony-Anhalt and the trouble it caused the CDU; on 19 December DW explained what powers Germany's first far-right governor holds. Korea's Newspim reported the first nationwide command meeting of the Central Investigation Agency, two months after its launch. In Colombia El Universal reported De la Espriella's ultimatum to criminal groups, 'we are at war', beside a government report that their ranks had doubled. In Beirut Prime Minister Nawaf Salam inspected and dined with the guards of the Government Serail after Hezbollah supporters set off fireworks at its entrance.",
+              "articleIds": [
+                "n-4c1d7801aeeac0",
+                "n-c621c2c6405315",
+                "n-9dbb22bada014c",
+                "n-503d71d01e2f8c",
+                "n-cd0eac33be4f84",
+                "n-2ec0a636f368a6",
+                "n-97c9e9ecdeab6a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r3",
+          "kind": "interpretation",
+          "label": "Why the commanders come first",
+          "fragments": [
+            {
+              "id": "a-f4",
+              "label": "Force before budgets",
+              "text": "These cases share an order of business: before a new government settles its budget, it settles who commands police, prisons and intelligence. In Israel the Shin Bet's director was the object of an open fight under the previous government, so the new one inherits a service it sees as appointed by its rival. In Saxony-Anhalt the AfD takes charge of internal security in a state whose own intelligence office classified the party's state branch as extremist in 2023. In Korea the new agency belongs to a government elected after the martial law of December 2024, which set out to move investigations away from prosecutors it distrusted.",
+              "articleIds": [
+                "n-c1bd6a7c4ef9a0",
+                "n-4c1d7801aeeac0",
+                "n-9dbb22bada014c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-f5",
+              "label": "What a neutral service becomes",
+              "text": "The professional neutrality of these services was meant to let a defeated side trust them. When their chiefs change with each government, the defeated side reads every arrest and every protection detail as partisan, which is how Israeli protesters now treat ministers whose path the police clear. The Shin Bet publishing its own record of attacks foiled is a service arguing its case in public, something services built to stay out of politics did not used to do.",
+              "articleIds": [
+                "n-fd006baa9acfc0",
+                "n-b1e342a73f43b6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-f6",
+              "label": "Mostly Israel, and ordinary turnover",
+              "text": "Most of the evidence is Israeli, and changing security chiefs after an election is ordinary in many democracies: American presidents choose their CIA director, and Israeli prime ministers have always appointed the heads of Mossad and the Shin Bet. The cases also part sharply. Germany's is a far-right party taking a ministry whose services watched it; Korea's is a reform written into law before the agency opened; Colombia's is a policy of war, not a change of personnel; Lebanon's is a prime minister showing himself after a provocation, in a government that is not new. A rival reading of Israel is that the changes answer the failure of 7 October 2023, which any government would answer by replacing those in charge.",
+              "articleIds": [
+                "n-c1bd6a7c4ef9a0",
+                "n-503d71d01e2f8c",
+                "n-2ec0a636f368a6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "EMERGENCY / MARTIAL LAW / INQUIRY",
+          "text": "The conditions for this month's disputes were set by crises in which the commanders of force were themselves the issue. Lockdowns from 2020 gave police in most of these countries new powers over movement and assembly. On 7 October 2023 Hamas's attack exposed the failure of Israel's army and the Shin Bet, and in March 2025 the Netanyahu government's attempt to dismiss the Shin Bet's director, Ronen Bar, went before the Supreme Court. On 3 December 2024 President Yoon Suk Yeol declared martial law in Seoul and sent soldiers to the National Assembly; the government elected after his removal set out to take investigations away from prosecutors, and by these headlines the Central Investigation Agency that met on 19 December belongs to that change. In Germany the AfD's vote rose through the same years until, by these headlines, it leads Saxony-Anhalt. Each new government here inherited services that had been part of the last crisis, and presents changing their heads as repair. The Jerusalem Post's report of sweeping changes at Mossad and the Shin Bet reads that way.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CAPTURE / PURGE / REFEREES",
+          "text": "After 2008 the assumption that elected governments leave police, prosecutors and spies alone lost ground in several democracies at once. In Hungary, the government elected in 2010 rewrote the constitution and remade the courts and media authority within two years. In Turkey the failed coup of 15 July 2016 was followed by the dismissal of more than 100,000 public servants, many from the police and judiciary. In Poland, Law and Justice placed the secret services under a minister-coordinator from its own ranks after 2015, and the government that replaced it in December 2023 moved as fast to take back the prosecution service and public media. Steven Levitsky and Daniel Ziblatt named the first half of this pattern in 2018: a government that wants to stay captures the referees. The Polish reversal added the second half, that the side which frees the referees uses the same methods. Eisenkot's plans for the Shin Bet are being made on that ground, and the protesters who blocked Matan Kahana read them as capture, not repair.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "how-democracies-die"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "LUSTRATION / CIVILIAN CONTROL / TRANSITION",
+          "text": "The end of the Cold War produced the model these governments are now leaving. In 1989 and 1990 the new democracies of central Europe dissolved or rebuilt their secret police; Germany opened the Stasi files in January 1992 and Poland replaced its security service with a new office in 1990. In Latin America the same years put soldiers and intelligence services under civilian ministers, and Peru's Alberto Fujimori fell in 2000 after videos showed his intelligence chief, Vladimiro Montesinos, paying off a congressman. In Indonesia the police were separated from the armed forces in 1999, a year after students forced Suharto out. The common rule was that commanders of force should be professionals with fixed terms, kept apart from whoever won the vote. In Colombia the 2016 peace agreement tried to move the state from war towards policing; De la Espriella's 'we are at war', reported on 15 December, marks the opposite turn. The rule was always weaker than its texts, but it gave the losing side something to appeal to.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "MILITANT DEMOCRACY / INTELLIGENCE / STATEHOOD",
+          "text": "Most of the services now in dispute were founded in the decade after the war, as instruments of new or rebuilt states. Israel's Shin Bet was formed in 1948 and Mossad in 1949, both answering to the prime minister and without a law of their own until the Shin Bet law of 2002. West Germany built its Office for the Protection of the Constitution in 1950 on the idea of a democracy that defends itself against parties that would abolish it, and each state built an office of its own; Saxony-Anhalt's classified the AfD's state branch as extremist in 2023, which is why the AfD's choice for internal security, reported by WELT on 12 December, troubled the CDU. South Korea's KCIA, founded in 1961, showed the other model: a service bound to one ruler, until its own director shot him in 1979. The postwar settlement left two kinds of service, the one bound by law and the one bound to a ruler, and each dispute in this narrative is over which kind a new government inherits.",
+          "trajectoryIds": [
+            "seoul-1979"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "security-posts-in-new-governments",
+      "built": {
+        "key": "security-posts-in-new-governments",
+        "subject": "Control of police and internal security as the first dispute of new governments",
+        "firstSeen": "2026-12-12",
+        "days": 5
+      },
+      "articleIds": [
+        "n-c1bd6a7c4ef9a0",
+        "n-344961e29c0e7e",
+        "n-5f59cefcff17b2",
+        "n-b1e342a73f43b6",
+        "n-08668fd2074b8a",
+        "n-fd006baa9acfc0",
+        "n-4751b30e9840b7",
+        "n-4c1d7801aeeac0",
+        "n-c621c2c6405315",
+        "n-9dbb22bada014c",
+        "n-503d71d01e2f8c",
+        "n-cd0eac33be4f84",
+        "n-2ec0a636f368a6",
+        "n-97c9e9ecdeab6a"
+      ]
+    },
+    {
+      "id": "disaster-deaths-charged-late",
+      "line": "After a fire or spill, the warnings on file come out within days. Charges against the firm take years, if they come at all.",
+      "kicker": "LIABILITY / REGULATION / DELAY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A report shows an inspector or fire authority had flagged the Butler restaurant in Moscow or the Volgograd hospital before the fire.",
+          "by": "2027-01-10",
+          "because": "The join holds that the record of warnings comes out fast after a disaster, whoever the operator is.",
+          "id": "20261220T005517-disaster-deaths-charged-late-1"
+        },
+        {
+          "what": "The first person reported detained over the Moscow or Volgograd fire is a manager or employee on site, not an owner or a company.",
+          "by": "2027-01-03",
+          "because": "If charges against firms lag, the people charged first will be those at the scene, as with drivers and captains earlier in the fortnight.",
+          "id": "20261220T005517-disaster-deaths-charged-late-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Grenfell Tower fire in London on 14 June 2017, which killed 72 people. The public inquiry's final report in September 2024 set out decades of warnings about the cladding and named the firms and officials involved, yet police said charging decisions would not come before late 2026. The present differs in that most countries in this narrative have no public inquiry of that kind, so the record comes out through reporters and regulators rather than a judge's report.",
+        "paths": [
+          {
+            "name": "Site staff first, firms later",
+            "weight": "favoured",
+            "text": "In the Moscow and Volgograd fires the first people detained are managers or staff on site, and in Guadeloupe and Chile regulators issue further notices and temporary halts rather than criminal referrals. Cases against companies reach court, if at all, in 2028 or later. The join points this way because the evidence against people at the scene is the evidence gathered first.",
+            "sign": "A restaurant manager or hospital official is detained over the Moscow or Volgograd fire."
+          },
+          {
+            "name": "Owners charged within weeks",
+            "weight": "possible",
+            "text": "Russian investigators charge the Butler restaurant's owners quickly, as they have charged owners after earlier deadly fires. That would show that where a state chooses, firms and owners can be charged fast, and that the delay elsewhere is a choice.",
+            "sign": "An owner of the Butler restaurant in Moscow is detained or charged."
+          },
+          {
+            "name": "Regulators themselves charged",
+            "weight": "unlikely",
+            "text": "Prosecutors charge an inspector or regulator whose notices did not stop the work. Nothing in these headlines points to it, since the regulators are the ones producing the record.",
+            "sign": "An inspector or regulator is charged over a deadly fire or spill."
+          }
+        ],
+        "decade": "Over ten years the record of warnings will reach the public faster, through reporters, inquiries and leaked notices, while criminal cases against companies will still take most of a decade unless more countries set deadlines for charging decisions."
+      },
+      "continues": "",
+      "change": "Since 27 November, when families of fire and blast victims were reported paid by donors and state funds, the question has moved from who pays to who is charged. New Zealand laid manslaughter charges over Pike River on 16 December, and this week brought fires in Moscow and Volgograd, a count of seven years of asbestos notices in Guadeloupe and a new spill at Los Bronces.",
+      "claim": "A fire during a children's party at the Butler restaurant in central Moscow, a hospital fire that killed seven contract servicemen in Volgograd, seven years of asbestos notices to firms at Jarry in Guadeloupe and a new spill that has Chile's regulator halting Anglo American's Los Bronces are reported alongside two old disasters reaching court: Pike River, where manslaughter charges came on 16 December for 29 miners killed in 2010, and Brumadinho, whose reparation hearing is set for its eighth anniversary. Such cases have appeared on five days since 16 December, from a dozen countries. Together they show two speeds: who owned what and what an operator was told comes out within days, while charges against the firm itself take years, and individuals at the scene are charged first.",
+      "events": [
+        {
+          "label": "Moscow restaurant fire at children's party",
+          "articleIds": [
+            "n-f30c4b7976a543",
+            "n-7bca5ea748155f",
+            "n-e0dd401d174f23",
+            "n-d0a7da67525b1b"
+          ]
+        },
+        {
+          "label": "Volgograd hospital fire kills seven servicemen",
+          "articleIds": [
+            "n-1ab50590b916b8",
+            "n-c81df8d2d9a753",
+            "n-df2598dd77726c"
+          ]
+        },
+        {
+          "label": "Seven years of asbestos notices at Jarry",
+          "articleIds": [
+            "n-85bc1efb03dc66"
+          ]
+        },
+        {
+          "label": "New spill halts Los Bronces mine",
+          "articleIds": [
+            "n-bd559f39e878fd",
+            "n-a256f1bfcbb70a"
+          ]
+        },
+        {
+          "label": "Pike River manslaughter charges after sixteen years",
+          "articleIds": [
+            "n-70c93e7f50a261",
+            "n-ceedb1bcc412bc"
+          ]
+        },
+        {
+          "label": "Brumadinho reparation hearing on eighth anniversary",
+          "articleIds": [
+            "n-9dcfaf4fd07c96"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-r1",
+          "kind": "observation",
+          "label": "Two Russian fires this week",
+          "fragments": [
+            {
+              "id": "b-f1",
+              "label": "The Moscow restaurant",
+              "text": "Lenta reports details of a children's party held at the Butler restaurant at Patriarch's Ponds when it caught fire, and that two businessmen had been unable to divide the restaurant between them. Lenta also reports that the restaurant's safety is to be checked after the fire. Within a day the dispute between its owners and the question of its safety checks are public.",
+              "articleIds": [
+                "n-f30c4b7976a543",
+                "n-7bca5ea748155f",
+                "n-e0dd401d174f23",
+                "n-d0a7da67525b1b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f2",
+              "label": "The Volgograd hospital",
+              "text": "Kommersant reports seven contract servicemen killed in a hospital fire in Volgograd; Xinhua carries the same toll, and Poland's Onet notes that soldiers were being treated there. Here the operator is a state hospital, so the body that ran it and the body that should have inspected it answer to the same government.",
+              "articleIds": [
+                "n-1ab50590b916b8",
+                "n-c81df8d2d9a753",
+                "n-df2598dd77726c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r2",
+          "kind": "observation",
+          "label": "Warnings on file, cases years later",
+          "fragments": [
+            {
+              "id": "b-f3",
+              "label": "Notices that did not stop the work",
+              "text": "Guadeloupe La 1ère's investigation counts seven years of alerts and formal notices to the Gaddarkhan companies over asbestos at Jarry. In Chile, La Tercera reports the environment regulator ordering a ten-day halt at Anglo American's Los Bronces after a new spill, and the government declaring a health alert after a new discharge into the San Francisco River. In both cases warnings were issued and the work went on.",
+              "articleIds": [
+                "n-85bc1efb03dc66",
+                "n-bd559f39e878fd",
+                "n-a256f1bfcbb70a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f4",
+              "label": "Sixteen years, and eight",
+              "text": "On 16 December Xinhua and RNZ reported manslaughter charges over the deaths of 29 Pike River miners, with the families saying it is no longer a tragedy but a crime. R7 reports that Gilmar Mendes of Brazil's supreme court has set a hearing on Brumadinho reparation for the day the disaster completes eight years.",
+              "articleIds": [
+                "n-70c93e7f50a261",
+                "n-ceedb1bcc412bc",
+                "n-9dcfaf4fd07c96"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r3",
+          "kind": "interpretation",
+          "label": "Where the years go",
+          "fragments": [
+            {
+              "id": "b-f5",
+              "label": "Fast facts, slow charges",
+              "text": "The shape is a gap between two clocks. The facts that matter for blame, who owned what and what notices were sent, are public within days, as the Moscow reports and the Jarry investigation show. Charges against a company wait for proof that a decision at the top caused a death, which corporate liability law makes slow, and Pike River shows how slow. In the meantime the people within reach are those on duty at the scene.",
+              "articleIds": [
+                "n-7bca5ea748155f",
+                "n-85bc1efb03dc66",
+                "n-70c93e7f50a261"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-f6",
+              "label": "Regulators halt, courts end",
+              "text": "A regulator's tools in these cases are notices, temporary halts and health alerts. Chile's ten-day halt at Los Bronces follows a new spill, not a first one, and the Jarry notices ran for seven years. These tools let work resume once the notice is answered, which leaves the decision to stop for good with courts that arrive years later.",
+              "articleIds": [
+                "n-bd559f39e878fd",
+                "n-85bc1efb03dc66"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-f7",
+              "label": "Different operators, different laws",
+              "text": "The cases part on who the operator is: a private restaurant split between two owners, a state military hospital, a multinational mine, local firms in an industrial zone, and a coal company that went bankrupt. Russia's investigators usually detain owners and managers within days of a deadly fire, as after the Kemerovo shopping centre fire of 2018, so the Moscow case may be charged far faster than this narrative implies. Pike River's delay has its own legal history, the 2013 deal that dropped charges in return for a payment, and is not proof of a general rule. And a regulator halting a mine within days, as Chile's did, is evidence that warnings can change something.",
+              "articleIds": [
+                "n-bd559f39e878fd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "SETTLEMENT / WARTIME / STATE OPERATORS",
+          "text": "The first years of the decade showed how disaster cases are now closed: by payment more than by verdict. In February 2021 Vale agreed to pay Minas Gerais about 37.7 billion reais for the Brumadinho tailings dam collapse of 25 January 2019, which killed 270 people, while the criminal case against its managers and its auditor moved slowly through the courts; R7 reports that Gilmar Mendes has now set a reparation hearing for the eighth anniversary. Settlements of that kind let a company fix its cost and continue, and leave personal responsibility to courts that work in years. The war in Ukraine added a second condition. Russian hospitals have been treating wounded contract soldiers at scale, and the Volgograd fire that killed seven of them happened in a state institution, where operator and inspector are the same state and the question of charging a firm does not arise. In both settings the decade has tended to replace the verdict with compensation or silence.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / CONTRACTING / MINING",
+          "text": "The cases reaching courts this month began in the years after the crash. Pike River's mine exploded on 19 November 2010, killing 29 men. In 2013 health and safety charges against its chief executive were dropped after a payment of 3.41 million New Zealand dollars to the families, a deal the Supreme Court ruled unlawful in 2017; the manslaughter charges reported on 16 December come sixteen years after the deaths. In Bangladesh the Rana Plaza collapse of April 2013 killed more than 1,100 garment workers and produced inspection accords paid for by foreign brands, while the criminal trial dragged on. In Britain the Grenfell Tower fire of June 2017 killed 72 people, and the inquiry's final report of September 2024 found decades of warnings with nobody yet charged. The years after 2008 cut inspection budgets in many countries and spread work across contractors, so that responsibility for a disaster ran through several firms. That is the line prosecutors in Guadeloupe and Chile now have to trace.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "PRIVATISATION / REGULATORS / CORPORATE LAW",
+          "text": "The regulators issuing notices in these headlines were mostly created after states sold or opened mines, utilities and industrial zones to private firms in the 1990s and 2000s. Anglo American bought the Los Bronces mine in 2002, and Chile created its Superintendency of the Environment by a law of 2010, with the power to halt operations that it used on 19 December for ten days after a new spill. The same years wrote corporate criminal liability into law: Britain's Corporate Manslaughter and Corporate Homicide Act of 2007, Chile's law on the criminal liability of legal persons in 2009. In practice these laws produced fines and orders more often than convictions, because proving that a board's decisions caused a death takes years of evidence. Ulrich Beck's argument of 1986, that modern societies produce risks and then argue over who should bear them, fits the result: a regulator can send seven years of notices to the Gaddarkhan companies at Jarry, as Guadeloupe La 1ère reports, without anyone being obliged to stop the work.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "risk-society"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "ASBESTOS / EMPIRE / SLOW HARM",
+          "text": "The longest-running harm in this narrative is asbestos, and its history explains the lag. The material was used throughout the postwar building boom, from French public housing to the industrial zones of the overseas departments; Guadeloupe became a department in 1946. Irving Selikoff's studies of insulation workers in the 1960s established its link to cancer, yet France banned asbestos only in 1997, and the cases of exposed workers have run in its courts for decades since. In 2000 France created a fund to compensate asbestos victims, which paid families while criminal cases stalled. Rob Nixon called this kind of damage slow violence: harm spread over years, too slow to make a headline and therefore easy to defer. The postwar welfare state learned to compensate such harm and never learned to prosecute it quickly. The seven years of notices at Jarry, by Guadeloupe La 1ère's count, sit inside that history, and so does the pattern of payment first and charges later.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "slow-violence"
+          ]
+        }
+      ],
+      "resumes": "20261127T003426/factory-fires-and-compensation",
+      "builds": "disaster-deaths-charged-late",
+      "built": {
+        "key": "disaster-deaths-charged-late",
+        "subject": "Deadly fire, mine and transport disasters traced to operators and designs, charged years later or not at all",
+        "firstSeen": "2026-12-16",
+        "days": 4
+      },
+      "articleIds": [
+        "n-f30c4b7976a543",
+        "n-7bca5ea748155f",
+        "n-e0dd401d174f23",
+        "n-d0a7da67525b1b",
+        "n-1ab50590b916b8",
+        "n-c81df8d2d9a753",
+        "n-df2598dd77726c",
+        "n-85bc1efb03dc66",
+        "n-bd559f39e878fd",
+        "n-a256f1bfcbb70a",
+        "n-70c93e7f50a261",
+        "n-ceedb1bcc412bc",
+        "n-9dcfaf4fd07c96"
+      ]
+    },
+    {
+      "id": "el-nino-emergencies-and-dengue",
+      "line": "For six days, El Niño emergencies declared on the forecast have moved money early, and the towns they named have flooded anyway.",
+      "kicker": "FORECASTING / EMERGENCY POWERS / EXPOSURE",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "Peru reports flood or landslide deaths in Lima, Piura or Tumbes after the 21 December peak its government warned of.",
+          "by": "2027-01-05",
+          "because": "The join holds that declarations made on the forecast release powers and equipment but do not keep the regions they name from flooding.",
+          "id": "20261220T005517-el-nino-emergencies-and-dengue-1"
+        },
+        {
+          "what": "A government in Asia or Africa declares an emergency or state of alert and names El Niño as the reason.",
+          "by": "2027-01-17",
+          "because": "If the same forecast is being met by emergency law in each exposed country, the dry side of El Niño will bring declarations as the wet side has.",
+          "id": "20261220T005517-el-nino-emergencies-and-dengue-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the El Niño of 1997-98, the first forecast months in advance. Peru built drains and dykes in 1997 and still lost billions of dollars and hundreds of lives when the rains came in early 1998, and in Indonesia the same event brought drought and forest fires that worsened the crisis ending Suharto's rule. The present differs in that warnings now also cover heat and dengue, and declarations have become a routine step for every exposed government rather than an exception.",
+        "paths": [
+          {
+            "name": "Coastal floods, emergencies extended",
+            "weight": "favoured",
+            "text": "From late December to March northern Peru and coastal Ecuador flood, the 90-day emergencies are extended and widened to new provinces, and dengue cases rise in Peru, Ecuador and northern Chile by February. In Asia, Indonesia and its neighbours plan for a dry season with rice imports or changed planting by mid-2027. The join points here because the declarations came on schedule and the first damage has followed within days.",
+            "sign": "Peru or Ecuador extends its El Niño emergency to further provinces."
+          },
+          {
+            "name": "A weaker peak than forecast",
+            "weight": "possible",
+            "text": "The Pacific warming peaks below the forecast, January's coastal rains are moderate, and the emergencies lapse in March with much of the money unspent. Less likely because the floods in Ecuador and on the Paraná are already under way.",
+            "sign": "Peru's El Niño study committee lowers its alert level."
+          },
+          {
+            "name": "Emergency money moves households",
+            "weight": "unlikely",
+            "text": "Governments use the emergency powers to pay families to leave flood plains and unstable slopes rather than to repair roads and dykes. Nothing in the fortnight's headlines points this way.",
+            "sign": "A government announces cash for families to relocate out of a named flood zone under its El Niño decree."
+          }
+        ],
+        "decade": "With strong El Niño events expected more often in a warmer Pacific, declarations on the forecast will become a regular feature of Peruvian, Ecuadorian and Indonesian government, and the argument will move to whether emergency money moves people out of harm's way or only repairs what floods."
+      },
+      "continues": "",
+      "change": "Since 10 December, when weather damage was being costed a year ahead in budgets, Ecuador and Peru declared 90-day El Niño emergencies on 15 December, Chile set heat and dengue alerts, a landslide in Huancavelica killed at least 13 and the Paraná advanced on Corrientes. The budget lines that narrative expected have not yet appeared in these headlines; the emergency declarations have.",
+      "claim": "On 15 December Ecuador and Peru declared 90-day states of emergency for El Niño; in the days that followed Peru's minister named Lima the city at highest risk, Chile set a red alert for heat above 40°C and warned that the dengue mosquito is in the country, and Corrientes in Argentina built defences against a Paraná flood that could set a record. Since then a landslide in Huancavelica has killed at least 13, franceinfo calls western Ecuador's situation catastrophic, the Paraná is advancing on Paso de la Patria and Itatí, and Indonesia's deputy agriculture minister plans the rice crop around El Niño. Governments acted on the forecast, weeks before the peak, which is what forecasting was meant to allow. The fortnight shows that the declarations released powers and equipment first, and that the regions they named flooded on the forecast's timetable regardless.",
+      "events": [
+        {
+          "label": "Ecuador and Peru declare 90-day emergencies",
+          "articleIds": [
+            "n-7b162436266626",
+            "n-8051405c409518",
+            "n-571981d547ccfa"
+          ]
+        },
+        {
+          "label": "Landslide kills 13 in Huancavelica",
+          "articleIds": [
+            "n-5aee1e6811d91f",
+            "n-5916d5453ebd25"
+          ]
+        },
+        {
+          "label": "Torrential rains ravage western Ecuador",
+          "articleIds": [
+            "n-4629fed26659c3"
+          ]
+        },
+        {
+          "label": "Paraná rises on Corrientes",
+          "articleIds": [
+            "n-ff7e25ca2c7222",
+            "n-f0d75a98636b38"
+          ]
+        },
+        {
+          "label": "Chile's heat and dengue alerts",
+          "articleIds": [
+            "n-babd6448d14f3d",
+            "n-461e449f11b8f8"
+          ]
+        },
+        {
+          "label": "Indonesia plans rice planting around El Niño",
+          "articleIds": [
+            "n-e49fe0671ccdab"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-r1",
+          "kind": "observation",
+          "label": "Emergencies declared ahead",
+          "fragments": [
+            {
+              "id": "c-f1",
+              "label": "Declarations and alerts",
+              "text": "On 15 December Izvestia reported Ecuador and Peru declaring 90-day states of emergency because of El Niño, and Peru's bank BCP delivered equipment to the navy to serve the north. On 17 December Peru's minister Vinelli called Lima the city at highest risk from the El Niño peak. In Chile, La Tercera reported on 17 December that Senapred will activate a red alert above 40°C, and on 18 December the deputy health minister said the dengue risk exists because the mosquito is now in the country.",
+              "articleIds": [
+                "n-7b162436266626",
+                "n-8051405c409518",
+                "n-571981d547ccfa",
+                "n-babd6448d14f3d",
+                "n-461e449f11b8f8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r2",
+          "kind": "observation",
+          "label": "Damage on the forecast's timetable",
+          "fragments": [
+            {
+              "id": "c-f2",
+              "label": "Floods and a landslide",
+              "text": "Chile's Puranoticia reported on 18 December a landslide in Peru that left 13 dead, ten injured and four missing, and Peru's Radio Nacional carried the Huancavelica toll the next day. Today franceinfo shows El Niño's torrential rains ravaging western Ecuador under the words 'the situation is catastrophic'. Clarín reported on 17 December that the Paraná flood could set a record and that Corrientes was building defences; El Litoral now reports the river advancing, with concern in Paso de la Patria and Itatí.",
+              "articleIds": [
+                "n-5aee1e6811d91f",
+                "n-5916d5453ebd25",
+                "n-4629fed26659c3",
+                "n-ff7e25ca2c7222",
+                "n-f0d75a98636b38"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-f3",
+              "label": "Asia plans its crop",
+              "text": "In Indonesia, Viva reports the deputy agriculture minister naming Karawang as key to the national rice planting target and highlighting El Niño's impact. This is the other side of the same forecast: where western South America expects rain, Indonesia expects a drier season and plans its planting around it.",
+              "articleIds": [
+                "n-e49fe0671ccdab"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r3",
+          "kind": "interpretation",
+          "label": "One forecast, separate ministries",
+          "fragments": [
+            {
+              "id": "c-f4",
+              "label": "Powers first, protection later",
+              "text": "The join is a shared cause, a warm Pacific, met in each country by whichever ministry owns the risk: interior and defence in Ecuador and Peru, emergency and health services in Chile, provincial public works in Corrientes, agriculture in Indonesia. The declarations came on the forecast, weeks before the peak. What they released first was powers, faster procurement and equipment such as BCP's gear for the navy, while the Huancavelica landslide and the floods in western Ecuador arrived within days of the declarations, in the regions they had named.",
+              "articleIds": [
+                "n-7b162436266626",
+                "n-8051405c409518",
+                "n-5aee1e6811d91f",
+                "n-4629fed26659c3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-f5",
+              "label": "Different floods, routine steps",
+              "text": "The events part on geography and cause. The Paraná rises on rain that fell far upstream over weeks, the Huancavelica landslide is in the Andean highlands rather than on the northern coast where El Niño does most harm, Chile's heat rule and dengue warning address risks present in any hot summer, and Indonesia's rice target is a routine planting plan. Spanish-language and European outlets attach El Niño to almost any South American flood this month, which can make the pattern look tighter than it is. And early declarations are not new: Peru declared emergencies ahead of the 1997-98 and 2023 events, so what the fortnight shows is a routine, not a change.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "HEAT / DENGUE / RICE",
+          "text": "The forecasts these governments acted on came after a run of years that taught them what El Niño costs. Three La Niña years from 2020 to 2023 were followed by the El Niño of 2023 and 2024, when the global average temperature passed 1.5 degrees above pre-industrial levels for a calendar year for the first time and the Americas recorded more than ten million dengue cases in 2024, a record. Dengue spread into places that had rarely seen it, which is the background to Chile's deputy health minister saying on 18 December that the risk exists because the mosquito is now in the country. Food was the other lesson: in July 2023 India stopped most exports of non-basmati white rice, and Asian importers learned how quickly an El Niño drought becomes a price. Indonesia's planting target, tied to El Niño by its deputy agriculture minister on 19 December, is written against that memory. This decade made El Niño a matter for health and food ministries as much as for flood engineers.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "ANTICIPATION / FINANCE / RECONSTRUCTION",
+          "text": "Declaring an emergency on a forecast, before anyone is hurt, became accepted policy in the years after 2008. The Sendai Framework for disaster risk reduction, agreed in March 2015, asked governments to act on early warnings, and humanitarian agencies built forecast-based financing that releases money once a forecast crosses a threshold. Peru learned the limit in 2017, when a coastal El Niño that forecasters had not anticipated killed more than a hundred people and destroyed roads and bridges in Piura and Lambayeque, and a reconstruction authority created afterwards was still at work years later. The lesson drawn in Lima was to declare early, which Ecuador and Peru did with 90-day emergencies on 15 December, and which BCP's equipment for the navy in the north was meant to support. Declaring early frees procurement and brings in the armed forces. It does not move houses off a hillside, and the Huancavelica landslide reported on 18 December came within days of the declaration.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "FORECASTING / CRISIS / CURRENCY",
+          "text": "The forecast itself dates from this period. The array of moored buoys across the tropical Pacific known as TAO was completed in 1994, and in 1997 it let forecasters warn of a great El Niño months ahead, the first time governments could prepare. Peru built drains and dykes in 1997 and still lost billions of dollars and hundreds of lives in 1998. Ecuador's losses fed the banking crisis that ended with dollarisation in 2000. In Indonesia the same El Niño brought drought and forest fires in 1997, which added to the financial crisis and the food prices that came before Suharto's fall in May 1998. That episode is why an Indonesian minister naming El Niño beside a rice target is a political statement as well as an agricultural one. It is also why the floods in western Ecuador that franceinfo calls catastrophic are read in Quito against 1998.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "SCIENCE / FISHERIES / PLANNING",
+          "text": "The name came from Peruvian fishermen, but the science that lets states plan around El Niño is postwar. In 1969 Jacob Bjerknes linked the warm coastal current to the Southern Oscillation, the swing of air pressure across the Pacific that Gilbert Walker had described in the 1920s. Its cost was shown in 1972 and 1973, when El Niño and overfishing collapsed Peru's anchovy fishery, then the largest in the world, and with it a pillar of the military government's economy. Postwar states, built to plan and to count, folded the forecast into their emergency laws. James Scott's account of the planning state describes what that view from above sees and misses: it sees a region and a date clearly, as Peru's minister did when he named Lima the city at highest risk, and sees less of the people on the river bank at Paso de la Patria and Itatí, whom El Litoral reports watching the Paraná rise.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "20261210T193947/weather-losses-budgeted",
+      "builds": "el-nino-emergencies-and-dengue",
+      "built": {
+        "key": "el-nino-emergencies-and-dengue",
+        "subject": "Emergency powers and health alerts declared for El Niño before its worst effects",
+        "firstSeen": "2026-12-15",
+        "days": 5
+      },
+      "articleIds": [
+        "n-7b162436266626",
+        "n-8051405c409518",
+        "n-571981d547ccfa",
+        "n-babd6448d14f3d",
+        "n-461e449f11b8f8",
+        "n-5aee1e6811d91f",
+        "n-5916d5453ebd25",
+        "n-4629fed26659c3",
+        "n-ff7e25ca2c7222",
+        "n-f0d75a98636b38",
+        "n-e49fe0671ccdab"
+      ]
+    },
+    {
+      "id": "ai-terms-lists-and-votes",
+      "line": "Washington rules on AI by listing who may not buy. China and Russia win votes at the UN by promising the rest access.",
+      "kicker": "EXPORT CONTROLS / DEVELOPMENT / ALIGNMENT",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "Another African or Asian government says it will join or support China's proposed World AI Cooperation Organization.",
+          "by": "2027-01-17",
+          "because": "If access is the offer that wins support where chips are scarce, more governments outside the US list regime will sign up as Washington's lists grow.",
+          "id": "20261220T005517-ai-terms-lists-and-votes-1"
+        },
+        {
+          "what": "The United States votes against, or dissociates from, a UN resolution on AI sponsored by Russia or China.",
+          "by": "2027-01-10",
+          "because": "The join holds that the two approaches are now competing terms, so Washington will not join texts that frame AI as a matter of access.",
+          "id": "20261220T005517-ai-terms-lists-and-votes-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the World Conference on International Telecommunications in Dubai in December 2012, where Russia, China and most developing states backed new telecommunication regulations that the United States, Britain and some fifty others refused to sign. The treaty was adopted and changed little, because the networks and the firms that ran them stayed under American and European control. The present differs in that Washington now also controls a physical input, advanced chips, and decides by list who may have them, so the UN vote and the supply decision have moved further apart than in 2012.",
+        "paths": [
+          {
+            "name": "Two tracks harden, neither binds",
+            "weight": "favoured",
+            "text": "Through 2027 the General Assembly adopts AI resolutions by large majorities, China announces founding members of its organisation drawn mostly from Africa and Asia, and the US adds further firms to its lists. Neither track binds the other, since UN texts set no limits on chips and lists need no votes. The join points here because each side is using the tool that suits its strength.",
+            "sign": "China names the founding member states of the World AI Cooperation Organization."
+          },
+          {
+            "name": "Swing states sign American terms",
+            "weight": "possible",
+            "text": "India, the Gulf states or Southeast Asian governments sign bilateral chip safeguard agreements with Washington in return for supply, and their support for Chinese-led bodies stays verbal. Less likely in the short run because Kenya's statement shows the access offer still draws open support.",
+            "sign": "A Gulf state or India signs an agreement with the US on safeguards for advanced chips."
+          },
+          {
+            "name": "One UN body backed by all",
+            "weight": "unlikely",
+            "text": "The US, China and Russia agree a single UN body with powers over AI. Nothing in these headlines points to agreement among the three.",
+            "sign": "The US, China and Russia co-sponsor a UN resolution creating an AI body with inspection powers."
+          }
+        ],
+        "decade": "Over ten years AI is likely to be governed in two systems at once, American licences on chips and models and UN and Chinese-led forums on access, with most countries voting in the second while depending on the first for supply."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Washington added 47 entities and individuals to its export blacklist and Taiwan's Accton hurried to say its English name on the list was not its own; the same day Izvestia reported a Russian draft resolution on AI backed at the UN, Kenya's foreign minister called China's proposed World AI Cooperation Organization of great significance, and the UN's internet governance forum closed with a call for sound use of AI while a UN warning noted two billion people still offline. Two ways of setting the terms of AI are visible side by side: the United States decides who may not buy, and China and Russia gather support among countries that cannot build AI by framing rules as access and development. Countries in between, such as Taiwan with its sovereign AI tender, live under the first and have no say in the second.",
+      "events": [
+        {
+          "label": "US adds 47 names to export blacklist",
+          "articleIds": [
+            "n-d5e2b7f3d798d0",
+            "n-daaaff87688cb5"
+          ]
+        },
+        {
+          "label": "Russian AI resolution backed at UN",
+          "articleIds": [
+            "n-95e5c4af3826d5"
+          ]
+        },
+        {
+          "label": "Kenya praises China's World AI Cooperation Organization",
+          "articleIds": [
+            "n-9a07de3284a387"
+          ]
+        },
+        {
+          "label": "UN forum warns of AI divide",
+          "articleIds": [
+            "n-67123e69ebbbd3",
+            "n-32fccc63131542"
+          ]
+        },
+        {
+          "label": "Taiwan's Chunghwa Telecom bids for sovereign AI",
+          "articleIds": [
+            "n-8a9a62d40987eb"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "d-r1",
+          "kind": "observation",
+          "label": "A list in Washington",
+          "fragments": [
+            {
+              "id": "d-f1",
+              "label": "Forty-seven names and a correction",
+              "text": "Indonesia's Liputan6 reports that the United States has added 47 entities and individuals to its export blacklist. In Taiwan, TVBS reports that the network equipment maker Accton found its English name placed on the US export control list and urgently issued a statement that it is not the listed entity. A firm in a third country spent the day proving it was not on an American list.",
+              "articleIds": [
+                "n-d5e2b7f3d798d0",
+                "n-daaaff87688cb5"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r2",
+          "kind": "observation",
+          "label": "Votes and forums at the UN",
+          "fragments": [
+            {
+              "id": "d-f2",
+              "label": "Resolutions and endorsements",
+              "text": "Izvestia reports that a Russian draft resolution on artificial intelligence was backed at the UN. Sina reports Kenya's foreign minister Musalia Mudavadi calling China's proposed World AI Cooperation Organization of great significance. Xinhua reports that the UN internet governance forum ended with a call for sound use of AI, and South Africa's Channel Africa reports a UN warning that AI risks widening the digital divide while two billion people remain offline.",
+              "articleIds": [
+                "n-95e5c4af3826d5",
+                "n-9a07de3284a387",
+                "n-67123e69ebbbd3",
+                "n-32fccc63131542"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-f3",
+              "label": "Between the two",
+              "text": "ETtoday reports Chunghwa Telecom racing for sovereign AI and post-quantum security, with its tender's progress uncertain and a cautious view until next year. Taiwan builds its own AI capacity under American export rules and outside the UN, where it has no seat.",
+              "articleIds": [
+                "n-8a9a62d40987eb"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r3",
+          "kind": "interpretation",
+          "label": "Two kinds of terms",
+          "fragments": [
+            {
+              "id": "d-f4",
+              "label": "Denial and access",
+              "text": "The same question, who may have AI and on what terms, is answered in two ways on the same day. Washington names who may not buy, a method that reaches any firm using American inputs, as Accton's statement shows. China and Russia work in forums where each state has one vote and frame the rules as access and development, the language of Kenya's minister and of the UN's warning about two billion people offline. Most countries need the chips governed by the first system and have their votes counted in the second.",
+              "articleIds": [
+                "n-d5e2b7f3d798d0",
+                "n-daaaff87688cb5",
+                "n-9a07de3284a387",
+                "n-32fccc63131542"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "d-f5",
+              "label": "The camps are not that separate",
+              "text": "The United States sponsored the first General Assembly resolution on AI in March 2024 and joined the consensus on China's capacity-building resolution that July, so a UN vote does not in itself mark a camp. The 47 new entries on the US list may concern weapons, drones or other goods rather than AI. Each report comes from the side it flatters: Kenya's praise is carried by a Chinese portal and the Russian resolution by a Russian paper. And the events share no forum: a sanctions list, an assembly vote, a minister's remark and a telecom tender are decided by different people under different rules.",
+              "articleIds": [
+                "n-d5e2b7f3d798d0",
+                "n-9a07de3284a387",
+                "n-95e5c4af3826d5"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "CHIPS / DIFFUSION / UN PROCESS",
+          "text": "The terms now on offer were set in about four years. On 7 October 2022 the US Commerce Department restricted exports of advanced chips and chipmaking tools to China, weeks before ChatGPT reached a mass public and made the value of those chips obvious. In January 2025 the outgoing Biden administration published a rule sorting the world into tiers for access to AI chips; the next administration withdrew it in May 2025 and returned to lists and bilateral deals. China answered at the UN. In July 2024 the General Assembly adopted a Chinese resolution on capacity-building in AI, and in July 2025 Premier Li Qiang proposed a World AI Cooperation Organization based in Shanghai, the body Kenya's foreign minister now praises. The UN adopted the Global Digital Compact in September 2024 and created a scientific panel and a global dialogue on AI in 2025. Two tracks resulted, one in which access is a licence and one in which it is a claim of development. The 47 names Liputan6 reports added to the US list belong to the first.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "TELECOMS / STANDARDS / LISTS",
+          "text": "The quarrel over who sets the rules for digital technology moved into the UN system after 2008. At the World Conference on International Telecommunications in Dubai in December 2012, Russia, China and a majority of developing states backed new regulations that the United States and some fifty others refused to sign. From 2015 China's Digital Silk Road attached networks, cables and data centres to Belt and Road lending, and many governments that voted with Beijing at the UN also bought its equipment. Washington's tool in the same years was the list: ZTE was penalised in 2017 and 2018, and Huawei was added to the Entity List in May 2019, cutting it off from American chips and software. The list worked by reaching firms in third countries that used American inputs, which is why Taiwan's Accton, by TVBS's report, issued a statement within hours to say the name on the list was not its own. The decade made export lists the main instrument of American technology policy abroad.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "EXPORT CONTROL / CYBER DIPLOMACY / OPENNESS",
+          "text": "After the Cold War the controls on technology were loosened and the rules for networks were left largely to firms. CoCom, the Western body that had restricted exports to the Soviet bloc since 1949, was dissolved in 1994 and replaced in 1996 by the looser Wassenaar Arrangement, which Russia joined. The Entity List was created in 1997 to target named buyers rather than whole countries. Netscape's listing in 1995 and the open internet that followed set the expectation that software would cross borders freely. Russia's answer was diplomatic: in 1998 it introduced the first General Assembly resolution on information security, starting a track on which Moscow has sponsored texts ever since, and the AI draft Izvestia reports as backed at the UN is the latest of them. China joined the WTO in 2001 and built its technology industry inside the open system that American lists now restrict. The present split runs along lines drawn in those years.",
+          "trajectoryIds": [
+            "netscape-1995"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "DECOLONISATION / VOTES / TECHNOLOGY TRANSFER",
+          "text": "The UN that China and Russia now address was enlarged by decolonisation. In 1945 it had 51 members; by 1970 it had more than 120, most of them newly independent states with one vote each in the General Assembly. Those states asked from the start for access to technology as part of development: the Non-Aligned Movement founded in 1961 and the call for a New International Economic Order in 1974 both named technology transfer. The richer states kept the leading technologies in government programmes and under export controls, from CoCom in 1949 to the Dartmouth workshop of 1956 that named artificial intelligence and the research agency founded after Sputnik. The present division repeats that arrangement. A UN warning that two billion people remain offline, as Channel Africa reports it, uses the terms of the 1974 call for technology transfer, while the chips that would close the gap are governed by lists descended from CoCom.",
+          "trajectoryIds": [
+            "dartmouth-1956",
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-d5e2b7f3d798d0",
+        "n-daaaff87688cb5",
+        "n-95e5c4af3826d5",
+        "n-9a07de3284a387",
+        "n-67123e69ebbbd3",
+        "n-32fccc63131542",
+        "n-8a9a62d40987eb"
+      ]
+    }
+  ]
+}
