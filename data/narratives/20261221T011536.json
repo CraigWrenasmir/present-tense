@@ -1,0 +1,1773 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-21T01:25:11Z",
+  "newsGeneratedAt": "2026-12-21T01:15:36Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-20T00:55:17Z",
+  "usage": {
+    "input": 75865,
+    "output": 80224,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-591ad9cf959e88",
+      "title": "内塔尼亚胡号召反政府示威 集会引发骚乱",
+      "titleEnglish": "Netanyahu calls for anti-government demonstrations; rally sparks riots",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-20/doc-inkevari8014795.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-20T15:21:33Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-3ae566f0621c19",
+      "title": "हिंसा के आगे \"नहीं झुकेंगे\" इस्राएल के प्रधानमंत्री आइजेनकोट",
+      "titleEnglish": "\"We will not bow\" to violence, says Israeli Prime Minister Eisenkot",
+      "url": "https://www.dw.com/hi/israel-pm-vows-no-surrender-after-violent-anti-government-protests/a-80267710",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-20T13:02:00Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "hi"
+    },
+    {
+      "id": "n-6d0ab2948ee453",
+      "title": "Israel's prime minister condemns anti-government protest that turned violent",
+      "titleEnglish": "Israel's prime minister condemns anti-government protest that turned violent",
+      "url": "https://www.wsls.com/news/world/2026/12/20/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-12-20T12:10:50Z",
+      "seenAt": "2026-12-20T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-19318f86e75c70",
+      "title": "Liban : « Près de 75 000 manifestants » rassemblés à Beyrouth pour protester contre le désarmement du Hezbollah",
+      "titleEnglish": "Lebanon: \"Nearly 75,000 protesters\" gathered in Beirut to protest the disarmament of Hezbollah",
+      "url": "https://www.sudouest.fr/international/moyen-orient/liban-pres-de-75-000-manifestants-rassembles-a-beyrouth-pour-protester-contre-le-desarmement-du-hezbollah-31989641.php",
+      "publisher": "SudOuest.fr",
+      "publisherDomain": "sudouest.fr",
+      "publishedAt": "2026-12-20T11:57:17Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-4bd86509ea66db",
+      "title": "قتيل وجرحى بمنطقة الكولا في بيروت والجيش يعلن توقيف مطلق النار",
+      "titleEnglish": "Dead and Injured in Beirut's Kola Area; Army Announces Arrest of Gunman",
+      "url": "https://www.aljazeera.net/news/2026/12/20/%D8%B9%D8%A7%D8%AC%D9%84-%D9%85%D8%B1%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-20T16:02:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-1ba020e804d611",
+      "title": "Media: 'Almeno un morto e 4 feriti durante proteste a Beirut' - Notizie - Ansa.it",
+      "titleEnglish": "Media: 'At least one dead and 4 injured during protests in Beirut' - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/media-almeno-un-morto-e-4-feriti-durante-proteste-a-beirut_0514ed15-7f6d-4fd3-bc49-d410d4c5fa56.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-20T14:52:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-1a857c9340e376",
+      "title": "وزير الدفاع وقائد الجيش اتصلا كل على حدة بالرئيس سلام لإطلاعه على جهوزية الجيش والتدابير الأمنية التي يتّخذها في بيروت بالتنسيق مع قوى الأمن الداخلي - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Defence minister and army commander each called President Salam separately to brief him on army readiness and security measures in Beirut, coordinated with Internal Security Forces - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/353031",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-20T11:24:21Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-f84aceb909db6c",
+      "title": "النائب حسن فضل الله: أهالي بيروت هم أهلنا ومن ارتكب هذه الجريمة هم أجهزة ولن تحصل فتنة سنية شيعية - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "MP Hassan Fadlallah: Beirut's People Are Our People, Those Who Committed This Crime Are Agents, and No Sunni-Shia Strife Will Occur - Al-Anbaa Electronic Newspaper",
+      "url": "https://anbaaonline.com/news/353060",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-20T16:22:23Z",
+      "seenAt": "2026-12-20T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-5bc38954382c44",
+      "title": "‏قاسم: كل الدنيا تعرف أن قرار 2 آذار بتجريم المقاومة جاء لتنفيذ قرار أميركي لخدمة \"إسرائيل\" - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Qassem: everyone knows the 2 March decision to criminalise the resistance came to implement an American decision serving Israel - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/353037",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-20T12:03:34Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-5c26d57a92ab43",
+      "title": "‏قاسم: القضاة الذين ادعوا على عناصر المقاومة ليسوا مستقلين بل يعملون تحت الأمر السياسي وهم يتحملون المسؤولية - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Qassem: the judges who charged resistance members are not independent but work under political orders, and they bear responsibility - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/353038",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-20T12:07:13Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-0160d78658a9d3",
+      "title": "الأمين العام لحزب الله: سنبقى في ميادين المقاومة الشعبية لإنقاذ ⁧‫لبنان - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Hezbollah Secretary-General: we will remain in the fields of popular resistance to save Lebanon - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/353041",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-20T12:19:04Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-54c8657796827f",
+      "title": "AfD rządzi w Saksonii-Anhalcie. Jak niezależne radio, Kościół i lokalne inicjatywy stawiają opór?",
+      "titleEnglish": "AfD governs in Saxony-Anhalt. How do an independent radio, the Church and local initiatives resist?",
+      "url": "https://www.dw.com/pl/afd-w-saksonii-anhalcie-op%C3%B3r-wobec-zwrotu-w-prawo/a-80266611",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-20T10:02:00Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "pl"
+    },
+    {
+      "id": "n-02bfba4a629dc4",
+      "title": "Présidentielle : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen",
+      "titleEnglish": "Presidential election: High Commissioner for Planning Clément Beaune will resign if Marine Le Pen is elected",
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-8h20-du-week-end/le-grand-entretien-du-dimanche-20-decembre-2026-4627990",
+      "publisher": "France Inter",
+      "publisherDomain": "radiofrance.fr",
+      "publishedAt": "2026-12-20T07:21:40Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-fb3752f3c76207",
+      "title": "Ucrânia volta a atacar ponte da Crimeia às vésperas de cessar-fogo com a Rússia - Jornal de Brasília",
+      "titleEnglish": "Ukraine Attacks Crimean Bridge Again on Eve of Ceasefire with Russia - Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/noticias/mundo/ucrania-volta-a-atacar-ponte-da-crimeia-as-vesperas-de-cessar-fogo-com-a-russia/",
+      "publisher": "Jornal de Brasília",
+      "publisherDomain": "jornaldebrasilia.com.br",
+      "publishedAt": "2026-12-20T16:02:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-779fdf9852f881",
+      "title": "乌国防部证实乌军再袭克里米亚大桥",
+      "titleEnglish": "Ukrainian Defence Ministry Confirms Ukrainian Forces Attacked Crimean Bridge Again",
+      "url": "https://www.yicai.com/brief/103498466.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-20T16:02:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-8176639ae05e55",
+      "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "titleEnglish": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+      "url": "https://www.wsls.com/news/world/2026/12/20/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-12-20T10:47:39Z",
+      "seenAt": "2026-12-20T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-8a86bca4b24287",
+      "title": "Расчет БПЛА Zala скорректировал поражение склада боеприпасов ВСУ под Камышевахой",
+      "titleEnglish": "Zala UAV crew adjusted strike on Ukrainian Armed Forces ammunition depot near Kamyshevakha",
+      "url": "https://iz.ru/2222619/2026-12-20/raschet-bpla-zala-skorrektiroval-porazhenie-sklada-boepripasov-vsu-pod-kamyshevakhoi",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-20T06:57:21Z",
+      "seenAt": "2026-12-20T07:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-371605c9aa0604",
+      "title": "Pope voices hope Russian ceasefires in Ukraine may bring lasting peace",
+      "titleEnglish": "Pope voices hope Russian ceasefires in Ukraine may bring lasting peace",
+      "url": "https://www.thisisoxfordshire.co.uk/news/national/26833330.pope-voices-hope-russian-ceasefires-ukraine-may-bring-lasting-peace/",
+      "publisher": "This is Oxfordshire",
+      "publisherDomain": "thisisoxfordshire.co.uk",
+      "publishedAt": "2026-12-20T16:02:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-186e3224856797",
+      "title": "Глава МИД Британии потребовал от России принять перемирие в Черном море",
+      "titleEnglish": "British Foreign Secretary demands Russia accept ceasefire in the Black Sea",
+      "url": "https://iz.ru/2222631/2026-12-20/glava-mid-britanii-potreboval-ot-rossii-priniat-peremirie-v-chernom-more",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-20T06:50:47Z",
+      "seenAt": "2026-12-20T07:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-f1baa5ec09aa37",
+      "title": "Украина получила от Германии ещё одну систему ПВО IRIS-T, – Зеленский",
+      "titleEnglish": "Ukraine Received Another IRIS-T Air Defence System from Germany, Says Zelensky",
+      "url": "https://www.unian.net/weapons/ukraina-poluchila-ot-germanii-eshche-odnu-sistemu-pvo-iris-t-zelenskiy-13597359.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-20T16:02:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-8375c9663b814a",
+      "title": "Russia using 'disposable agents' to carry out sabotage in Poland: Minister",
+      "titleEnglish": "Russia using 'disposable agents' to carry out sabotage in Poland: Minister",
+      "url": "https://aa.com.tr/en/russia-ukraine-war/russia-using-disposable-agents-to-carry-out-sabotage-in-poland-minister/4165092",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-20T14:41:51Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-43b6f0aea9e912",
+      "title": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
+      "titleEnglish": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
+      "url": "https://www.arabnews.com/middle-east/french-fm-urges-israel-to-withdraw-troops-from-lebanon-slams-settlement-expansion-3017184",
+      "publisher": "arabnews.com",
+      "publisherDomain": "arabnews.com",
+      "publishedAt": "2026-12-20T14:36:02Z",
+      "seenAt": "2026-12-20T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "en"
+    },
+    {
+      "id": "n-293a2225031c27",
+      "title": "3 Palestinians killed, 1 injured in Israeli attacks on Gaza",
+      "titleEnglish": "3 Palestinians killed, 1 injured in Israeli attacks on Gaza",
+      "url": "https://aa.com.tr/en/middle-east/3-palestinians-killed-1-injured-in-israeli-attacks-on-gaza/4164953",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-20T11:04:08Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-3463cf57cf4be3",
+      "title": "Гаване готовят венесуэльский сценарий",
+      "titleEnglish": "Havana being prepared for a Venezuelan scenario",
+      "url": "https://www.kommersant.ru/doc/9203994",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-20T15:48:11Z",
+      "seenAt": "2026-12-20T16:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-ccf4a2231ba367",
+      "title": "Cuba. Raúl Castro pode vir a ser detido como Nicolás Maduro",
+      "titleEnglish": "Cuba. Raúl Castro could be detained like Nicolás Maduro",
+      "url": "https://sapo.pt/artigo/cuba-raul-castro-pode-vir-a-ser-detido-como-nicolas-maduro-6b27cecec9c3a0186736ba6a",
+      "publisher": "SAPO",
+      "publisherDomain": "sapo.pt",
+      "publishedAt": "2026-12-20T12:47:50Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-2b560379f651aa",
+      "title": "Власти Кубы пообещали \"ад на Земле\" в ответ на угрозы Трампа",
+      "titleEnglish": "Cuban authorities promise \"hell on earth\" in response to Trump's threats",
+      "url": "https://www.unian.net/world/kuba-vlasti-strany-otvetili-na-ugrozy-trampa-13597035.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-20T10:02:00Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-0f3b6af36dbcaa",
+      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "titleEnglish": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-20T15:55:49Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-a5a6c8c17523e6",
+      "title": "국힘 한미정상회담 비판…장동혁 \"안보불안\" 정점식 \"마러라고 참사\"",
+      "titleEnglish": "PPP criticizes South Korea-US summit: Jang Dong-hyuk \"security anxiety\", Jeong Jeom-sik \"Mar-a-Lago disaster\"",
+      "url": "https://www.newspim.com/news/view/20261220000065",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-20T05:36:00Z",
+      "seenAt": "2026-12-20T07:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-8ad086303ebc7c",
+      "title": "ICE prepares to arrest Somali refugees facing possible deportation: Report",
+      "titleEnglish": "ICE prepares to arrest Somali refugees facing possible deportation: Report",
+      "url": "https://aa.com.tr/en/americas/ice-prepares-to-arrest-somali-refugees-facing-possible-deportation-report/4164956",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-20T11:04:57Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-184ab522bb1362",
+      "title": "حسن سلامة: ترامب يسعى لإعادة هيكلة الشرق الأوسط.. ولقاء آيزنكوت يحمل ملفات المنطقة - اليوم السابع",
+      "titleEnglish": "Hassan Salameh: Trump Seeks to Restructure the Middle East... and Eisenkot's Meeting Carries Regional Files - Al-Youm Al-Sabea",
+      "url": "https://www.youm7.com/story/2026/12/20/%D8%AD%D8%B3%D9%86-%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D9%87%D9%8A%D9%83%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D9%88%D9%84%D9%82%D8%A7%D8%A1-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA/7662445",
+      "publisher": "اليوم السابع",
+      "publisherDomain": "youm7.com",
+      "publishedAt": "2026-12-20T16:40:18Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-e32a1c9f3a0607",
+      "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+      "titleEnglish": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-20T16:02:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-bf682a84b4d22d",
+      "title": "CATL Gugat Pentagon soal Label Perusahaan Militer China, Ini Alasannya",
+      "titleEnglish": "CATL sues Pentagon over Chinese military company label, here's why",
+      "url": "https://www.liputan6.com/otomotif/read/8357007/catl-gugat-pentagon-soal-label-perusahaan-militer-china-ini-alasannya",
+      "publisher": "liputan6.com",
+      "publisherDomain": "liputan6.com",
+      "publishedAt": "2026-12-20T08:27:14Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-300a0cd364b58c",
+      "title": "Пострадавшие при пожаре в Butler смогут потребовать компенсацию от ресторана",
+      "titleEnglish": "Victims of the fire in Butler will be able to demand compensation from the restaurant",
+      "url": "https://iz.ru/2222669/2026-12-20/postradavshie-pri-pozhare-v-butler-smogut-potrebovat-kompensatciiu-ot-restorana",
+      "publisher": "Известия",
+      "publisherDomain": "iz.ru",
+      "publishedAt": "2026-12-20T09:34:18Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-2453ec746fe4ed",
+      "title": "Army divers join rescue at India coal mine after blast kills 42",
+      "titleEnglish": "Army divers join rescue at India coal mine after blast kills 42",
+      "url": "https://punchng.com/army-divers-join-rescue-at-india-coal-mine-after-blast-kills-42/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-20T09:30:37Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-166771547e8ff8",
+      "title": "Lite håp om å finne overlevende etter gruveulykke i India",
+      "titleEnglish": "Little hope of finding survivors after mining accident in India",
+      "url": "https://www.nrk.no/artikkel/lite-hap-om-a-finne-overlevende-etter-gruveulykke-i-india-1536571",
+      "publisher": "nrk.no",
+      "publisherDomain": "nrk.no",
+      "publishedAt": "2026-12-20T08:55:05Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Norway",
+      "sourceCountryCode": "NO",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 11,
+      "language": "no"
+    },
+    {
+      "id": "n-fc8196b8c622d8",
+      "title": "彰化芳苑環保廠狂燒！黑煙烈焰頻竄 環保局：3區域避免外出 | ETtoday社會新聞 | ETtoday新聞雲",
+      "titleEnglish": "Changhua Fangyuan environmental plant burns out of control! Black smoke and flames keep spreading; Environmental Protection Bureau: avoid going out in 3 areas | ETtoday Social News | ETtoday News Cloud",
+      "url": "https://www.ettoday.net/news/20261220/3292037.htm",
+      "publisher": "ETtoday新聞雲",
+      "publisherDomain": "ettoday.net",
+      "publishedAt": "2026-12-20T09:48:00Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-11f93982c76d4d",
+      "title": "Huit cantines ravagées par les flammes, les commerçants sous le choc - Le Soleil",
+      "titleEnglish": "Eight canteens ravaged by flames, shopkeepers in shock - Le Soleil",
+      "url": "https://lesoleil.sn/actualites/societe-fait-divers/huit-cantines-ravagees-par-les-flammes-les-commercants-sous-le-choc/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-12-20T12:30:46Z",
+      "seenAt": "2026-12-20T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    },
+    {
+      "id": "n-1d1e873b830e55",
+      "title": "Identificado corpo de vítima de incêndio em Supermercado",
+      "titleEnglish": "Body of fire victim identified at Supermercado",
+      "url": "https://www.em.com.br/gerais/2026/12/7556801-identificado-corpo-de-vitima-de-incendio-em-supermercado.html",
+      "publisher": "Estado de Minas",
+      "publisherDomain": "em.com.br",
+      "publishedAt": "2026-12-18T14:19:20Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-b84354ea4fca87",
+      "title": "Рудник закрыли 30 лет назад, но ртуть до сих пор попадает в Адриатическое море: как это возможно",
+      "titleEnglish": "Mine Closed 30 Years Ago, But Mercury Still Reaches the Adriatic Sea: How Is This Possible",
+      "url": "https://www.unian.net/ecology/pochemu-rtut-iz-zakrytoy-30-let-nazad-shahty-do-sih-por-popadaet-v-adriaticheskoe-more-13597392.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-20T16:02:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261218T012925-leaving-priced-by-states-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261122T214457-consensus-talks-fail-courts-decide-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261122T214457-consensus-talks-fail-courts-decide-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261122T214457-war-lands-on-third-countries-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261122T214457-retirement-saving-and-pension-age-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261122T214457-retirement-saving-and-pension-age-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261125T004245-civilian-places-readied-for-strikes-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261125T004245-spying-routed-through-firms-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261126T001903-id-stores-breached-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261126T001903-public-money-enters-ai-selloff-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261127T003426-blockades-outlast-ceasefires-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261127T003426-factory-fires-and-compensation-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261127T003426-officials-forged-credentials-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261128T000158-controlled-diseases-return-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261128T222921-energy-at-home-backed-by-vote-and-court-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261128T222921-ai-and-hiring-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "handovers-contested-both-ways",
+      "line": "Handovers are now contested from both sides. Losers call crowds, and officials say in advance which winners they will not serve.",
+      "kicker": "ALTERNATION / CONSENT / STATE SERVICE",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A second senior French official, judge or officer says they would resign or refuse to serve if Marine Le Pen is elected president.",
+          "by": "2027-01-18",
+          "because": "If refusing a winner in advance is becoming a habit of officials rather than one man's choice, Beaune will not stay alone before the vote.",
+          "id": "20261221T011536-handovers-contested-both-ways-1"
+        },
+        {
+          "what": "Lebanon's army or Israel's police is reported deploying against a second protest called by Hezbollah or by Netanyahu's camp.",
+          "by": "2027-01-10",
+          "because": "The join holds that losers return to the street rather than accept the decision, and that governments answer with their security services instead of reopening it.",
+          "id": "20261221T011536-handovers-contested-both-ways-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Brazil in January 2023, when the defeated side's supporters stormed the three powers a week after Lula's inauguration; the army stayed with the government, more than a thousand people were charged, and by these headlines sentences are still being revised in 2026. The present differs in two ways: in Lebanon the losing side is armed, and in France and Germany the refusal comes from officials and civic bodies rather than from the losers.",
+        "paths": [
+          {
+            "name": "Protests recur, services hold",
+            "weight": "favoured",
+            "text": "Through January Hezbollah and Netanyahu's camp hold further rallies, and police and soldiers contain them without the decisions being reversed. Salam's government keeps the disarmament decision but slows its timetable, and Eisenkot's government survives. More French officials and public figures state conditions for serving a Le Pen government as the April vote nears. This is favoured because both armies have so far sided with the government of the day, as the Beirut headlines show.",
+            "sign": "A second Beirut rally against disarmament passes with the army deployed and no change to the cabinet's decision."
+          },
+          {
+            "name": "Lebanon pauses disarmament",
+            "weight": "possible",
+            "text": "The Kola deaths and the size of the crowd lead Salam's government to suspend or renegotiate the disarmament timetable in the first months of the year, trading the arms question for calm. Lebanese governments have stepped back from confrontation with Hezbollah before, most clearly in 2008. It would show the losing side's crowd working.",
+            "sign": "Lebanon's cabinet announces a delay to the disarmament plan or a new national dialogue on Hezbollah's weapons."
+          },
+          {
+            "name": "Soldiers or police split",
+            "weight": "unlikely",
+            "text": "Units of the Lebanese army or Israeli police refuse orders or side with protesters. This is unlikely because both forces have acted as shared institutions and their commanders are reporting to the government, not to the crowd.",
+            "sign": "Reports of Lebanese soldiers refusing deployment in Beirut or leaving their units for Hezbollah."
+          }
+        ],
+        "decade": "Over the next ten years, whether a change of government holds will depend more on police, armies and civil servants accepting it than on the count, and governments will try to write those services' loyalty into law."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "In Israel, former prime minister Netanyahu called demonstrations against Prime Minister Eisenkot's government and the rally turned into riots; in Beirut nearly 75,000 people protested against Hezbollah's disarmament and at least one person was killed; in Saxony-Anhalt a radio station, the church and local groups organise against the new AfD government; and in France the High Commissioner for Planning, Clément Beaune, says he will resign if Marine Le Pen is elected. Each is a refusal to accept a change in who holds power, either from the side that lost it or from people inside public life who would have to serve the winner. The acceptance that used to follow a vote or a cabinet decision is being withheld from both directions at once, and where it is withheld on the street, governments rely on police and soldiers to make the decision stick.",
+      "events": [
+        {
+          "label": "Netanyahu's rally against the government turns violent",
+          "articleIds": [
+            "n-591ad9cf959e88",
+            "n-3ae566f0621c19",
+            "n-6d0ab2948ee453"
+          ]
+        },
+        {
+          "label": "Deadly Beirut protest against Hezbollah's disarmament",
+          "articleIds": [
+            "n-19318f86e75c70",
+            "n-4bd86509ea66db",
+            "n-1ba020e804d611",
+            "n-1a857c9340e376",
+            "n-f84aceb909db6c"
+          ]
+        },
+        {
+          "label": "Hezbollah calls cabinet and judges illegitimate",
+          "articleIds": [
+            "n-5bc38954382c44",
+            "n-5c26d57a92ab43",
+            "n-0160d78658a9d3"
+          ]
+        },
+        {
+          "label": "Radio and church organise against AfD government",
+          "articleIds": [
+            "n-54c8657796827f"
+          ]
+        },
+        {
+          "label": "French official pledges to resign under Le Pen",
+          "articleIds": [
+            "n-02bfba4a629dc4"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-obs-1",
+          "kind": "observation",
+          "label": "Two crowds against new orders",
+          "fragments": [
+            {
+              "id": "a-obs-1-f1",
+              "label": "Netanyahu's rally in Israel",
+              "text": "Sina Finance (China) reports that Netanyahu called for anti-government demonstrations and that the rally sparked riots. DW's Hindi service quotes Prime Minister Eisenkot saying Israel 'will not bow' to violence, and WSLS (United States) reports the prime minister condemning the protest that turned violent. A former prime minister is leading street protest against the government that replaced him.",
+              "articleIds": [
+                "n-591ad9cf959e88",
+                "n-3ae566f0621c19",
+                "n-6d0ab2948ee453"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-obs-1-f2",
+              "label": "Hezbollah's protest in Beirut",
+              "text": "SudOuest (France) counts nearly 75,000 protesters in Beirut against the disarmament of Hezbollah. Al Jazeera's Arabic site reports dead and injured in the Kola area and the army arresting a gunman; ANSA (Italy) gives at least one dead and four injured. Al-Anbaa (Lebanon) reports the defence minister and the army commander each briefing Salam on the army's readiness in Beirut, and MP Hassan Fadlallah calling the killers agents and saying there will be no Sunni-Shia strife.",
+              "articleIds": [
+                "n-19318f86e75c70",
+                "n-4bd86509ea66db",
+                "n-1ba020e804d611",
+                "n-1a857c9340e376",
+                "n-f84aceb909db6c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-obs-2",
+          "kind": "observation",
+          "label": "Refusal from inside public life",
+          "fragments": [
+            {
+              "id": "a-obs-2-f1",
+              "label": "Hezbollah against cabinet and courts",
+              "text": "Al-Anbaa reports Naim Qassem saying the 2 March decision to criminalise the resistance carried out an American decision serving Israel, that the judges who charged resistance members work under political orders, and that Hezbollah will remain in 'the fields of popular resistance'. The losing side disputes not only the decision but the courts that enforce it.",
+              "articleIds": [
+                "n-5bc38954382c44",
+                "n-5c26d57a92ab43",
+                "n-0160d78658a9d3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-obs-2-f2",
+              "label": "Saxony-Anhalt and Paris",
+              "text": "DW's Polish service asks how an independent radio station, the church and local initiatives resist now that the AfD governs Saxony-Anhalt. France Inter reports that Clément Beaune will resign if Marine Le Pen is elected. Here the refusal comes from bodies and officials that would otherwise serve or live alongside a far-right government, once it wins or before it does.",
+              "articleIds": [
+                "n-54c8657796827f",
+                "n-02bfba4a629dc4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-int-1",
+          "kind": "interpretation",
+          "label": "What the four have in common",
+          "fragments": [
+            {
+              "id": "a-int-1-f1",
+              "label": "Consent withheld from both ends",
+              "text": "A handover of power rests on two acceptances: the loser accepts the count or the cabinet's decision, and the state's staff and public bodies serve whoever won. These headlines show each being withheld openly. In Israel and Lebanon it is the losing side, a former prime minister and an armed party, calling crowds and calling the decision foreign or illegitimate. In Saxony-Anhalt and France it is people inside public life who state in advance the limits of what they will serve.",
+              "articleIds": [
+                "n-591ad9cf959e88",
+                "n-5bc38954382c44",
+                "n-54c8657796827f",
+                "n-02bfba4a629dc4"
+              ],
+              "bookIds": [
+                "how-democracies-die"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-int-1-f2",
+              "label": "Soldiers and police decide",
+              "text": "Where the losers go to the street, governments lean on the army and police: Lebanon's army arrests a gunman and its commanders report readiness to Salam, and Eisenkot describes the riot as violence the state will not bow to. That makes the security services the judges of whether a handover holds, the same services the previous edition saw being replaced with each new government.",
+              "articleIds": [
+                "n-4bd86509ea66db",
+                "n-1a857c9340e376",
+                "n-3ae566f0621c19"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-break-f1",
+              "label": "Four different refusals",
+              "text": "The events part sharply. Hezbollah is an armed movement resisting the loss of its weapons, a question about the state's monopoly of force, not about an election result. Netanyahu's rally is opposition politics in a democracy, and a riot at a demonstration does not make its organiser a rejecter of the result. Beaune's pledge is one official's statement about an election not yet held, and civic resistance to the AfD is lawful activity every democracy expects. Opposition protest and resignation on principle are old and normal, and joining them to an armed party's refusal risks making the normal look like a crisis; the German and French evidence is one headline each.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "ELECTIONS / DENIAL / ARMED PARTIES",
+          "text": "This decade opened with two refusals of a count that became templates: the storming of the Capitol on 6 January 2021 after Donald Trump denied his defeat, and the storming of the three powers in Brasília on 8 January 2023 by Jair Bolsonaro's supporters. Both ended in prosecutions, which taught losing leaders that calling a crowd carries legal risk as well as political reward. Israel spent 2023 in mass protests against Netanyahu's judicial overhaul, then went to war after 7 October; by these headlines Netanyahu is now out of office and calling the street against Gadi Eisenkot's government. Lebanon's war with Israel in 2024 ended in a November ceasefire that left Hezbollah weaker, and Joseph Aoun and Nawaf Salam took office in January 2025 promising a state monopoly of arms. The 2 March decision Qassem calls American, and the crowd that marched against it in Beirut this week, are what that promise costs once it is acted on.",
+          "trajectoryIds": [
+            "washington-2021",
+            "brasilia-2023"
+          ],
+          "bookIds": [
+            "how-democracies-die"
+          ]
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / NEW PARTIES / SQUARES",
+          "text": "After 2008 the parties that had taken turns in office lost their hold. In Germany the euro crisis produced the AfD in 2013, first as a party against bailouts, then against migration after 2015; it grew strongest in the eastern states, where by these headlines it now governs Saxony-Anhalt and a radio station and the church organise against it. In France the Front National became the Rassemblement National in 2018, and Marine Le Pen reached the second round in 2017 and 2022, so that a senior official like Clément Beaune now plans for her victory as a real event. The squares of 2011, Tahrir and Puerta del Sol, showed that a crowd could unmake a government and that the state's response decided the outcome. Lebanon's protests of October 2019 brought down Saad Hariri's government without changing who held the guns, which is the question the Beirut crowd raised again this week from the other side.",
+          "trajectoryIds": [
+            "tahrir-2011",
+            "sol-2011"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "SETTLEMENTS / RESISTANCE / REUNIFICATION",
+          "text": "Lebanon's civil war ended with the Taif Agreement of 1989, which disarmed the militias but let Hezbollah keep its weapons as resistance to Israel's occupation of the south. Israel withdrew in May 2000 and the exception stayed; Qassem's claim this week that the resistance liberated Lebanon and defeated Israel in 2006 rests on it. In 1990 German reunification created Saxony-Anhalt as a state, and its civil service, churches and broadcasters were rebuilt on western models, with public broadcasting bound by law to political balance. In France, Jean-Marie Le Pen reached the presidential second round in 2002 and lost to a front of every other party, an arrangement that assumed officials and rivals would close ranks. The colour revolutions, from Belgrade in 2000 to Tbilisi in 2003, left another habit: governments and parties describe hostile crowds as foreign projects, which is what Fadlallah does when he calls the Kola gunmen agents.",
+          "trajectoryIds": [
+            "belgrade-2000",
+            "tbilisi-2003"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CONSTITUTIONS / CIVIL SERVICE / CONFESSION",
+          "text": "The postwar settlement made accepting an election result, and a civil service that served any elected government, the core of democratic order. West Germany's Basic Law of 1949 was written by people who had watched Weimar's officials and judges serve Hitler, and it gave the state powers to defend itself against parties that rejected the constitution, which is the frame the Saxony-Anhalt church and radio now invoke. France's Fifth Republic of 1958 gave the president such power that a senior official's loyalty became a personal question, which is why Beaune states his in advance. Lebanon's National Pact of 1943 shared offices among religious communities, so an armed party's loss of weapons is read as one community's loss; hence Fadlallah's insistence that there will be no Sunni-Shia strife. Since Suez in 1956 the region has read every settlement as underwritten by an outside power, which is how Qassem reads the 2 March decision.",
+          "trajectoryIds": [
+            "suez-1956"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-591ad9cf959e88",
+        "n-3ae566f0621c19",
+        "n-6d0ab2948ee453",
+        "n-19318f86e75c70",
+        "n-4bd86509ea66db",
+        "n-1ba020e804d611",
+        "n-1a857c9340e376",
+        "n-f84aceb909db6c",
+        "n-5bc38954382c44",
+        "n-5c26d57a92ab43",
+        "n-0160d78658a9d3",
+        "n-54c8657796827f",
+        "n-02bfba4a629dc4"
+      ]
+    },
+    {
+      "id": "truces-agreed-front-by-front",
+      "line": "Fighting hardest before a truce is old. What is new is truces agreed front by front, so attacks move to whatever is still left out.",
+      "kicker": "ARMISTICE / SEQUENCING / SABOTAGE",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A ceasefire limited to the Black Sea, ports or energy sites is announced with its own start date, apart from the land ceasefire.",
+          "by": "2027-01-18",
+          "because": "If truces are now agreed one domain at a time, the sea truce Britain is demanding should arrive as a separate instrument rather than inside the land one.",
+          "id": "20261221T011536-truces-agreed-front-by-front-1"
+        },
+        {
+          "what": "Russia or Ukraine reports an attack on a ship, port or energy site in the first week after the land ceasefire begins.",
+          "by": "2027-01-04",
+          "because": "The join predicts that pressure moves to what the land truce leaves out, rather than stopping.",
+          "id": "20261221T011536-truces-agreed-front-by-front-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Black Sea Grain Initiative of July 2022, a sea-only arrangement brokered by Turkey and the UN while the land war went on; it moved more than 30 million tonnes of grain and ended when Russia withdrew in July 2023. The present reverses the order: a land ceasefire is starting first and the sea is left for later, and sabotage in NATO states runs alongside it.",
+        "paths": [
+          {
+            "name": "Land truce holds, sea stays open",
+            "weight": "favoured",
+            "text": "The land ceasefire holds with breaches through January, while the Black Sea, energy sites and sabotage in Europe stay outside it and take the attacks. A separate sea arrangement is discussed but not signed before February. This is favoured because Britain's demand shows the sea was left out and both sides gain from keeping a domain where they can still press.",
+            "sign": "Russia or Ukraine reports a strike on a ship or port after the land ceasefire has begun."
+          },
+          {
+            "name": "Black Sea truce signed separately",
+            "weight": "possible",
+            "text": "Within weeks Russia accepts a Black Sea ceasefire brokered by Turkey or Britain, with its own start date and inspection terms. The 2022 grain deal shows the sea can be split off this way. It would confirm the front-by-front method.",
+            "sign": "Turkey announces talks in Istanbul on a Black Sea ceasefire with Russian and Ukrainian delegations."
+          },
+          {
+            "name": "Ceasefire collapses within days",
+            "weight": "unlikely",
+            "text": "A large strike in the first week, on the Kerch bridge or a city, ends the land truce and both sides return to full fighting. This is unlikely because both sides spent the eve striking in order to hold what they gained once the truce began.",
+            "sign": "Kyiv or Moscow declares the ceasefire void within its first week."
+          }
+        ],
+        "decade": "Over ten years, wars will more often end in a series of partial truces than in a single armistice, and countries outside them will carry the fighting each truce leaves out."
+      },
+      "continues": "",
+      "change": "Since 18 December, Britain's foreign secretary has demanded that Russia accept a ceasefire in the Black Sea as a step of its own, while a separate ceasefire with Russia is about to begin. On its eve Ukraine struck the Kerch bridge with some 200 drones and missiles, and Poland reports Russian sabotage by hired agents, which no truce covers.",
+      "claim": "On the eve of a ceasefire with Russia, Ukraine's defence ministry confirmed another attack on the Kerch bridge, which WSLS reports used some 200 drones and missiles, while Britain's foreign secretary demanded that Russia accept a separate ceasefire in the Black Sea and the Pope spoke of Russian ceasefires in the plural. In the same days Poland's minister says Russia uses disposable agents for sabotage on Polish soil, Germany delivers another IRIS-T system, and in Lebanon and Gaza truces leave Israeli troops and strikes in place. Ceasefires are being agreed for one domain at a time, land or sea, and each side uses the days before each begins, and the ground it leaves out, to change what the next one will freeze.",
+      "events": [
+        {
+          "label": "Ukraine strikes Kerch bridge before the ceasefire",
+          "articleIds": [
+            "n-fb3752f3c76207",
+            "n-779fdf9852f881",
+            "n-8176639ae05e55"
+          ]
+        },
+        {
+          "label": "Calls for a separate Black Sea ceasefire",
+          "articleIds": [
+            "n-186e3224856797",
+            "n-371605c9aa0604"
+          ]
+        },
+        {
+          "label": "Strikes and arms deliveries continue",
+          "articleIds": [
+            "n-8a86bca4b24287",
+            "n-f1baa5ec09aa37"
+          ]
+        },
+        {
+          "label": "Russian sabotage by hired agents in Poland",
+          "articleIds": [
+            "n-8375c9663b814a"
+          ]
+        },
+        {
+          "label": "Israeli troops and strikes outlast truces",
+          "articleIds": [
+            "n-43b6f0aea9e912",
+            "n-293a2225031c27"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-obs-1",
+          "kind": "observation",
+          "label": "Strikes on the eve of the truce",
+          "fragments": [
+            {
+              "id": "b-obs-1-f1",
+              "label": "The Kerch bridge again",
+              "text": "Jornal de Brasília reports Ukraine attacking the Crimean bridge again on the eve of a ceasefire with Russia, and Yicai (China) carries the Ukrainian defence ministry's confirmation. WSLS (United States) reports that Kyiv used 200 drones and missiles while Russian strikes killed four people in Ukraine. Izvestia (Russia) reports a Zala drone crew guiding a strike on a Ukrainian ammunition depot near Kamyshevakha. Both sides are hitting supply lines and stores in the last days before a pause.",
+              "articleIds": [
+                "n-fb3752f3c76207",
+                "n-779fdf9852f881",
+                "n-8176639ae05e55",
+                "n-8a86bca4b24287"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-obs-1-f2",
+              "label": "Ceasefires in the plural",
+              "text": "This is Oxfordshire (Britain) carries the Pope's hope that Russian ceasefires may bring lasting peace. Izvestia reports the British foreign secretary demanding that Russia accept a ceasefire in the Black Sea, apart from the one about to start. Unian (Ukraine) reports Zelensky receiving another IRIS-T air-defence system from Germany, so supply continues across the pause.",
+              "articleIds": [
+                "n-371605c9aa0604",
+                "n-186e3224856797",
+                "n-f1baa5ec09aa37"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-obs-2",
+          "kind": "observation",
+          "label": "What the truces leave out",
+          "fragments": [
+            {
+              "id": "b-obs-2-f1",
+              "label": "Sabotage abroad, troops in place",
+              "text": "Anadolu (Turkey) reports Poland's minister saying Russia uses 'disposable agents' to carry out sabotage in Poland. Arab News (Saudi Arabia) reports France's foreign minister urging Israel to withdraw its troops from Lebanon, and Anadolu counts three Palestinians killed in Israeli attacks on Gaza. In each place a truce covers one kind of fighting and leaves another, sabotage in a third country or an army that stays where it is.",
+              "articleIds": [
+                "n-8375c9663b814a",
+                "n-43b6f0aea9e912",
+                "n-293a2225031c27"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-int-1",
+          "kind": "interpretation",
+          "label": "Why the order of truces matters",
+          "fragments": [
+            {
+              "id": "b-int-1-f1",
+              "label": "Each start date is a deadline",
+              "text": "A partial truce freezes what exists on the day it starts: which bridge carries supplies, which ports work, which positions are held. A bridge that carries Russia's supply to Crimea is worth striking hardest just before land fighting stops, and a sea truce that Britain asks for separately implies the sea stays open to fighting in the meantime. The more separate truces there are, the more start dates there are to fight towards.",
+              "articleIds": [
+                "n-fb3752f3c76207",
+                "n-186e3224856797",
+                "n-371605c9aa0604"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "geneva-1949"
+              ]
+            },
+            {
+              "id": "b-int-1-f2",
+              "label": "Uncovered ground takes the pressure",
+              "text": "What no truce covers is where pressure goes: sabotage by hired agents in Poland, Israeli troops in southern Lebanon, strikes in Gaza. For people in countries outside the war, a ceasefire on the front line does not mean a pause in what reaches them.",
+              "articleIds": [
+                "n-8375c9663b814a",
+                "n-43b6f0aea9e912",
+                "n-293a2225031c27"
+              ],
+              "bookIds": [
+                "new-and-old-wars"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-break-f1",
+              "label": "An old pattern on thin evidence",
+              "text": "Fighting hardest before a ceasefire is as old as ceasefires: men died on the morning of 11 November 1918, and armies fought for hills in Korea until the armistice of 27 July 1953. The headlines do not say what the coming ceasefire covers, so 'front by front' rests on the Pope's plural and on Britain's separate demand, which may only mean Russia has accepted a land truce and not yet a sea one. Ukraine, Gaza and Lebanon share neither parties nor terms; the Kerch strike and the Polish sabotage are acts by opposite sides for different ends, and an IRIS-T delivery is routine supply, not a tactic of the truce.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "DRONES / SEA LANES / MORATORIA",
+          "text": "Russia's invasion of February 2022 produced the first truce in this war that covered only one domain: the Black Sea Grain Initiative of July 2022, brokered by Turkey and the UN, which let grain ships sail while the land war continued, until Russia left it in July 2023. Ukraine then pushed Russia's fleet out of the western Black Sea with sea drones in 2023 and 2024, making the sea a front it could win apart from the land. In March 2025 American-brokered talks in Riyadh announced understandings on Black Sea navigation and on not striking energy sites, again separate from any land ceasefire. Ukraine's Spiderweb operation of June 2025 showed that targets far behind the front could be hit cheaply. The Kerch bridge, struck in October 2022 and July 2023, is struck again in these headlines on the eve of a truce, and Britain's demand for a Black Sea ceasefire follows the 2022 template of a sea arrangement made apart from the land.",
+          "trajectoryIds": [
+            "spiderweb-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "ANNEXATION / MINSK / CEASEFIRE LINES",
+          "text": "The war's terms were set in 2014, when Russia annexed Crimea and backed separatists in the Donbas. The Minsk agreements of September 2014 and February 2015 drew ceasefire lines that both sides fought to improve around the moment each took effect: Debaltseve fell to Russian-backed forces days after the Minsk II ceasefire was due to start. The Kerch bridge, opened in May 2018, was built to tie Crimea to Russia without passing through Ukraine, which is why it is the target before each pause. In the same years Gaza went through ceasefires in 2009, 2012, 2014 and 2021 that ended bombing without lifting the closure, a kind of truce that stops one form of force and leaves positions untouched; the French call for Israeli troops to leave Lebanon belongs to that kind. Mary Kaldor's account of wars without clear fronts fits a conflict in which sabotage in Poland runs alongside talks about Ukraine.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "new-and-old-wars"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "FLEETS / ENLARGEMENT / STAGED AGREEMENTS",
+          "text": "The Soviet collapse in 1991 left the Black Sea Fleet in Ukrainian Crimea. The partition treaty of 1997 let Russia keep it at Sevastopol, a lease the Kharkiv accords of 2010 extended to 2042, so the sea was a Russian position inside Ukraine long before 2014 and has always been negotiated apart from the land. NATO's enlargement in 1999 and 2004 put Poland and the Baltic states on the alliance's eastern edge, which is why sabotage on Polish soil, reported by Anadolu this week, touches the alliance while no truce between Moscow and Kyiv covers it. The Oslo Accords of 1993 began the habit of agreements in stages, in which each stage sets the starting line of the next; the separate truces of this war follow that method more than the single armistices of the twentieth century. Israel's withdrawal from southern Lebanon in May 2000 showed how long a disputed line can outlast the ceasefire around it.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "ARMISTICE / LAWS OF WAR / CHOKEPOINTS",
+          "text": "The postwar order turned the ceasefire into a legal object. The Korean armistice of 27 July 1953 ended shooting along a line both sides had fought over through two years of talks, and it remains a truce rather than a peace. The Geneva Conventions of 1949 and Protocol I of 1977 set rules for what may be attacked, including works civilians need to survive, but not for when a truce begins or what it must cover, which leaves room for the last-day strike on a bridge. Suez in 1956 showed that a canal or a sea could be fought over and settled apart from the land, and that outside powers often write the terms; Britain's demand for a Black Sea truce stands in that line. The Pope's hope for Russian ceasefires, in the plural, is the language of an order in which wars end in a sequence of pauses more often than in a treaty.",
+          "trajectoryIds": [
+            "geneva-1949",
+            "protocol-1977",
+            "suez-1956"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261218T012925/sea-fought-as-its-own-front",
+      "builds": "",
+      "articleIds": [
+        "n-fb3752f3c76207",
+        "n-779fdf9852f881",
+        "n-8176639ae05e55",
+        "n-8a86bca4b24287",
+        "n-371605c9aa0604",
+        "n-186e3224856797",
+        "n-f1baa5ec09aa37",
+        "n-8375c9663b814a",
+        "n-43b6f0aea9e912",
+        "n-293a2225031c27"
+      ]
+    },
+    {
+      "id": "washington-checked-at-home",
+      "line": "Abroad, Washington's demands are met with payment or threats. What still stops them is a Senate vote or a lawsuit in a US court.",
+      "kicker": "LEVERAGE / OVERSIGHT / JURISDICTION",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A second Chinese company besides CATL files suit in a US court against the Pentagon or the Commerce Department over a listing.",
+          "by": "2027-01-18",
+          "because": "If American institutions are now the check that works, other foreign firms will take the same route rather than rely on their own government's protests.",
+          "id": "20261221T011536-washington-checked-at-home-1"
+        },
+        {
+          "what": "Seoul agrees to raise its payment for US troops in Korea, with no cut in US forces announced.",
+          "by": "2027-01-18",
+          "because": "The join holds that allies answer Washington's demands by paying, not by refusing.",
+          "id": "20261221T011536-washington-checked-at-home-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the mid-1970s, when Congress answered presidential action abroad with the War Powers Resolution of 1973, the Case-Church amendment cutting off funds for fighting in Indochina, and the Church Committee of 1975. Those checks were laws; today's are single votes on nominees and lawsuits by foreign firms, which stop one decision at a time and leave the policy itself in place.",
+        "paths": [
+          {
+            "name": "Allies pay, institutions block singly",
+            "weight": "favoured",
+            "text": "Over the next three months Seoul agrees a larger contribution for US troops, other allies offer purchases, and Cuba stays under threat without a settlement. The Senate blocks or slows a few more nominees and CATL's case moves slowly through the courts. This is favoured because paying has been the alliance's answer since 1991 and single vetoes are what Congress has used since 2017.",
+            "sign": "Seoul and Washington announce a new figure for Korea's share of the cost of US troops."
+          },
+          {
+            "name": "Action against Cuba's leaders",
+            "weight": "possible",
+            "text": "Washington moves against Cuba's leadership as it did against Maduro, by indictment, blockade or force, in the first half of the year. The headlines describe preparation on both sides. A war powers vote in Congress would then be the test of the checks named here.",
+            "sign": "The US announces an indictment of Raúl Castro, a naval quarantine of Cuba or a strike on Cuban targets."
+          },
+          {
+            "name": "Congress binds the president",
+            "weight": "unlikely",
+            "text": "Congress passes a war powers resolution on Cuba or a law limiting tariffs or troop withdrawals, over a veto. This is unlikely with the present majorities, which have preferred to block nominees rather than policies.",
+            "sign": "Both chambers pass a resolution barring military action against Cuba without congressional approval."
+          }
+        ],
+        "decade": "Over ten years, the people and firms most affected by US decisions will seek redress in American courts and in the Senate more than through their own governments, making those institutions a foreign-policy arena of their own."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "The US Senate has scrapped Trump's choice of ambassador to Colombia and stalled a Saudi nomination, CATL has sued the Pentagon over being labelled a Chinese military company, Havana is reported preparing for a Venezuelan scenario as commentators say Raúl Castro could be detained like Nicolás Maduro, and Trump presses Seoul to pay more for US troops. Abroad, governments facing Washington's demands are left to pay, as Korea is asked to, or to threaten, as Cuba does. The checks that actually stopped a US decision this week were American ones, a vote in the Senate and a suit in a US court, and a Chinese company is now using the second.",
+      "events": [
+        {
+          "label": "Senate blocks Trump's ambassador nominees",
+          "articleIds": [
+            "n-e32a1c9f3a0607"
+          ]
+        },
+        {
+          "label": "CATL sues the Pentagon over its listing",
+          "articleIds": [
+            "n-bf682a84b4d22d"
+          ]
+        },
+        {
+          "label": "Cuba prepares for Maduro's fate",
+          "articleIds": [
+            "n-3463cf57cf4be3",
+            "n-ccf4a2231ba367",
+            "n-2b560379f651aa"
+          ]
+        },
+        {
+          "label": "Seoul pressed to pay more for troops",
+          "articleIds": [
+            "n-0f3b6af36dbcaa",
+            "n-a5a6c8c17523e6"
+          ]
+        },
+        {
+          "label": "ICE moves against Somali refugees",
+          "articleIds": [
+            "n-8ad086303ebc7c"
+          ]
+        },
+        {
+          "label": "Trump's plans for the Middle East",
+          "articleIds": [
+            "n-184ab522bb1362"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-obs-1",
+          "kind": "observation",
+          "label": "Demands made abroad",
+          "fragments": [
+            {
+              "id": "c-obs-1-f1",
+              "label": "Cuba after Venezuela",
+              "text": "Kommersant (Russia) reports Havana being prepared for 'a Venezuelan scenario'. SAPO (Portugal) says Raúl Castro could be detained as Nicolás Maduro was. Unian (Ukraine) reports Cuban authorities promising 'hell on earth' in response to Trump's threats.",
+              "articleIds": [
+                "n-3463cf57cf4be3",
+                "n-ccf4a2231ba367",
+                "n-2b560379f651aa"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-obs-1-f2",
+              "label": "Korea, refugees, the Middle East",
+              "text": "Al Jazeera (Qatar) explains why Trump wants Seoul to pay more for US troops, and Newspim (South Korea) reports the opposition PPP calling the Korea-US summit a 'Mar-a-Lago disaster' that leaves 'security anxiety'. Anadolu (Turkey) reports ICE preparing to arrest Somali refugees facing possible deportation. Al-Youm Al-Sabea (Egypt) carries an analyst saying Trump seeks to restructure the Middle East.",
+              "articleIds": [
+                "n-0f3b6af36dbcaa",
+                "n-a5a6c8c17523e6",
+                "n-8ad086303ebc7c",
+                "n-184ab522bb1362"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-obs-2",
+          "kind": "observation",
+          "label": "Checks from inside",
+          "fragments": [
+            {
+              "id": "c-obs-2-f1",
+              "label": "A Senate vote and a lawsuit",
+              "text": "Al Jazeera reports the Senate scrapping Trump's ambassador pick for Colombia and stalling a Saudi nomination. Liputan6 (Indonesia) reports CATL, the Chinese battery maker, suing the Pentagon over its label as a Chinese military company.",
+              "articleIds": [
+                "n-e32a1c9f3a0607",
+                "n-bf682a84b4d22d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-int-1",
+          "kind": "interpretation",
+          "label": "Where the veto sits",
+          "fragments": [
+            {
+              "id": "c-int-1-f1",
+              "label": "Outside, payment or threat",
+              "text": "Neither Seoul nor Havana is reported refusing in a way that binds Washington. Korea's government negotiates the price of the garrison, and its opposition can only call the summit a disaster; Cuba's answer is a threat to resist. Somali refugees facing ICE have no government speaking for them in these headlines.",
+              "articleIds": [
+                "n-0f3b6af36dbcaa",
+                "n-a5a6c8c17523e6",
+                "n-2b560379f651aa",
+                "n-8ad086303ebc7c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-int-1-f2",
+              "label": "Inside, procedure",
+              "text": "What did stop a US decision this week was a procedure in Washington: a Senate that can refuse an ambassador, and federal courts that can review a Pentagon list. A Chinese company suing the US Defense Department treats American courts as its best appeal, because its own government's protests carry no legal weight there. For anyone affected by a US decision, the place where it can be stopped is now an American institution.",
+              "articleIds": [
+                "n-e32a1c9f3a0607",
+                "n-bf682a84b4d22d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-break-f1",
+              "label": "One actor, unrelated events",
+              "text": "The events share an actor and little else: one is a confirmation vote, one a court case, one a threat against a government, one an immigration operation. The Senate may have dropped the Colombia nominee over his record or party arithmetic, and stalling nominations near the end of a session is routine. CATL's suit tests a list required by the 2021 defence act and may fail, as DJI's did in 2025. Korea's troop costs have been renegotiated every few years since 1991, before Trump. And Cuba is not paying: its threat is a refusal, even if it cannot bind Washington.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "TARIFFS / LISTS / FORCE",
+          "text": "Trump's second term, from January 2025, joined trade and security in one bargain: tariffs on allies and rivals, and garrisons priced against trade deficits. The Pentagon's list of Chinese military companies, required by section 1260H of the 2021 defence act, added CATL in January 2025; the label bars Pentagon contracts and makes other buyers wary, which is why the firm now sues. DJI's suit against its own listing failed in a federal court in 2025, so CATL's case tests whether judges will look behind the list at all. By these headlines Washington has seized Nicolás Maduro, and Havana is preparing for the same treatment; the Senate's refusal of a Colombia ambassador comes in a region where force has displaced diplomacy as the main American instrument. The Korea headlines show the cost-sharing deal signed in 2024 being reopened before it has run its course.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "EXECUTIVE ACTION / COURTS / ENGAGEMENT",
+          "text": "After 2008 much US foreign policy moved from treaties to executive action, because Congress rarely passed them. Barack Obama reopened relations with Cuba in December 2014 and the embassy in Havana in July 2015 by executive steps, and Trump reversed much of that in 2017 the same way, showing that what one president opens by order the next can close. The Iran nuclear agreement of 2015 was never put to the Senate as a treaty and was abandoned in 2018. Courts became the other place to contest Washington: Xiaomi won an injunction against its Pentagon listing in March 2021 and was taken off. In 2019 Trump asked Seoul for about five billion dollars a year for US troops, several times the existing sum, and settled for much less; the question Al Jazeera explains this week is that negotiation reopened. The Senate's power over nominees is one of the few congressional checks presidents have not worked around.",
+          "trajectoryIds": [
+            "jcpoa-2015"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "EMBARGO / BURDEN-SHARING / ONE SUPERPOWER",
+          "text": "The end of the Cold War left the United States without a rival and Cuba without its patron. The Helms-Burton Act of 1996 wrote the embargo into law, so that only Congress can lift it, which made Cuba policy a domestic matter settled in Washington and Florida rather than with Havana; that is why the threats reported this week have no negotiating table attached. South Korea signed its first Special Measures Agreement on the cost of US troops in 1991, and every few years since the two governments have renegotiated the sum, so paying, not withdrawal, became the normal currency of the alliance. The WTO's founding in 1995 gave foreign firms an international forum against US trade measures; its appellate body stopped working in December 2019 when Washington blocked appointments, leaving American courts as the forum that still rules. CATL's suit against the Pentagon is a case brought where the decisions are now made.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "GARRISONS / INTERVENTION / ADVICE AND CONSENT",
+          "text": "The postwar order put American troops in Germany, Japan and Korea, and the 1953 Mutual Defense Treaty with Seoul is the basis of the garrison Trump now wants paid for. The same decades saw Washington treat governments in its own hemisphere as its business: Brazil's generals took power in 1964 with American backing, and from 1970 the Nixon administration worked to bring down Salvador Allende in Chile. Cuba's revolution of 1959 and the failed landing at the Bay of Pigs in 1961 made Havana the exception that survived, which is the history behind its promise of 'hell on earth'. The checks on presidents came later and from inside: the War Powers Resolution of 1973 and the Church Committee's exposure of covert action in 1975. The Senate's advice and consent on ambassadors is older than any of these, and it is what removed the Colombia nominee this week.",
+          "trajectoryIds": [
+            "brazil-1964",
+            "santiago-1970"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-3463cf57cf4be3",
+        "n-ccf4a2231ba367",
+        "n-2b560379f651aa",
+        "n-0f3b6af36dbcaa",
+        "n-a5a6c8c17523e6",
+        "n-8ad086303ebc7c",
+        "n-184ab522bb1362",
+        "n-e32a1c9f3a0607",
+        "n-bf682a84b4d22d"
+      ]
+    },
+    {
+      "id": "disaster-costs-left-to-victims",
+      "line": "The state's part after a deadly fire or blast is rescue and warnings. Recovering the cost is left to the victims, case by case.",
+      "kicker": "LIABILITY / RELIEF / POLLUTION",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "Families of Butler fire victims file civil claims against the restaurant, reported before any owner of the restaurant is charged.",
+          "by": "2027-01-15",
+          "because": "The join holds that the civil claim against the business comes first, with charges against owners later or not at all.",
+          "id": "20261221T011536-disaster-costs-left-to-victims-1"
+        },
+        {
+          "what": "Indian police arrest a mine manager or contractor over the coal mine blast while the owning company's executives are not named.",
+          "by": "2027-01-10",
+          "because": "If blame and cost stop at the site, the first arrests will be of people on the site, not of those who own the mine.",
+          "id": "20261221T011536-disaster-costs-left-to-victims-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Winter Cherry shopping-centre fire in Kemerovo in March 2018, which killed 60; within days managers, a fire inspector and officials were arrested, while families pursued compensation for years. The present differs in that the Moscow headline offers the civil claim first, and in that the week's disasters run across a mine, a waste plant and a market, where the owner is harder to name.",
+        "paths": [
+          {
+            "name": "Claims run for years",
+            "weight": "favoured",
+            "text": "Families in Moscow file claims through the coming year; India announces relief payments and an inquiry, with any charges falling on site managers; the operator of the Changhua plant is fined. Most of the cost stays with the people harmed or with state relief funds. This is favoured because it is how Kemerovo, Rana Plaza and Grenfell went.",
+            "sign": "Butler fire victims are reported filing claims against the restaurant or receiving payments from it."
+          },
+          {
+            "name": "Owners charged quickly",
+            "weight": "possible",
+            "text": "Russian investigators charge the Butler restaurant's owners within weeks and Indian police arrest executives of the mine's operator. Russia moved quickly against managers after Kemerovo, so this is possible. It would weaken the join.",
+            "sign": "Russia's Investigative Committee charges an owner of the Butler restaurant."
+          },
+          {
+            "name": "A standing fund for victims",
+            "weight": "unlikely",
+            "text": "A government creates a fund that pays disaster victims at once and recovers the money from the business later. Nothing in these headlines points that way, and such funds have usually followed years of campaigning.",
+            "sign": "A government announces a statutory fund for victims of industrial fires or explosions."
+          }
+        ],
+        "decade": "Over ten years, as old plants close and contractors run more mines and sites, the harm from industrial disasters will more often outlast anyone who can be made to pay, and states will answer with relief rather than recovery."
+      },
+      "continues": "disaster-deaths-charged-late",
+      "change": "The previous edition followed how slowly charges come after fires in Moscow and Volgograd. Since then Izvestia reports that victims of the Butler restaurant fire may claim compensation from the restaurant itself, a civil route, and new disasters have been reported: a coal mine blast in India that killed 42, a burning waste plant in Taiwan, and market canteens burned in Senegal.",
+      "claim": "Victims of the Butler restaurant fire in Moscow are told they can claim compensation from the restaurant; army divers search an Indian coal mine where a blast killed 42 with little hope of survivors; Taiwan's environmental bureau tells people in three areas near a burning Changhua waste plant not to go out; eight canteens burned in a Senegalese market; and a mine closed thirty years ago still sends mercury into the Adriatic. In each, the public authority's visible part is rescue, identification and warnings, while recovering the cost is left to the people harmed, through claims against a business that may not have the money or may no longer exist. The question after a disaster is moving from who is charged to who pays, and the answer so far is the victims themselves.",
+      "events": [
+        {
+          "label": "Moscow fire victims told to claim from restaurant",
+          "articleIds": [
+            "n-300a0cd364b58c"
+          ]
+        },
+        {
+          "label": "Coal mine blast in India kills 42",
+          "articleIds": [
+            "n-2453ec746fe4ed",
+            "n-166771547e8ff8"
+          ]
+        },
+        {
+          "label": "Changhua waste plant fire keeps residents indoors",
+          "articleIds": [
+            "n-fc8196b8c622d8"
+          ]
+        },
+        {
+          "label": "Market canteens burn in Senegal",
+          "articleIds": [
+            "n-11f93982c76d4d"
+          ]
+        },
+        {
+          "label": "Supermarket fire victim identified in Brazil",
+          "articleIds": [
+            "n-1d1e873b830e55"
+          ]
+        },
+        {
+          "label": "Closed mine still leaks mercury to Adriatic",
+          "articleIds": [
+            "n-b84354ea4fca87"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "d-obs-1",
+          "kind": "observation",
+          "label": "Fires and a mine blast",
+          "fragments": [
+            {
+              "id": "d-obs-1-f1",
+              "label": "Moscow and India",
+              "text": "Izvestia (Russia) reports that victims of the fire at Butler, a Moscow restaurant, will be able to demand compensation from the restaurant. Punch (Nigeria) reports army divers joining the rescue at an Indian coal mine after a blast killed 42, and NRK (Norway) says there is little hope of finding survivors.",
+              "articleIds": [
+                "n-300a0cd364b58c",
+                "n-2453ec746fe4ed",
+                "n-166771547e8ff8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-obs-1-f2",
+              "label": "Taiwan, Senegal, Brazil",
+              "text": "ETtoday (Taiwan) reports the Fangyuan environmental plant in Changhua burning out of control, with the environmental protection bureau telling people in three areas to avoid going out. Le Soleil (Senegal) reports eight canteens ravaged by flames and shopkeepers in shock. Estado de Minas (Brazil) reports a fire victim identified at a supermarket.",
+              "articleIds": [
+                "n-fc8196b8c622d8",
+                "n-11f93982c76d4d",
+                "n-1d1e873b830e55"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-obs-2",
+          "kind": "observation",
+          "label": "Harm after the business closes",
+          "fragments": [
+            {
+              "id": "d-obs-2-f1",
+              "label": "Mercury from a closed mine",
+              "text": "Unian (Ukraine) asks how mercury from a mine closed thirty years ago still reaches the Adriatic Sea. The business that dug the ore is gone and the pollution continues, so there is no one left to bring a claim against.",
+              "articleIds": [
+                "n-b84354ea4fca87"
+              ],
+              "bookIds": [
+                "slow-violence"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-int-1",
+          "kind": "interpretation",
+          "label": "Who carries the cost",
+          "fragments": [
+            {
+              "id": "d-int-1-f1",
+              "label": "Rescue first, then the victim alone",
+              "text": "In each case the state's role reported is immediate: divers at the mine, a warning to stay indoors, a body identified. What comes after, paying for the dead, the lost stock and the poisoned water, is left to those harmed: a claim against the restaurant in Moscow, losses carried by traders in a Senegalese market, a coast downstream of a closed mine.",
+              "articleIds": [
+                "n-300a0cd364b58c",
+                "n-2453ec746fe4ed",
+                "n-fc8196b8c622d8",
+                "n-11f93982c76d4d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-int-1-f2",
+              "label": "From charges to claims",
+              "text": "The previous edition saw charges coming slowly. The Moscow headline shows the other half: the remedy offered to families is a claim against the business, which works only if the business still exists and has money. The Adriatic mercury shows how long harm can outlast the firm that caused it.",
+              "articleIds": [
+                "n-300a0cd364b58c",
+                "n-b84354ea4fca87"
+              ],
+              "bookIds": [
+                "risk-society"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "d-break-f1",
+              "label": "Accidents, not a system",
+              "text": "These events share little beyond fire or a mine. A Moscow restaurant, an Indian colliery and a Senegalese market operate under different laws, owners and insurers, and India routinely pays relief sums to mine victims' families, which these headlines do not mention. A civil claim in Russia may run alongside criminal charges rather than replace them. Most of the headlines say nothing about compensation at all, so the pattern rests on one Russian headline and on an absence in the rest, which may reflect first-day reporting rather than how costs are shared.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "PORTS / COAL / INSURANCE",
+          "text": "The decade began with the explosion at Beirut's port on 4 August 2020, which killed more than 200 people; the judge investigating it was blocked for years by suits from the officials he summoned, and families have had neither verdicts nor full compensation. The energy shock after Russia's invasion in 2022 pushed India to dig more coal, passing a billion tonnes a year by 2025, much of it through contractors working for state and private owners, which multiplies the parties who can each disclaim a blast like the one Punch and NRK report. Insurers raised prices and narrowed cover for fire and industrial risk after the inflation of 2022 and 2023, leaving small traders, such as the canteen keepers in Le Soleil's report, more often uninsured. A claim against the business, which is what Izvestia offers Butler's victims, depends on that business having cover and money, and the decade's prices have made both less likely.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "SUPPLY CHAINS / LIABILITY / FIRE",
+          "text": "After 2008 the factory disaster became a story about who in a chain of firms pays. Rana Plaza in Bangladesh collapsed on 24 April 2013 and killed more than 1,100 garment workers; compensation came through a fund paid into voluntarily by brands, which reached its target of thirty million dollars only in 2015, and the owner's murder trial was still unfinished a decade later. In Russia the Winter Cherry shopping-centre fire in Kemerovo in March 2018 killed 60, many of them children, and led quickly to arrests of managers and inspectors, while families waited years for payment. In London the Grenfell Tower fire of June 2017 killed 72, and the inquiry's final report came in 2024 with charges still to follow. Each case moved the money to civil settlements and voluntary funds while the criminal question took years. The Butler headline, offering victims a claim against the restaurant, follows the same order.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "risk-society"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "PRIVATISATION / CLOSURE / CONTRACTORS",
+          "text": "The end of state socialism in 1989 to 1991 and India's reforms of 1991 moved mines, plants and restaurants from state ownership to private or contracted owners, or closed them. In eastern and southern Europe closure was the usual fate of old mines, and the clean-up of what they left fell to states with little money, which is why mercury from a mine closed thirty years ago, in Unian's headline, still reaches the Adriatic. Rob Nixon calls this kind of harm slow violence: damage that arrives too gradually to be news and outlasts whoever caused it. India's coal stayed largely state-owned but was opened to captive and contracted mining from 1993, and after each accident the question of who employed the men underground returns. Taiwan's waste-processing industry grew with its recycling programmes from the late 1990s, putting large stores of burnable material near towns, as at Changhua this week.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "slow-violence"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "NATIONALISATION / MERCURY / SETTLEMENT",
+          "text": "The postwar welfare state promised that the cost of industrial disaster would be carried in common, through nationalised industries, social insurance and inspectorates. India nationalised coking coal in 1971 and the rest of its coal in 1973, putting mine safety under Coal India and the Directorate General of Mines Safety, the bodies now answering for the blast that killed 42. Japan's Minamata disease, officially recognised in 1956, showed the limit of that promise: a chemical company discharged mercury into the bay for years, and victims waited decades for compensation; the Adriatic headline repeats the pattern on a smaller scale. At Bhopal in December 1984 a gas leak killed thousands, and Union Carbide settled with India's government in 1989 for 470 million dollars, a sum victims' groups have contested ever since. Each case moved the question from rescue to liability, and showed that the second takes far longer than the first.",
+          "trajectoryIds": [],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-300a0cd364b58c",
+        "n-2453ec746fe4ed",
+        "n-166771547e8ff8",
+        "n-fc8196b8c622d8",
+        "n-11f93982c76d4d",
+        "n-1d1e873b830e55",
+        "n-b84354ea4fca87"
+      ]
+    }
+  ]
+}
