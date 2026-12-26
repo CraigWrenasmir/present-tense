@@ -1,0 +1,1427 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-26T02:28:17Z",
+  "newsGeneratedAt": "2026-12-26T02:19:59Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-25T02:33:32Z",
+  "usage": {
+    "input": 75027,
+    "output": 72247,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-876fa8781d5957",
+      "title": "Finland downed suspected Russian cruise missile, Stubb says",
+      "titleEnglish": "Finland downed suspected Russian cruise missile, Stubb says",
+      "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-25T14:47:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "en"
+    },
+    {
+      "id": "n-583c84a087b2f6",
+      "title": "Finlandia zestrzeliła obiekt z Rosji. \"To najpewniej rosyjski Ch-101\"",
+      "titleEnglish": "Finland shot down object from Russia. \"Most likely a Russian Kh-101\"",
+      "url": "https://wiadomosci.onet.pl/swiat/finlandia-stubb-zestrzelony-obiekt-to-najpewniej-rosyjski-pocisk/k7lfb51",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-25T14:47:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-a830b6abda7087",
+      "title": "Finlandia confirmó que el objeto derribado en su espacio aéreo era un misil ruso",
+      "titleEnglish": "Finland confirmed that the object shot down in its airspace was a Russian missile",
+      "url": "https://www.ellitoral.com/internacionales/finlandia-kh-101-rusia-misildecrucero-alexanderstubb-pyhajarvi-petteriorpo-helsinki-otan-espacioaereo_0_F5ohkjUDzT.html",
+      "publisher": "El Litoral",
+      "publisherDomain": "ellitoral.com",
+      "publishedAt": "2026-12-25T15:47:37Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-2aaa6744a6ea72",
+      "title": "芬蘭據信二戰以來首度在境內對敵對目標開火！總統指越境飛行物極可能是攜帶炸藥的俄羅斯Kh-101巡弋飛彈 | 國際中心 | 新聞",
+      "titleEnglish": "Finland Reportedly Opens Fire on Hostile Targets Within Its Territory for First Time Since WWII; President Says Cross-Border Flying Object Most Likely a Russian Kh-101 Cruise Missile Carrying Explosives | International Center | News",
+      "url": "https://www.storm.mg/article/11194544",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-25T13:25:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-e0eb2b9266da44",
+      "title": "芬兰称俄\"巡航导弹\"或无意进入其领空",
+      "titleEnglish": "Finland says Russian \"cruise missile\" may have entered its airspace unintentionally",
+      "url": "https://www.nbd.com.cn/articles/2026-12-25/4687898.html",
+      "publisher": "nbd.com.cn",
+      "publisherDomain": "nbd.com.cn",
+      "publishedAt": "2026-12-25T14:47:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-04961fd305d819",
+      "title": "ロシア軍機が領空侵犯か フィンランド、飛行体撃墜も",
+      "titleEnglish": "Russian military aircraft possibly violated airspace; Finland shoots down flying object",
+      "url": "https://www.47news.jp/15437312.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-12-26T01:17:00Z",
+      "seenAt": "2026-12-26T01:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-2041d6d705fb6d",
+      "title": "Polska solidarna z Finlandią. MSZ ostrzega przed rosyjskim zagrożeniem",
+      "titleEnglish": "Poland stands in solidarity with Finland. Foreign ministry warns of Russian threat",
+      "url": "https://wiadomosci.onet.pl/swiat/polska-solidarna-z-finlandia-msz-ostrzega-przed-rosyjskim-zagrozeniem/lbc64wq",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-25T14:47:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-b84dd9700b7096",
+      "title": "قرارٌ جديدٌ من بوتين بشأن الجيش الروسي.. استدعاء 286 ألف شابٍ",
+      "titleEnglish": "New decision by Putin on the Russian army.. 286 thousand young men called up",
+      "url": "https://www.okaz.com.sa/politics/na/2282575",
+      "publisher": "عكاظ",
+      "publisherDomain": "okaz.com.sa",
+      "publishedAt": "2026-12-25T15:58:06Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Saudi Arabia",
+      "sourceCountryCode": "SA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 24,
+      "sourceLon": 45,
+      "language": "ar"
+    },
+    {
+      "id": "n-99c705ce2a2418",
+      "title": "Rosja zwiększa liczbę poborowych. Władimir Putin podpisał ważny dokument",
+      "titleEnglish": "Russia increases number of conscripts. Vladimir Putin signed an important document",
+      "url": "https://wiadomosci.onet.pl/swiat/wladimir-putin-zwieksza-ilosc-rekrutow-do-wojska-podpisal-wazny-dokument/8gf9vgk",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-25T14:47:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-4e5feeab82c34b",
+      "title": "Rosyjscy oligarchowie szykują się na dalszą wojnę. Przewidują dwa lata",
+      "titleEnglish": "Russian oligarchs prepare for further war. They foresee two years",
+      "url": "https://wiadomosci.onet.pl/swiat/putin-rozmawial-z-oligarchami-jest-przekonany-ze-zwyciezy-w-ukrainie/gjz9l8v",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-25T14:47:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-8afc13356ecbc0",
+      "title": "Quan chức Nga nêu điều kiện để khôi phục đối thoại chiến lược với Mỹ",
+      "titleEnglish": "Russian Official Sets Conditions for Restoring Strategic Dialogue with the United States",
+      "url": "https://dantri.com.vn/the-gioi/quan-chuc-nga-neu-dieu-kien-de-khoi-phuc-doi-thoai-chien-luoc-voi-my-20261225171806780.htm",
+      "publisher": "Báo điện tử Dân trí",
+      "publisherDomain": "dantri.com.vn",
+      "publishedAt": "2026-12-25T11:17:00Z",
+      "seenAt": "2026-12-25T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-e35d03bd0a8e43",
+      "title": "Guerre en Ukraine : quelles sont les violations de la trêve de Noël dénoncées par Moscou et Kiev ?",
+      "titleEnglish": "War in Ukraine: What Are the Christmas Truce Violations Denounced by Moscow and Kyiv?",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-quelles-sont-les-violations-de-la-treve-de-noel-denoncees-par-moscou-et-kiev_8344262.html",
+      "publisher": "franceinfo",
+      "publisherDomain": "franceinfo.fr",
+      "publishedAt": "2026-12-25T14:04:49Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-9d5f1944f375fd",
+      "title": "Еще одна страна Европы начала требовать от российских мужчин новый документ для шенгена",
+      "titleEnglish": "Another European country begins requiring new document from Russian men for Schengen",
+      "url": "https://lenta.ru/news/2026/12/25/esche-odna-strana-evropy-nachala-trebovat-ot-rossiyskih-muzhchin-novyy-dokument-dlya-shengena/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-25T14:47:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-6573191f169fab",
+      "title": "视频丨美军售欧洲买单，欧内部对军援乌克兰存分歧",
+      "titleEnglish": "Video: US arms sales to Europe paid for by Europe, while EU members disagree on military aid to Ukraine",
+      "url": "https://news.bjd.com.cn/2026/12/26/12081895.shtml",
+      "publisher": "京报网",
+      "publisherDomain": "news.bjd.com.cn",
+      "publishedAt": "2026-12-25T16:01:50Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-6cce2cadc7a8ed",
+      "title": "Carlos III pede que não se deixe a IA ofuscar \"a luz da humanidade\"",
+      "titleEnglish": "Charles III urges that AI not overshadow \"the light of humanity\"",
+      "url": "https://sapo.pt/artigo/carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-a-luz-da-humanidade-6b2e9a40a27590ca0ed59e0d",
+      "publisher": "SAPO",
+      "publisherDomain": "sapo.pt",
+      "publishedAt": "2026-12-25T16:10:19Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-72aa2b3f81d769",
+      "title": "Charles waarschuwt voor ingrijpende technologische ontwikkelingen",
+      "titleEnglish": "Charles warns of far-reaching technological developments",
+      "url": "https://nieuws.nl/koningshuis/charles-waarschuwt-voor-ingrijpende-technologische-ontwikkelingen",
+      "publisher": "Nieuws.nl",
+      "publisherDomain": "nieuws.nl",
+      "publishedAt": "2026-12-25T16:00:14Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-f817ab8c827e69",
+      "title": "Kardinal Suharyo: Efisiensi AI Jangan Abaikan Nasib Pekerja",
+      "titleEnglish": "Cardinal Suharyo: AI Efficiency Must Not Ignore the Fate of Workers",
+      "url": "https://www.liputan6.com/news/read/8360154/kardinal-suharyo-efisiensi-ai-jangan-abaikan-nasib-pekerja",
+      "publisher": "liputan6.com",
+      "publisherDomain": "liputan6.com",
+      "publishedAt": "2026-12-25T14:30:34Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-a85d136d53d9af",
+      "title": "[사설] ‘AI 노동 녹서’ 새로운 사회계약의 나침반 돼야",
+      "titleEnglish": "[Editorial] 'AI Labour Green Paper' should be a compass for a new social contract",
+      "url": "https://www.hani.co.kr/arti/opinion/editorial/1293586.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-24T09:36:00Z",
+      "seenAt": "2026-12-26T01:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-0b6d3cf3acfb3e",
+      "title": "Iran threatens US AI centres, oil supplies if war resumes",
+      "titleEnglish": "Iran threatens US AI centres, oil supplies if war resumes",
+      "url": "https://www.samaa.tv/2087362880-iran-threatens-us-ai-centres-oil-supplies-if-war-resumes",
+      "publisher": "SAMAA TV",
+      "publisherDomain": "samaa.tv",
+      "publishedAt": "2026-12-25T13:44:00Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-6c3fe22cd8f249",
+      "title": "관세청 세관신고 웹, 'AI 해킹에 뚫렸다...86만명 개인정보 유출 추정",
+      "titleEnglish": "Korea Customs Service customs declaration web, 'Hacked by AI...personal data of an estimated 860,000 people leaked",
+      "url": "https://www.fnnews.com/news/202612251523402847",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-25T06:32:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-b96575f0b28a00",
+      "title": "네이버클라우드 공공기관용 서비스 해킹…관리자 개인정보 유출",
+      "titleEnglish": "Naver Cloud Service for Public Institutions Hacked; Administrator Personal Information Leaked",
+      "url": "https://www.fnnews.com/news/202612251956285271",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-25T11:06:58Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-381c1aa97040e9",
+      "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+      "titleEnglish": "Companies change after successive hacks…cyber insurance premiums surpassed last year's annual total",
+      "url": "https://www.fnnews.com/news/202612250806273544",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-24T23:06:28Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-1f4c5773d2aada",
+      "title": "एआई की प्रगति से डिजिटल बैंकिंग के लिए बढ़ रहे साइबर सुरक्षा के खतरे",
+      "titleEnglish": "Advances in AI are increasing cybersecurity threats to digital banking",
+      "url": "https://www.dw.com/hi/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80296056",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-25T17:17:00Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "hi"
+    },
+    {
+      "id": "n-7b7d2849789bfe",
+      "title": "AI紅利肥了補充保費…健保財源報告：去年收784億元 逾1/5來自股利 | 聯合新聞網",
+      "titleEnglish": "AI Dividends Boost Supplementary Premiums… Health Insurance Funding Report: Last Year Collected NT$78.4 Billion, Over One-Fifth from Dividends | United Daily News",
+      "url": "https://udn.com/news/story/7266/9962761",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-25T14:26:33Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-ec33e05f5b81c0",
+      "title": "李대통령 연일 '모두아이' 강조…\"목숨줄 타국 민간업체 의존할 수 없어\"",
+      "titleEnglish": "President Lee repeatedly stresses 'Modu-ah'; \"We cannot rely on foreign private companies for our lifeline\"",
+      "url": "https://www.fnnews.com/news/202612260947270543",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-26T00:51:11Z",
+      "seenAt": "2026-12-26T01:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-ecbbcaae577c2b",
+      "title": "Sarvam AI’s FY26 loss widens to ₹366 crore despite six-fold jump in income",
+      "titleEnglish": "Sarvam AI’s FY26 loss widens to ₹366 crore despite six-fold jump in income",
+      "url": "https://www.thehindu.com/business/Industry/sarvam-ais-fy26-loss-widens-to-366-crore-despite-six-fold-jump-in-income/article71856126.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-25T14:29:27Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-881571786001ab",
+      "title": "圖解》川普將簽晶片管制法！北京轟「5個嚴重」揚言反制，中國晶片國產化是危機還是轉機？大事記一次看 | 楊騰凱 | 新聞",
+      "titleEnglish": "Graphic: Trump to Sign Chip Control Law; Beijing Blasts \"Five Serious\" Issues and Threatens Countermeasures; Is China's Chip Localisation a Crisis or an Opportunity? Read the Timeline at a Glance | Yang Teng-kai | News",
+      "url": "https://www.storm.mg/article/11194540",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-25T12:58:00Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-a529d73c11acab",
+      "title": "Momen 'Santa Claus' Muncul di Pohon Natal Raksasa Depan Istana Merdeka",
+      "titleEnglish": "'Santa Claus' moment appears at giant Christmas tree in front of Merdeka Palace",
+      "url": "https://www.viva.co.id/berita/nasional/1953123-momen-santa-claus-muncul-di-pohon-natal-raksasa-depan-istana-merdeka",
+      "publisher": "viva.co.id",
+      "publisherDomain": "viva.co.id",
+      "publishedAt": "2026-12-25T17:00:00Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-f088f5f2d0fda0",
+      "title": "Semarak Natal di Seberang Istana Merdeka | Republika",
+      "titleEnglish": "Christmas festivities across from Merdeka Palace | Republika",
+      "url": "https://visual.republika.co.id/berita/tqm16j375/semarak-natal-di-seberang-istana-merdeka",
+      "publisher": "Republika Online",
+      "publisherDomain": "visual.republika.co.id",
+      "publishedAt": "2026-12-25T16:55:00Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-5d281c96a6a57b",
+      "title": "Saat Misa Natal dan Sholat Jumat Berjalan Berdampingan di Jantung Ibu Kota | Republika",
+      "titleEnglish": "When Christmas Mass and Friday Prayers Take Place Side by Side in the Heart of the Capital | Republika",
+      "url": "https://visual.republika.co.id/berita/tqluii375/saat-misa-natal-dan-sholat-jumat-berjalan-berdampingan-di-jantung-ibu-kota",
+      "publisher": "Republika Online",
+      "publisherDomain": "visual.republika.co.id",
+      "publishedAt": "2026-12-25T14:20:42Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-0cefb483efc02d",
+      "title": "PM recalls Jinnah's vision of religious tolerance at Christmas ceremony",
+      "titleEnglish": "PM recalls Jinnah's vision of religious tolerance at Christmas ceremony",
+      "url": "https://www.samaa.tv/2087362881-pm-recalls-jinnah-s-vision-of-religious-tolerance-at-christmas-ceremony-pakistan-news",
+      "publisher": "SAMAA TV",
+      "publisherDomain": "samaa.tv",
+      "publishedAt": "2026-12-25T13:51:15Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-edbfbb26fd88e9",
+      "title": "Rana Mannan celebrates Christmas, Quaid-e-Azam Day with prisoners",
+      "titleEnglish": "Rana Mannan celebrates Christmas, Quaid-e-Azam Day with prisoners",
+      "url": "https://www.samaa.tv/2087362883-rana-mannan-celebrates-christmas-quaid-e-azam-day-with-prisoners",
+      "publisher": "SAMAA TV",
+      "publisherDomain": "samaa.tv",
+      "publishedAt": "2026-12-25T14:20:29Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Pakistan",
+      "sourceCountryCode": "PK",
+      "sourceRegion": "Asia",
+      "sourceLat": 30,
+      "sourceLon": 69,
+      "language": "en"
+    },
+    {
+      "id": "n-92b48030fad768",
+      "title": "Christmas: Wike Urges Abuja Residents To Embrace Peace, Unity",
+      "titleEnglish": "Christmas: Wike Urges Abuja Residents To Embrace Peace, Unity",
+      "url": "https://leadership.ng/christmas-wike-urges-abuja-residents-to-embrace-peace-unity/",
+      "publisher": "Leadership Newspapers",
+      "publisherDomain": "leadership.ng",
+      "publishedAt": "2026-12-25T10:47:08Z",
+      "seenAt": "2026-12-25T11:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-fa06490547ba0b",
+      "title": "बिहार: उर्दू स्कूलों की छुट्टी पर सियासी खींचतान",
+      "titleEnglish": "Bihar: political tug-of-war over holidays for Urdu schools",
+      "url": "https://www.dw.com/hi/bihar-to-replace-friday-weekly-holiday-with-sunday-in-state-govt-urdu-schools/a-80296069",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-25T17:17:00Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "hi"
+    },
+    {
+      "id": "n-5bf7f4fd60c160",
+      "title": "Odisha Law Commission recommends introduction of UCC",
+      "titleEnglish": "Odisha Law Commission recommends introduction of UCC",
+      "url": "https://www.thehindu.com/news/national/odisha/odisha-law-commission-recommends-introduction-of-ucc/article71856659.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-25T14:25:54Z",
+      "seenAt": "2026-12-25T14:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    }
+  ],
+  "settled": [],
+  "readings": [
+    {
+      "id": "truce-read-as-a-pause",
+      "line": "Russia drafts more men during the truce, so its neighbours treat the ceasefire as a pause and arm as if fighting will resume.",
+      "kicker": "ARMISTICE / CONSCRIPTION / FRONTIER STATES",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "A second country bordering Russia or Belarus reports a Russian missile or drone entering its airspace while the truce is in force.",
+          "by": "2027-01-16",
+          "because": "If Russia is still launching long-range missiles while the truce holds at the front, strays will not stop at Finland.",
+          "id": "20261226T021959-truce-read-as-a-pause-1"
+        },
+        {
+          "what": "A further EU or Schengen state requires proof of military status from Russian men seeking visas, or suspends visas for them.",
+          "by": "2027-01-23",
+          "because": "If neighbours read the call-up as preparation for renewed war, the consular rule will spread rather than stay with one or two states.",
+          "id": "20261226T021959-truce-read-as-a-pause-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Minsk II ceasefire of February 2015 in eastern Ukraine. Shelling fell but never stopped, Russia kept its forces in place, and Poland and the Baltic states answered by securing NATO battalions on their own soil at the Warsaw summit of July 2016; the ceasefire lasted in name until February 2022. The difference now is that Finland is inside NATO and is itself firing on Russian missiles, so the neighbours carry the risk directly instead of asking allies to.",
+        "paths": [
+          {
+            "name": "A loose truce, steady rearming",
+            "weight": "favoured",
+            "text": "The truce holds in name through the winter amid mutual accusations, while Russia trains the men of the new call-up and Finland, Poland and the Baltic states extend air defence and border controls into 2027. Neither side gains enough from a formal breakdown before spring, and neither has met the other's conditions. The Russian two-year forecast reported by Onet points to a long pause, not an end.",
+            "sign": "A Nordic or Baltic government announces new air-defence spending or border measures and cites the Finnish missile."
+          },
+          {
+            "name": "Fighting resumes in spring",
+            "weight": "possible",
+            "text": "The truce collapses by March or April, once the call-up's men are trained and the ground dries, with large missile strikes on Ukrainian cities and energy sites. More strays reach neighbouring states and NATO is asked to respond.",
+            "sign": "Ukraine reports the largest missile attack since the truce began and declares the ceasefire over."
+          },
+          {
+            "name": "The truce becomes a settlement",
+            "weight": "unlikely",
+            "text": "Talks turn the pause into a written settlement, with US-Russian strategic dialogue restored and the call-up quietly scaled back. Unlikely, because Russia's stated conditions, its conscription and its business forecasts all point the other way.",
+            "sign": "Washington and Moscow announce a date for restored strategic stability talks."
+          }
+        ],
+        "decade": "Over the next ten years Russia's neighbours are likely to keep air defence, conscription and visa controls at wartime levels whatever happens at the front, as Finland kept its shelters and reserves for decades after 1944."
+      },
+      "continues": "",
+      "change": "Since 24 December the Christmas truce has begun and both Moscow and Kyiv have reported violations of it. A Russian Kh-101 cruise missile crossed into Finland and was shot down, Putin signed a call-up of 286,000 men, and Russian business owners were reported planning for two more years of war. The earlier narrative said the neighbours were left preparing; today Russia's own plans show what they are preparing for.",
+      "claim": "A Russian cruise missile crossed into Finland on Christmas Day and was shot down, while Vladimir Putin signed a call-up of 286,000 conscripts, Russian business owners were reported planning for two more years of war, and both sides accused each other of breaking the Christmas truce. In the same days another Schengen state began asking Russian men for a new document, Poland's foreign ministry warned of the Russian threat, and Europe was reported paying for American arms while divided over aid to Ukraine. Read together, these show the truce being treated on all sides as a pause: Russia is enlarging its army during it, and the states on its border are acting on the assumption that the fighting will return and may reach them.",
+      "events": [
+        {
+          "label": "Finland shoots down a Russian cruise missile",
+          "articleIds": [
+            "n-876fa8781d5957",
+            "n-583c84a087b2f6",
+            "n-a830b6abda7087",
+            "n-2aaa6744a6ea72",
+            "n-e0eb2b9266da44",
+            "n-04961fd305d819",
+            "n-2041d6d705fb6d"
+          ]
+        },
+        {
+          "label": "Russia calls up 286,000 conscripts",
+          "articleIds": [
+            "n-b84dd9700b7096",
+            "n-99c705ce2a2418"
+          ]
+        },
+        {
+          "label": "Moscow plans for a longer war",
+          "articleIds": [
+            "n-4e5feeab82c34b",
+            "n-8afc13356ecbc0"
+          ]
+        },
+        {
+          "label": "Both sides report Christmas truce violations",
+          "articleIds": [
+            "n-e35d03bd0a8e43"
+          ]
+        },
+        {
+          "label": "New Schengen document for Russian men",
+          "articleIds": [
+            "n-9d5f1944f375fd"
+          ]
+        },
+        {
+          "label": "Europe pays for US arms, splits on aid",
+          "articleIds": [
+            "n-6573191f169fab"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "truce-read-as-a-pause-r1",
+          "kind": "observation",
+          "label": "The missile over Finland",
+          "fragments": [
+            {
+              "id": "truce-read-as-a-pause-r1-f1",
+              "label": "A shot fired at home",
+              "text": "DW, Poland's Onet and Argentina's El Litoral report that Finland shot down an object from Russia on Christmas Day, which President Stubb said was most likely a Kh-101 cruise missile. Taiwan's storm.mg says it was the first time Finland had fired on a hostile target inside its territory since the Second World War, and that the missile was believed to carry explosives. China's nbd.com.cn gives the Finnish view that it may have entered unintentionally, and Japan's 47NEWS first carried it as a possible airspace violation by a military aircraft.",
+              "articleIds": [
+                "n-876fa8781d5957",
+                "n-583c84a087b2f6",
+                "n-a830b6abda7087",
+                "n-2aaa6744a6ea72",
+                "n-e0eb2b9266da44",
+                "n-04961fd305d819"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "truce-read-as-a-pause-r1-f2",
+              "label": "Poland's reply",
+              "text": "Onet reports that Poland declared its solidarity with Finland and that its foreign ministry warned of a Russian threat. No headline in the collection carries a Russian explanation of the missile.",
+              "articleIds": [
+                "n-2041d6d705fb6d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "truce-read-as-a-pause-r2",
+          "kind": "observation",
+          "label": "Russia and Europe during the truce",
+          "fragments": [
+            {
+              "id": "truce-read-as-a-pause-r2-f1",
+              "label": "A larger call-up",
+              "text": "Saudi Arabia's Okaz and Onet report that Putin signed a decree calling up 286,000 young men, which Onet describes as an increase in the number of conscripts. Onet separately reports that Russian oligarchs are preparing for further war and foresee two more years of it, and Vietnam's Dân trí reports a Russian official setting conditions for restoring strategic dialogue with the United States.",
+              "articleIds": [
+                "n-b84dd9700b7096",
+                "n-99c705ce2a2418",
+                "n-4e5feeab82c34b",
+                "n-8afc13356ecbc0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "truce-read-as-a-pause-r2-f2",
+              "label": "Breaches, borders and arms",
+              "text": "France's franceinfo sets out the violations of the Christmas truce denounced by both Moscow and Kyiv. Russia's Lenta reports that another European country now requires a new document from Russian men applying for Schengen visas. Beijing's 京报网 reports that Europe pays for the American arms it buys while EU members disagree over military aid to Ukraine.",
+              "articleIds": [
+                "n-e35d03bd0a8e43",
+                "n-9d5f1944f375fd",
+                "n-6573191f169fab"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "truce-read-as-a-pause-r3",
+          "kind": "interpretation",
+          "label": "What the truce is used for",
+          "fragments": [
+            {
+              "id": "truce-read-as-a-pause-r3-f1",
+              "label": "A pause on both sides",
+              "text": "The join is a shared assumption. The call-up and the business forecast are Russia planning for a war that continues past the truce, and the Finnish shoot-down shows cruise missiles still being launched during it. The neighbours' measures, a visa document aimed at men of call-up age, a Polish warning and European arms purchases, rest on the same assumption from the other side. Nobody in these headlines acts as if the ceasefire were the start of peace.",
+              "articleIds": [
+                "n-b84dd9700b7096",
+                "n-4e5feeab82c34b",
+                "n-2aaa6744a6ea72",
+                "n-9d5f1944f375fd",
+                "n-2041d6d705fb6d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "truce-read-as-a-pause-r3-f2",
+              "label": "Where the risk lands",
+              "text": "A truce between two armies does nothing about a missile that leaves the front. Finland now carries some of the risk of a war it is not fighting, and so does any state near the routes Russian missiles fly. The Schengen document turns Russia's call-up into work for European consulates.",
+              "articleIds": [
+                "n-876fa8781d5957",
+                "n-9d5f1944f375fd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "truce-read-as-a-pause-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "truce-read-as-a-pause-r4-f1",
+              "label": "Routine and accident",
+              "text": "Russia signs conscription decrees on a fixed calendar, and conscripts are by law not meant to fight abroad, so the call-up may say little about the truce. Finland itself, by nbd.com.cn's report, allows that the missile entered by mistake, and one stray is not a policy. What the events do not share is intent: one is a decree on a calendar, one a possible navigation error, one a consular rule, one a business forecast, and the European arms dispute is older than the truce.",
+              "articleIds": [
+                "n-e0eb2b9266da44",
+                "n-99c705ce2a2418"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "truce-read-as-a-pause-r4-f2",
+              "label": "A thin news day",
+              "text": "Half the evidence is foreign coverage of one Finnish incident on Christmas Day, when little else was happening. A quiet front in the first days of a truce would not be reported at all, so the sample leans towards breaches.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "WAR / MOBILISATION / ALLIANCE",
+          "text": "The full invasion of Ukraine in February 2022 set the terms these headlines live inside. Russia's partial mobilisation of September 2022 sent hundreds of thousands of men abroad within weeks, many through Finland and Georgia, and that month the EU fully suspended its visa facilitation agreement with Russia; the Schengen document Lenta reports today belongs to that line of decisions. Finland applied to join NATO in May 2022 and joined on 4 April 2023, ending decades of non-alignment, and closed its land border with Russia at the end of 2023. Missiles crossing borders have been part of the war since November 2022, when a stray Ukrainian air-defence missile killed two people at Przewodów in Poland. What the Christmas shoot-down adds, by these headlines, is a frontier state firing on its own territory rather than waiting for an ally. Long-range strikes far from any front, which Ukraine also used against Russian airfields in 2025, made every neighbour a possible landing place.",
+          "trajectoryIds": [
+            "spiderweb-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "ARMIES / BORDERS / CEASEFIRES",
+          "text": "In August 2008 Russia fought a five-day war with Georgia and then began reforming its army into permanent-readiness units in which conscripts and contract soldiers served side by side. In 2014 it took Crimea and backed the war in Donbas, which produced the Minsk agreements of September 2014 and February 2015: ceasefires that reduced shelling and became the frame within which both sides rebuilt. The lesson Russia's western neighbours drew was that a ceasefire with Moscow is a period in which forces are restored. They asked NATO for troops on their soil, granted at Warsaw in 2016; Lithuania restored conscription in 2015 and Sweden decided to do so in 2017. Onet's report that Russian owners foresee two more years of war, and the call-up of 286,000, are read in Warsaw and Helsinki against that memory. The trajectory is contested: Minsk also kept large-scale war away for seven years, which some in Europe still count as a success.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "SOVEREIGNTY / ENLARGEMENT / MOBILITY",
+          "text": "The Soviet collapse gave Finland room it had not had since 1944. In 1992 it replaced the 1948 treaty with Moscow, and in 1995 it joined the European Union. Poland joined NATO in 1999 and the Baltic states in 2004, and all of them entered the Schengen area in December 2007, so Russia's western border became the outer edge of both. Free movement inside Schengen made visa rules for Russians a shared European matter, which is why one country's new requirement for Russian men, reported by Lenta, concerns the whole area. Russia kept conscription through the 1990s, with recurring scandals over abuse of recruits and evasion of the draft, and the call-up decree became a fixed part of national life. The period's promise was that borders in Europe would matter less each decade. Finland's shoot-down on Christmas Day is a frontier defended in the old sense, by a state that spent thirty years making the line easier to cross.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "NEUTRALITY / CIVIL DEFENCE / LAWS OF WAR",
+          "text": "Finland came out of 1944 independent but having ceded territory and paid reparations to the Soviet Union, and its 1948 treaty bound it to resist any attack on Moscow through Finnish territory. It answered with what it later called comprehensive security: universal male conscription, a large reserve and shelters for most of its population, kept up through decades in which it could not join a Western alliance. That system is what fired on the Kh-101. Poland, inside the Soviet bloc until 1989, carries a different memory of Russian armies on its soil, on which its foreign ministry's warning draws. Across the whole period the UN Charter and the Geneva Conventions of 1949 set the rules for when a state may use force and against what, which is why a missile crossing a border during a truce is a legal event as well as a military one, and why Helsinki took care to say it may have been unintended.",
+          "trajectoryIds": [
+            "geneva-1949"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "20261224T023622/truce-leaves-neighbours-exposed",
+      "builds": "",
+      "articleIds": [
+        "n-876fa8781d5957",
+        "n-583c84a087b2f6",
+        "n-a830b6abda7087",
+        "n-2aaa6744a6ea72",
+        "n-e0eb2b9266da44",
+        "n-04961fd305d819",
+        "n-2041d6d705fb6d",
+        "n-b84dd9700b7096",
+        "n-99c705ce2a2418",
+        "n-4e5feeab82c34b",
+        "n-8afc13356ecbc0",
+        "n-e35d03bd0a8e43",
+        "n-9d5f1944f375fd",
+        "n-6573191f169fab"
+      ]
+    },
+    {
+      "id": "computing-handled-as-infrastructure",
+      "line": "Churches and kings speak of AI as a matter of work and conscience, while states treat it as infrastructure to tax and defend.",
+      "kicker": "RELIGION / COMPUTING / SOVEREIGNTY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A government outside the US and China lists data centres or AI computing as critical infrastructure in a law, defence or civil-protection plan.",
+          "by": "2027-01-23",
+          "because": "If states now handle computing as they did oil and grids, legal protection follows the threats and hacks together, not any one of them alone.",
+          "id": "20261226T021959-computing-handled-as-infrastructure-1"
+        },
+        {
+          "what": "Korea's government announces a domestic or state-run AI or cloud service for public bodies after the customs and Naver hacks.",
+          "by": "2027-01-20",
+          "because": "The join reads Lee's lifeline remark beside the hacks; if it holds, the answer to the breaches is ownership at home, not only penalties.",
+          "id": "20261226T021959-computing-handled-as-infrastructure-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is oil between 1912 and 1914, when Britain's navy moved from coal to oil and the government bought a controlling stake in the Anglo-Persian Oil Company in 1914 to secure supply; within a generation oil was taxed, stockpiled and fought over. The church's part then had its own precedent in Leo XIII's Rerum Novarum of 1891, which argued for industrial workers decades before most labour law. The difference now is that the machines belong to a few private firms, mostly American, built on chips from Taiwan, so most states can tax or guard computing but cannot easily own it.",
+        "paths": [
+          {
+            "name": "Computing written into security law",
+            "weight": "favoured",
+            "text": "Through 2027 more governments add data centres and AI services to critical-infrastructure and civil-defence rules, fund domestic AI firms and move public bodies to home clouds, as Korea's president signals. Threats and hacks give finance and defence ministries reasons that labour ministries lack. Rules on AI and work stay at the stage of green papers and consultations.",
+            "sign": "A European or Asian government adds data centres to its critical infrastructure list and names AI as the reason."
+          },
+          {
+            "name": "Labour rules catch up",
+            "weight": "possible",
+            "text": "Within the year a government turns a document like Korea's AI Labour Green Paper into binding rules on notice, retraining or redundancy when AI replaces work, pushed by unions and church voices. That would join the two halves of the story.",
+            "sign": "Korea's labour ministry tables a bill based on the AI Labour Green Paper."
+          },
+          {
+            "name": "Left to private firms",
+            "weight": "unlikely",
+            "text": "Governments treat the hacks as company matters, leave computing to markets and drop domestic AI plans as costs rise, as Sarvam's losses might suggest. Unlikely, because the threats in these headlines fall on states as well as firms.",
+            "sign": "A government scraps or cuts a national AI computing fund, citing cost."
+          }
+        ],
+        "decade": "Over the next ten years computing is likely to be counted, taxed and defended by states as oil and power grids were in the last century, while what it does to work is settled more slowly, by courts, unions and labour laws that trail by years."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "King Charles III and Cardinal Suharyo of Jakarta used Christmas to speak of AI and the place of people and workers, while Iran named US AI centres alongside oil as targets if war resumes, Korea's customs website and a public-sector cloud were hacked, Korea's president said the country cannot rely on foreign private firms for its lifeline, Taiwan's health insurance drew more than a fifth of its supplementary premiums from dividends swollen by AI, and Washington prepared a chip control law that Beijing threatened to answer. The questions the clergy raised, about jobs and what is human, are being put by people with no power over AI. The governments that do have power are handling computing as they once handled oil and the grid: something to tax, to guard, to own at home and to deny to rivals.",
+      "events": [
+        {
+          "label": "Christmas addresses and an editorial on AI work",
+          "articleIds": [
+            "n-6cce2cadc7a8ed",
+            "n-72aa2b3f81d769",
+            "n-f817ab8c827e69",
+            "n-a85d136d53d9af"
+          ]
+        },
+        {
+          "label": "Iran names US AI centres as targets",
+          "articleIds": [
+            "n-0b6d3cf3acfb3e"
+          ]
+        },
+        {
+          "label": "Korean public systems hacked, insurance rising",
+          "articleIds": [
+            "n-6c3fe22cd8f249",
+            "n-b96575f0b28a00",
+            "n-381c1aa97040e9",
+            "n-1f4c5773d2aada"
+          ]
+        },
+        {
+          "label": "Home-grown AI as a national need",
+          "articleIds": [
+            "n-ec33e05f5b81c0",
+            "n-ecbbcaae577c2b"
+          ]
+        },
+        {
+          "label": "AI dividends fund Taiwan's health insurance",
+          "articleIds": [
+            "n-7b7d2849789bfe"
+          ]
+        },
+        {
+          "label": "US chip law and Beijing's threat",
+          "articleIds": [
+            "n-881571786001ab"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "computing-handled-as-infrastructure-r1",
+          "kind": "observation",
+          "label": "Christmas words on AI",
+          "fragments": [
+            {
+              "id": "computing-handled-as-infrastructure-r1-f1",
+              "label": "Speeches and homilies",
+              "text": "Portugal's SAPO reports that Charles III urged that AI not overshadow 'the light of humanity', and the Dutch site Nieuws.nl that he warned of far-reaching technological developments. Indonesia's Liputan6 quotes Cardinal Suharyo saying the efficiency of AI must not ignore the fate of workers. In Korea, a Hankyoreh editorial on 24 December asks that an 'AI Labour Green Paper' become the compass for a new social contract.",
+              "articleIds": [
+                "n-6cce2cadc7a8ed",
+                "n-72aa2b3f81d769",
+                "n-f817ab8c827e69",
+                "n-a85d136d53d9af"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "computing-handled-as-infrastructure-r2",
+          "kind": "observation",
+          "label": "Target, revenue and dependency",
+          "fragments": [
+            {
+              "id": "computing-handled-as-infrastructure-r2-f1",
+              "label": "Threats and breaches",
+              "text": "Pakistan's SAMAA reports that Iran threatened US AI centres and oil supplies if war resumes, naming the two together. Korea's Financial News reports that the customs declaration website was hacked with AI, leaking data on an estimated 860,000 people, that a Naver cloud service for public institutions was hacked, and that cyber insurance premiums this year have already passed last year's total. DW's Hindi service reports that advances in AI are raising threats to digital banking.",
+              "articleIds": [
+                "n-0b6d3cf3acfb3e",
+                "n-6c3fe22cd8f249",
+                "n-b96575f0b28a00",
+                "n-381c1aa97040e9",
+                "n-1f4c5773d2aada"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "computing-handled-as-infrastructure-r2-f2",
+              "label": "Revenue and dependence",
+              "text": "United Daily News reports that Taiwan's health insurance collected NT$78.4 billion in supplementary premiums last year, over a fifth from dividends boosted by AI. Financial News quotes President Lee saying Korea cannot rely on foreign private companies for its lifeline; the headline does not name the lifeline, and beside the hacked public cloud it reads as computing and data. The Hindu reports that Sarvam AI's loss widened to ₹366 crore despite a six-fold rise in income, and storm.mg sets out Trump's chip control law and Beijing's threatened countermeasures.",
+              "articleIds": [
+                "n-7b7d2849789bfe",
+                "n-ec33e05f5b81c0",
+                "n-ecbbcaae577c2b",
+                "n-881571786001ab"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "computing-handled-as-infrastructure-r3",
+          "kind": "interpretation",
+          "label": "How governments handle it",
+          "fragments": [
+            {
+              "id": "computing-handled-as-infrastructure-r3-f1",
+              "label": "The roles of a strategic good",
+              "text": "Iran's threat puts AI centres beside oil as things worth striking, and the Korean and Taiwanese headlines show the other roles a strategic good plays: a source of public revenue, a system that must be guarded, and a dependency a president wants brought home. The US chip law is the export control that goes with them. In each case the state's question is who owns, taxes and protects the machines.",
+              "articleIds": [
+                "n-0b6d3cf3acfb3e",
+                "n-7b7d2849789bfe",
+                "n-ec33e05f5b81c0",
+                "n-881571786001ab"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "computing-handled-as-infrastructure-r3-f2",
+              "label": "Who speaks for work",
+              "text": "The question raised at Christmas, what becomes of workers, appears in these headlines in a homily, a royal address and an editorial asking that a paper become policy. None of the state actions reported today concerns jobs. That leaves the question closest to most readers with people who can urge but not decide.",
+              "articleIds": [
+                "n-f817ab8c827e69",
+                "n-a85d136d53d9af",
+                "n-6cce2cadc7a8ed"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "computing-handled-as-infrastructure-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "computing-handled-as-infrastructure-r4-f1",
+              "label": "Unlike things under one word",
+              "text": "The events do not share a single object. Iran's 'AI centres' are American data centres; Korea's hacks hit customs and cloud websites that are ordinary public IT; Taiwan's premium is a levy on all dividends that AI profits only swelled; Sarvam's loss is one start-up's accounts. Calling this 'computing as infrastructure' may group unlike things under a fashionable word.",
+              "articleIds": [
+                "n-6c3fe22cd8f249",
+                "n-7b7d2849789bfe",
+                "n-ecbbcaae577c2b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "computing-handled-as-infrastructure-r4-f2",
+              "label": "States do talk about work",
+              "text": "If, as its name suggests, the AI Labour Green Paper is an official Korean document, at least one state is treating AI as a labour question. Christmas addresses speak to conscience whatever the year's subject, so the contrast between church and state may be an artefact of the date.",
+              "articleIds": [
+                "n-a85d136d53d9af"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "MODELS / CONTROLS / HACKING",
+          "text": "ChatGPT's release on 30 November 2022 turned AI from a research field into a market within months, and the US controls on advanced chip exports to China of October 2022, tightened in 2023 and 2024, made computing a matter of state policy before most governments had any AI law. The CHIPS and Science Act of August 2022 paid for factories on American soil. The same years brought state-scale breaches carried out with AI tools, by these headlines including Korea's customs website. Pope Leo XIV, elected in May 2025, said he chose his name partly with the AI revolution in mind, recalling Leo XIII and the industrial one; the Christmas messages reported today stand in that line. Iran's threat to US AI centres follows the strikes on Fordow in June 2025, after which the parties to that war began naming each other's economic assets. The decade's movement is computing passing from the firm's balance sheet to the state's list of targets.",
+          "trajectoryIds": [
+            "chatgpt-2022",
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CLOUD / DATA / TAX",
+          "text": "After 2008 cheap money paid for the cloud businesses of Amazon, Microsoft and Google, and by the late 2010s most governments ran public services on servers they did not own. Edward Snowden's disclosures in 2013 made that a question of sovereignty, and states from Germany to Korea began asking where public data was held; Korea's public bodies turned to certified domestic providers such as Naver, whose public-sector cloud is the one reported hacked today. Taiwan introduced its supplementary health premium on dividends, interest and bonuses in January 2013, a levy meant for ordinary income that now captures the profits of the AI chip boom. TSMC grew in this period into the maker of most of the world's advanced chips, which is why Taiwanese dividends rose. Shoshana Zuboff named the business model of these years surveillance capitalism; what followed is governments trying to tax, house and defend what it built.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "NETWORKS / DEMOCRATISATION / WELFARE",
+          "text": "The years after 1989 joined computing to commerce. Netscape's flotation in 1995 priced the internet as a market, and the crash of 2000 showed how far valuations could run ahead of earnings, a pattern Sarvam AI's widening loss beside a six-fold rise in income repeats on a small scale. In the same years Taiwan and Korea, newly democratic, built welfare states on export industries: Taiwan's National Health Insurance began in March 1995, and Korea after the 1997 financial crisis bet on broadband and electronics. As a result the public health fund of one and the public cloud of the other now depend on the chip and software economy that United Daily News and Financial News report on today. India's opening of 1991 created the software services industry from which firms like Sarvam try to build models of their own. The trajectory put national welfare on global technology profits, which is how a president comes to call it a lifeline.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "STATE SCIENCE / CHURCH / WORK",
+          "text": "For the first decades after 1945 computing was a state project. The machines that broke codes and calculated bombs were paid for by governments, the field of artificial intelligence was named at Dartmouth in 1956 with foundation money, and the American answer to Sputnik in 1957 was a research agency whose network became the internet. Computing was strategic from the start; what changed later was ownership, as the builders became private companies. The churches have their own line through the period: Catholic social teaching, from John XXIII's Mater et Magistra in 1961 to John Paul II's Laborem Exercens in 1981, held that work exists for the person and not the reverse, the claim Cardinal Suharyo repeats in Jakarta. Royal Christmas addresses became a fixed postwar occasion for speaking to a nation about its common life, as Charles did. The trajectory runs from states that built computers to states that must protect what firms own.",
+          "trajectoryIds": [
+            "dartmouth-1956",
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-6cce2cadc7a8ed",
+        "n-72aa2b3f81d769",
+        "n-f817ab8c827e69",
+        "n-a85d136d53d9af",
+        "n-0b6d3cf3acfb3e",
+        "n-6c3fe22cd8f249",
+        "n-b96575f0b28a00",
+        "n-381c1aa97040e9",
+        "n-1f4c5773d2aada",
+        "n-7b7d2849789bfe",
+        "n-ec33e05f5b81c0",
+        "n-ecbbcaae577c2b",
+        "n-881571786001ab"
+      ]
+    },
+    {
+      "id": "minority-faiths-on-state-terms",
+      "line": "Minority faiths appear in public on the state's terms, at festivals it hosts and in the school calendars and codes it writes.",
+      "kicker": "PLURALISM / CEREMONY / PERSONAL LAW",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "Bihar's government issues a revised school holiday calendar that changes the days off for Urdu schools.",
+          "by": "2027-01-16",
+          "because": "If minority holidays are now settled by the state, the Bihar dispute ends in an official calendar rather than an agreement among schools and parties.",
+          "id": "20261226T021959-minority-faiths-on-state-terms-1"
+        },
+        {
+          "what": "Another Indian state government or law commission announces a draft or bill for a uniform civil code.",
+          "by": "2027-01-23",
+          "because": "If the state increasingly writes minority family law, Odisha's recommendation is part of a spread rather than a one-off.",
+          "id": "20261226T021959-minority-faiths-on-state-terms-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Uttarakhand, whose assembly passed India's first state uniform civil code in February 2024; it came into force in January 2025 over the objections of Muslim bodies, and challenges went to the courts. Indonesia offers the other model: since the 1960s the state has named the religions it recognises, and presidents have long attended a national Christmas celebration, tolerance hosted from above. The difference now is that both models are visible in the same week, and India's is spreading state by state rather than being decided in Delhi.",
+        "paths": [
+          {
+            "name": "Codes spread state by state",
+            "weight": "favoured",
+            "text": "Over 2027 Odisha and at least one more state governed by the BJP move a uniform civil code towards law, while a national code stays a promise. Indonesia's and Pakistan's governments keep hosting Christmas in the language of their founding stories. The state's role grows at both ends without any single national decision.",
+            "sign": "A state cabinet in India approves a uniform civil code bill for its assembly."
+          },
+          {
+            "name": "Courts set the limits",
+            "weight": "possible",
+            "text": "India's Supreme Court takes up the challenges to state codes and rules on how far a state may replace religious personal law, which pauses Odisha and others for a year or more.",
+            "sign": "The Supreme Court stays a state uniform civil code or sets a hearing on its validity."
+          },
+          {
+            "name": "Communities keep their own terms",
+            "weight": "unlikely",
+            "text": "Governments step back from hosting and codifying, and minority bodies set their own calendars and family law. Unlikely, because every incentive in these headlines runs towards governments taking part.",
+            "sign": "Odisha's government shelves its Law Commission's recommendation."
+          }
+        ],
+        "decade": "Over the next ten years the public standing of religious minorities in South and Southeast Asia is likely to rest more on what states codify and stage, and less on what communities keep for themselves."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Indonesia held Christmas festivities facing the presidential palace and Christmas Mass beside Friday prayers in the capital, Pakistan's prime minister used a Christmas ceremony to recall Jinnah's vision of religious tolerance, and Abuja's minister urged residents to peace and unity, while in India Bihar's parties fought over holidays for Urdu schools and Odisha's Law Commission recommended a uniform civil code. In each case the public life of a religious minority, its festival, its school days or its family law, is being staged or set by government. Where the state hosts a minority's festival it shows tolerance on its own terms; where it writes the calendar and the code it decides the terms outright.",
+      "events": [
+        {
+          "label": "Jakarta hosts Christmas by the palace",
+          "articleIds": [
+            "n-a529d73c11acab",
+            "n-f088f5f2d0fda0",
+            "n-5d281c96a6a57b"
+          ]
+        },
+        {
+          "label": "Pakistan's leaders mark Christmas with Jinnah",
+          "articleIds": [
+            "n-0cefb483efc02d",
+            "n-edbfbb26fd88e9"
+          ]
+        },
+        {
+          "label": "Abuja's minister urges peace at Christmas",
+          "articleIds": [
+            "n-92b48030fad768"
+          ]
+        },
+        {
+          "label": "Bihar argues over Urdu school holidays",
+          "articleIds": [
+            "n-fa06490547ba0b"
+          ]
+        },
+        {
+          "label": "Odisha panel recommends uniform civil code",
+          "articleIds": [
+            "n-5bf7f4fd60c160"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "minority-faiths-on-state-terms-r1",
+          "kind": "observation",
+          "label": "Christmas staged by governments",
+          "fragments": [
+            {
+              "id": "minority-faiths-on-state-terms-r1-f1",
+              "label": "Jakarta and Islamabad",
+              "text": "Indonesia's viva.co.id and Republika report a giant Christmas tree and festivities in front of the Merdeka Palace, and Republika describes Christmas Mass and Friday prayers held side by side in the heart of the capital. Pakistan's SAMAA reports that the prime minister recalled Jinnah's vision of religious tolerance at a Christmas ceremony, and that Rana Mannan marked Christmas and Quaid-e-Azam Day, Jinnah's birthday, with prisoners.",
+              "articleIds": [
+                "n-a529d73c11acab",
+                "n-f088f5f2d0fda0",
+                "n-5d281c96a6a57b",
+                "n-0cefb483efc02d",
+                "n-edbfbb26fd88e9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "minority-faiths-on-state-terms-r1-f2",
+              "label": "Abuja",
+              "text": "Nigeria's Leadership reports that Nyesom Wike, the minister for the Federal Capital Territory, urged Abuja residents to embrace peace and unity at Christmas.",
+              "articleIds": [
+                "n-92b48030fad768"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "minority-faiths-on-state-terms-r2",
+          "kind": "observation",
+          "label": "Calendars and codes in India",
+          "fragments": [
+            {
+              "id": "minority-faiths-on-state-terms-r2-f1",
+              "label": "Holidays and family law",
+              "text": "DW's Hindi service reports a political tug-of-war in Bihar over holidays for Urdu schools, Urdu being the language most associated with the state's Muslims. The Hindu reports that Odisha's Law Commission has recommended a uniform civil code, which would replace the separate religious laws on marriage, divorce and inheritance under which India's minorities live.",
+              "articleIds": [
+                "n-fa06490547ba0b",
+                "n-5bf7f4fd60c160"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "minority-faiths-on-state-terms-r3",
+          "kind": "interpretation",
+          "label": "The state as host and author",
+          "fragments": [
+            {
+              "id": "minority-faiths-on-state-terms-r3-f1",
+              "label": "Two ways of setting terms",
+              "text": "The join is a shape. In Indonesia and Pakistan the state hosts the minority's festival, in front of the palace or at the prime minister's ceremony, and frames it in the nation's founding story. In India the state is the author of the school calendar that decides whose days are holidays, and of the family law a code would make uniform. Both are ways for government, not the community, to settle how a minority appears in public.",
+              "articleIds": [
+                "n-a529d73c11acab",
+                "n-0cefb483efc02d",
+                "n-fa06490547ba0b",
+                "n-5bf7f4fd60c160"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "minority-faiths-on-state-terms-r3-f2",
+              "label": "Hosting and writing compared",
+              "text": "Hosting is cheap and visible and lets a government stand above a dispute. Writing a code is costly and contested and puts the government inside the dispute. The headlines show both at once, in two countries with large Muslim majorities and one with a Hindu majority.",
+              "articleIds": [
+                "n-5d281c96a6a57b",
+                "n-5bf7f4fd60c160"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "minority-faiths-on-state-terms-r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "minority-faiths-on-state-terms-r4-f1",
+              "label": "A holiday artefact",
+              "text": "Christmas Day fills any collection with official greetings, and a prime minister's Christmas message in Pakistan or a palace celebration in Jakarta has been routine for decades, so nothing here is new. The Indian stories have nothing to do with Christmas: the Bihar row is about Urdu schools and party rivalry, and Odisha's proposal belongs to the governing party's long-held programme. What the events do not share is direction: in Jakarta and Islamabad the state makes room for a minority, in Odisha it would remove a minority's separate law, and putting welcome and removal under one shape may hide the difference that matters most to the people concerned.",
+              "articleIds": [
+                "n-0cefb483efc02d",
+                "n-5bf7f4fd60c160"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "minority-faiths-on-state-terms-r4-f2",
+              "label": "Missing voices",
+              "text": "No headline quotes a member of the minorities concerned. The same events could be described as communities choosing to accept official hosting, which the collection cannot rule out.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "CODES / CEREMONY / MAJORITIES",
+          "text": "The decade opened with protests against India's Citizenship Amendment Act of December 2019, which brought religion into the law of who may become a citizen. In February 2024 Uttarakhand passed the first state uniform civil code, in force from January 2025, and other states said they would follow; Odisha's Law Commission recommendation, reported by The Hindu, is part of that spread. Indonesia passed a new criminal code in December 2022, in force from January 2026, which kept and widened blasphemy offences. Pakistan saw churches burned at Jaranwala in August 2023 after a blasphemy accusation, the background against which a prime minister recalls Jinnah at Christmas. The pandemic, with its closed mosques, temples and churches, had already shown how far states could decide when and how people worship. The movement of the decade is towards states writing more of the rules by which faiths share a country, and staging more of the occasions on which they meet.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "BLASPHEMY / ELECTIONS / IDENTITY",
+          "text": "After 2008 religion became more openly electoral in all three countries. In Pakistan the case of Asia Bibi, sentenced for blasphemy in 2010 and acquitted in 2018, and the killing of Punjab's governor Salmaan Taseer in 2011 for opposing the law, showed the limits of what a government could say for Christians. In Indonesia Jakarta's Christian governor, Basuki Tjahaja Purnama, was jailed for blasphemy in 2017 after mass rallies, and governments since have made public displays of interfaith harmony, such as the Christmas at the Merdeka Palace that viva.co.id reports. In India the BJP's victory in 2014 put the uniform civil code, long in its manifesto, back on the national agenda. In Nigeria Boko Haram's insurgency from 2009 made Christmas a season of security and of leaders' calls for unity like Wike's. James Scott's account of states making people legible fits the codes better than the ceremonies, which make the state visible rather than the people.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "REFORM / DEMOLITION / RECOGNITION",
+          "text": "The end of the Cold War reopened the question of what held these states together once anticommunism or a single ruler no longer did. In India the demolition of the Babri Masjid in December 1992 made religion the centre of national politics for a generation, and the uniform civil code became one of the BJP's core promises alongside Ayodhya and Kashmir. In Indonesia the fall of Suharto in May 1998 ended a regime that had managed religion through a short official list; in 2000 President Abdurrahman Wahid lifted the ban on public Chinese New Year celebrations, the state widening what may be celebrated in public, as it hosts Christmas today. Nigeria's return to civilian rule in 1999 was followed by sharia penal codes in twelve northern states, the opposite movement: a majority's religious law written into state law. These are three versions of the post-1989 settlement that the Jakarta, Bihar and Odisha headlines still sit inside.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "FOUNDING / PARTITION / PERSONAL LAW",
+          "text": "All three countries wrote their founding settlements with religion in mind. Indonesia's Pancasila of 1945 made belief in God its first principle without naming Islam, and the dropped clause of the Jakarta Charter on sharia has been argued over since. Jinnah told Pakistan's assembly on 11 August 1947 that citizens were free to go to their temples and mosques, the vision the prime minister recalled at Christmas, yet the 1956 and 1973 constitutions made Pakistan an Islamic republic. India's 1950 constitution placed a uniform civil code among the directive principles in Article 44 while leaving Hindu, Muslim, Christian and Parsi personal laws in force, and the Hindu Code Bills of 1955 and 1956 reformed only the majority's law. Benedict Anderson, writing from his work on Indonesia, described the nation as a community imagined through shared print and calendars; the Bihar and Odisha disputes are about whose days and laws that calendar contains.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "imagined-communities"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-a529d73c11acab",
+        "n-f088f5f2d0fda0",
+        "n-5d281c96a6a57b",
+        "n-0cefb483efc02d",
+        "n-edbfbb26fd88e9",
+        "n-92b48030fad768",
+        "n-fa06490547ba0b",
+        "n-5bf7f4fd60c160"
+      ]
+    }
+  ]
+}
