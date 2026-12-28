@@ -1,0 +1,1555 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-28T02:21:00Z",
+  "newsGeneratedAt": "2026-12-28T02:07:59Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-27T01:29:21Z",
+  "usage": {
+    "input": 80638,
+    "output": 76752,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-2a6d6018f5be56",
+      "title": "Confirmado: el misil interceptado en Finlandia era de Rusia y revelan cuál era su objetivo",
+      "titleEnglish": "Confirmed: the missile intercepted in Finland was from Russia and reveals its target",
+      "url": "https://www.clarin.com/mundo/confirmado-misil-interceptado-finlandia-rusia-revelan-objetivo_0_YFjvAfHjVU.html",
+      "publisher": "Clarín",
+      "publisherDomain": "clarin.com",
+      "publishedAt": "2026-12-27T20:53:57Z",
+      "seenAt": "2026-12-28T01:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "fi"
+    },
+    {
+      "id": "n-efa6d091c90d50",
+      "title": "Pyhäjärven eristysalue on purettu, ohjuksen hylystä löytyi elektroniikkaa",
+      "titleEnglish": "Exclusion zone at Pyhäjärvi cleared; electronics found in missile wreckage",
+      "url": "https://yle.fi/a/74-20264093",
+      "publisher": "Yle Uutiset",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-12-27T10:58:15Z",
+      "seenAt": "2026-12-27T11:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-7cb032727f9417",
+      "title": "Tältä näytti Pyhäjärven räjäytyspaikalla – Tomi Lamminaho katseli paljusta, kun puiden yläpuolella näkyi \"pieni auringonlasku\"",
+      "titleEnglish": "This is how it looked at the Pyhäjärvi blasting site – Tomi Lamminaho watched in amazement as a \"small sunset\" appeared above the trees",
+      "url": "https://www.lansi-savo.fi/uutissuomalainen/10074161",
+      "publisher": "Länsi-Savo",
+      "publisherDomain": "lansi-savo.fi",
+      "publishedAt": "2026-12-27T14:02:11Z",
+      "seenAt": "2026-12-27T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-f07586d3905495",
+      "title": "Tällaisen uhan risteilyohjus voi aiheuttaa matkustajaliikenteelle: \"Kyseessä oli uusi tilanne\", lentäjä toteaa",
+      "titleEnglish": "What a missile of this kind can do to passenger traffic: \"This was a new situation,\" pilot says",
+      "url": "https://www.lansi-savo.fi/uutissuomalainen/10073998",
+      "publisher": "Länsi-Savo",
+      "publisherDomain": "lansi-savo.fi",
+      "publishedAt": "2026-12-27T10:58:51Z",
+      "seenAt": "2026-12-27T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-aaf5797014ee5e",
+      "title": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+      "titleEnglish": "Three drones detected in Moldova, part of the airspace briefly closed",
+      "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html",
+      "publisher": "franceinfo",
+      "publisherDomain": "franceinfo.fr",
+      "publishedAt": "2026-12-27T11:02:36Z",
+      "seenAt": "2026-12-27T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-a8ada27aef15b4",
+      "title": "Yalova'da sahile vuran İHA, fünye ile patlatıldı",
+      "titleEnglish": "Drone washed ashore in Yalova detonated with a remote trigger",
+      "url": "https://www.haberturk.com/gundem/yalova-da-sahile-vuran-iha-funye-ile-patlatildi-3938205",
+      "publisher": "Habertürk",
+      "publisherDomain": "haberturk.com",
+      "publishedAt": "2026-12-27T17:02:00Z",
+      "seenAt": "2026-12-27T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-c35bb8801fbdec",
+      "title": "Правительство Латвии придумало новое ограничение для детей из-за связи с Россией",
+      "titleEnglish": "Latvian government invents new restriction for children over ties to Russia",
+      "url": "https://lenta.ru/news/2026/12/27/pravitelstvo-latvii-pridumalo-novoe-ogranichenie-dlya-detey-iz-za-svyazi-s-rossiey/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-27T20:02:00Z",
+      "seenAt": "2026-12-27T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-cf15ddb8e10677",
+      "title": "Η επόμενη μεταναστευτική κρίση της Ευρώπης ενδέχεται να προέλθει από τα ανατολικά της σύνορα -Τι συμβαίνει - iefimerida.gr",
+      "titleEnglish": "Europe's next migration crisis may come from its eastern borders - What is happening - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/kosmos/i-epomeni-metanasteytiki-krisi-tis-eyropis-endehetai-na-proelthei-apo-ta-anatolika-tis",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-27T16:39:35Z",
+      "seenAt": "2026-12-27T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-2dd5d879150498",
+      "title": "أوكرانيا تعلن أول ضربة داخل روسيا بصواريخ محلية الصنع.. ماذا نعرف عن ترسانتها؟",
+      "titleEnglish": "Ukraine announces first strike inside Russia with locally made missiles… what do we know about its arsenal?",
+      "url": "https://www.aljazeera.net/news/2026/12/27/%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%A3%D9%88%D9%84-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%AF%D8%A7%D8%AE%D9%84-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-27T20:02:00Z",
+      "seenAt": "2026-12-27T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-483c6bda45860c",
+      "title": "Ужасы, которые пережила Украина, не свидетельствуют о том, что конфликт затихает, – The Telegraph",
+      "titleEnglish": "The horrors Ukraine has endured do not indicate the conflict is subsiding, The Telegraph",
+      "url": "https://www.unian.net/war/voyna-v-ukraine-stala-eshche-opasnee-chem-god-nazad-the-telegraph-13604454.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-27T20:02:00Z",
+      "seenAt": "2026-12-27T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-d6cb5995fb9854",
+      "title": "21h. Unidades militares especiais norte-americanas concentram-se na Florida enquanto tensões com Cuba aumentam",
+      "titleEnglish": "9pm. Special US military units gather in Florida as tensions with Cuba rise",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-21h-1858/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-27T23:02:00Z",
+      "seenAt": "2026-12-27T23:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-320145c957dbc0",
+      "title": "Тринидад и Тобаго отозвал дипломатов с Кубы из-за возможной операции США",
+      "titleEnglish": "Trinidad and Tobago withdraws diplomats from Cuba over possible US operation",
+      "url": "https://www.kommersant.ru/doc/9225189",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-27T13:45:55Z",
+      "seenAt": "2026-12-27T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-8dc951075da65d",
+      "title": "امریکی حملے کا خدشہ: کیوبا اپنے سے کئی گنا طاقتور حریف کا مقابلہ کرنے کی کتنی صلاحیت رکھتا ہے؟ - BBC News اردو",
+      "titleEnglish": "Fear of US attack: How much capacity does Cuba have to confront an enemy many times its strength? - BBC News Urdu",
+      "url": "https://www.bbc.com/urdu/articles/cwkggrnkgyevo",
+      "publisher": "BBC News اردو",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-27T11:52:59Z",
+      "seenAt": "2026-12-27T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "ur"
+    },
+    {
+      "id": "n-98d1653d17878e",
+      "title": "Milei diz que \"apoiar a libertação\" de Cuba é uma \"obrigação moral\" - Jornal de Brasília",
+      "titleEnglish": "Milei Says \"Supporting the Liberation\" of Cuba Is a \"Moral Obligation\" - Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/noticias/mundo/milei-diz-que-apoiar-a-libertacao-de-cuba-e-uma-obrigacao-moral/",
+      "publisher": "Jornal de Brasília",
+      "publisherDomain": "jornaldebrasilia.com.br",
+      "publishedAt": "2026-12-28T02:02:00Z",
+      "seenAt": "2026-12-28T02:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-1489fc322e73db",
+      "title": "Sheinbaum refrenda autodeterminación de Cuba ante EU",
+      "titleEnglish": "Sheinbaum reaffirms Cuba's self-determination before the US",
+      "url": "https://www.excelsior.com.mx/nacional/sheinbaum-refrenda-autodeterminacion-cuba-eu",
+      "publisher": "Excélsior",
+      "publisherDomain": "excelsior.com.mx",
+      "publishedAt": "2026-12-28T00:36:38Z",
+      "seenAt": "2026-12-28T02:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Mexico",
+      "sourceCountryCode": "MX",
+      "sourceRegion": "Latin America",
+      "sourceLat": 23,
+      "sourceLon": -102,
+      "language": "es"
+    },
+    {
+      "id": "n-b9c25ea7384569",
+      "title": "Vorbild Venezuela: Union sieht Grund zur „Hoffnung“ angesichts möglichen US-Schlags gegen Kuba - WELT",
+      "titleEnglish": "Model Venezuela: Union sees reason for \"hope\" in view of possible US strike on Cuba - WELT",
+      "url": "https://www.welt.de/politik/deutschland/article6b30fd0aa11b8fcd3184a83f/vorbild-venezuela-union-sieht-grund-zur-hoffnung-angesichts-moeglichen-us-schlags-gegen-kuba.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-27T14:02:00Z",
+      "seenAt": "2026-12-27T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-e7c7df7aa4843b",
+      "title": "El jefe nuclear de Irán desafía a Trump y afirma que su país no frenará su desarrollo de energía atómica \"bajo ninguna circunstancia\"",
+      "titleEnglish": "Iran's nuclear chief defies Trump, says his country will not halt its atomic energy development \"under any circumstances\"",
+      "url": "https://www.clarin.com/mundo/jefe-nuclear-iran-desafia-trump-afirma-pais-frenara-desarrollo-energia-atomica-circunstancia_0_HywYVYaeIN.html",
+      "publisher": "Clarín",
+      "publisherDomain": "clarin.com",
+      "publishedAt": "2026-12-27T13:12:38Z",
+      "seenAt": "2026-12-27T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-0fed134e3572e9",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "titleEnglish": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "publisher": "CNBC",
+      "publisherDomain": "cnbc.com",
+      "publishedAt": "2026-12-27T13:42:06Z",
+      "seenAt": "2026-12-27T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-a021972de6972a",
+      "title": "تقرير سري يكشف أن القوات الجوية الأمريكية لم تكن مستعدة لحرب مع إيران",
+      "titleEnglish": "Secret report reveals US Air Force was not prepared for war with Iran",
+      "url": "https://www.aljazeera.net/politics/2026/12/27/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%B3%D8%B1%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%A3%D9%86-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-27T20:02:00Z",
+      "seenAt": "2026-12-27T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-ff4e1daa909b60",
+      "title": "Seis meses después de MiCA: grandes ausencias (Binance) y una petición de los reguladores para poder \"bloquear\" a los proveedores de criptomonedas",
+      "titleEnglish": "Six months after MiCA: major absences (Binance) and a request from regulators to be able to \"block\" crypto-asset providers",
+      "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/28/6b293029e9cf4a586a8b458f.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-28T00:45:02Z",
+      "seenAt": "2026-12-28T02:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-41a9ab9572fc88",
+      "title": "Sosyal medya platformlarında yaş doğrulama uygulamasının hızlandırılması ve yaptırımların artırılması önerisi",
+      "titleEnglish": "Proposal to speed up age verification application and increase sanctions on social media platforms",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/sosyal-medya-platformlarinda-yas-dogrulama-uygulamasinin-hizlandirilmasi-ve-yaptirimlarin-artirilmasi-onerisi/4172484",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-27T16:06:31Z",
+      "seenAt": "2026-12-27T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-78b4d70b4205d6",
+      "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+      "titleEnglish": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+      "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-28T01:21:47Z",
+      "seenAt": "2026-12-28T02:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-d9bb5362dbb687",
+      "title": "Trump alega desvio de fundos para terroristas e proíbe envio de remessas para a Somália",
+      "titleEnglish": "Trump claims funds diverted to terrorists and bans remittances to Somalia",
+      "url": "https://sapo.pt/artigo/trump-alega-desvio-de-fundos-para-terroristas-e-proibe-envio-de-remessas-para-a-somalia-6b316a064ecad1b7e5a9d80e",
+      "publisher": "SAPO",
+      "publisherDomain": "sapo.pt",
+      "publishedAt": "2026-12-27T19:41:15Z",
+      "seenAt": "2026-12-27T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-97d7a86abb08d2",
+      "title": "개보위 “AI비서 개인정보 책임은 사업자에…최소 정보만 써야”",
+      "titleEnglish": "PIPC: \"Businesses Are Responsible for Personal Information in AI Assistants; Only Minimum Information Should Be Used\"",
+      "url": "https://biz.heraldcorp.com/article/10981333",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-28T02:00:00Z",
+      "seenAt": "2026-12-28T02:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-d848166bfdc328",
+      "title": "Interpol cria alerta para rastrear dinheiro do crime em 196 países; Brasil foi o primeiro a responder | G1",
+      "titleEnglish": "Interpol Issues Alert to Trace Criminal Money in 196 Countries; Brazil Was the First to Respond | G1",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/27/interpol-cria-alerta-para-rastrear-dinheiro-do-crime-em-196-paises-brasil-foi-o-primeiro-a-responder.ghtml",
+      "publisher": "G1",
+      "publisherDomain": "g1.globo.com",
+      "publishedAt": "2026-12-28T02:02:00Z",
+      "seenAt": "2026-12-28T02:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-a5c31715e7440a",
+      "title": "Podcast „MD MEETS“: „Für amerikanische Tech-Unternehmen gehört die EU zu den feindseligsten Orten“, sagt Michael Moritz - WELT",
+      "titleEnglish": "Podcast \"MD MEETS\": \"For American tech companies, the EU is among the most hostile places\", says Michael Moritz - WELT",
+      "url": "https://www.welt.de/vermischtes/article6b30e76ca11b8fcd3184a644/podcast-md-meets-fuer-amerikanische-tech-unternehmen-gehoert-die-eu-zu-den-feindseligsten-orten-sagt-michael-moritz.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-27T14:02:00Z",
+      "seenAt": "2026-12-27T14:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-246972b9a51f03",
+      "title": "Duro cuestionamiento al fallo que avala el cobro de tasas municipales en las boletas",
+      "titleEnglish": "Strong criticism of ruling that upholds collection of municipal fees on tax bills",
+      "url": "https://www.cadena3.com/noticia/una-manana-para-todos/duro-cuestionamiento-al-fallo-que-avala-el-cobro-de-tasas-municipales-en-las-boletas_625119",
+      "publisher": "Cadena 3 Argentina",
+      "publisherDomain": "cadena3.com",
+      "publishedAt": "2026-12-27T17:02:00Z",
+      "seenAt": "2026-12-27T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-de603da9bb87e7",
+      "title": "'재초환' 청구서 봤더니...서울 1인당 1.7억 낸다",
+      "titleEnglish": "'Reconstruction Charge' Bill Shows Seoul Residents Pay 170 Million Won Per Person",
+      "url": "https://www.fnnews.com/news/202612280742080862",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-28T01:30:00Z",
+      "seenAt": "2026-12-28T02:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-5ec379c472e959",
+      "title": "TETFund’s billions: Beyond buildings, what has changed in varsities?",
+      "titleEnglish": "TETFund’s billions: Beyond buildings, what has changed in varsities?",
+      "url": "https://punchng.com/tetfunds-billions-beyond-buildings-what-has-changed-in-varsities/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-27T23:25:18Z",
+      "seenAt": "2026-12-28T01:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-51db8045f6ffdf",
+      "title": "طلب مناقشة عامة أمام \"النواب\" بشأن خسائر الهيئات الاقتصادية - اليوم السابع",
+      "titleEnglish": "Request for general debate before the \"House\" on losses of economic bodies - Youm7",
+      "url": "https://www.youm7.com/story/2026/12/27/%D8%B7%D9%84%D8%A8-%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AE%D8%B3%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9/7669985",
+      "publisher": "اليوم السابع",
+      "publisherDomain": "youm7.com",
+      "publishedAt": "2026-12-27T19:00:00Z",
+      "seenAt": "2026-12-27T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-add86e2cdb56a2",
+      "title": "Câmara de São Luís tinha folha de pagamento paralela com mais de 3,7 mil pessoas; R$ 54 milhões ficaram fora do Portal da Transparência | G1",
+      "titleEnglish": "São Luís City Council Had Parallel Payroll with Over 3,700 People; R$ 54 Million Left Out of the Transparency Portal | G1",
+      "url": "https://g1.globo.com/fantastico/noticia/2026/12/27/camara-sao-luis-maranhao-folha-paralela-54-milhoes-ficaram-fora-do-portal-da-transparencia.ghtml",
+      "publisher": "G1",
+      "publisherDomain": "g1.globo.com",
+      "publishedAt": "2026-12-28T02:02:00Z",
+      "seenAt": "2026-12-28T02:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-740b557c144f9f",
+      "title": "财政部详解明年财政政策：扩大支出规模，提高资金使用效益",
+      "titleEnglish": "Ministry of Finance explains next year's fiscal policy: expanding spending scale, improving fund use efficiency",
+      "url": "https://www.yicai.com/news/103506830.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-27T17:02:00Z",
+      "seenAt": "2026-12-27T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261206T132753-protection-paid-by-the-protected-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261206T132753-ai-copies-of-real-people-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "war-range-reaches-neighbours",
+      "line": "Stray drones near Ukraine are not new. A Russian missile downed in Finland puts countries far from the front inside the war's range.",
+      "kicker": "RANGE / NEUTRALITY / CIVIL DEFENCE",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Finland or another Nordic or Baltic state announces new air-defence, shelter or civil-protection money and cites the missile that came down in Finland.",
+          "by": "2027-01-22",
+          "because": "If exposure now follows the range of the weapons rather than closeness to the front, states far from Ukraine should answer with their own budgets rather than wait for NATO.",
+          "id": "20261228T020759-war-range-reaches-neighbours-1"
+        },
+        {
+          "what": "Moldova, Romania, Bulgaria or Turkey reports another drone or missile part falling on its territory or washing up on its coast.",
+          "by": "2027-01-18",
+          "because": "The join holds that the area where the war's weapons land grows as both sides strike further, so the neighbours should keep reporting them.",
+          "id": "20261228T020759-war-range-reaches-neighbours-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Przewodów in Poland on 15 November 2022, when a missile killed two farmers; within two days Warsaw and NATO concluded it was most likely a Ukrainian air-defence missile, and the alliance consulted but took no collective step. Here the missile is confirmed as Russian, and it came down in Finland, a NATO member only since April 2023 and far from the line of the war.",
+        "paths": [
+          {
+            "name": "Neighbours arm on their own",
+            "weight": "favoured",
+            "text": "Over the next two to three months Finland, the Baltic states and Moldova announce national purchases, shelter checks and flight rules, and NATO issues statements without a new mission. This is how Przewodów and the Moldovan and Romanian drone incursions were handled, and every response in these headlines is a national one.",
+            "sign": "A Finnish minister announces extra air-defence or civil-protection spending and names the Pyhäjärvi missile."
+          },
+          {
+            "name": "NATO acts as an alliance",
+            "weight": "possible",
+            "text": "Finland asks for consultations under Article 4 and allies send air-defence units or extend air policing over Finland within weeks. This becomes likely if the missile is shown to have been aimed at a target in Finland rather than lost on the way to Ukraine.",
+            "sign": "Finland formally requests consultations under Article 4 of the North Atlantic Treaty."
+          },
+          {
+            "name": "Strikes stop crossing borders",
+            "weight": "unlikely",
+            "text": "A renewed truce or Russian assurances end the incidents within weeks. Both sides are extending their range, Ukraine now with missiles of its own, so fewer stray weapons is the least likely outcome.",
+            "sign": "A new ceasefire covering long-range missile and drone strikes is announced with a start date."
+          }
+        ],
+        "decade": "Over ten years, a country's exposure to a war will be set by the range of the weapons in use rather than by its borders, and states at peace across northern and eastern Europe will spend on air defence and shelters as front-line states do."
+      },
+      "continues": "war-resumed-on-foreign-supply",
+      "change": "Yesterday's narrative was about where each side's weapons come from. Today the attention moves to where they land: Finnish authorities confirm a Russian missile came down at Pyhäjärvi and find electronics in the wreckage, while Moldova and Turkey deal with drones of their own. Ukraine's first strike with home-made missiles is the first sign of range that does not depend on foreign suppliers.",
+      "claim": "A missile intercepted over Finland is confirmed as Russian, its wreckage at Pyhäjärvi searched and an exclusion zone cleared; Moldova briefly closes part of its airspace after three drones; a drone washed up at Yalova on Turkey's Sea of Marmara coast is blown up by remote trigger; Latvia adds a restriction on children with ties to Russia and a Greek site warns of migration pressure from the east. Ukraine reports its first strike inside Russia with missiles it made itself. What joins them is the reach of the war after the truce: states that are not fighting meet its weapons on their own soil, coasts and flight routes. Each deals with them alone, through national police, air traffic and border rules, and none of these headlines reports a collective response.",
+      "events": [
+        {
+          "label": "Russian missile downed in Finland",
+          "articleIds": [
+            "n-2a6d6018f5be56",
+            "n-efa6d091c90d50",
+            "n-7cb032727f9417",
+            "n-f07586d3905495"
+          ]
+        },
+        {
+          "label": "Drones close part of Moldova's airspace",
+          "articleIds": [
+            "n-aaf5797014ee5e"
+          ]
+        },
+        {
+          "label": "Drone detonated on Turkey's coast",
+          "articleIds": [
+            "n-a8ada27aef15b4"
+          ]
+        },
+        {
+          "label": "Latvia and Greece look to the east",
+          "articleIds": [
+            "n-c35bb8801fbdec",
+            "n-cf15ddb8e10677"
+          ]
+        },
+        {
+          "label": "Ukraine strikes Russia with its own missiles",
+          "articleIds": [
+            "n-2dd5d879150498",
+            "n-483c6bda45860c"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Wreckage in Finland",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Missile confirmed as Russian",
+              "text": "Clarín in Argentina reports confirmation that the missile intercepted in Finland was Russian and says its target is now known, without naming it in the headline. Yle reports that the exclusion zone at Pyhäjärvi has been cleared and that electronics were found in the wreckage.",
+              "articleIds": [
+                "n-2a6d6018f5be56",
+                "n-efa6d091c90d50"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Civil life around the crash",
+              "text": "Länsi-Savo carries a witness at the Pyhäjärvi blasting site describing a 'small sunset' above the trees. The same paper quotes a pilot saying a missile of this kind over Finland is 'a new situation' for passenger traffic.",
+              "articleIds": [
+                "n-7cb032727f9417",
+                "n-f07586d3905495"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Drones and borders elsewhere",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Moldova and Turkey",
+              "text": "franceinfo reports three drones detected over Moldova and part of its airspace briefly closed. Habertürk reports that a drone washed ashore in Yalova was detonated with a remote trigger. Neither headline says who sent the drones.",
+              "articleIds": [
+                "n-aaf5797014ee5e",
+                "n-a8ada27aef15b4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Latvia and Greece",
+              "text": "Lenta in Russia reports that Latvia's government has brought in a new restriction on children over ties to Russia. iefimerida in Greece argues that Europe's next migration crisis may come from its eastern borders.",
+              "articleIds": [
+                "n-c35bb8801fbdec",
+                "n-cf15ddb8e10677"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Range rather than closeness",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "Each state on its own",
+              "text": "Finnish authorities clear the exclusion zone, Moldova's air traffic is halted, Turkish teams blow up the drone on the beach. No headline here reports a NATO or EU step. The war's weapons cross into states at peace and the response stays national, decided by whichever authority finds the wreckage.",
+              "articleIds": [
+                "n-efa6d091c90d50",
+                "n-aaf5797014ee5e",
+                "n-a8ada27aef15b4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f6",
+              "label": "Both sides reach further",
+              "text": "Al Jazeera's account of Ukraine's first strike inside Russia with locally made missiles, and UNIAN's report of The Telegraph's view that the conflict is not subsiding, point the same way. As both sides' range grows, so does the area in which a stray or intercepted weapon can fall. Yesterday's edition tied the war to foreign suppliers; a home-built Ukrainian missile is range gained without them.",
+              "articleIds": [
+                "n-2dd5d879150498",
+                "n-483c6bda45860c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "spiderweb-2025"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "Different objects, different senders",
+              "text": "Only the Finnish missile is named as Russian. The Moldovan drones may be strays from attacks on Ukraine of the kind Moldova has reported since 2022, and the Yalova drone may be Ukrainian or debris from the Black Sea; Latvia's rule on children and a Greek opinion piece on migration are policy and comment, not weapons. Much of this is old, and the new element rests on one missile. If Clarín's 'target' turns out to be in Finland, this is a direct attack on a NATO member, and the argument about range is beside the point.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INVASION / ALLIANCE / DRONES",
+          "text": "Russia's full invasion of Ukraine in February 2022 ended Finland's and Sweden's long non-alignment: Finland joined NATO in April 2023 and Sweden in March 2024, putting a border of about 1,340 kilometres with Russia inside the alliance. The same war made long-range drones and missiles the ordinary weapons of both sides. Karabakh in 2020 had shown cheap drones winning a war; Ukraine's lorry-launched attack on Russian bombers in June 2025 showed how far they could reach. Debris began falling on neighbours almost at once: Przewodów in Poland in November 2022, repeated drone fragments in Romania's Danube delta and in Moldovan villages, sea drones washing up on Black Sea coasts. Each case was handled by the country where it fell. Today's headlines carry that pattern north, to a Russian missile at Pyhäjärvi, and add Ukraine's home-built missiles, which widen the area in which a weapon can come down.",
+          "trajectoryIds": [
+            "karabakh-2020",
+            "spiderweb-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "FROZEN CONFLICT / AIRSPACE / PRESSURE",
+          "text": "The war in Georgia in August 2008 and the annexation of Crimea in March 2014 showed that Russia would use force on its borders, and July 2014 showed what that meant for civilians in the air, when Malaysia Airlines flight MH17 was shot down over eastern Ukraine with 298 people on board. Airlines and regulators learned to route around conflict zones. That is why the pilot quoted by Länsi-Savo calls a missile over Finland 'a new situation': the route maps had put Finland outside any such zone. The same years made Moldova and the Baltic states the first targets of Russian pressure short of war, through gas, broadcasting and the garrison in Transnistria. Latvia's new restriction on children with ties to Russia, reported by Lenta, continues a decade of Baltic laws on language, citizenship and media aimed at Russian influence.",
+          "trajectoryIds": [
+            "tbilisi-2003"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INDEPENDENCE / ENLARGEMENT / PEACE DIVIDEND",
+          "text": "The end of the Soviet Union in 1991 left the Baltic states independent, Moldova with a breakaway Transnistria held since the 1992 war by Russian troops, and Finland free of the 1948 treaty that had tied its foreign policy to Moscow. Finland joined the EU in 1995 but kept a large conscript army and territorial defence when most of Europe cut theirs; the Baltic states joined NATO in 2004. The same decade opened the sky to civilians: the end of deliberate GPS error in May 2000 began the road to the cheap drone anyone can fly. For thirty years the working assumption in Helsinki, Chisinau and Ankara was that a war would arrive, if at all, across a land border. The Yalova drone, found on the inner Sea of Marmara, and the Pyhäjärvi missile both came down far from any such border.",
+          "trajectoryIds": [
+            "gps-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "NEUTRALITY / STRAITS / LAWS OF WAR",
+          "text": "After 1945 Finland kept its independence through the 1948 treaty with the Soviet Union and a neutrality others called Finlandisation; Moldova and the Baltic states were Soviet republics; Turkey joined NATO in 1952 and kept control of the straits under the Montreux Convention of 1936. The laws of war written in Geneva in 1949 assumed that an attack has a known sender and a chosen target. The pilotless weapon that began with the V-1 over London in 1944 has made both harder to show: a drone on a Turkish beach carries no flag, and a missile downed in Finland may have been aimed somewhere else. The postwar order separated belligerents from neutrals by declaration. These headlines show that line being drawn instead by radars and exclusion zones in countries that have declared nothing.",
+          "trajectoryIds": [
+            "v1-1944",
+            "geneva-1949"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-2a6d6018f5be56",
+        "n-efa6d091c90d50",
+        "n-7cb032727f9417",
+        "n-f07586d3905495",
+        "n-aaf5797014ee5e",
+        "n-a8ada27aef15b4",
+        "n-c35bb8801fbdec",
+        "n-cf15ddb8e10677",
+        "n-2dd5d879150498",
+        "n-483c6bda45860c"
+      ]
+    },
+    {
+      "id": "cuba-threat-acted-on-early",
+      "line": "No order to attack Cuba exists, yet governments are already pulling diplomats and taking sides, acting on the threat alone.",
+      "kicker": "THREATS / ALIGNMENT / THE HEMISPHERE",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "A second Caribbean or Latin American government withdraws or cuts its diplomatic staff in Havana, naming a possible US operation.",
+          "by": "2027-01-15",
+          "because": "If governments are acting on the threat rather than on an order, Trinidad and Tobago's step should be copied before any order is given.",
+          "id": "20261228T020759-cuba-threat-acted-on-early-1"
+        },
+        {
+          "what": "Trump or a senior US official says publicly that no decision to strike Cuba has been taken, after diplomats have already been withdrawn.",
+          "by": "2027-01-11",
+          "because": "The join holds that foreign moves are running ahead of a decision that does not yet exist, so Washington should be heard saying so.",
+          "id": "20261228T020759-cuba-threat-acted-on-early-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Grenada in October 1983 is the nearest case: the Organisation of Eastern Caribbean States asked for intervention and joined it, Trinidad and Tobago refused to take part, Britain was not told, and Congress argued over war powers only after the landing. Today the threat is made in public weeks ahead and governments react before any decision, and Cuba, unlike Grenada, has an army of tens of thousands and close ties to China and Russia.",
+        "paths": [
+          {
+            "name": "Pressure without a landing",
+            "weight": "favoured",
+            "text": "Through January and February the forces in Florida stay, more governments reduce staff in Havana, and Washington adds economic measures on remittances, flights or shipping without striking. A threat that already moves diplomats gives Washington much of what a strike would at lower cost, and the leaked report on the Air Force's readiness for Iran suggests forces are stretched.",
+            "sign": "Washington announces new limits on remittances, flights or shipping to Cuba."
+          },
+          {
+            "name": "A limited US strike",
+            "weight": "possible",
+            "text": "Within weeks the US strikes Cuban military or security sites, presented as a security or counter-narcotics action like the 2025 strikes on boats in the Caribbean. The deployment in Florida makes this possible at short notice.",
+            "sign": "The Pentagon confirms strikes on targets inside Cuba."
+          },
+          {
+            "name": "Mediation lowers the temperature",
+            "weight": "unlikely",
+            "text": "Mexico or the Vatican brokers talks and the units in Florida stand down. Unlikely because the region is split, with Argentina and Mexico on opposite sides, so no mediator speaks for it.",
+            "sign": "Mexico announces it will host talks between US and Cuban officials."
+          }
+        ],
+        "decade": "Over the decade, a US president's public threat will be treated abroad as a decision, so allies, neighbours and rivals will reposition first, and Congress and the courts will rule on what has already happened."
+      },
+      "continues": "",
+      "change": "When this ran on 25 December the question was how traders and allies priced a possible US strike before Congress asked about it. Since then, by these headlines, US special units have gathered in Florida, Trinidad and Tobago has withdrawn its diplomats from Cuba, and Argentina, Mexico and Germany's CDU have stated positions. Iran's atomic chief has answered Trump in public and a leaked report says the US Air Force was not ready for war with Iran.",
+      "claim": "Special US military units are reported gathering in Florida, Trinidad and Tobago withdraws its diplomats from Cuba, Argentina's Milei calls 'supporting the liberation' of Cuba a moral obligation, Mexico's Sheinbaum restates Cuba's self-determination, and Germany's CDU sees 'hope' in a possible strike, citing Venezuela as the model. In the same days Iran's atomic energy chief says Iran will not halt its nuclear work under any circumstances, and a leaked report says the US Air Force was not prepared for war with Iran. No US order to strike Cuba has been reported, and none of these governments is waiting for one. They move staff and take public positions on the strength of statements and deployments, treating the president's word as the decision.",
+      "events": [
+        {
+          "label": "US forces gather near Cuba",
+          "articleIds": [
+            "n-d6cb5995fb9854",
+            "n-8dc951075da65d"
+          ]
+        },
+        {
+          "label": "Trinidad and Tobago leaves Havana",
+          "articleIds": [
+            "n-320145c957dbc0"
+          ]
+        },
+        {
+          "label": "Argentina and Mexico take opposite sides",
+          "articleIds": [
+            "n-98d1653d17878e",
+            "n-1489fc322e73db"
+          ]
+        },
+        {
+          "label": "German CDU cites the Venezuela model",
+          "articleIds": [
+            "n-b9c25ea7384569"
+          ]
+        },
+        {
+          "label": "Iran's defiance and a US readiness report",
+          "articleIds": [
+            "n-e7c7df7aa4843b",
+            "n-0fed134e3572e9",
+            "n-a021972de6972a"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Moves around Cuba",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Troops and diplomats",
+              "text": "Observador in Portugal reports special US military units gathering in Florida as tensions with Cuba rise. Kommersant in Russia reports that Trinidad and Tobago has withdrawn its diplomats from Cuba because of a possible US operation. BBC Urdu asks how much capacity Cuba has to face an enemy many times its strength.",
+              "articleIds": [
+                "n-d6cb5995fb9854",
+                "n-320145c957dbc0",
+                "n-8dc951075da65d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Positions taken",
+              "text": "Jornal de Brasília quotes Milei calling support for Cuba's 'liberation' a moral obligation. Excélsior reports Sheinbaum reaffirming Cuba's self-determination before the US. Die Welt reports that Germany's CDU/CSU sees reason for 'hope' in a possible US strike, with Venezuela as the model.",
+              "articleIds": [
+                "n-98d1653d17878e",
+                "n-1489fc322e73db",
+                "n-b9c25ea7384569"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "The Iran file alongside",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Defiance and doubt",
+              "text": "Clarín and CNBC report Iran's atomic energy chief saying its nuclear activities are 'stronger than before' and will not stop 'under any circumstances'. Al Jazeera reports a secret report finding that the US Air Force was not prepared for a war with Iran.",
+              "articleIds": [
+                "n-e7c7df7aa4843b",
+                "n-0fed134e3572e9",
+                "n-a021972de6972a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Acting before the order",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "The statement as the decision",
+              "text": "None of these headlines reports a US order, a congressional vote or a published plan. Trinidad's withdrawal and the Argentine, Mexican and German statements answer deployments and words. A government with staff in Havana that waited for an order would be acting after the first strike, so it acts on the threat instead.",
+              "articleIds": [
+                "n-320145c957dbc0",
+                "n-d6cb5995fb9854",
+                "n-98d1653d17878e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f5",
+              "label": "The same order of events on Iran",
+              "text": "Tehran's reply is addressed to Trump's statements rather than to any written demand, and the leaked Air Force report shows the threat being argued inside Washington after it was made in public. On Cuba and on Iran the sequence is the same: a statement, foreign reactions, then review at home.",
+              "articleIds": [
+                "n-e7c7df7aa4843b",
+                "n-a021972de6972a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "fordow-2025"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "Prudence and old alignments",
+              "text": "Moving special forces to Florida is a military fact, not just a statement, and Trinidad may simply be doing what any government does before a possible operation. The Argentine and Mexican positions restate old alignments: Milei has sided with Washington since 2023 and Mexico has defended Cuba's sovereignty for decades. The Iran items are a separate quarrel about enrichment, joined here only because both involve Trump. What the events do not share is a single decision: Cuba faces a threat of attack, Iran a dispute over its programme, and the German comment is party politics in Berlin.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "EXECUTIVE POWER / ALIGNMENT / IRAN",
+          "text": "Trump's second term, from January 2025, has run foreign policy largely by announcement: tariffs posted online, the bombing of Iran's Fordow site in June 2025 after a twelve-day war, and from September 2025 strikes on boats in the Caribbean described as drug runners, with the war powers questions raised in Congress afterwards. The Latin American leaders in these headlines took office in the same years: Milei in December 2023, aligning Argentina openly with Washington, and Sheinbaum in October 2024, keeping Mexico's defence of non-intervention. Cuba entered the decade in its worst economic crisis since the 1990s, with protests in July 2021, mass emigration and repeated grid failures. A German party citing a 'Venezuela model', as Die Welt reports, shows that by these headlines a US action in Venezuela now serves as a template others argue over, and Iran's atomic chief speaks after Fordow, not before it.",
+          "trajectoryIds": [
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "OPENING / REVERSAL / SANCTIONS",
+          "text": "The years after 2008 began with openings. Obama and Raúl Castro announced restored relations in December 2014 and embassies reopened in 2015; the Iran nuclear agreement was signed in Vienna that July. Both were executive arrangements, not treaties ratified by the Senate, and both were undone by executive action: Trump withdrew from the Iran agreement in May 2018, tightened Cuba sanctions from 2017 and put Cuba back on the list of state sponsors of terrorism in January 2021. What one president agrees another can reverse, so other governments learned to read the current president's statements rather than the signed texts. Trinidad and Tobago's withdrawal of diplomats, reported by Kommersant, applies that lesson: a Caribbean state that has kept relations with Havana since 1972 moves on what Washington says this month.",
+          "trajectoryIds": [
+            "jcpoa-2015"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "SPECIAL PERIOD / EMBARGO LAW / UNIPOLARITY",
+          "text": "The Soviet collapse ended the subsidies that had kept Cuba's economy running, and the 'Special Period' of the early 1990s cut output by about a third. Washington expected the government to fall and wrote the embargo into law: the Cuban Democracy Act of 1992 and the Helms-Burton Act of 1996, which penalised foreign firms dealing in confiscated property and drew protests from Canada, Mexico and the European Union. The invasion of Panama in December 1989 set the post-Cold War pattern for the hemisphere: a US president acted first, and Congress and the Organization of American States objected afterwards. Iraq in 2003 repeated it on a larger scale, with allies split in public before the invasion. Sheinbaum's restatement of self-determination and Milei's call for 'liberation' reproduce that split, with Latin American governments arguing over a US decision rather than taking part in it.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "INTERVENTION / NON-INTERVENTION / WAR POWERS",
+          "text": "The postwar hemisphere was organised around a US claim to act and a Latin American claim to be left alone. The OAS charter of 1948 wrote non-intervention into law; Guatemala in 1954, the Bay of Pigs in 1961, Brazil in 1964 and Chile from 1970 showed how often Washington set it aside. Mexico's Estrada doctrine of 1930 made it the one OAS member that kept relations with Havana after 1964, which is the line Excélsior reports Sheinbaum holding. The missile crisis of October 1962 fixed Cuba as the place where US decisions were taken by the president within days. Congress tried to share them with the War Powers Resolution of 1973, which asks the president to report within 48 hours of sending forces into hostilities, and presidents of both parties have treated it as advice rather than a limit. The units gathering in Florida sit inside that eighty-year argument.",
+          "trajectoryIds": [
+            "brazil-1964",
+            "santiago-1970"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261225T023332/strike-talk-priced-before-orders",
+      "builds": "",
+      "articleIds": [
+        "n-d6cb5995fb9854",
+        "n-320145c957dbc0",
+        "n-8dc951075da65d",
+        "n-98d1653d17878e",
+        "n-1489fc322e73db",
+        "n-b9c25ea7384569",
+        "n-e7c7df7aa4843b",
+        "n-0fed134e3572e9",
+        "n-a021972de6972a"
+      ]
+    },
+    {
+      "id": "access-cut-as-the-penalty",
+      "line": "Platforms, chips and remittances are now policed by cutting off access, which falls on every user rather than only the offender.",
+      "kicker": "EXCLUSION / LIABILITY / MARKET ACCESS",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A regulator or government outside the EU and Turkey blocks, or orders telecoms to block, a named crypto exchange or social media platform.",
+          "by": "2027-01-22",
+          "because": "The join holds that where firms stay outside the licensing system, blocking becomes the default tool, so it should appear in a third place.",
+          "id": "20261228T020759-access-cut-as-the-penalty-1"
+        },
+        {
+          "what": "Somali officials, banks or money-transfer firms report remittances halted or families cut off after the US ban.",
+          "by": "2027-01-15",
+          "because": "If a ban falls on every user of a channel, its first reported effect should be on households rather than on the financiers it names.",
+          "id": "20261228T020759-access-cut-as-the-penalty-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "On 7 November 2001 the US Treasury shut Al-Barakaat, Somalia's largest money-transfer network, as a financier of terrorism; remittances to Somalia fell sharply, and within a few years most of the accusations had been dropped and several people removed from the sanctions lists. The present differs in scale: then one firm was closed, now a whole country's remittances are banned, and the same tool is being reached for over crypto, platforms and chips.",
+        "paths": [
+          {
+            "name": "Bans spread, exemptions come late",
+            "weight": "favoured",
+            "text": "Over the next six months more governments use blocking powers, the EU writes a power to block into its crypto rules, and the Somalia ban stays, with humanitarian exemptions added after complaints. Each case concerns a firm or a flow outside reach, and nothing in these headlines offers a cheaper tool.",
+            "sign": "The US Treasury issues a licence exempting family remittances to Somalia from the ban."
+          },
+          {
+            "name": "Courts trim the bans",
+            "weight": "possible",
+            "text": "Somali-American groups challenge the remittance ban in a federal court, or a Turkish court annuls platform penalties, within months. US courts have blocked executive orders on immigration and trade before.",
+            "sign": "A lawsuit is filed in a US federal court against the Somalia remittance ban."
+          },
+          {
+            "name": "Back to rules on conduct",
+            "weight": "unlikely",
+            "text": "Governments return to fines and liability placed on known firms, the route Korea's privacy commission takes. Unlikely because the firms concerned are mostly abroad or outside the licensing systems.",
+            "sign": "Binance obtains a licence under MiCA in an EU member state."
+          }
+        ],
+        "decade": "Over ten years, whether people can use a payment channel, a platform or a computing service will depend on where they live and on disputes between governments and firms, and users will bear more of the cost of those disputes than the firms."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Six months into the EU's crypto law, El Mundo reports regulators asking for the power to 'block' crypto providers, with Binance among the absentees; Turkey proposes faster age verification and heavier sanctions on social media platforms; Trump lets a bill on AI chip sales to China become law without signing it; and Trump bans remittances to Somalia, saying funds go to terrorists. A Silicon Valley investor tells Die Welt the EU is among the most hostile places for American tech firms, while Korea's privacy regulator takes the other route and makes businesses answer for personal data in AI assistants. Outside Korea, the instrument in each case is the power to close a whole channel rather than police what passes through it. A closure of that kind reaches everyone who uses the channel: the Somali family as well as the suspected financier, the Turkish user as well as the platform.",
+      "events": [
+        {
+          "label": "EU regulators seek power to block crypto firms",
+          "articleIds": [
+            "n-ff4e1daa909b60"
+          ]
+        },
+        {
+          "label": "Turkey plans heavier platform sanctions",
+          "articleIds": [
+            "n-41a9ab9572fc88"
+          ]
+        },
+        {
+          "label": "US chip-sales bill becomes law unsigned",
+          "articleIds": [
+            "n-78b4d70b4205d6"
+          ]
+        },
+        {
+          "label": "US bans remittances to Somalia",
+          "articleIds": [
+            "n-d9bb5362dbb687"
+          ]
+        },
+        {
+          "label": "Investor calls the EU hostile to US tech",
+          "articleIds": [
+            "n-a5c31715e7440a"
+          ]
+        },
+        {
+          "label": "Korea makes firms answer for AI data",
+          "articleIds": [
+            "n-97d7a86abb08d2"
+          ]
+        },
+        {
+          "label": "Interpol alert to trace criminal money",
+          "articleIds": [
+            "n-d848166bfdc328"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Bans and blocks proposed",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Crypto and platforms",
+              "text": "El Mundo reports that six months after MiCA, major firms such as Binance are absent and regulators want the power to 'block' crypto-asset providers. Anadolu reports a proposal in Turkey to speed up age verification and increase sanctions on social media platforms.",
+              "articleIds": [
+                "n-ff4e1daa909b60",
+                "n-41a9ab9572fc88"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Chips and remittances",
+              "text": "The Hindu reports that Trump will not sign the China AI chip bill but will let it become law. SAPO reports Trump banning remittances to Somalia on the claim that funds are being diverted to terrorists.",
+              "articleIds": [
+                "n-78b4d70b4205d6",
+                "n-d9bb5362dbb687"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "The other routes",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Liability, tracing and complaint",
+              "text": "Herald Business reports Korea's privacy commission saying businesses are responsible for personal information in AI assistants and should use only the minimum. G1 reports an Interpol alert asking 196 countries to trace criminal money, with Brazil first to respond. Die Welt carries Michael Moritz saying the EU is among the most hostile places for American tech companies.",
+              "articleIds": [
+                "n-97d7a86abb08d2",
+                "n-d848166bfdc328",
+                "n-a5c31715e7440a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Why closure is chosen",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "The firm outside reach",
+              "text": "In the crypto and platform cases the firms are abroad or have stayed out of the licensing system, so a fine cannot be collected and a licence means nothing to a firm that never applied. The remaining tool is to stop local users reaching it. The chip bill and the Somalia order apply the same logic to a whole country: rather than check each buyer or each transfer, they close the route.",
+              "articleIds": [
+                "n-ff4e1daa909b60",
+                "n-41a9ab9572fc88",
+                "n-78b4d70b4205d6",
+                "n-d9bb5362dbb687"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f5",
+              "label": "Who carries it",
+              "text": "A closure falls on users rather than on a firm's owners. Money sent home is a large share of Somalia's income, so a ban aimed at financiers of terrorism reaches households first. The Korean and Interpol cases show the alternatives, liability on a known firm and tracing of named flows, and both need the firm or the money to be within reach.",
+              "articleIds": [
+                "n-d9bb5362dbb687",
+                "n-97d7a86abb08d2",
+                "n-d848166bfdc328"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "One tool, four purposes",
+              "text": "The chip bill is an export control on a rival, the Somalia order is counter-terrorism by executive decision, MiCA is a licensing regime and the Turkish proposal concerns children and speech. They share a tool, not a cause, and the tool is old: embargoes, SWIFT disconnections and website blocks go back decades, and Turkey blocked Twitter in 2014 and Wikipedia from 2017, so its proposal is a habit rather than a turn. The pattern may simply be what a holiday news day leaves when regulators publish year-end statements.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "CRYPTO LAW / EXPORT CONTROLS / PLATFORMS",
+          "text": "The rules in these headlines were written in this decade. The EU adopted MiCA in 2023 and applied it in stages from 2024, with transition periods for existing firms; El Mundo's 'six months after' marks, by these headlines, the end of that grace for many. US export controls on advanced AI chips to China began in October 2022 and were widened in 2023 and 2024; the bill The Hindu reports moves that policy from executive rule into statute. ChatGPT's launch in November 2022 turned computing into a strategic good that governments ration. Turkey's 2022 disinformation law and its 2020 rules requiring platforms to appoint local representatives built the ladder of sanctions the new proposal extends. The US law of April 2024 ordering TikTok sold or banned put the outright block into American law. Each instrument was written for a firm or a country that rules on conduct could not reach.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / DE-RISKING / SWIFT",
+          "text": "After 2008 the platforms became the channels most people used, and states that hosted none of them found they could block them more easily than regulate them: Turkey shut Twitter in March 2014 and Wikipedia from 2017 to 2019. In payments, the crisis and the fines that followed made banks drop customers they could not vouch for; from about 2012 Western banks closed the accounts of money-transfer firms serving Somalia, a practice called de-risking that pushed Somali remittances into fewer and weaker channels. In March 2012 SWIFT disconnected Iranian banks under EU rules, the first cut-off of a whole country's banks from the messaging system, repeated against Russian banks in 2022. Bitcoin, launched in January 2009 in answer to the crisis, produced the exchanges, Binance among them from 2017, that MiCA now tries to bring inside the rules.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "OPEN MARKETS / HAWALA / DOLLAR REACH",
+          "text": "The 1990s assumed that markets and networks, once opened, would stay open: the WTO from 1995, the internet priced by the Netscape listing the same year, and the end of most Cold War export lists, replaced in 1996 by the looser Wassenaar Arrangement. Somalia's state collapsed in 1991 and its economy came to run on hawala remittance firms such as Al-Barakaat. After September 2001 the Patriot Act gave US regulators reach over any bank that handled dollars, and the closure of Al-Barakaat that November showed that shutting a channel was faster than tracing the money in it. The Somalia ban SAPO reports repeats that 2001 choice for a whole country. The Interpol alert G1 reports, asking 196 countries to trace flows one by one, is the slower route that the institutions of the 1990s were built for.",
+          "trajectoryIds": [
+            "netscape-1995"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "EMBARGO / EXPORT LISTS / SOVEREIGNTY",
+          "text": "The postwar order combined open trade among allies with closure towards rivals. The Bretton Woods institutions of 1944 and the GATT of 1947 opened markets; CoCom, set up in 1949, listed the technologies the West would not sell to the Soviet bloc and lasted until 1994. The United States cut countries off by presidential order under the Trading with the Enemy Act and, from 1977, the International Emergency Economic Powers Act, which remains the usual legal basis for sanctions orders. In the same decades governments paid for the new technologies themselves, from radar to the satellites and research agencies that followed Sputnik in 1957, so the state decided who could have them. The chip bill The Hindu reports restores CoCom's logic by statute, aimed at a rival that, unlike the Soviet Union, is also one of the largest buyers.",
+          "trajectoryIds": [
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-ff4e1daa909b60",
+        "n-41a9ab9572fc88",
+        "n-78b4d70b4205d6",
+        "n-d9bb5362dbb687",
+        "n-97d7a86abb08d2",
+        "n-d848166bfdc328",
+        "n-a5c31715e7440a"
+      ]
+    },
+    {
+      "id": "money-outside-the-budget",
+      "line": "Taxpayers now dispute the money raised or spent outside the budget vote, where no annual debate tells them what it bought.",
+      "kicker": "EARMARKING / STATE FIRMS / SCRUTINY",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "Egypt's House of Representatives schedules or holds a debate on the economic bodies' losses, or the government publishes their combined deficit.",
+          "by": "2027-01-20",
+          "because": "If side accounts are now where the public presses for an account, the request for a debate should be granted rather than left on file.",
+          "id": "20261228T020759-money-outside-the-budget-1"
+        }
+      ],
+      "ahead": {
+        "precedent": "Greece before 2010 is the strongest warning: spending routed through state firms, hospital arrears and off-budget bodies was kept out of the deficit, and when the new government and Eurostat revised the figures from late 2009 the deficit was more than tripled. The present cases are smaller and scattered and none shows a hidden national deficit; what they share is the place where the questions are being asked.",
+        "paths": [
+          {
+            "name": "Disclosure case by case",
+            "weight": "favoured",
+            "text": "Over the coming year courts, audit offices and newspapers force accounts of particular funds and bodies, as in São Luís and the TETFund question, without changing how budgets are voted. This is how such disputes usually end, because the bodies concerned answer to ministries rather than to parliaments.",
+            "sign": "An audit of TETFund spending or of Egypt's economic bodies is published and reported."
+          },
+          {
+            "name": "Side accounts folded in",
+            "weight": "possible",
+            "text": "A government brings an earmarked levy or its state bodies' accounts into the general budget within the year, as Egypt has been urged to do under its IMF programmes.",
+            "sign": "Egypt's finance ministry says the economic bodies' budgets will be presented with the state budget."
+          },
+          {
+            "name": "Levies scrapped under protest",
+            "weight": "unlikely",
+            "text": "Anger at the bills leads Korea to abolish the reconstruction charge, or an Argentine appeal court strikes down the municipal fees. Unlikely within a year because the money is already counted in local and national revenue.",
+            "sign": "Korea's National Assembly passes a bill abolishing the reconstruction charge."
+          }
+        ],
+        "decade": "As interest and pensions take more of ordinary budgets, governments will raise more through charges tied to a purpose and spend more through bodies with their own accounts, and arguments over public money will move to those accounts."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "An Argentine court upholds municipal fees collected on tax bills and is strongly criticised; a Seoul bill shows the reconstruction charge costing residents 170 million won each; Punch asks what Nigeria's TETFund billions have changed in universities beyond buildings; an Egyptian MP asks for a general debate on the losses of state economic bodies; and São Luís city council in Brazil is found to have run a parallel payroll of more than 3,700 people with 54 million reais kept off its transparency portal. China's finance ministry, setting next year's policy, promises more spending and better 'fund use efficiency'. Each case concerns money raised for one purpose or spent by a body that sits outside the general budget and its yearly vote. The disputes arrive through a court, a newspaper or a single member of parliament, because the ordinary budget debate never reaches these accounts.",
+      "events": [
+        {
+          "label": "Argentine court upholds fees on tax bills",
+          "articleIds": [
+            "n-246972b9a51f03"
+          ]
+        },
+        {
+          "label": "Seoul owners billed reconstruction charge",
+          "articleIds": [
+            "n-de603da9bb87e7"
+          ]
+        },
+        {
+          "label": "Nigeria asks what its education tax bought",
+          "articleIds": [
+            "n-5ec379c472e959"
+          ]
+        },
+        {
+          "label": "Egyptian MP seeks debate on state firms' losses",
+          "articleIds": [
+            "n-51db8045f6ffdf"
+          ]
+        },
+        {
+          "label": "São Luís council's hidden payroll",
+          "articleIds": [
+            "n-add86e2cdb56a2"
+          ]
+        },
+        {
+          "label": "China promises better use of funds",
+          "articleIds": [
+            "n-740b557c144f9f"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Charges tied to one purpose",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Argentina and Korea",
+              "text": "Cadena 3 reports strong criticism of a ruling that upholds the collection of municipal fees on tax bills. Financial News reports that the bill for Korea's reconstruction charge, a levy on gains from rebuilding apartment blocks, comes to 170 million won per person for Seoul residents.",
+              "articleIds": [
+                "n-246972b9a51f03",
+                "n-de603da9bb87e7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Nigeria's education fund",
+              "text": "Punch asks what TETFund's billions have changed in Nigerian universities beyond new buildings. The fund is paid for by a tax on company profits and spent apart from the ordinary education budget, so the question is put by a newspaper rather than in a budget debate.",
+              "articleIds": [
+                "n-5ec379c472e959"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Bodies off the main books",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Egypt, Brazil and China",
+              "text": "Youm7 reports a request for a general debate in the House on the losses of Egypt's economic bodies. G1 reports that São Luís city council had a parallel payroll of more than 3,700 people and 54 million reais left out of its transparency portal. Yicai reports China's finance ministry promising to expand spending and improve the efficiency of fund use.",
+              "articleIds": [
+                "n-51db8045f6ffdf",
+                "n-add86e2cdb56a2",
+                "n-740b557c144f9f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "What the side accounts share",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "Outside the yearly vote",
+              "text": "A budget voted each year gives a legislature one fixed moment to ask what money bought. An earmarked levy, a trust fund, a state body with its own accounts or a payroll kept off the portal misses that moment. The questions then come late and from outside, from a court, a newspaper or a single member.",
+              "articleIds": [
+                "n-5ec379c472e959",
+                "n-51db8045f6ffdf",
+                "n-add86e2cdb56a2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f5",
+              "label": "Why now",
+              "text": "Governments with little room in the main budget have reasons to raise money through charges tied to a purpose, which are easier to defend, and to leave spending in bodies whose losses do not appear in the headline deficit. The Korean charge and the Argentine fees are of the first kind; Beijing's promise of better fund use is the official form of the same concern.",
+              "articleIds": [
+                "n-de603da9bb87e7",
+                "n-246972b9a51f03",
+                "n-740b557c144f9f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "Five unrelated accounts",
+              "text": "The Korean charge is a property tax argued over for twenty years; the Argentine case is a dispute over which level of government may bill residents; TETFund is a question of results; Egypt's state bodies belong to a long fiscal reform tied to IMF programmes; and São Luís may be a patronage case rather than a matter of budget design. They may share nothing more than the year-end habit of looking at accounts. Earmarked funds and state enterprises are as old as public finance, and nothing here shows that disputes over them are increasing.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "EMERGENCY FUNDS / INTEREST / EARMARKING",
+          "text": "The pandemic made spending outside the budget routine: emergency funds, state guarantees and special accounts let governments spend fast in 2020 and 2021 without the usual debate. The inflation of 2022 and the rate rises that followed raised interest bills and left less room in ordinary budgets. In that squeeze, a charge tied to a purpose is easier to defend than a general tax, and a loss in a state body does not show in the headline deficit. Egypt's economic authorities have been a subject of its IMF programmes since 2016 and again from 2022, which asked for their accounts to be brought into view; the Youm7 report of an MP seeking a debate on their losses is that demand arriving from parliament. China's finance ministry promising 'fund use efficiency', as Yicai reports, answers the same pressure from the top.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / TRANSPARENCY / LOCAL FINANCE",
+          "text": "The 2008 crisis and the Greek revision of 2009 taught finance ministries and lenders to look for spending outside the budget, and gave many countries transparency laws. Brazil's Access to Information Law of 2011, with earlier rules requiring public bodies to publish spending online, is why São Luís council's 54 million reais missing from its transparency portal is something G1 can report. Argentina's provinces and cities, short of shared revenue after repeated crises, leaned on municipal fees billed alongside other charges, which courts are now asked to judge. Korea suspended its reconstruction excess-profit charge in the property slump after the crisis and brought it back in 2018, which is why bills like the one Financial News reports are arriving now. In each country the post-2008 rules put some numbers in public, and the disputes followed the numbers.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "TRUST FUNDS / ADJUSTMENT / DECENTRALISATION",
+          "text": "The 1990s spread one answer to weak public budgets: take a purpose out of the budget and give it money of its own. Nigeria's Education Tax Fund was created in 1993, financed by a tax on company profits, and became TETFund in 2011; Punch's question about what its billions have changed is a question about that design. Egypt's structural adjustment programme from 1991 left many state firms and economic authorities with accounts apart from the general budget. Argentina's constitutional reform of 1994 and the decentralisation of the decade gave municipalities duties without matching revenue. The argument, made by the World Bank among others, was that ring-fenced money would be protected from politics. The cost was that it was also kept from the yearly vote, so the public learned what it bought only from the fund's own reports.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "PUBLIC FINANCE / STATE ENTERPRISE / PARLIAMENT",
+          "text": "The postwar state grew through public enterprises and special funds: nationalised industries in Britain and France after 1945, Nasser's state companies in Egypt after 1956, the state firms of Latin American import substitution and Korea's development agencies under Park Chung-hee. Their accounts were kept apart from the budget so that they could borrow and invest, and parliaments saw them mostly in summary. The older rule, that a parliament votes all taxes and spending once a year in a single budget, comes from nineteenth-century constitutions, and every earmarked fund is an exception to it. The Egyptian MP asking for a general debate on the economic bodies' losses is using that old parliamentary power on institutions created in the postwar expansion of the state, and the Seoul reconstruction bill is a charge parliament set once and voters meet years later.",
+          "trajectoryIds": [],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-246972b9a51f03",
+        "n-de603da9bb87e7",
+        "n-5ec379c472e959",
+        "n-51db8045f6ffdf",
+        "n-add86e2cdb56a2",
+        "n-740b557c144f9f"
+      ]
+    }
+  ]
+}
