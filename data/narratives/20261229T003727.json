@@ -1,0 +1,2295 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-29T12:31:00Z",
+  "newsGeneratedAt": "2026-12-29T00:37:27Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-28T02:07:59Z",
+  "usage": {
+    "input": 95363,
+    "output": 101299,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-cb6005a5cf4133",
+      "title": "精準打擊！美戰機夜襲 32枚導引炸彈轟古巴軍事設施 | 聯合新聞網",
+      "titleEnglish": "Precision strike! US fighter jets attack overnight, dropping 32 guided bombs on Cuban military facilities | UDN",
+      "url": "https://udn.com/news/story/125104/9967351",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-b41ba8f49baf93",
+      "title": "US launches 'precision strikes' on Cuba in 32-bomb operation",
+      "titleEnglish": "US launches 'precision strikes' on Cuba in 32-bomb operation",
+      "url": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536",
+      "publisher": "abc.net.au",
+      "publisherDomain": "abc.net.au",
+      "publishedAt": "2026-12-28T12:03:56Z",
+      "seenAt": "2026-12-28T12:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-b2cb813d4fd399",
+      "title": "US strikes four Havana warehouses over alleged Cuban drone programme",
+      "titleEnglish": "US strikes four Havana warehouses over alleged Cuban drone programme",
+      "url": "https://kenya-today.com/report-us-strikes-four-havana-warehouses-over-alleged-cuban-drone-programme-48578/",
+      "publisher": "Kenya Today",
+      "publisherDomain": "kenya-today.com",
+      "publishedAt": "2026-12-28T11:47:43Z",
+      "seenAt": "2026-12-28T12:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Kenya",
+      "sourceCountryCode": "KE",
+      "sourceRegion": "Africa",
+      "sourceLat": 0.1,
+      "sourceLon": 38,
+      "language": "en"
+    },
+    {
+      "id": "n-c285565b05500f",
+      "title": "Así ha sido la operación limitada contra un adversario sin capacidad de respuesta: el cazabombardero F-35 y las 32 bombas que han sido suficientes",
+      "titleEnglish": "How the limited operation against an adversary with no capacity to respond unfolded: the F-35 fighter-bomber and the 32 bombs that were enough",
+      "url": "https://www.elmundo.es/internacional/2026/12/28/6b324384fdddff54078b4597.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-28T11:26:46Z",
+      "seenAt": "2026-12-28T12:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-a96a4ad81a4aea",
+      "title": "Miguel Díaz-Canel confirma ataque “limitado” a la isla",
+      "titleEnglish": "Miguel Díaz-Canel confirms \"limited\" attack on the island",
+      "url": "https://www.lanacion.cl/miguel-diaz-canel-confirma-ataque-limitado-a-la-isla/",
+      "publisher": "La Nación",
+      "publisherDomain": "lanacion.cl",
+      "publishedAt": "2026-12-28T11:55:00Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-73ada2142759ce",
+      "title": "Πρόεδρος της Κούβας: Αδικαιολόγητη η επίθεση των ΗΠΑ- Θα αποφύγουμε την κλιμάκωση",
+      "titleEnglish": "President of Cuba: US attack is unjustified - We will avoid escalation",
+      "url": "https://www.thebest.gr/article/858127-proedros-tis-koubas-adikaiologiti-i-epithesi-ton-ipa-tha-apofugoume-tin-klimakosi",
+      "publisher": "THE BEST",
+      "publisherDomain": "thebest.gr",
+      "publishedAt": "2026-12-28T12:08:35Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-ca39ffceed5759",
+      "title": "Cuba announces severance of ties with US after strikes on Havana | The Jerusalem Post",
+      "titleEnglish": "Cuba announces severance of ties with US after strikes on Havana | The Jerusalem Post",
+      "url": "https://www.jpost.com/international/article-919589",
+      "publisher": "The Jerusalem Post | JPost.com",
+      "publisherDomain": "jpost.com",
+      "publishedAt": "2026-12-28T16:02:00Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-cd60e3a825e5e7",
+      "title": "روبيو: ترامب أمر بتوجيه ضربة لبرنامج الطائرات المسيّرة الذي طوره نظام كوبا وكان يشكل تهديدا للأمن القومي الأميركي - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Rubio: Trump ordered a strike on the drone program developed by Cuba's system, which posed a threat to US national security - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/353802",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-28T07:35:32Z",
+      "seenAt": "2026-12-28T09:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-68dbca8f65d6c0",
+      "title": "川普自豪空襲古巴「無懈可擊」！遭追問有無攻擊證據認了：沒有 | ETtoday國際新聞 | ETtoday新聞雲",
+      "titleEnglish": "Trump proudly calls the air strike on Cuba \"invincible\"! Asked for evidence of an attack, admits: none | ETtoday International News | ETtoday News Cloud",
+      "url": "https://www.ettoday.net/news/20261228/3296184.htm",
+      "publisher": "ETtoday新聞雲",
+      "publisherDomain": "ettoday.net",
+      "publishedAt": "2026-12-28T15:46:00Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-071cfca87be75e",
+      "title": "US-Militärschlag: Trumps eigene Bilder wecken Zweifel an der Begründung für den Angriff auf Kuba - WELT",
+      "titleEnglish": "US military strike: Trump's own images raise doubts about justification for attack on Cuba - WELT",
+      "url": "https://www.welt.de/politik/ausland/plus6b32b7542fe7910fa7981875/us-militaerschlag-trumps-eigene-bilder-wecken-zweifel-an-der-begruendung-fuer-den-angriff-auf-kuba.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-28T21:32:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-907c155385bbf1",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "titleEnglish": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
+      "publisher": "BBC News",
+      "publisherDomain": "bbc.co.uk",
+      "publishedAt": "2026-12-28T21:32:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-587b66616d4f9c",
+      "title": "川普稱攻擊古巴前不久「國會才受通知」！議員質疑未授權便攻擊 | ETtoday國際新聞 | ETtoday新聞雲",
+      "titleEnglish": "Trump says Congress was notified shortly before the attack on Cuba! Lawmakers question attacking without authorisation | ETtoday International News | ETtoday News Cloud",
+      "url": "https://www.ettoday.net/news/20261228/3296183.htm",
+      "publisher": "ETtoday新聞雲",
+      "publisherDomain": "ettoday.net",
+      "publishedAt": "2026-12-28T15:40:00Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-0310cb2dc36e3d",
+      "title": "حمله آمریکا به کوبا؛ محکومیت بین‌المللی و انتقاد در کنگره",
+      "titleEnglish": "US attack on Cuba; international condemnation and criticism in Congress",
+      "url": "https://www.dw.com/fa-ir/%D8%AD%D9%85%D9%84%D9%87-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%DA%A9%D9%88%D8%A8%D8%A7-%D9%85%D8%AD%DA%A9%D9%88%D9%85%DB%8C%D8%AA-%D8%A8%DB%8C%D9%86%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF-%D8%AF%D8%B1-%DA%A9%D9%86%DA%AF%D8%B1%D9%87/a-80309974",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-28T23:32:00Z",
+      "seenAt": "2026-12-28T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "fa"
+    },
+    {
+      "id": "n-11b961363f2259",
+      "title": "Polymarket recibió apuestas de ataques contra Cuba antes de que ocurrieran",
+      "titleEnglish": "Polymarket received bets on attacks against Cuba before they happened",
+      "url": "https://www.elcolombiano.com/inicio/polymarket-recibio-apuestas-antes-ataque-ee-uu-contra-cuba-BA45320540",
+      "publisher": "El Colombiano",
+      "publisherDomain": "elcolombiano.com",
+      "publishedAt": "2026-12-28T23:34:05Z",
+      "seenAt": "2026-12-28T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-bc6b38721c0fe5",
+      "title": "\"Одной Кубой мы не ограничимся\": Трамп пригрозил ударом еще одной стране",
+      "titleEnglish": "\"We won't limit ourselves to Cuba alone\": Trump threatens strike on yet another country",
+      "url": "https://www.unian.net/world/udar-po-kube-tramp-nazval-meksiku-sleduyushchey-celyu-ssha-13605414.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-28T18:32:00Z",
+      "seenAt": "2026-12-28T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-c4b8c89ae0c464",
+      "title": "क्यूबा पर और सैन्य कार्रवाई कर सकते है, ट्रंप ने रूस-चीन और ईरान से संबंधों पर जताई नाराजगी",
+      "titleEnglish": "Trump may take further military action against Cuba, expresses anger over ties with Russia, China and Iran",
+      "url": "https://www.punjabkesari.in/international/news/trump-may-take-further-military-action-against-cuba-expresses-displeasure-over-2413886",
+      "publisher": "punjabkesari",
+      "publisherDomain": "punjabkesari.in",
+      "publishedAt": "2026-12-28T15:19:08Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "hi"
+    },
+    {
+      "id": "n-0475f10dc036f7",
+      "title": "米、イランの山へ攻撃検討表明 地下深くに核施設疑惑",
+      "titleEnglish": "US says it is considering attacks on mountains in Iran; suspected nuclear facility deep underground",
+      "url": "https://373news.com/news/national/detail/2026122901000083/",
+      "publisher": "南日本新聞デジタル",
+      "publisherDomain": "373news.com",
+      "publishedAt": "2026-12-28T21:32:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-c6092248f1b8bb",
+      "title": "Secret RAND Study Found US Air Force Burned Twice Forecast Munitions in Iran, Needs 5–10 Years To Rebuild",
+      "titleEnglish": "Secret RAND Study Found US Air Force Burned Twice Forecast Munitions in Iran, Needs 5–10 Years To Rebuild",
+      "url": "https://www.ibtimes.co.uk/secret-rand-study-us-munitions-iran-war-1841386",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2026-12-28T15:16:30Z",
+      "seenAt": "2026-12-28T15:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-85419f30d42290",
+      "title": "【速報】安保理、キューバ攻撃で緊急会合へ",
+      "titleEnglish": "[Breaking] UN Security Council to hold emergency meeting over attack on Cuba",
+      "url": "https://www.47news.jp/15448522.html",
+      "publisher": "47NEWS",
+      "publisherDomain": "47news.jp",
+      "publishedAt": "2026-12-28T21:32:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-80dbda4006a4d9",
+      "title": "중·러·이란 “쿠바 공습은 침략”…유럽도 “국제법 위반”",
+      "titleEnglish": "China, Russia and Iran: 'Strike on Cuba Is Aggression'; Europe Also Says 'Violation of International Law'",
+      "url": "https://www.hani.co.kr/arti/international/international_general/1294059.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-28T12:38:00Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-58e51b4ae0c16d",
+      "title": "UK 'concerned' after US military strike on Cuba",
+      "titleEnglish": "UK 'concerned' after US military strike on Cuba",
+      "url": "https://www.bbc.com/news/articles/cm1wweylqrpvo",
+      "publisher": "bbc.com",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-28T15:34:05Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-69b2393cd9573b",
+      "title": "Berlin od SAD očekuje pojašnjenja napada na Kubu",
+      "titleEnglish": "Berlin expects clarification from the US on the attack on Cuba",
+      "url": "https://www.dw.com/sr/berlin-od-sad-o%C4%8Dekuje-poja%C5%A1njenja-napada-na-kubu/a-80306035",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-28T16:02:00Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "hr"
+    },
+    {
+      "id": "n-a1827aa4dd3f2a",
+      "title": "अमेरिका के क्यूबा पर हमले को लेकर भारत का पहला रिएक्शन; दोनों देशों को दी नसीहत, कहा-संयम बरतें और..",
+      "titleEnglish": "India's first reaction to the American attack on Cuba; advises both countries, says show restraint and..",
+      "url": "https://www.punjabkesari.in/national/news/deeply-concerning--india-s-first-reaction-to-us-strikes-on-cuba-2413878",
+      "publisher": "punjabkesari",
+      "publisherDomain": "punjabkesari.in",
+      "publishedAt": "2026-12-28T14:29:44Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "hi"
+    },
+    {
+      "id": "n-ef6600ef73227d",
+      "title": "US strikes on Cuba divides Washington's allies | The Jerusalem Post",
+      "titleEnglish": "US strikes on Cuba divides Washington's allies | The Jerusalem Post",
+      "url": "https://www.jpost.com/international/article-919587",
+      "publisher": "The Jerusalem Post | JPost.com",
+      "publisherDomain": "jpost.com",
+      "publishedAt": "2026-12-28T16:02:00Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-bce09c59cbf6c6",
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "titleEnglish": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-28T21:32:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-d1a38fec62b13b",
+      "title": "اتصل هاتفيا برئيسها.. بوتين يقر باختراق صاروخ روسي أجواء فنلندا",
+      "titleEnglish": "Phoned its president: Putin acknowledges Russian missile violated Finnish airspace",
+      "url": "https://www.aljazeera.net/news/2026/12/28/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%B3%D8%AA%D8%A8%D8%B0%D9%84-%D9%85%D8%A7-%D9%81%D9%8A-%D9%88%D8%B3%D8%B9%D9%87%D8%A7",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-28T18:32:00Z",
+      "seenAt": "2026-12-28T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-cba0bade0a5aa4",
+      "title": "Putin Stubbille: Ohjus tuli Suomeen teknisen vian vuoksi",
+      "titleEnglish": "To Putin's Surprise: Missile landed in Finland due to a technical fault",
+      "url": "https://yle.fi/a/74-20264241",
+      "publisher": "Yle Uutiset",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-12-28T15:03:34Z",
+      "seenAt": "2026-12-28T15:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-ceee8da9a10ff6",
+      "title": "Путин пообещал принять меры для недопущения повторения ЧП с ракетой в Финляндии",
+      "titleEnglish": "Putin promises measures to prevent repeat of missile incident in Finland",
+      "url": "https://lenta.ru/news/2026/12/29/putin-poobeschal-prinyat-mery-dlya-nedopuscheniya-povtoreniya-chp-s-raketoy-v-finlyandii/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-28T18:32:00Z",
+      "seenAt": "2026-12-28T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-798aedd4b95be3",
+      "title": "Puolustusvoimat ei saa antaa vaaratiedotetta – Ohjustapauksen jälkeen lakia halutaan arvioida uudelleen",
+      "titleEnglish": "Defence Forces may not issue danger warnings – After the missile case, the law is to be reassessed",
+      "url": "https://www.lansi-savo.fi/uutissuomalainen/10076769",
+      "publisher": "Länsi-Savo",
+      "publisherDomain": "lansi-savo.fi",
+      "publishedAt": "2026-12-28T15:42:51Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-f31d52e319d508",
+      "title": "Puolustusvaliokunnan Autto väläyttää viranomaistiedottamisen kynnyksen madaltamista",
+      "titleEnglish": "Defence Committee's Autto hints at lowering the threshold for official communication",
+      "url": "https://www.lansi-savo.fi/uutissuomalainen/10076733",
+      "publisher": "Länsi-Savo",
+      "publisherDomain": "lansi-savo.fi",
+      "publishedAt": "2026-12-28T15:23:53Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-51aaca82bcd888",
+      "title": "Asiantuntija kertoo, miksi Pyhäjärven ohjus olisi näkynyt Suomen omillakin tutkilla",
+      "titleEnglish": "Expert explains why the Pyhäjärvi missile would have been visible on Finland's own radars too",
+      "url": "https://yle.fi/a/74-20264153",
+      "publisher": "Yle Uutiset",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-12-28T15:51:08Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-25644a760edb9b",
+      "title": "Rosja atakuje w Ukrainie. Alert RCB dla mieszkańców Lubelszczyzny",
+      "titleEnglish": "Russia attacks Ukraine. RCB alert for residents of the Lublin region",
+      "url": "https://wiadomosci.onet.pl/lublin/rosja-atakuje-w-ukrainie-alert-rcb-dla-mieszkancow-lubelszczyzny/we4xc5b",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-28T18:32:00Z",
+      "seenAt": "2026-12-28T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-fd9c3c74ebd1bd",
+      "title": "Rosyjski wywiad grozi Polsce i Rumunii. \"W przypadku agresji NATO\"",
+      "titleEnglish": "Russian intelligence threatens Poland and Romania: \"In the event of NATO aggression\"",
+      "url": "https://wiadomosci.onet.pl/swiat/rosyjski-wywiad-grozi-polsce-i-rumunii-w-przypadku-agresji-nato/sprcekw",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-28T21:32:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-256bfa2efda272",
+      "title": "В России пригрозили Польше и Румынии \"негативными последствиями\" из-за планов Германии",
+      "titleEnglish": "Russia threatens Poland and Romania with \"negative consequences\" over Germany's plans",
+      "url": "https://www.unian.net/world/rossiya-ugrozhaet-polshe-i-rumynii-v-chem-problema-s-nemeckimi-radarami-13604994.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-28T13:02:00Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-b2d57fe2b1ab2c",
+      "title": "Россия готовит новый удар с применением 70 ракет: Зеленский раскрыл подробности",
+      "titleEnglish": "Russia prepares new strike using 70 missiles: Zelensky reveals details",
+      "url": "https://www.unian.net/war/raketnyy-udar-zelenskiy-predupredil-o-novoy-atake-rossiyan-pered-novym-godom-13605051.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-28T13:02:00Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-45d10ad93c44f5",
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+      "titleEnglish": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+      "url": "https://www.wsls.com/news/world/2026/12/28/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-12-28T09:56:32Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-7cbfbe2d85264f",
+      "title": "На Украине допустили полный блэкаут на Новый год",
+      "titleEnglish": "Full blackout not ruled out in Ukraine for New Year",
+      "url": "https://lenta.ru/news/2026/12/28/na-ukraine-dopustili-polnyy-blekaut-na-novyy-god/",
+      "publisher": "Lenta.RU",
+      "publisherDomain": "lenta.ru",
+      "publishedAt": "2026-12-28T18:32:00Z",
+      "seenAt": "2026-12-28T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-04cd84863567a0",
+      "title": "Un vecino graba el sonido de las explosiones durante el ataque de EE UU a Cuba: “Eso no son truenos, son bombas”",
+      "titleEnglish": "A neighbour records the sound of explosions during US attack on Cuba: \"Those aren't thunder claps, they're bombs\"",
+      "url": "https://elpais.com/internacional/2026-12-28/un-vecino-graba-el-sonido-de-las-explosiones-durante-el-ataque-de-ee-uu-a-cuba-eso-no-son-truenos-son-bombas.html",
+      "publisher": "El País",
+      "publisherDomain": "elpais.com",
+      "publishedAt": "2026-12-28T11:25:08Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-e8c4d6746c2531",
+      "title": "Cuba, l'italiano Roberto Paresce in vacanza a L'Avana: «Svegliato dai boati alle 3 di notte ma qui si fa finta di nulla»",
+      "titleEnglish": "Cuba, Italian Roberto Paresce on holiday in Havana: \"Woken by blasts at 3 a.m., but here people pretend nothing happened\"",
+      "url": "https://www.ilmessaggero.it:443/mondo/cuba_italiano_vacanza_boati_bombardamenti_3_di_notte-9974694.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-28T11:50:02Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-8424c285b042ef",
+      "title": "«Ξύπνησαν από φοβερές εκρήξεις, ήταν ένα σοκ»: Έλληνας επιχειρηματίας που δραστηριοποιείται στην Κούβα μιλά στο iefimerida.gr για το χτύπημα των ΗΠΑ - iefimerida.gr",
+      "titleEnglish": "\"They woke up to terrible explosions, it was a shock\": Greek businessman operating in Cuba speaks to iefimerida.gr about the US strike - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/kosmos/ellinas-epiheirimatias-poy-drastiriopoieitai-stin-koyba-perigrafei-sto-iefimeridagr",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-28T11:56:33Z",
+      "seenAt": "2026-12-28T12:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-77139ffcd453d9",
+      "title": "سي إن إن: جرت اتصالات بين مسؤولين أميركيين وكوبيين تم خلالها إبلاغ الجانب الكوبي بأنه لا توجد خطط لشنّ ضربات إضافية في الوقت الراهن ما لم تقدم هافانا على الرد - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "CNN: Contacts took place between American and Cuban officials, during which the Cuban side was told there are no plans for additional strikes at present, unless Havana responds - Al-Anbaa Online",
+      "url": "https://anbaaonline.com/news/353808",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-28T08:08:56Z",
+      "seenAt": "2026-12-28T09:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-99cf273a993417",
+      "title": "AI 해킹 포비아 확산…“현찰 뽑아라”",
+      "titleEnglish": "AI hacking phobia spreads: \"Withdraw cash\"",
+      "url": "https://biz.heraldcorp.com/article/10981557",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-28T09:30:00Z",
+      "seenAt": "2026-12-28T09:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-f23d3c5772d5bc",
+      "title": "‘AI 해킹 포비아’ 더 거세진다…“오픈뱅킹 차단하고 현찰 뽑아라” [엣지 케이스]",
+      "titleEnglish": "\"AI hacking phobia\" intensifies: \"Block open banking and withdraw cash\" [Edge Case]",
+      "url": "https://biz.heraldcorp.com/article/10981306",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-28T09:30:00Z",
+      "seenAt": "2026-12-28T09:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-a35402fc8ac530",
+      "title": "AI代買、代轉帳安全嗎？台灣72% AI代理使用者允許自行操作，趨勢科技揭2027五大詐騙風險 | 魏鑫陽 | 財經",
+      "titleEnglish": "Is AI Purchasing and AI Bank Transfer Safe? 72% of Taiwan's AI agent users allow autonomous operation, Trend Micro reveals five major 2027 fraud risks | Wei Xinyang | Finance",
+      "url": "https://www.storm.mg/article/11195335",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-28T15:03:00Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-4c2a010a9c1bf9",
+      "title": "d-you: IT-Experte stehlen digitale Identitäten über Bundes-Wallet",
+      "titleEnglish": "d-you: IT Experts Steal Digital Identities Via Federal Wallet",
+      "url": "https://www.handelsblatt.com/politik/deutschland/d-you-it-experte-stehlen-digitale-identitaeten-ueber-bundes-wallet/100272069.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-12-28T12:54:53Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-c9fd8fab72e977",
+      "title": "Научное издательство Springer Nature сообщило о кибератаке",
+      "titleEnglish": "Scientific publisher Springer Nature reports cyberattack",
+      "url": "https://www.kommersant.ru/doc/9226043",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-28T23:22:30Z",
+      "seenAt": "2026-12-28T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-e866b0be545708",
+      "title": "Κυβερνοεπίθεση και στον ΕΛΓΟ-ΔΗΜΗΤΡΑ - Κοινωνικά νέα και ειδήσεις",
+      "titleEnglish": "Cyberattack Also on ELGO-DIMITRA - Social News and Headlines",
+      "url": "https://www.thebest.gr/article/858137-kubernoepithesi-kai-ston-elgo-dimitra",
+      "publisher": "THE BEST",
+      "publisherDomain": "thebest.gr",
+      "publishedAt": "2026-12-28T12:54:28Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-689c144f52c3bc",
+      "title": "ক্রিপ্টোগ্রাফি ঝুঁকি ঠেকাতে জেমিনাইতে সুরক্ষা ব্যবস্থা গুগলের",
+      "titleEnglish": "Google introduces safeguards in Gemini to counter cryptography risks",
+      "url": "https://bangla.bdnews24.com/tech/gwjn4h6scd",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-12-28T12:07:27Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-a3d007bb353b43",
+      "title": "Verbraucherzentrale mahnt Meta wegen KI-Assistent «Muse» ab - WELT",
+      "titleEnglish": "Consumer protection centre sends Meta warning letter over AI assistant \"Muse\" - WELT",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/netzwelt/article6b329f925a25007e0a36edd6/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-28T18:32:00Z",
+      "seenAt": "2026-12-28T18:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-1ce01363025288",
+      "title": "“수수료 돌려줍니다” 해외거래소 가입 유도…닥사, 9곳 수사의뢰 [크립토360]",
+      "titleEnglish": "\"We will refund your fees\": overseas exchanges lure sign-ups; Dasa requests investigation of 9 [Crypto360]",
+      "url": "https://biz.heraldcorp.com/article/10982111",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-28T09:25:55Z",
+      "seenAt": "2026-12-28T09:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-c902ee672fbb6d",
+      "title": "Nahverkehr: Deutschlandticket wird teurer – auch in diesen Städten steigen die Preise für Bus und Bahn - WELT",
+      "titleEnglish": "Local transport: Deutschlandticket becomes more expensive – prices for bus and rail also rise in these cities - WELT",
+      "url": "https://www.welt.de/wirtschaft/article6b30dfd1af4ae44d7fcffd41/nahverkehr-deutschlandticket-wird-teurer-auch-in-diesen-staedten-steigen-die-preise-fuer-bus-und-bahn.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-28T16:02:00Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-e281302ca51455",
+      "title": "Transjakarta dan Mikrotrans Akan Terapkan Tarif Baru Mulai 2 Januari 2027 | Republika",
+      "titleEnglish": "Transjakarta and Mikrotrans to apply new fares starting January 2, 2027 | Republika",
+      "url": "https://visual.republika.co.id/berita/tqrgjy375/transjakarta-dan-mikrotrans-akan-terapkan-tarif-baru-mulai-2-januari-2027",
+      "publisher": "Republika Online",
+      "publisherDomain": "visual.republika.co.id",
+      "publishedAt": "2026-12-28T23:00:00Z",
+      "seenAt": "2026-12-28T23:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-228ec80dda7e29",
+      "title": "Tarif Terintegrasi Jakarta Berlaku 2 Januari 2027, Ini Skema Cashback-nya | Republika",
+      "titleEnglish": "Jakarta Integrated Tariff Takes Effect January 2, 2027, Here Is the Cashback Scheme | Republika",
+      "url": "https://news.republika.co.id/berita/tqnlbs370/tarif-terintegrasi-jakarta-berlaku-2-januari-2027-ini-skema-cashbacknya",
+      "publisher": "Republika Online",
+      "publisherDomain": "news.republika.co.id",
+      "publishedAt": "2026-12-26T12:57:28Z",
+      "seenAt": "2026-12-26T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-1174753fe72f61",
+      "title": "Passes mantêm preço no Porto mas títulos ocasionais sobem",
+      "titleEnglish": "Passes Keep Price in Porto but Occasional Tickets Rise",
+      "url": "https://sapo.pt/artigo/passes-mantem-preco-no-porto-mas-titulos-ocasionais-sobem-6b2b1741a27590ca0e987808",
+      "publisher": "SAPO",
+      "publisherDomain": "sapo.pt",
+      "publishedAt": "2026-12-23T00:32:55Z",
+      "seenAt": "2026-12-23T01:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-7fccdb1325b376",
+      "title": "CP cobra 22,40 euros por dois dias de viagens no Algarve, mas há um passe de 30 dias que custa menos",
+      "titleEnglish": "CP charges 22.40 euros for two days of travel in the Algarve, but there is a 30-day pass that costs less",
+      "url": "https://sapo.pt/artigo/cp-cobra-22-40-euros-por-dois-dias-de-viagens-no-algarve-mas-ha-um-passe-de-30-dias-que-custa-menos-6b2fba208a37cc8e255a8956",
+      "publisher": "SAPO",
+      "publisherDomain": "sapo.pt",
+      "publishedAt": "2026-12-26T12:10:00Z",
+      "seenAt": "2026-12-26T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-c32fe2691b8d8f",
+      "title": "12h. 2027 começa com nova subida geral dos preços",
+      "titleEnglish": "12pm. 2027 begins with another general price rise",
+      "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2537/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-26T13:47:00Z",
+      "seenAt": "2026-12-26T13:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-29b8426a71dcbd",
+      "title": "Tax expert asks Senate to honor commitment to abolish travel tax",
+      "titleEnglish": "Tax expert asks Senate to honor commitment to abolish travel tax",
+      "url": "https://www.philstar.com/business/2026/12/26/2579090/tax-expert-asks-senate-honor-commitment-abolish-travel-tax",
+      "publisher": "Philstar.com",
+      "publisherDomain": "philstar.com",
+      "publishedAt": "2026-12-25T17:17:00Z",
+      "seenAt": "2026-12-25T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Philippines",
+      "sourceCountryCode": "PH",
+      "sourceRegion": "Asia",
+      "sourceLat": 12,
+      "sourceLon": 122,
+      "language": "en"
+    },
+    {
+      "id": "n-e4672796c80969",
+      "title": "Đồng Nai xử lý nghiêm xe khách nâng giá vé, chở quá người dịp Tết",
+      "titleEnglish": "Dong Nai strictly handles coaches raising ticket prices and overloading passengers during Tet",
+      "url": "https://dantri.com.vn/thoi-su/dong-nai-xu-ly-nghiem-xe-khach-nang-gia-ve-cho-qua-nguoi-dip-tet-20261220142023243.htm",
+      "publisher": "Báo điện tử Dân trí",
+      "publisherDomain": "dantri.com.vn",
+      "publishedAt": "2026-12-20T10:02:00Z",
+      "seenAt": "2026-12-20T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-59ece33474e052",
+      "title": "وزير النقل يكشف سر حوادث القطارات المتكررة: قضبان بلا صيانة 15 عامًا | مصراوي",
+      "titleEnglish": "Transport minister reveals secret of repeated train accidents: tracks without maintenance for 15 years | Masrawy",
+      "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/28/3100741/%D9%83%D9%8A%D9%81-%D9%86%D9%82%D8%B6%D9%8A-%D8%B9%D9%84%D9%89-%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D9%8A%D8%B1%D8%AF-%D9%88%D9%8A%D9%83%D8%B4%D9%81-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1",
+      "publisher": "مصراوي.كوم",
+      "publisherDomain": "masrawy.com",
+      "publishedAt": "2026-12-28T21:32:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-6c842344d912f5",
+      "title": "كامل الوزير: تطوير محطة قنا بدأ فعليًا.. وسلالم وأسانسير لذوي الاحتياج | مصراوي",
+      "titleEnglish": "Kamel El-Wazir: Development of Qena station has actually begun; stairs and elevator for people with special needs | Masrawy",
+      "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/28/3100732/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A5%D8%AD%D9%86%D8%A7-%D9%83%D9%84%D9%86%D8%A7-%D8%A8%D9%86%D8%B4%D8%AA%D8%BA%D9%84-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%A8%D9%84%D8%AF-%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D8%A7-%D8%AA%D9%81%D8%B1%D9%82%D8%B4-",
+      "publisher": "مصراوي.كوم",
+      "publisherDomain": "masrawy.com",
+      "publishedAt": "2026-12-28T21:32:00Z",
+      "seenAt": "2026-12-28T21:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-34e45dd60b70e1",
+      "title": "SpiceJet crisis: FIA seeks Centre’s intervention to safeguard Indian carriers",
+      "titleEnglish": "SpiceJet crisis: FIA seeks Centre’s intervention to safeguard Indian carriers",
+      "url": "https://www.thehindubusinessline.com/companies/spicejet-crisis-fia-seeks-centres-intervention-to-safeguard-indian-carriers/article71865795.ece",
+      "publisher": "BusinessLine",
+      "publisherDomain": "thehindubusinessline.com",
+      "publishedAt": "2026-12-28T15:11:28Z",
+      "seenAt": "2026-12-28T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-a0981e85988f67",
+      "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+      "titleEnglish": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+      "url": "https://www.cnbc.com/2026/12/22/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion.html",
+      "publisher": "CNBC",
+      "publisherDomain": "cnbc.com",
+      "publishedAt": "2026-12-22T15:39:57Z",
+      "seenAt": "2026-12-22T17:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-dcd60ce63059e9",
+      "title": "'A lifeline, not a luxury' - Councillors demand ferry action amid delays",
+      "titleEnglish": "'A lifeline, not a luxury' - Councillors demand ferry action amid delays",
+      "url": "https://www.bournemouthecho.co.uk/news/26833485.councillors-seek-urgent-action-sandbanks-ferry-delay/",
+      "publisher": "Bournemouth Echo",
+      "publisherDomain": "bournemouthecho.co.uk",
+      "publishedAt": "2026-12-21T19:47:00Z",
+      "seenAt": "2026-12-21T19:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-2b5eb7b21ecc57",
+      "title": "Workers at 4 major Canadian airports to protest privatization plans | CBC News",
+      "titleEnglish": "Workers at 4 major Canadian airports to protest privatization plans | CBC News",
+      "url": "https://www.cbc.ca/news/canada/montreal/federal-privatization-plan-canadian-airports-protests-9.7470593",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2026-12-21T19:47:00Z",
+      "seenAt": "2026-12-21T19:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261208T215630-ai-limits-set-outside-law-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261228T020759-cuba-threat-acted-on-early-2",
+      "status": "failed",
+      "how": "headline"
+    },
+    {
+      "id": "20261130T152443-energy-costs-carried-by-states-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261130T152443-rental-rules-shift-costs-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261207T151717-chinese-competition-paid-by-workers-2",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "cuba-strike-without-evidence",
+      "line": "Wars have begun on false evidence before. This one began on a threat the president admits he cannot show, and he names more targets.",
+      "kicker": "PROOF / WAR POWERS / PRECEDENT",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "A war powers resolution on Cuba fails in a vote in the US House or Senate, or is blocked from reaching a vote.",
+          "by": "2027-01-22",
+          "because": "If the checks that remain only meet a finished act, Congress will record its objection without stopping anything, as allies did with statements of concern; the strike alone does not predict how the vote goes.",
+          "id": "20261229T003727-cuba-strike-without-evidence-1"
+        },
+        {
+          "what": "The White House or Pentagon declines a request from Congress or the press to release the intelligence behind the Cuba strike.",
+          "by": "2027-01-19",
+          "because": "The join says the standard for force is now the president's statement of a threat, and releasing the evidence would break that standard rather than confirm it.",
+          "id": "20261229T003727-cuba-strike-without-evidence-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Grenada, 25 October 1983: Reagan told congressional leaders the evening before, cited danger to American medical students and a Cuban-built airstrip, and the UN General Assembly deplored the invasion by 108 votes to 9 a week later; within weeks it was popular at home and the matter closed. In 1983 the administration produced a regional request for help and later displayed captured documents. Here the president says he has no evidence to show, the target is a state that cannot answer, and a betting market had taken money on the outcome before it came.",
+        "paths": [
+          {
+            "name": "The strike stands unanswered",
+            "weight": "favoured",
+            "text": "Cuba keeps its promise to avoid escalation, the Security Council meets without adopting anything because of the US veto, and a war powers vote in Congress fails within weeks. The matter returns to sanctions and to whichever target Trump names next. The join points here because every response so far, from London, Berlin and Delhi, is a request for explanation, not an action.",
+            "sign": "The United States vetoes a Security Council draft on the Cuba strike, or no draft is put to a vote."
+          },
+          {
+            "name": "Strikes extend to a second country",
+            "weight": "possible",
+            "text": "Within months the US strikes another state on a similarly stated threat, most likely Iran's underground sites, which officials are already reported to be weighing. The RAND finding that bomb stocks will take five to ten years to rebuild argues for delay, which is why this is not favoured.",
+            "sign": "US officials announce strikes on Iranian mountain or underground sites."
+          },
+          {
+            "name": "Congress restrains the president",
+            "weight": "unlikely",
+            "text": "A war powers resolution passes both houses with enough Republican votes to survive a veto and binds further action against Cuba. No such resolution has been enacted over a presidential veto since the law itself in 1973.",
+            "sign": "The Senate passes a Cuba war powers resolution with Republican votes."
+          }
+        ],
+        "decade": "Over the next ten years, American force near home will be judged by allies and markets after the event rather than authorised before it, and governments in the hemisphere will plan for strikes whose reasons are given afterwards."
+      },
+      "continues": "cuba-threat-acted-on-early",
+      "change": "The previous edition reported governments acting on a threat while no order existed. On 28 December the strike came: 32 guided bombs from F-35s on military sites and warehouses in Havana, and Cuba cut relations with the United States. The expectation that a US official would say no decision had been taken has failed, and the argument has moved from whether to strike to what evidence there was.",
+      "claim": "On 28 December US F-35s dropped 32 guided bombs on Cuban military facilities and four Havana warehouses, which Trump and Rubio said held a drone programme threatening the United States; asked for evidence, Trump said he had none. Congress was told shortly before, Polymarket had taken bets on the attack before it happened, and on the same day Trump said Cuba would not be the only country while US officials spoke of striking mountain sites in Iran. Together these show force authorised by the president's statement of a threat alone, with Congress, the Security Council and allies meeting only after the act. Cuba's answer, cutting relations while promising to avoid escalation, shows how little a small state can do once that standard holds.",
+      "events": [
+        {
+          "label": "US bombs Cuban military sites",
+          "articleIds": [
+            "n-cb6005a5cf4133",
+            "n-b41ba8f49baf93",
+            "n-b2cb813d4fd399",
+            "n-c285565b05500f",
+            "n-a96a4ad81a4aea",
+            "n-ca39ffceed5759",
+            "n-73ada2142759ce"
+          ]
+        },
+        {
+          "label": "Trump concedes he has no evidence",
+          "articleIds": [
+            "n-68dbca8f65d6c0",
+            "n-071cfca87be75e",
+            "n-907c155385bbf1",
+            "n-cd60e3a825e5e7"
+          ]
+        },
+        {
+          "label": "Congress told shortly before the strike",
+          "articleIds": [
+            "n-587b66616d4f9c",
+            "n-0310cb2dc36e3d"
+          ]
+        },
+        {
+          "label": "Bets on the attack taken beforehand",
+          "articleIds": [
+            "n-11b961363f2259"
+          ]
+        },
+        {
+          "label": "Further strikes weighed as bomb stocks fall",
+          "articleIds": [
+            "n-bc6b38721c0fe5",
+            "n-c4b8c89ae0c464",
+            "n-0475f10dc036f7",
+            "n-c6092248f1b8bb"
+          ]
+        },
+        {
+          "label": "Allies ask for explanations, rivals condemn",
+          "articleIds": [
+            "n-85419f30d42290",
+            "n-80dbda4006a4d9",
+            "n-58e51b4ae0c16d",
+            "n-69b2393cd9573b",
+            "n-a1827aa4dd3f2a",
+            "n-ef6600ef73227d"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "cuba-o1",
+          "kind": "observation",
+          "label": "The strike and its reason",
+          "fragments": [
+            {
+              "id": "cuba-o1-f1",
+              "label": "Thirty-two bombs on Havana",
+              "text": "Taiwan's UDN and Australia's ABC report that US jets dropped 32 guided bombs on Cuban military facilities overnight, and Kenya Today that four Havana warehouses were hit over an alleged drone programme. Spain's El Mundo describes a limited operation by F-35s against an adversary with no capacity to respond. Chile's La Nación quotes Díaz-Canel confirming a 'limited' attack, Greece's THE BEST quotes him saying Cuba will avoid escalation, and the Jerusalem Post reports that Cuba has cut relations with the United States.",
+              "articleIds": [
+                "n-cb6005a5cf4133",
+                "n-b41ba8f49baf93",
+                "n-b2cb813d4fd399",
+                "n-c285565b05500f",
+                "n-a96a4ad81a4aea",
+                "n-73ada2142759ce",
+                "n-ca39ffceed5759"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "cuba-o1-f2",
+              "label": "A threat stated, not shown",
+              "text": "Lebanon's Al-Anba quotes Rubio saying the strike hit a Cuban drone programme that threatened US national security. Taiwan's ETtoday reports that Trump, asked for evidence of an attack, said there was none, and Germany's Die Welt that his own images raise doubts about the justification. BBC News asks what analysts make of his claim that Cuba's drones and weapons were a threat.",
+              "articleIds": [
+                "n-cd60e3a825e5e7",
+                "n-68dbca8f65d6c0",
+                "n-071cfca87be75e",
+                "n-907c155385bbf1"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "cuba-o2",
+          "kind": "observation",
+          "label": "Who knew and what follows",
+          "fragments": [
+            {
+              "id": "cuba-o2-f1",
+              "label": "Congress late, a market early",
+              "text": "ETtoday reports Trump saying Congress was notified shortly before the attack, with lawmakers asking why it went ahead without authorisation, and DW's Persian service reports criticism in Congress. Colombia's El Colombiano reports that Polymarket received bets on attacks against Cuba before they happened. The headlines show a market taking money on the strike while the body meant to authorise it was told only at the end.",
+              "articleIds": [
+                "n-587b66616d4f9c",
+                "n-0310cb2dc36e3d",
+                "n-11b961363f2259"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "cuba-o2-f2",
+              "label": "More targets named",
+              "text": "Ukraine's UNIAN quotes Trump saying the US will not limit itself to Cuba, and India's Punjab Kesari that he is angered by Cuba's ties with Russia, China and Iran. Japan's Minami-Nippon Shimbun reports the US considering attacks on mountains in Iran over a suspected deep underground nuclear site. IBTimes UK reports a RAND study finding that the Air Force used twice the forecast munitions in Iran and needs five to ten years to rebuild them.",
+              "articleIds": [
+                "n-bc6b38721c0fe5",
+                "n-c4b8c89ae0c464",
+                "n-0475f10dc036f7",
+                "n-c6092248f1b8bb"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "cuba-i1",
+          "kind": "interpretation",
+          "label": "A standard set by assertion",
+          "fragments": [
+            {
+              "id": "cuba-i1-f1",
+              "label": "Review after the act",
+              "text": "What joins the strike, the bets, the late notice and the next targets is the standard of proof: a threat stated by the president is enough, and evidence, if any, comes afterwards. The bodies that could test the claim meet after the act. Japan's 47NEWS reports an emergency Security Council meeting, and South Korea's Hankyoreh that China, Russia and Iran call the strike aggression while Europe calls it a violation of international law. Britain is 'concerned', Berlin 'expects clarification', India urges restraint, and the Jerusalem Post says the strike divides Washington's allies.",
+              "articleIds": [
+                "n-85419f30d42290",
+                "n-80dbda4006a4d9",
+                "n-58e51b4ae0c16d",
+                "n-69b2393cd9573b",
+                "n-a1827aa4dd3f2a",
+                "n-ef6600ef73227d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "cuba-i1-f2",
+              "label": "Targets that cannot answer",
+              "text": "El Mundo's phrase, an adversary with no capacity to respond, and the RAND finding on spent munitions point the same way. A government short of bombs and not required to prove its case will choose targets where 32 bombs suffice and retaliation is unlikely, and Díaz-Canel's promise to avoid escalation confirms the calculation. Chamayou's question about war in which one side cannot be hit back applies here to a whole state.",
+              "articleIds": [
+                "n-c285565b05500f",
+                "n-c6092248f1b8bb",
+                "n-73ada2142759ce"
+              ],
+              "bookIds": [
+                "theory-of-the-drone"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "cuba-b",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "cuba-b-f1",
+              "label": "An old procedure",
+              "text": "Presidents have struck first and explained later many times. Reagan told congressional leaders of the Grenada invasion the evening before in 1983 and of the Libya raid hours before in 1986, and the War Powers Resolution itself allows notice within 48 hours. On this reading nothing in the procedure is new except Trump's candour in saying he has no evidence, which is a matter of style rather than of standard.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "cuba-b-f2",
+              "label": "Where the events part",
+              "text": "The joined events do not share one decision. The Polymarket bets may reflect threats Trump had aired publicly for days, which the previous edition reported, not a leak from inside government. The Iran plans concern a nuclear site documented by inspectors for years, a different evidentiary base from a warehouse in Havana, and the RAND study is about stocks, not proof. One administration's habits may be mistaken here for a rule that will outlast it.",
+              "articleIds": [
+                "n-11b961363f2259",
+                "n-0475f10dc036f7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "DRONES / STRIKES / PREDICTION MARKETS",
+          "text": "The years since 2020 made the cheap armed drone the standard threat, and it is the threat named in Havana. In the 44-day Nagorno-Karabakh war of autumn 2020, Turkish and Israeli drones decided the outcome, and defence ministries began to treat any small state's drone workshop as a strategic danger; the Iranian-designed drones Russia used over Ukraine from 2022 confirmed it. In June 2025 American bombers struck Fordow at the end of a twelve-day Israel-Iran war without a vote in Congress, and the strike was presented as finished business rather than a decision to be debated. The same years made prediction markets a mass product: Kalshi won a federal court case in 2024 allowing election contracts, and Polymarket's volume in that year's US election made it a source newsrooms quoted. By these headlines the two lines met on 28 December, when Rubio named a drone programme as the reason and El Colombiano reported that Polymarket had taken bets on the attack before it came.",
+          "trajectoryIds": [
+            "karabakh-2020",
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "ENGAGEMENT / REVERSAL / EXECUTIVE POWER",
+          "text": "Between 2008 and 2021 American policy towards Cuba was made and unmade by the executive alone, which is part of why a strike can now follow it without a vote. Obama announced the opening on 17 December 2014, embassies reopened in July 2015 and he visited Havana in March 2016, all without Congress repealing the embargo written into law in 1996. Trump reversed much of it from 2017, and in January 2021 Cuba was returned to the list of state sponsors of terrorism. The Iran nuclear agreement of July 2015 ran the same course: concluded by one president without a treaty vote, abandoned by the next in 2018. Policy that rests on one office can be changed at that office's speed, and so can the relationship it built. The diplomatic ties restored in 2015 are the ties Cuba announced it was cutting on 28 December, as the Jerusalem Post reports, and the threat of strikes on Iran returns to the same sites the 2015 agreement was meant to make unnecessary.",
+          "trajectoryIds": [
+            "jcpoa-2015"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "UNIPOLARITY / AUTHORISATION / PROOF",
+          "text": "The end of the Soviet Union in 1991 removed Cuba's patron and its subsidies, and left the United States to decide alone what counted as a threat in its region. Panama was invaded in December 1989 with Congress informed rather than asked. After 11 September 2001 Congress passed an authorisation for force so broad that three presidents used it for strikes in many countries, and the first armed Predator strike in Afghanistan that October made killing from the air a routine instrument. Iraq in 2003 was the last time Washington tried to prove its case for war in public before acting, with Colin Powell's presentation to the Security Council in February; the weapons he described were not found, and one lesson drawn in Washington was that public proof invites dispute. By these headlines the lesson now runs to its end: Trump, asked for evidence, said he had none, and Die Welt found that his own images raised doubts.",
+          "trajectoryIds": [
+            "iraq-2003",
+            "predator-2001"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "UN CHARTER / HEMISPHERE / CONGRESS",
+          "text": "The order built after 1945 forbade force except in self-defence against an armed attack or with Security Council approval, under Articles 2(4) and 51 of the UN Charter. In this hemisphere Washington tested the rule often: Guatemala in 1954, the Bay of Pigs in April 1961, the campaign against Allende after 1970. Two episodes set the standard of proof the present departs from. In October 1962 Kennedy's government showed U-2 photographs of Soviet missiles in Cuba to the Security Council before acting, and chose a blockade over a strike. In 1973, after Vietnam, Congress passed the War Powers Resolution, requiring notice within 48 hours and withdrawal within 60 days without authorisation. Japan's 47NEWS reports the Security Council's emergency meeting on the strike, and iefimerida recalls that the last attack on Cuba was the Bay of Pigs. What has changed since 1962 is not the power to strike but the habit of showing the evidence before doing so.",
+          "trajectoryIds": [
+            "santiago-1970"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-cb6005a5cf4133",
+        "n-b41ba8f49baf93",
+        "n-b2cb813d4fd399",
+        "n-c285565b05500f",
+        "n-a96a4ad81a4aea",
+        "n-73ada2142759ce",
+        "n-ca39ffceed5759",
+        "n-cd60e3a825e5e7",
+        "n-68dbca8f65d6c0",
+        "n-071cfca87be75e",
+        "n-907c155385bbf1",
+        "n-587b66616d4f9c",
+        "n-0310cb2dc36e3d",
+        "n-11b961363f2259",
+        "n-bc6b38721c0fe5",
+        "n-c4b8c89ae0c464",
+        "n-0475f10dc036f7",
+        "n-c6092248f1b8bb",
+        "n-85419f30d42290",
+        "n-80dbda4006a4d9",
+        "n-58e51b4ae0c16d",
+        "n-69b2393cd9573b",
+        "n-a1827aa4dd3f2a",
+        "n-ef6600ef73227d"
+      ]
+    },
+    {
+      "id": "warnings-beside-the-war",
+      "line": "Civilian warning laws assume a country at war. Beside one, an army can track a missile overhead and have no right to tell the public.",
+      "kicker": "ALERTS / AIRSPACE / CIVIL DEFENCE",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Finland's government publishes a proposal letting the Defence Forces, or another body on their information, warn the public of an airborne threat.",
+          "by": "2027-01-26",
+          "because": "The join says the gap is in laws written for peace by states beside the war, so the remedy comes as a change of law rather than as a protest to Moscow.",
+          "id": "20261229T003727-warnings-beside-the-war-1"
+        },
+        {
+          "what": "Sweden, Norway, Estonia, Latvia or Lithuania announces a review of who may issue public warnings of drones or missiles.",
+          "by": "2027-01-26",
+          "because": "If the gap belongs to states beside the war rather than to Finland alone, its neighbours will check their own rules after the Finnish case.",
+          "id": "20261229T003727-warnings-beside-the-war-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Russian Kh-55 cruise missile that crossed into Poland in December 2022, was tracked by radar, was not intercepted and was announced to nobody; it was found in a forest near Bydgoszcz in April 2023, and the defence minister and the army command blamed each other. Poland then made public alerts through its crisis centre routine. Finland's case differs in that Moscow admitted the missile within days, so the dispute is over the law on warnings, not over a concealment.",
+        "paths": [
+          {
+            "name": "Finland rewrites its warning rules",
+            "weight": "favoured",
+            "text": "Within three to six months Finland's government proposes letting the Defence Forces, or the emergency centre on their information, issue public warnings of airborne threats, and Sweden and Norway review their own rules. NATO treats the incident as closed after Putin's call. The join points here because Finnish politicians are already arguing about the law rather than about Russia's intent.",
+            "sign": "Finland's interior or defence ministry publishes a draft amendment on public danger warnings."
+          },
+          {
+            "name": "Phone alerts become routine on the border",
+            "weight": "possible",
+            "text": "Further stray missiles or drones over the Baltic states or Romania lead their governments to send regular phone alerts on Poland's model, so border populations live with frequent warnings. This becomes likely if the planned ceasefire fails and Russia's long-range strikes continue at their present rate.",
+            "sign": "Estonia or Latvia sends a phone alert to residents over a Russian drone or missile."
+          },
+          {
+            "name": "Moscow's assurance closes the matter",
+            "weight": "unlikely",
+            "text": "Finland accepts Putin's promise of measures, the debate fades and the law stays as it is. Unlikely because members of Finland's Defence Committee have already opened the question in public.",
+            "sign": "Finland's president or prime minister says the warning law needs no change."
+          }
+        ],
+        "decade": "Within ten years the states along Russia's border will run peacetime alert systems like Ukraine's and Israel's, and the difference between a country at war and one beside it will be measured by how often its residents are warned."
+      },
+      "continues": "war-range-reaches-neighbours",
+      "change": "Putin has now confirmed the missile was Russian, phoned Finland's president and called it a technical fault. The argument in Finland has moved from what fell to why the public was not warned, and whether the law lets the army do so. No Nordic or Baltic government has yet announced new money citing the missile.",
+      "claim": "Putin has confirmed that a Russian missile entered Finnish airspace and blamed a technical fault, while Finns learn that their Defence Forces, whose radars would have seen it, may not by law issue danger warnings. On the same day Poland's crisis centre sent a phone alert to Lublin residents during a Russian attack on Ukraine, Zelensky warned of a 70-missile strike, and Havana's residents learned of the US raid from the explosions while Washington told Cuba's government, not its people, that more strikes depended on its response. Whether people are warned of danger from the air now depends on how their state has classed itself, at war, beside a war or a target. The countries beside the war are finding that their warning rules were written for peace.",
+      "events": [
+        {
+          "label": "Finland questions who may warn",
+          "articleIds": [
+            "n-798aedd4b95be3",
+            "n-f31d52e319d508",
+            "n-51aaca82bcd888"
+          ]
+        },
+        {
+          "label": "Putin admits the missile was Russian",
+          "articleIds": [
+            "n-bce09c59cbf6c6",
+            "n-d1a38fec62b13b",
+            "n-cba0bade0a5aa4",
+            "n-ceee8da9a10ff6"
+          ]
+        },
+        {
+          "label": "Poland alerts Lublin, Russia threatens neighbours",
+          "articleIds": [
+            "n-25644a760edb9b",
+            "n-fd9c3c74ebd1bd",
+            "n-256bfa2efda272"
+          ]
+        },
+        {
+          "label": "Ukraine warned of raids and blackouts",
+          "articleIds": [
+            "n-b2d57fe2b1ab2c",
+            "n-45d10ad93c44f5",
+            "n-7cbfbe2d85264f"
+          ]
+        },
+        {
+          "label": "Havana residents unwarned of bombing",
+          "articleIds": [
+            "n-04cd84863567a0",
+            "n-e8c4d6746c2531",
+            "n-8424c285b042ef",
+            "n-77139ffcd453d9"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "warn-o1",
+          "kind": "observation",
+          "label": "The missile in Finland",
+          "fragments": [
+            {
+              "id": "warn-o1-f1",
+              "label": "Moscow admits it",
+              "text": "Al Jazeera, in English and Arabic, reports that Putin confirmed a Russian missile entered Finnish airspace and phoned Finland's president. Yle reports that the missile landed in Finland because of a technical fault, to Putin's surprise, and Lenta.RU that Putin promised measures to prevent a repeat.",
+              "articleIds": [
+                "n-bce09c59cbf6c6",
+                "n-d1a38fec62b13b",
+                "n-cba0bade0a5aa4",
+                "n-ceee8da9a10ff6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "warn-o1-f2",
+              "label": "Seen but not announced",
+              "text": "Länsi-Savo reports that Finland's Defence Forces may not issue danger warnings and that the law is to be reassessed after the missile case. The same paper reports Defence Committee member Autto hinting at a lower threshold for official communication. Yle carries an expert explaining why the missile would have been visible on Finland's own radars.",
+              "articleIds": [
+                "n-798aedd4b95be3",
+                "n-f31d52e319d508",
+                "n-51aaca82bcd888"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "warn-o2",
+          "kind": "observation",
+          "label": "Warnings elsewhere that day",
+          "fragments": [
+            {
+              "id": "warn-o2-f1",
+              "label": "Poland and Ukraine",
+              "text": "Onet reports an RCB alert, the government crisis centre's phone message, for residents of the Lublin region as Russia attacked Ukraine, and Russian intelligence threatening Poland and Romania 'in the event of NATO aggression', which UNIAN ties to Germany's plans. UNIAN reports Zelensky revealing that Russia is preparing a strike with 70 missiles, WSLS that Russian strikes killed four and brought new blackouts before a planned ceasefire, and Lenta.RU that a full blackout over New Year is not ruled out.",
+              "articleIds": [
+                "n-25644a760edb9b",
+                "n-fd9c3c74ebd1bd",
+                "n-256bfa2efda272",
+                "n-b2d57fe2b1ab2c",
+                "n-45d10ad93c44f5",
+                "n-7cbfbe2d85264f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "warn-o2-f2",
+              "label": "Havana unwarned",
+              "text": "El País publishes a neighbour's recording of the attack: 'those aren't thunder claps, they're bombs'. Il Messaggero quotes an Italian woken by blasts at 3 a.m., and iefimerida a Greek businessman describing the shock of waking to explosions. Lebanon's Al-Anba, citing CNN, reports that US officials told the Cuban side there were no plans for further strikes unless Havana responds.",
+              "articleIds": [
+                "n-04cd84863567a0",
+                "n-e8c4d6746c2531",
+                "n-8424c285b042ef",
+                "n-77139ffcd453d9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "warn-i1",
+          "kind": "interpretation",
+          "label": "Who may warn whom",
+          "fragments": [
+            {
+              "id": "warn-i1-f1",
+              "label": "Status decides the warning",
+              "text": "Side by side, the cases show that whether people are told of danger from the air depends on the status their state has given itself. Ukraine is at war, and its president announces the size of coming raids. Poland, beside the war, has built a civilian alert that reaches Lublin when Russia strikes across the border. Finland, also beside it, kept its radar picture inside an army that the law did not allow to warn. Cuba was a target, and the only warning passed between governments, after the bombs.",
+              "articleIds": [
+                "n-b2d57fe2b1ab2c",
+                "n-25644a760edb9b",
+                "n-798aedd4b95be3",
+                "n-77139ffcd453d9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "warn-i1-f2",
+              "label": "Secrecy against warning",
+              "text": "Autto's 'threshold for official communication' names the trade-off: telling the public what the radar saw also tells an adversary what the radar can see. In peacetime that secrecy costs little. Beside a war in which missiles stray, it means the army knows and the public does not, and Finns learned what had happened from Moscow's admission rather than from their own authorities.",
+              "articleIds": [
+                "n-f31d52e319d508",
+                "n-51aaca82bcd888",
+                "n-d1a38fec62b13b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "warn-b",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "warn-b-f1",
+              "label": "Too fast to warn",
+              "text": "A missile crossing into Finland may give minutes or less of notice, and a public warning might have arrived after impact whatever the law said. Finland routes warnings through its emergency centre and rescue services by design, a choice in favour of civilian control rather than a leftover from peace.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "warn-b-f2",
+              "label": "What the cases do not share",
+              "text": "Poland's alert shows a neighbour that does warn, which cuts against the claim that states beside the war lack the means. Ukraine is at war, and Cuba was struck by a third country; neither is beside a war. The join rests on one Finnish law and one Polish practice, and may be reading a national difference in administration as a shared condition.",
+              "articleIds": [
+                "n-25644a760edb9b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INVASION / NATO ENLARGEMENT / PHONE ALERTS",
+          "text": "Russia's full invasion of Ukraine in February 2022 put missiles and drones near NATO's borders almost at once. In November 2022 a Ukrainian air-defence missile killed two men at Przewodów in Poland, and for a day the alliance weighed whether a member had been attacked. In April 2023 a Russian cruise missile was found in a forest near Bydgoszcz, months after it had crossed Polish airspace without a public warning. Finland joined NATO that same month. In September 2025 Poland and its allies shot down Russian drones over Polish territory, and Poland's crisis centre came to send phone alerts to eastern districts when Russia struck western Ukraine, as Onet reports it did for Lublin. Ukraine's drones launched from parked lorries in June 2025 showed that range now matters more than fronts, in both directions. Finland's case puts the question Poland settled with its crisis centre: who may tell people what is in the air.",
+          "trajectoryIds": [
+            "spiderweb-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "MH17 / RADAR / SECRECY",
+          "text": "The war in Georgia in August 2008 and the seizure of Crimea in 2014 brought fighting to Europe's edge without changing how neighbouring states told civilians about danger in the air. On 17 July 2014 a Russian-supplied Buk missile destroyed Malaysia Airlines flight MH17 over eastern Ukraine, killing 298 people; the airspace at cruising height had stayed open, and the Dutch Safety Board found in 2015 that states had not warned airlines adequately. In September 2019 drones and missiles halved Saudi oil output at Abqaiq after passing radars facing elsewhere. Both cases showed that what radar operators know and what civilians are told are separate systems, run by different bodies under different rules. Yle's expert says Finland's radars would have seen the missile; Länsi-Savo reports that the Defence Forces may not issue danger warnings. That is the gap the MH17 inquiry described, now on the ground rather than at altitude.",
+          "trajectoryIds": [
+            "abqaiq-2019"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "PEACE DIVIDEND / SHELTERS / OPEN SKIES",
+          "text": "After 1989 most of Western Europe took down the civil defence it had built for the Cold War. Germany let most of its sirens go in the 1990s, and its first national warning day in September 2020 failed when phone alerts arrived half an hour late. Finland did not dismantle: it kept its rule requiring shelters in large buildings, along with conscription and its doctrine of comprehensive security. But warning the public stayed a civil task for the emergency centre and rescue services, while the armed forces kept what their radars saw to themselves. The same decades put the sky in civilian view: Washington switched off the deliberate error in GPS in May 2000, and flight-tracking sites now let anyone watch aircraft governments do not announce. People beside a war can often see a danger on a phone before any authority may name it, and Autto's hint at a lower threshold for official communication is an answer to that.",
+          "trajectoryIds": [
+            "gps-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "LAWS OF WAR / NEUTRALITY / SIRENS",
+          "text": "The postwar order made warning and sheltering civilians a protected task of states in war. The Geneva Conventions of 1949 and, in 1977, Additional Protocol I set out civil defence in Articles 61 to 67, covering warning, shelter and evacuation and protecting the bodies that carry them out. They assume a party to a conflict; a state beside one falls outside that frame, and its own laws must fill the gap. Finland's postwar settlement with Moscow, the 1948 treaty of friendship, kept it out of alliances, and its civil defence was built against a war it was obliged not to expect in public. Sirens and Britain's four-minute warning were Cold War institutions designed for a single great attack, not for stray missiles. Putin's call to Finland's president, reported by Al Jazeera, and his promise of measures are a Cold War remedy handled between leaders, while the public warning the protocols describe was never built for a neighbour at peace.",
+          "trajectoryIds": [
+            "geneva-1949",
+            "protocol-1977"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-bce09c59cbf6c6",
+        "n-d1a38fec62b13b",
+        "n-cba0bade0a5aa4",
+        "n-ceee8da9a10ff6",
+        "n-798aedd4b95be3",
+        "n-f31d52e319d508",
+        "n-51aaca82bcd888",
+        "n-25644a760edb9b",
+        "n-fd9c3c74ebd1bd",
+        "n-256bfa2efda272",
+        "n-b2d57fe2b1ab2c",
+        "n-45d10ad93c44f5",
+        "n-7cbfbe2d85264f",
+        "n-04cd84863567a0",
+        "n-e8c4d6746c2531",
+        "n-8424c285b042ef",
+        "n-77139ffcd453d9"
+      ]
+    },
+    {
+      "id": "households-unplug-against-ai-fraud",
+      "line": "Fearing attacks built with AI, households switch off app banking and hold cash, undoing what banks and states urged on them.",
+      "kicker": "CONVENIENCE / FRAUD / SELF-PROTECTION",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Korea's Financial Services Commission or a Korean bank announces new delays, limits or checks on open-banking or app transfers, naming AI-enabled fraud.",
+          "by": "2027-01-26",
+          "because": "If households are retreating from channels the state opened, the institutions' answer will be friction on those channels rather than cover for the customer.",
+          "id": "20261229T003727-households-unplug-against-ai-fraud-1"
+        },
+        {
+          "what": "A European or Asian government pauses, delays or adds checks to a state digital identity wallet after a reported abuse.",
+          "by": "2027-01-26",
+          "because": "The join says the services people now fear are ones governments built for speed, so pressure falls on the state's own product, not only on banks.",
+          "id": "20261229T003727-households-unplug-against-ai-fraud-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is South Korea's own 'Dark Seoul' attack of 20 March 2013, when malware wiped computers at Shinhan Bank, NongHyup and three broadcasters and halted cash machines and online banking for hours. It was attributed to North Korea, and customers did not leave online banking, which kept growing. The present differs in that the fear is of a general capability any criminal can buy, and the retreat is by customers before any large loss has been reported.",
+        "paths": [
+          {
+            "name": "Banks add friction, customers stay",
+            "weight": "favoured",
+            "text": "Over the coming months Korean banks and the Financial Services Commission bring in transfer delays, limits on open-banking links and AI-based fraud checks, and withdrawals stop being news; cash use rises little. The join points here because the institutions in these headlines have so far acted on their own products, and friction is the product answer.",
+            "sign": "Korea's FSC or major banks announce new delays or limits on app transfers, naming AI fraud."
+          },
+          {
+            "name": "A large AI-assisted theft",
+            "weight": "possible",
+            "text": "A reported theft through an AI agent or an open-banking link, large enough to name the bank, turns a newspaper's phobia into a measured outflow and a demand for compensation rules. Taiwan's figure of 72 per cent of agent users allowing autonomous action makes such a case plausible within the year.",
+            "sign": "A bank reports customer losses from an account takeover carried out with AI tools."
+          },
+          {
+            "name": "A lasting flight to cash",
+            "weight": "unlikely",
+            "text": "Central banks report banknote demand rising for months and name cyber fear as the cause. Unlikely because no bank or central bank in these collections has yet reported higher withdrawals, and households that take cash out in fear tend to return it when nothing happens.",
+            "sign": "The Bank of Korea reports higher banknote issuance and names hacking fears."
+          }
+        ],
+        "decade": "Over the decade digital payments will keep growing, but with delays, limits and cash fallbacks written into rules, so the cost of AI-era fraud is paid in slower money and in losses customers must prove were not their fault."
+      },
+      "continues": "",
+      "change": "This last ran on 23 December, when savers keeping cash at home against hacked banks were set against crisis plans written for institutions. Since then the Korean fear has been named 'AI hacking phobia' and extended to blocking open banking, Germany's federal identity wallet has been reported used to steal identities, and attacks have hit a publisher and a Greek state agency. No bank or central bank has yet reported the higher cash withdrawals that narrative expected.",
+      "claim": "Herald Economy reports an 'AI hacking phobia' in South Korea in which customers block open banking and withdraw cash, while Handelsblatt reports IT experts stealing digital identities through Germany's federal wallet, Trend Micro finds 72 per cent of Taiwan's AI agent users let agents act on their own, and attacks hit Springer Nature and a Greek agricultural agency. The channels households are leaving, open banking and state identity wallets, are ones governments built or required so that money and identity would move faster. Against attacks that AI makes cheaper, the protection open to a household is to subtract, switching the service off or taking cash out, while firms and watchdogs act only on their own products.",
+      "events": [
+        {
+          "label": "Korean customers withdraw cash, block open banking",
+          "articleIds": [
+            "n-99cf273a993417",
+            "n-f23d3c5772d5bc"
+          ]
+        },
+        {
+          "label": "Federal ID wallet used to steal identities",
+          "articleIds": [
+            "n-4c2a010a9c1bf9"
+          ]
+        },
+        {
+          "label": "Taiwanese users let AI agents pay",
+          "articleIds": [
+            "n-a35402fc8ac530"
+          ]
+        },
+        {
+          "label": "Attacks on a publisher and Greek agency",
+          "articleIds": [
+            "n-c9fd8fab72e977",
+            "n-e866b0be545708"
+          ]
+        },
+        {
+          "label": "Firms and watchdogs police their own services",
+          "articleIds": [
+            "n-689c144f52c3bc",
+            "n-a3d007bb353b43",
+            "n-1ce01363025288"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "cash-o1",
+          "kind": "observation",
+          "label": "What customers are doing",
+          "fragments": [
+            {
+              "id": "cash-o1-f1",
+              "label": "Cash and closed access in Korea",
+              "text": "Herald Economy reports twice on an 'AI hacking phobia': customers withdrawing cash and asking to block open banking, the system that lets one app move money from any of their bank accounts. The paper presents it as spreading and intensifying. On 23 December the story in these collections was savers keeping cash at home; the fear now has a name and a second step, closing access as well as taking money out.",
+              "articleIds": [
+                "n-99cf273a993417",
+                "n-f23d3c5772d5bc"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "cash-o1-f2",
+              "label": "Delegation in Taiwan",
+              "text": "Storm Media reports Trend Micro's finding that 72 per cent of Taiwan's AI agent users allow the agents to operate autonomously, and its list of five fraud risks for next year, including AI purchasing and AI bank transfers. Here customers move the other way, handing more of the account to software.",
+              "articleIds": [
+                "n-a35402fc8ac530"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "cash-o2",
+          "kind": "observation",
+          "label": "Breaches and corporate answers",
+          "fragments": [
+            {
+              "id": "cash-o2-f1",
+              "label": "Public systems reached",
+              "text": "Handelsblatt reports that IT experts stole digital identities through Germany's federal wallet. Kommersant reports a cyberattack on the scientific publisher Springer Nature, and Greece's THE BEST an attack on ELGO-DIMITRA, the state agricultural organisation.",
+              "articleIds": [
+                "n-4c2a010a9c1bf9",
+                "n-c9fd8fab72e977",
+                "n-e866b0be545708"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "cash-o2-f2",
+              "label": "Firms act on their products",
+              "text": "Bangladesh's bdnews24 reports that Google has introduced safeguards in Gemini against cryptography risks. Die Welt reports a German consumer protection centre sending Meta a warning letter over its AI assistant Muse. In Korea, Herald Economy reports that the exchanges' association DAXA has asked for an investigation of nine overseas crypto exchanges luring sign-ups with fee refunds.",
+              "articleIds": [
+                "n-689c144f52c3bc",
+                "n-a3d007bb353b43",
+                "n-1ce01363025288"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "cash-i1",
+          "kind": "interpretation",
+          "label": "Risk moved to the account holder",
+          "fragments": [
+            {
+              "id": "cash-i1-f1",
+              "label": "Access the state opened",
+              "text": "The access Korean customers are closing and the wallet German experts broke into were built or required by governments to make money and identity move faster: Korea's open banking was started by its financial regulator in 2019, and EU law requires member states to offer identity wallets. When the fear is of attacks made cheap by AI, what a household can do is subtract, closing the access or taking the money out, because the bodies that opened it have offered no way to keep it open safely.",
+              "articleIds": [
+                "n-f23d3c5772d5bc",
+                "n-4c2a010a9c1bf9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "cash-i1-f2",
+              "label": "Two choices, one bearer",
+              "text": "Taiwan's figures show the same exposure answered the opposite way. Whether customers retreat, as in Korea, or delegate, as in Taiwan, the loss falls on them if it comes. The institutions act on their own products, Google on Gemini and a German consumer body on Meta's assistant, and say nothing about what the household should do.",
+              "articleIds": [
+                "n-a35402fc8ac530",
+                "n-689c144f52c3bc",
+                "n-a3d007bb353b43"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "cash-b",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "cash-b-f1",
+              "label": "A column, not a count",
+              "text": "Herald Economy's second report runs under its 'Edge Case' heading and gives no count of withdrawals or blocked accounts; a phobia described by a newspaper is not a run on deposits. No central bank or bank in this collection reports higher cash demand, and the expectation set on 23 December that one would is still unmet.",
+              "articleIds": [
+                "n-f23d3c5772d5bc"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "cash-b-f2",
+              "label": "Different harms",
+              "text": "The joined events do not share a victim. Springer Nature and ELGO-DIMITRA were attacked as institutions; the German wallet story may be a demonstration by researchers rather than a crime against citizens; Taiwan's agent users are choosing more automation, not less. What links them is a reading, that households carry the risk, and Taiwan's numbers suggest many households do not feel it.",
+              "articleIds": [
+                "n-4c2a010a9c1bf9",
+                "n-a35402fc8ac530"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "PANDEMIC PAYMENTS / AI AGENTS / DIGITAL IDENTITY",
+          "text": "The pandemic moved payments onto phones faster than any campaign had: in 2020 and 2021 cards and apps displaced cash at tills across Europe and Asia. ChatGPT's release in November 2022 then made fluent text, code and voice cheap, and fraud followed the tools, as phishing lost its spelling mistakes and cloned voices began to pass for relatives. In 2024 the EU adopted its revised eIDAS regulation, requiring every member state to offer citizens a digital identity wallet by the end of 2026; Germany's is the federal wallet through which, Handelsblatt reports, IT experts stole identities. From 2025 the large AI firms sold agents that act for the user, booking and paying. Trend Micro's figure from Taiwan, 72 per cent letting agents run on their own, measures how far that has gone. The decade's two projects, delegating to software and putting identity on the phone, are arriving in the same months as the fear of attacks built with the same software.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "SMARTPHONES / OPEN BANKING / COMPETITION",
+          "text": "After the 2008 crash regulators set out to weaken the large banks' hold on customers by opening account data to newcomers. The EU's second payment services directive of 2015, applied from 2018, obliged banks to let licensed third parties reach accounts; Britain launched Open Banking in 2018; South Korea's Financial Services Commission started its open banking system in December 2019, letting one app move money from any bank. The smartphone made this ordinary, and Kakao Bank, opened in 2017, showed a bank could exist only in an app. The purpose was competition and convenience, and the method was more points of entry into each account. Herald Economy's report of Koreans blocking open banking reverses the decade's direction at the level of the household. Shoshana Zuboff described firms of these years profiting from watching their users; the users' fear here is of being reached and emptied, not of being watched.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / CERTIFICATES / ENCRYPTION",
+          "text": "Online banking rests on the commercial internet that Netscape's flotation priced in August 1995, and on the encryption its browser brought into everyday use. Korea took its own route: its Electronic Signature Act of 1999 made a state-accredited certificate, installed through browser plug-ins, compulsory for online banking, and the requirement lasted until it was abolished in December 2020. The crash of March 2000 left the infrastructure standing, and banks moved their branches into it through the decade that followed. Each step made the account safer against one danger, forged signatures, and more exposed to another, anyone able to reach it from a distance. Google's new Gemini safeguards against cryptography risks, reported by bdnews24, are a private company patching what the encryption of the 1990s was meant to guarantee. Korean savers have already lived through one state-designed security scheme being declared obsolete, which helps explain why a newspaper's warning moves them.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CASH / DEPOSITS / TRUST",
+          "text": "The postwar settlement made the bank deposit something ordinary people could trust without watching it. The memory of 1929 to 1933, when thousands of American banks failed and savers lost everything, produced deposit insurance and central banks standing behind the banknote; the Bank of Korea from 1950 and the Bundesbank from 1957 issued the cash that remained the last safe store. Through every later crisis the promise held that a deposit would survive a bank's failure and that cash was the fallback. That promise covered the bank failing, not a customer's account being emptied by someone else, which the law treats as a dispute between customer and bank. The Korean customers Herald Economy describes, withdrawing cash for fear of AI hacking, are returning to the 1945 fallback, the central bank's note, because the protection built since does not cover the risk they fear. The result is money moved from an insured system to a drawer at home.",
+          "trajectoryIds": [
+            "great-depression-1929"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261223T021731/cash-held-against-cyberattacks",
+      "builds": "",
+      "articleIds": [
+        "n-99cf273a993417",
+        "n-f23d3c5772d5bc",
+        "n-a35402fc8ac530",
+        "n-4c2a010a9c1bf9",
+        "n-c9fd8fab72e977",
+        "n-e866b0be545708",
+        "n-689c144f52c3bc",
+        "n-a3d007bb353b43",
+        "n-1ce01363025288"
+      ]
+    },
+    {
+      "id": "transport-fares-raised-services-cut",
+      "line": "For two weeks, January fares have risen and services have shrunk, as budgets that kept travel cheap through inflation stop paying.",
+      "kicker": "SUBSIDY / MOBILITY / UPKEEP",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A government or transit authority names the end or reduction of a public subsidy as the reason for a January fare rise.",
+          "by": "2027-01-19",
+          "because": "The join says the rises are budgets withdrawing rather than ordinary cost indexation, and a stated subsidy cut would confirm that mechanism.",
+          "id": "20261229T003727-transport-fares-raised-services-cut-1"
+        },
+        {
+          "what": "A transport operator in Germany, Portugal or Indonesia reports January ridership close to last year's despite the new fares.",
+          "by": "2027-01-26",
+          "because": "If the cost is being passed to riders who depend on the service, the rise will be absorbed rather than refused, which is the path the join favours.",
+          "id": "20261229T003727-transport-fares-raised-services-cut-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The sharpest precedent is Santiago in October 2019, when a 30-peso rise in metro fares set off student fare-dodging and then the largest protests since the dictatorship; the rise was withdrawn within days and a constitutional process followed. This fortnight differs in that the rises are spread across many places, announced weeks ahead and paired with protected passes, which makes a single flashpoint less likely.",
+        "paths": [
+          {
+            "name": "Riders absorb the January rises",
+            "weight": "favoured",
+            "text": "The new fares take effect in early January, ridership dips briefly and recovers, and no large protest follows, because the rises are modest, announced in advance and softened for regular commuters. Transport subsidies stay flat in cash terms in 2027 budgets, so similar notices return next January.",
+            "sign": "A transit operator in Germany, Portugal or Jakarta reports January ridership close to last year's."
+          },
+          {
+            "name": "A fare rise sets off protests",
+            "weight": "possible",
+            "text": "In a city where the rise lands on other costs, students or workers protest at stations within weeks, as in Santiago in 2019, and the government suspends the rise. Jakarta, which saw large protests over lawmakers' allowances in August 2025, is the likeliest place.",
+            "sign": "Students blockade stations or refuse to pay over a January fare rise."
+          },
+          {
+            "name": "Subsidies restored before votes",
+            "weight": "unlikely",
+            "text": "A government facing elections freezes fares with new money, for example Germany's federal government and states holding the Deutschlandticket price. Unlikely while interest costs press the same budgets.",
+            "sign": "Germany's federal and state transport ministers agree extra money to hold the Deutschlandticket price."
+          }
+        ],
+        "decade": "Through the next decade, as ageing and interest costs press budgets, public transport will be priced like a utility indexed to costs, with discounts kept for regular commuters and the poor and full price for everyone else."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Germany's Deutschlandticket and several cities' fares rise for January, Jakarta brings in new Transjakarta and Mikrotrans fares from 2 January, and Portugal has raised single tickets while keeping passes, as reported since 23 December; on 28 December Egypt's transport minister blamed repeated train crashes on 15 years without track maintenance, and India's airlines asked the Centre to step in over SpiceJet. Across ten countries over two weeks, the price of moving people has been reset at the turn of the year, and the reset runs one way: riders pay more, or services thin, as public budgets that froze fares or deferred upkeep stop doing so. Where anyone is protected it is the regular commuter, while occasional and holiday travellers pay the rise. On any single day this read as a local fare notice; only the fortnight shows the direction.",
+      "events": [
+        {
+          "label": "Germany raises its national transit pass",
+          "articleIds": [
+            "n-c902ee672fbb6d"
+          ]
+        },
+        {
+          "label": "Jakarta resets bus fares for January",
+          "articleIds": [
+            "n-e281302ca51455",
+            "n-228ec80dda7e29"
+          ]
+        },
+        {
+          "label": "Portugal raises single tickets, keeps passes",
+          "articleIds": [
+            "n-1174753fe72f61",
+            "n-7fccdb1325b376",
+            "n-c32fe2691b8d8f"
+          ]
+        },
+        {
+          "label": "Egypt blames crashes on unmaintained track",
+          "articleIds": [
+            "n-59ece33474e052",
+            "n-6c842344d912f5"
+          ]
+        },
+        {
+          "label": "Flights and ferries cut or in crisis",
+          "articleIds": [
+            "n-34e45dd60b70e1",
+            "n-a0981e85988f67",
+            "n-dcd60ce63059e9",
+            "n-2b5eb7b21ecc57"
+          ]
+        },
+        {
+          "label": "Holiday travel charges taxed or policed",
+          "articleIds": [
+            "n-29b8426a71dcbd",
+            "n-e4672796c80969"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "fares-o1",
+          "kind": "observation",
+          "label": "Fares set for January",
+          "fragments": [
+            {
+              "id": "fares-o1-f1",
+              "label": "Germany and Jakarta",
+              "text": "Die Welt reports on 28 December that the Deutschlandticket becomes more expensive and that bus and rail prices also rise in several cities. Republika reports the same day that Transjakarta and Mikrotrans apply new fares from 2 January, having reported on 27 December the cashback scheme attached to Jakarta's integrated tariff.",
+              "articleIds": [
+                "n-c902ee672fbb6d",
+                "n-e281302ca51455",
+                "n-228ec80dda7e29"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "fares-o1-f2",
+              "label": "Portugal and holiday travel",
+              "text": "On 23 December SAPO reported that Porto's passes keep their price while occasional tickets rise; on 27 December it reported CP charging 22.40 euros for two days of travel in the Algarve, with a 30-day pass costing less, and Observador that 2027 begins with another general price rise. On 26 December Philstar reported a tax expert asking the Senate to keep its promise to abolish the travel tax, and on 21 December Dân trí that Dong Nai province is acting against coaches raising Tet fares.",
+              "articleIds": [
+                "n-1174753fe72f61",
+                "n-7fccdb1325b376",
+                "n-c32fe2691b8d8f",
+                "n-29b8426a71dcbd",
+                "n-e4672796c80969"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fares-o2",
+          "kind": "observation",
+          "label": "Services strained or cut",
+          "fragments": [
+            {
+              "id": "fares-o2-f1",
+              "label": "Egypt's track",
+              "text": "Masrawy reports on 28 December that Egypt's transport minister blames repeated train accidents on tracks left without maintenance for 15 years, and, the same day, that Kamel El-Wazir says development of Qena station has begun, with stairs and a lift for disabled passengers.",
+              "articleIds": [
+                "n-59ece33474e052",
+                "n-6c842344d912f5"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "fares-o2-f2",
+              "label": "Air and sea links",
+              "text": "BusinessLine reports on 28 December that the Federation of Indian Airlines seeks the Centre's intervention over SpiceJet's crisis. On 23 December CNBC reported the FAA convening a meeting to cut flights at San Diego, citing congestion. On 21 December the Bournemouth Echo reported councillors demanding action over ferry delays, and the CBC airport workers protesting privatisation plans at four Canadian airports.",
+              "articleIds": [
+                "n-34e45dd60b70e1",
+                "n-a0981e85988f67",
+                "n-dcd60ce63059e9",
+                "n-2b5eb7b21ecc57"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fares-i1",
+          "kind": "interpretation",
+          "label": "Who pays for each trip",
+          "fragments": [
+            {
+              "id": "fares-i1-f1",
+              "label": "Rider or budget",
+              "text": "Each of these is a decision about how much of a journey the traveller pays and how much a public budget does, and over the fortnight the decisions have moved one way. Germany raises a pass created in 2023 to keep travel cheap during inflation, Jakarta resets its fares, and Portugal keeps its subsidised passes while single fares rise. Egypt shows the other way a budget withholds money, by leaving track unmaintained until crashes make a minister say so.",
+              "articleIds": [
+                "n-c902ee672fbb6d",
+                "n-e281302ca51455",
+                "n-1174753fe72f61",
+                "n-59ece33474e052"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "fares-i1-f2",
+              "label": "Commuters kept, others charged",
+              "text": "Where governments protect anyone, they protect the regular commuter: Porto holds its passes, CP's 30-day pass costs less than two days of tickets, and Jakarta pairs its new tariff with cashback. The occasional rider, the visitor and the holiday traveller pay the rise, and in the Philippines and Vietnam it is holiday travel that the state taxes or polices.",
+              "articleIds": [
+                "n-1174753fe72f61",
+                "n-7fccdb1325b376",
+                "n-228ec80dda7e29",
+                "n-29b8426a71dcbd",
+                "n-e4672796c80969"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "fares-b",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "fares-b-f1",
+              "label": "January is always the month",
+              "text": "Fares in much of Europe rise every January by indexation to costs, whatever budgets do, and Paris and London reset theirs each year. A fortnight of fare notices at the turn of the year may be the calendar rather than a change in who pays, and nothing in these headlines says a subsidy was cut.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "fares-b-f2",
+              "label": "Where the events part",
+              "text": "Egypt's accidents are a safety failure, not a price. SpiceJet's crisis is a private airline's finances, San Diego's cuts are about congestion and Canada's airport dispute is about ownership. Vietnam's province is punishing operators for raising fares, which is the state holding prices down. Only Germany, Jakarta and Portugal are public fares rising, and only in Germany do the headlines show a subsidised pass being raised.",
+              "articleIds": [
+                "n-e4672796c80969",
+                "n-a0981e85988f67"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "LOCKDOWN / ENERGY SHOCK / FARE FREEZES",
+          "text": "The pandemic emptied buses and trains in 2020, and governments paid to keep them running: the US Congress gave transit agencies about 69 billion dollars across three relief laws, and European states covered lost fares. The energy price shock of 2022 then turned cheap fares into inflation policy. Germany ran a nine-euro monthly ticket from June to August 2022 and replaced it with the 49-euro Deutschlandticket in May 2023; the price rose to 58 euros in 2025 and 63 in 2026, and Die Welt now reports a further rise. Spain made commuter rail passes free from September 2022, and Portugal introduced a 20-euro national rail pass in 2024. These schemes were paid for when borrowing was cheaper. The other side of the same budgets is upkeep: the collapse of the renovated Novi Sad station canopy in November 2024 showed what neglected maintenance costs, and Egypt's minister now says the same of his tracks.",
+          "trajectoryIds": [
+            "novi-sad-2024"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / BAILOUTS / LOW-COST FLYING",
+          "text": "The crisis that began in 2008 made fares a condition of rescue in southern Europe. In May 2011, the same month Madrid's indignados camped in Puerta del Sol, Portugal signed its memorandum with the EU and IMF, which required its indebted state transport companies to raise fares and cut costs; Lisbon and Porto fares rose sharply in 2011 and 2012. Portugal's PART programme of 2019 reversed much of that with cheap metropolitan passes, which Porto is now keeping, by SAPO's report, while it raises single tickets. Low interest rates after 2008 also financed the spread of low-cost airlines. In India Kingfisher collapsed in 2012 and Jet Airways in 2019, and SpiceJet, whose crisis BusinessLine reports, is the next of that line. Cheap money made cheap travel possible on public and private balance sheets alike, and when rates rose from 2022 both came under the same pressure.",
+          "trajectoryIds": [
+            "sol-2011"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "PRIVATISATION / MEGACITIES / BUS RAPID TRANSIT",
+          "text": "The decade after 1989 moved transport towards concessions and market prices. Britain privatised its railways between 1994 and 1997, and Canada handed its major airports to local non-profit authorities on long leases from 1992; the CBC reports workers now protesting plans to privatise them further. In Indonesia the IMF programme of 1998 brought fuel subsidy cuts that raised fares and helped set off the riots before Suharto fell in May. Jakarta opened Transjakarta in January 2004 on the model of Bogotá's TransMilenio and held its basic fare at 3,500 rupiah for about two decades with provincial money; Republika reports the new fares from 2 January. The megacities that grew in these years built mass transit as a public good while leaving most other transport to firms. The January notices fall on that subsidised part, because it is the only part whose price a government sets directly.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "NATIONALISATION / PUBLIC SERVICE / RAILWAYS",
+          "text": "After 1945 most states took railways and city transport into public hands and priced them as a service rather than a business. Britain nationalised its railways in 1948, West Germany founded the Deutsche Bundesbahn in 1949, and Egypt after 1952, and more firmly after the Suez nationalisation of 1956, ran its railways, among the oldest outside Europe, as an arm of a developmental state, with fares held low for a poor population. The welfare states Tony Judt describes treated cheap movement as part of citizenship, and budgets carried the difference, often by underspending on track and trains. That bargain can fail in two ways: the fare rises, or the maintenance stops. Germany is now taking the first, as Die Welt reports; Egypt's minister, quoted by Masrawy, admits the second, 15 years without track maintenance and repeated accidents. Both follow from the same postwar decision to price travel below its cost.",
+          "trajectoryIds": [
+            "suez-1956"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "transport-fares-raised-services-cut",
+      "built": {
+        "key": "transport-fares-raised-services-cut",
+        "subject": "Public transport fares raised and services cut or priced up by season",
+        "firstSeen": "2026-12-13",
+        "days": 5
+      },
+      "articleIds": [
+        "n-c902ee672fbb6d",
+        "n-e281302ca51455",
+        "n-228ec80dda7e29",
+        "n-1174753fe72f61",
+        "n-7fccdb1325b376",
+        "n-c32fe2691b8d8f",
+        "n-29b8426a71dcbd",
+        "n-e4672796c80969",
+        "n-59ece33474e052",
+        "n-6c842344d912f5",
+        "n-34e45dd60b70e1",
+        "n-a0981e85988f67",
+        "n-dcd60ce63059e9",
+        "n-2b5eb7b21ecc57"
+      ]
+    }
+  ]
+}
