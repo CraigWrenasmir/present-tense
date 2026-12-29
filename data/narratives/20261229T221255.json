@@ -1,0 +1,2132 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-29T22:24:07Z",
+  "newsGeneratedAt": "2026-12-29T22:12:55Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-29T00:37:27Z",
+  "usage": {
+    "input": 94527,
+    "output": 89821,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-be6780ccf4bad3",
+      "title": "La UE evita condenar el ataque de EE.UU. a Cuba en un comunicado sin la firma de Eslovaquia - La Tercera",
+      "titleEnglish": "EU avoids condemning US attack on Cuba in statement without Slovakia's signature - La Tercera",
+      "url": "https://www.latercera.com/mundo/noticia/la-ue-evita-condenar-el-ataque-de-eeuu-a-cuba-en-un-comunicado-sin-la-firma-de-eslovaquia/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-29T12:15:30Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-c4a3ef10e0a0f3",
+      "title": "EU 쿠바 성명 홀로 빠진 슬로바키아 “미국 비판 없어 거부”",
+      "titleEnglish": "EU statement on Cuba: Slovakia alone out, 'refuses due to no criticism of US'",
+      "url": "https://www.hani.co.kr/arti/international/europe/1294258.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-29T21:12:00Z",
+      "seenAt": "2026-12-29T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-ee6e8141c0ebdb",
+      "title": "Επέμβαση στην Κούβα: Γιατί η Ευρώπη δεν μιλά με μία φωνή",
+      "titleEnglish": "Intervention in Cuba: Why Europe does not speak with one voice",
+      "url": "https://www.dw.com/el/%CE%BA%CE%BF%CF%8D%CE%B2%CE%B1-%CF%87%CF%89%CF%81%CE%AF%CF%82-%CE%BA%CE%BF%CE%B9%CE%BD%CE%AE-%CF%86%CF%89%CE%BD%CE%AE-%CE%B7-%CE%B5%CF%85%CF%81%CF%8E%CF%80%CE%B7-%CE%B1%CF%80%CE%AD%CE%BD%CE%B1%CE%BD%CF%84%CE%B9-%CF%83%CF%84%CE%BF%CE%BD-%CF%84%CF%81%CE%B1%CE%BC%CF%80/a-80312938",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-29T13:32:00Z",
+      "seenAt": "2026-12-29T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "el"
+    },
+    {
+      "id": "n-c15b45d1fca416",
+      "title": "Ελλάδα στο Συμβούλιο Ασφαλείας: Έκκληση για αποκλιμάκωση στην Κούβα - «Ο λαος της να καθορίσει το μέλλον του»",
+      "titleEnglish": "Greece at the Security Council: Call for de-escalation in Cuba - \"Its people must determine its future\"",
+      "url": "https://www.efsyn.gr/politiki/1540163/ellada-sto-symvoylio-asfaleias-ekklisi-gia-apoklimakosi-stin-koyva-o-laos-tis-na-kathorisei-to-mellon-toy/",
+      "publisher": "Η Εφημερίδα των Συντακτών",
+      "publisherDomain": "efsyn.gr",
+      "publishedAt": "2026-12-29T18:09:01Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-5f723157495fe6",
+      "title": "UN holds emergency Security Council meeting to discuss US strikes on Havana | The Jerusalem Post",
+      "titleEnglish": "UN holds emergency Security Council meeting to discuss US strikes on Havana | The Jerusalem Post",
+      "url": "https://www.jpost.com/international/article-919738",
+      "publisher": "The Jerusalem Post | JPost.com",
+      "publisherDomain": "jpost.com",
+      "publishedAt": "2026-12-29T22:02:00Z",
+      "seenAt": "2026-12-29T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-a8ee9b79d395ee",
+      "title": "联合国安理会就古巴局势举行紧急会议",
+      "titleEnglish": "UN Security Council holds emergency meeting on the situation in Cuba",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690899.html",
+      "publisher": "nbd.com.cn",
+      "publisherDomain": "nbd.com.cn",
+      "publishedAt": "2026-12-29T16:02:00Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-9781297fdb83f3",
+      "title": "古巴常驻联合国代表呼吁安理会防止美国进一步侵犯古巴",
+      "titleEnglish": "Cuba's permanent representative to the UN calls on the Security Council to prevent further US violations against Cuba",
+      "url": "https://www.yicai.com/brief/103512597.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-29T19:02:00Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-174b7a356a2d60",
+      "title": "Guterres, ABD'nin Küba'ya saldırısını kınayarak uluslararası hukuka saygı çağrısı yaptı",
+      "titleEnglish": "Guterres condemns US attack on Cuba and calls for respect for international law",
+      "url": "https://www.aa.com.tr/tr/dunya/guterres-abdnin-kubaya-saldirisini-kinayarak-uluslararasi-hukuka-saygi-cagrisi-yapti/4174992",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-29T20:51:33Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-3012d9329a3022",
+      "title": "古特雷斯谴责美国对古巴实施军事打击",
+      "titleEnglish": "Guterres condemns US military strike on Cuba",
+      "url": "https://www.yicai.com/brief/103512585.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-29T16:02:00Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-70924236af8bcb",
+      "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
+      "titleEnglish": "China strongly condemns US military strike on Cuba at UN Security Council",
+      "url": "https://www.yicai.com/brief/103512596.html",
+      "publisher": "yicai.com",
+      "publisherDomain": "yicai.com",
+      "publishedAt": "2026-12-29T19:02:00Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-f667b002c6f7f4",
+      "title": "Chefe da diplomacia chinesa condena uso da força pelos Estados Unidos em Cuba",
+      "titleEnglish": "Chinese foreign minister condemns US use of force in Cuba",
+      "url": "https://observador.pt/2026/12/29/chefe-da-diplomacia-chinesa-condena-uso-da-forca-pelos-estados-unidos-em-cuba/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-29T10:02:00Z",
+      "seenAt": "2026-12-29T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-3a1802b5ebc295",
+      "title": "الشمس في مواجهة الحصار.. هكذا تدعم الصين كوبا أمام الضغوط الأمريكية",
+      "titleEnglish": "The sun facing the blockade: how China supports Cuba against US pressure",
+      "url": "https://www.aljazeera.net/ebusiness/2026/12/29/%D8%A7%D9%84%D8%B4%D9%85%D8%B3-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D9%87%D9%83%D8%B0%D8%A7-%D8%AA%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-29T16:02:00Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-5be894e1d78d8a",
+      "title": "트럼프의 쿠바 공습엔 발끈하더니…대만 얘기 나오자 돌변한 왕이",
+      "titleEnglish": "Wang Yi, who fumed at Trump's strike on Cuba, changes tone when Taiwan comes up",
+      "url": "https://biz.heraldcorp.com/article/10983214",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-29T10:00:01Z",
+      "seenAt": "2026-12-29T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-827d0c8a20ca1e",
+      "title": "俄总统普京同古巴国家主席迪亚斯-卡内尔通电话 表达坚定声援",
+      "titleEnglish": "Russian President Putin phones Cuban President Díaz-Canel, expressing firm support",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690900.html",
+      "publisher": "nbd.com.cn",
+      "publisherDomain": "nbd.com.cn",
+      "publishedAt": "2026-12-29T16:02:00Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-126713de62c709",
+      "title": "Ο πρόεδρος της Κούβας ευχαρίστησε δημόσια τον Πούτιν: «Λάβαμε αλληλεγγύη και υποστήριξη»",
+      "titleEnglish": "Cuba's president publicly thanked Putin: \"We received solidarity and support\"",
+      "url": "https://www.efsyn.gr/kosmos/1540152/o-proedros-tis-koyvas-eyharistise-dimosia-ton-poytin-lavame-allileggyi-kai-ypostirixi/",
+      "publisher": "Η Εφημερίδα των Συντακτών",
+      "publisherDomain": "efsyn.gr",
+      "publishedAt": "2026-12-29T17:51:24Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-96f91cf90aebc7",
+      "title": "El Kremlin asegura que Trump no notificó a Putin de sus planes para lanzar un ataque contra Cuba - La Tercera",
+      "titleEnglish": "Kremlin says Trump did not notify Putin of his plans to launch an attack against Cuba - La Tercera",
+      "url": "https://www.latercera.com/mundo/noticia/el-kremlin-asegura-que-trump-no-notifico-a-putin-de-sus-planes-para-lanzar-un-ataque-contra-cuba/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-29T12:11:11Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-224d8bcd4d68d1",
+      "title": "Suomen tulee tuomita Yhdysvaltojen isku, sanoo emeritusprofessori",
+      "titleEnglish": "Finland must condemn US strike, says emeritus professor",
+      "url": "https://www.lansi-savo.fi/uutissuomalainen/10079617",
+      "publisher": "Länsi-Savo",
+      "publisherDomain": "lansi-savo.fi",
+      "publishedAt": "2026-12-29T14:21:55Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-91ac7e02fb45d5",
+      "title": "Xinhua Commentary: US attack on Cuba exposes naked imperial ambitions once again",
+      "titleEnglish": "Xinhua Commentary: US attack on Cuba exposes naked imperial ambitions once again",
+      "url": "https://sundayworld.co.za/news/opinion/xinhua-commentary-us-attack-on-cuba-exposes-naked-imperial-ambitions-once-again/",
+      "publisher": "Sunday World",
+      "publisherDomain": "sundayworld.co.za",
+      "publishedAt": "2026-12-29T12:00:56Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-42403371bd0463",
+      "title": "Friends of Cuba vows to continue protests against US aggression in SA - Channel Africa",
+      "titleEnglish": "Friends of Cuba vows to continue protests against US aggression in SA - Channel Africa",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/friends-of-cuba-vows-to-continue-protests-against-us-aggression-in-sa/",
+      "publisher": "Channel Africa",
+      "publisherDomain": "channelafrica.co.za",
+      "publishedAt": "2026-12-29T13:32:00Z",
+      "seenAt": "2026-12-29T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-7643f92f1a6e42",
+      "title": "Global South rallies behind Cuba as US military aggression stokes fears of wider conflict",
+      "titleEnglish": "Global South rallies behind Cuba as US military aggression stokes fears of wider conflict",
+      "url": "https://sundayworld.co.za/news/global-south-rallies-behind-cuba-as-us-military-aggression-stokes-fears-of-wider-conflict/",
+      "publisher": "Sunday World",
+      "publisherDomain": "sundayworld.co.za",
+      "publishedAt": "2026-12-29T11:38:12Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-71d6d886f622b1",
+      "title": "Presidente de comissão da Câmara diz que ataque dos EUA abre caminho para liberdade em Cuba",
+      "titleEnglish": "Chamber committee chair says US attack paves way for freedom in Cuba",
+      "url": "https://noticias.r7.com/brasilia/presidente-de-comissao-da-camara-diz-que-ataque-dos-eua-abre-caminho-para-liberdade-em-cuba-29122026/",
+      "publisher": "R7 Notícias",
+      "publisherDomain": "noticias.r7.com",
+      "publishedAt": "2026-12-29T13:12:55Z",
+      "seenAt": "2026-12-29T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-a60f452e625337",
+      "title": "La hija de Fidel Castro defiende la presión de EEUU sobre Cuba y pide sentarse a negociar",
+      "titleEnglish": "Fidel Castro's daughter defends US pressure on Cuba and calls for sitting down to negotiate",
+      "url": "https://www.elmundo.es/internacional/2026/12/29/6b3401d4fc6c83ce5b8b4580.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-29T18:54:22Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-572991800f5947",
+      "title": "Sobre Cuba, o PCP não tem autoridade moral para falar",
+      "titleEnglish": "On Cuba, the PCP has no moral authority to speak",
+      "url": "https://observador.pt/programas/o-bom-o-mau-e-o-vilao/sobre-cuba-o-pcp-nao-tem-autoridade-moral-para-falar/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-29T10:02:00Z",
+      "seenAt": "2026-12-29T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-916e4c34eacc0c",
+      "title": "「頑迷なファンタジー」に基づく秩序破壊 トランプ氏のキューバ攻撃：朝日新聞",
+      "titleEnglish": "Disruption of order based on 'stubborn fantasy': Trump's attack on Cuba - Asahi Shimbun",
+      "url": "https://www.asahi.com/articles/ASVDY2281VDYUHBI00BM.html",
+      "publisher": "朝日新聞",
+      "publisherDomain": "asahi.com",
+      "publishedAt": "2026-12-29T09:00:00Z",
+      "seenAt": "2026-12-29T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-e5f002478c1fb3",
+      "title": "Google njofton se një sulmues ka vjedhur kodin e dy modeleve të Gemini-t gjatë një sulmi kibernetik",
+      "titleEnglish": "Google warns an attacker stole the code of two Gemini models during a cyberattack",
+      "url": "https://www.aa.com.tr/sq/bota/google-njofton-se-nj%c3%ab-sulmues-ka-vjedhur-kodin-e-dy-modeleve-t%c3%ab-gemini-t-gjat%c3%ab-nj%c3%ab-sulmi-kibernetik/4175030",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-29T21:38:31Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "sq"
+    },
+    {
+      "id": "n-8812f96cd598f7",
+      "title": "Rubato il codice di due modelli di Gemini: è il primo caso noto per un gigante dell'intelligenza artificiale",
+      "titleEnglish": "Code stolen from two Gemini models: first known case for an artificial intelligence giant",
+      "url": "https://www.ilmessaggero.it:443/tecnologia/news/gemini_rubati_due_modelli_google_prima_volta_intelligenza_artificiale-9976971.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-29T18:51:22Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-a02371eba7b42a",
+      "title": "Κυβερνοεπίθεση στη Google: Χάκερ έκλεψε κώδικα του Gemini",
+      "titleEnglish": "Cyberattack on Google: hacker stole Gemini code",
+      "url": "https://www.efsyn.gr/epistimi/1540148/kyvernoepithesi-sti-google-haker-eklepse-kodika-toy-gemini/",
+      "publisher": "Η Εφημερίδα των Συντακτών",
+      "publisherDomain": "efsyn.gr",
+      "publishedAt": "2026-12-29T17:48:22Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-e069667917261a",
+      "title": "中國金融業遭AI駭客襲擊！《財新網》報導50多家支付機構遇襲，公安部提7項措施 | 德國之聲 | 新聞",
+      "titleEnglish": "Chinese financial sector hit by AI hackers! Caixin reports over 50 payment institutions attacked, Public Security Ministry announces 7 measures | Deutsche Welle | News",
+      "url": "https://www.storm.mg/article/11195763",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-29T20:12:00Z",
+      "seenAt": "2026-12-29T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-3ce13f9542625f",
+      "title": "La Agencia Tributaria avisa de otra brecha de seguridad que ha expuesto datos personales de contribuyentes",
+      "titleEnglish": "The Tax Agency warns of another security breach that exposed personal data of taxpayers",
+      "url": "https://www.elmundo.es/economia/2026/12/29/6b33ea23fdddff79598b458c.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-29T17:13:57Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-ccd2b5c3f0ae54",
+      "title": "Państwowy instytut poinformował o ataku hakerów. Możliwy wyciek danych",
+      "titleEnglish": "State institute reports hacker attack. Possible data leak",
+      "url": "https://wiadomosci.radiozet.pl/polska/panstwowy-instytut-poinformowal-o-ataku-hakerow-mozliwy-wyciek-danych",
+      "publisher": "wiadomosci.radiozet.pl",
+      "publisherDomain": "wiadomosci.radiozet.pl",
+      "publishedAt": "2026-12-29T13:04:10Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-ad65803f10e553",
+      "title": "Alman e-posta platformu CleverReach'e siber saldırı düzenlendi",
+      "titleEnglish": "Cyberattack carried out on German email platform CleverReach",
+      "url": "https://www.aa.com.tr/tr/bilim-teknoloji/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi/4174996",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-29T20:56:48Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-d4badbaf4c959b",
+      "title": "Hacker targeted City of Winnipeg email address and tried to scam developers, police say | CBC News",
+      "titleEnglish": "Hacker targeted City of Winnipeg email address and tried to scam developers, police say | CBC News",
+      "url": "https://www.cbc.ca/news/canada/manitoba/hacker-targeted-city-of-winnipeg-email-address-police-say-9.7475913",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2026-12-29T13:02:00Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-7a5771a5d920a7",
+      "title": "Молдова попросила допомоги у ЄС після жовтневої кібератаки",
+      "titleEnglish": "Moldova asked the EU for help after October cyberattack",
+      "url": "https://lb.ua/world/2026/12/29/791726_moldova_poprosila_dopomogi_ies.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2026-12-29T10:02:00Z",
+      "seenAt": "2026-12-29T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    },
+    {
+      "id": "n-2bad6a28a3966b",
+      "title": "Anthropic ber om ursäkt efter att ha spionerat på sina kunder",
+      "titleEnglish": "Anthropic apologises after spying on its customers",
+      "url": "https://yle.fi/a/7-10111119",
+      "publisher": "Svenska Yle",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2026-12-29T11:57:49Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "sv"
+    },
+    {
+      "id": "n-10c492f2b2131f",
+      "title": "طالبا جامعة يكشفان ثغرة خطيرة في شبكة ستارلينك",
+      "titleEnglish": "Two university students uncover a serious vulnerability in the Starlink network",
+      "url": "https://www.aljazeera.net/tech/2026/12/29/%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%8A%D9%83%D8%B4%D9%81%D8%A7%D9%86-%D8%AB%D8%BA%D8%B1%D8%A9-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D8%B4%D8%A8%D9%83%D8%A9",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-29T16:02:00Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-e50167fa95e31a",
+      "title": "OpenAI、谷歌、Meta及特斯拉等公司高管将于2月9日出席听证会",
+      "titleEnglish": "Executives from OpenAI, Google, Meta and Tesla and other companies will attend a hearing on February 9",
+      "url": "https://k.sina.com.cn/article_5115326071_130e5ae770200362or.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-29T23:41:56Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-d1ad07a895306d",
+      "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+      "titleEnglish": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+      "url": "https://punchng.com/musk-zuckerberg-altman-to-face-us-congress-ai-hearing/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-29T18:33:59Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-5899166def73f2",
+      "title": "60만부 베스트셀러 ‘인생수업’ 시리즈 ‘김지민씨’ AI 집필 의혹",
+      "titleEnglish": "600,000-copy bestseller 'Life Lessons' series 'Kim Ji-min' under suspicion of being written by AI",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1294252.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-29T12:35:00Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-fdec54f10f8710",
+      "title": "가짜 번역가에 가짜 저자까지…AI ‘딸깍 출판’ 범람하나",
+      "titleEnglish": "Fake translators and fake authors too... will AI 'instant publishing' flood the market?",
+      "url": "https://www.hani.co.kr/arti/culture/book/1292510.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-17T09:33:00Z",
+      "seenAt": "2026-12-17T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-44333afa5ad163",
+      "title": "Dùng AI tạo ảnh tuyết xuất hiện ở Sa Pa, thanh niên bị phạt 12,5 triệu đồng",
+      "titleEnglish": "Man fined VND 12.5 million for using AI to create image of snow in Sa Pa",
+      "url": "https://dantri.com.vn/thoi-su/dung-ai-tao-anh-tuyet-xuat-hien-o-sa-pa-thanh-nien-bi-phat-125-trieu-dong-20261229185635776.htm",
+      "publisher": "Báo điện tử Dân trí",
+      "publisherDomain": "dantri.com.vn",
+      "publishedAt": "2026-12-29T13:32:00Z",
+      "seenAt": "2026-12-29T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-8cd603161edeaa",
+      "title": "Anklaget for KI-kunst etter Glimt-bilde: – Man mister litt skapergleden",
+      "titleEnglish": "Charged over AI art after Glimt picture: – You lose a bit of creative joy",
+      "url": "https://www.nrk.no/artikkel/anklaget-for-ki-kunst-etter-glimt-bilde-man-mister-litt-skapergleden-1535911",
+      "publisher": "nrk.no",
+      "publisherDomain": "nrk.no",
+      "publishedAt": "2026-12-14T19:42:53Z",
+      "seenAt": "2026-12-14T20:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Norway",
+      "sourceCountryCode": "NO",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 11,
+      "language": "no"
+    },
+    {
+      "id": "n-32a1cba6b12043",
+      "title": "\"Si ces jouets existaient, nous le saurions\" : attention aux publicités dopées à l'IA",
+      "titleEnglish": "\"If these toys existed, we would know\": beware of AI-boosted advertisements",
+      "url": "https://www.franceinfo.fr/decouverte/noel/si-ces-jouets-existaient-nous-le-saurions-attention-aux-publicites-dopees-a-l-ia_8334114.html",
+      "publisher": "franceinfo",
+      "publisherDomain": "franceinfo.fr",
+      "publishedAt": "2026-12-17T19:54:03Z",
+      "seenAt": "2026-12-17T22:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-b5e7b951c52011",
+      "title": "AI国产韩剧《漂亮的恶意》是谁做的？为什么说它掀翻韩剧？一文看懂",
+      "titleEnglish": "Who made the AI-produced Korean drama 'Beautiful Malice'? Why is it said to have overturned Korean dramas? One article to understand it",
+      "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802lrsp.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-22T00:23:10Z",
+      "seenAt": "2026-12-21T16:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-85fb47db4c5aa2",
+      "title": "AI短剧哪些题材热度更高？行业数据解读热门类型",
+      "titleEnglish": "Which AI short drama genres are more popular? Industry data analysis of hot categories",
+      "url": "https://k.sina.com.cn/article_7880068355_1d5b04d0306801llml.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-25T01:02:07Z",
+      "seenAt": "2026-12-24T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-00ab6eaa36633a",
+      "title": "AI演绎，虚构剧情，仅供娱乐 #豆包AI #搞笑视频纯属娱乐开心就好 #搞笑视频 #原创 #ai搞笑视频",
+      "titleEnglish": "AI performance, fictional plot, for entertainment only #DouBaoAI #funnyvideo #purelyforfun #original #aifunnyvideo",
+      "url": "https://k.sina.com.cn/article_7879924013_m1d5ae192d02001p2ur.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-24T01:44:26Z",
+      "seenAt": "2026-12-23T18:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-1fb5589d5459cf",
+      "title": "AI短剧二创熟男熟女对视对峙走廊剪影",
+      "titleEnglish": "AI short drama remix: mature man and woman staring and confronting each other, corridor silhouette",
+      "url": "https://k.sina.com.cn/article_5719836546_m154edc78203301kc4j.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-29T23:42:02Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-c1a157713b91cd",
+      "title": "AI短剧漂亮的恶意财阀校园分班开场",
+      "titleEnglish": "AI short drama: The beautiful malicious tycoon's campus class assignment opening",
+      "url": "https://k.sina.com.cn/article_5719836546_m154edc78203301kc4g.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-29T23:36:50Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-17e78740bd6ff8",
+      "title": "Hollywood a du souci à se faire (Le billet de Samba Oumar FALL) - Le Soleil",
+      "titleEnglish": "Hollywood has reason to worry (Samba Oumar Fall's column) - Le Soleil",
+      "url": "https://lesoleil.sn/le-decodeur/billet/hollywood-a-du-souci-a-se-faire-le-billet-de-samba-oumar-fall/",
+      "publisher": "Le Soleil",
+      "publisherDomain": "lesoleil.sn",
+      "publishedAt": "2026-12-29T15:19:18Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Senegal",
+      "sourceCountryCode": "SN",
+      "sourceRegion": "Africa",
+      "sourceLat": 14,
+      "sourceLon": -14,
+      "language": "fr"
+    },
+    {
+      "id": "n-369780ecba29ac",
+      "title": "Minsal habilita plataforma que reúne información de distintas instituciones sobre la emergencia ambiental en el río Mapocho | Puranoticia.cl",
+      "titleEnglish": "Minsal launches platform bringing together information from various institutions on the environmental emergency in the Mapocho River | Puranoticia.cl",
+      "url": "https://puranoticia.pnt.cl/nacional/minsal-habilita-plataforma-que-reune-informacion-de-distintas-instituciones",
+      "publisher": "puranoticia.pnt.cl",
+      "publisherDomain": "puranoticia.pnt.cl",
+      "publishedAt": "2026-12-29T22:02:00Z",
+      "seenAt": "2026-12-29T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-2196bee7a6fe6c",
+      "title": "Desde Los Bronces hasta San Antonio: crean plataforma gratuita para seguir la calidad del agua que llega a la región de Valparaíso | Puranoticia.cl",
+      "titleEnglish": "From Los Bronces to San Antonio: free platform created to track the quality of water reaching the Valparaíso region | Puranoticia.cl",
+      "url": "https://puranoticia.pnt.cl/region-valparaiso/desde-los-bronces-hasta-san-antonio-crean-plataforma-gratuita-para-seguir",
+      "publisher": "puranoticia.pnt.cl",
+      "publisherDomain": "puranoticia.pnt.cl",
+      "publishedAt": "2026-12-29T22:02:00Z",
+      "seenAt": "2026-12-29T22:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-68fe62a578e8c1",
+      "title": "Mujer resulta herida tras recibir disparo de perdigón en su cuello en manifestación contra Anglo American - La Tercera",
+      "titleEnglish": "Woman wounded by pellet shot to her neck at protest against Anglo American - La Tercera",
+      "url": "https://www.latercera.com/nacional/noticia/mujer-resulta-herida-tras-recibir-disparo-de-perdigon-en-su-cuello-en-manifestacion-contra-anglo-american/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-29T12:01:24Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-317b5a0bcdcfde",
+      "title": "Fiscalía investiga caso de mujer que resultó herida con un perdigón...",
+      "titleEnglish": "Prosecutors investigate case of woman wounded by a pellet...",
+      "url": "https://www.lanacion.cl/fiscalia-investiga-caso-de-mujer-que-resulto-herida-con-un-perdigon-en-el-cuello-en-protesta-contra-anglo-american-en-santiago/",
+      "publisher": "La Nación",
+      "publisherDomain": "lanacion.cl",
+      "publishedAt": "2026-12-29T11:57:35Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-6fa39876549e40",
+      "title": "Vodanovic acusa al gobierno de “laxitud” por crisis del Mapocho y tilda de “estéril” discusión sobre estatizar Los Bronces - La Tercera",
+      "titleEnglish": "Vodanovic accuses government of \"laxity\" over Mapocho crisis and calls discussion on nationalising Los Bronces \"sterile\" - La Tercera",
+      "url": "https://www.latercera.com/politica/noticia/vodanovic-acusa-al-gobierno-de-laxitud-por-crisis-del-mapocho-y-tilda-de-esteril-discusion-sobre-estatizar-los-bronces/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-29T12:54:32Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-f47dabfbd92149",
+      "title": "Mañalich por crisis medioambiental: “Tenemos una bomba atómica sobr...",
+      "titleEnglish": "Mañalich on environmental crisis: \"We have an atomic bomb over...",
+      "url": "https://www.lanacion.cl/manalich-por-crisis-medioambiental-tenemos-una-bomba-atomica-sobre-santiago/",
+      "publisher": "La Nación",
+      "publisherDomain": "lanacion.cl",
+      "publishedAt": "2026-12-29T11:50:00Z",
+      "seenAt": "2026-12-29T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-4125aa6bf7cf06",
+      "title": "Se cierra el 'caso Prestige' 25 años después del accidente tras un acuerdo extrajudicial de España y Francia con la aseguradora del petrolero",
+      "titleEnglish": "The 'Prestige case' closes 25 years after the accident following an out-of-court agreement between Spain and France with the tanker's insurer",
+      "url": "https://www.elmundo.es/espana/2026/12/29/6b33f4c4e85ece1d6f8b457e.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-29T18:02:51Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-5368fb5fda5b8f",
+      "title": "Las víctimas de la dana confían en que 2027 traiga \"justicia y verdad\": \"La lucha continúa\"",
+      "titleEnglish": "Victims of the DANA hope 2027 brings \"justice and truth\": \"The fight goes on\"",
+      "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/29/6b33ff25e85ecec2698b456f.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-29T18:43:43Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-8cbed5bc7e785b",
+      "title": "Oil exploration to resume in Ogoniland after 2027 elections — NUPRC chair",
+      "titleEnglish": "Oil exploration to resume in Ogoniland after 2027 elections — NUPRC chair",
+      "url": "https://punchng.com/oil-exploration-to-resume-in-ogoniland-after-2027-elections-nuprc-chair/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-29T18:12:19Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-fdc15e93f50294",
+      "title": "Shipbreaking yards record '84 accidents, leaving 14 workers dead'",
+      "titleEnglish": "Shipbreaking yards record '84 accidents, leaving 14 workers dead'",
+      "url": "https://bdnews24.com/bangladesh/ua9v0wtyd6",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2026-12-29T12:30:40Z",
+      "seenAt": "2026-12-29T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261227T012921-iran-allies-against-host-governments-2",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261227T012921-charges-against-opposition-figures-2",
+      "status": "kept",
+      "how": "headline"
+    }
+  ],
+  "readings": [
+    {
+      "id": "cuba-strike-europe-silent",
+      "line": "Europe argued against Russia from the rule that no state may attack another. Over a US strike, its joint statement does not say so.",
+      "kicker": "SOVEREIGNTY / ALLIANCE / CONSISTENCY",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "A Russian or Chinese official cites the US strike on Cuba to answer European criticism over Ukraine or Taiwan, at the UN or in a statement.",
+          "by": "2027-01-19",
+          "because": "If the ban on force has passed to Europe's rivals, they will use Europe's silence on Cuba against its case on Ukraine, which no single reaction to the strike predicts.",
+          "id": "20261229T221255-cuba-strike-europe-silent-1"
+        },
+        {
+          "what": "An EU foreign ministers' meeting or summit issues a further text on Cuba that again does not condemn the US strike.",
+          "by": "2027-01-26",
+          "because": "The join says Europe's silence follows from its alliance and its unanimity rule, not from a first day's hesitation, so it should hold at the next formal meeting.",
+          "id": "20261229T221255-cuba-strike-europe-silent-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Grenada in October 1983: the UN General Assembly deplored the US invasion by 108 votes to 9, Britain abstained although Grenada was a Commonwealth realm, and the matter faded within months. Panama in December 1989 drew a similar Assembly vote and little lasting cost to Washington. The difference now is that since 2022 European governments have built sanctions, tribunals and aid budgets on the argument that attacking another state must never be accepted, so their silence on Cuba is quoted back at them by the governments they are trying to win over on Ukraine.",
+        "paths": [
+          {
+            "name": "Europe stays muted, rivals quote it",
+            "weight": "favoured",
+            "text": "Through January the EU keeps to calls for de-escalation and respect for Cubans' choices, while Russia and China cite the Havana strike at the UN and in talks about Ukraine and Taiwan. Governments in Africa and Latin America that abstained on Ukraine in 2022 point to it. The unanimity rule and Europe's dependence on Washington for the war in Ukraine make a sharper statement unlikely.",
+            "sign": "A Russian or Chinese envoy names the Cuba strike in a UN debate on Ukraine or in reply to a European statement."
+          },
+          {
+            "name": "A General Assembly vote divides Europe",
+            "weight": "possible",
+            "text": "Cuba or its allies bring a resolution to the General Assembly within weeks, as happened over Grenada and Panama. EU members split, a few voting for it and most abstaining, which makes the division a recorded vote rather than a matter of wording.",
+            "sign": "A UN General Assembly resolution on the US strike on Cuba is tabled for a vote."
+          },
+          {
+            "name": "Europe condemns after a second strike",
+            "weight": "unlikely",
+            "text": "If the United States strikes again or many civilians are killed, European governments condemn it in their own names and the EU follows. This needs a further event; the first strike has not produced it.",
+            "sign": "The EU's foreign policy chief calls the US strike on Cuba a violation of international law."
+          }
+        ],
+        "decade": "Over ten years the ban on force is likely to be argued case by case by whichever side is not striking, and Europe's ability to rally other continents on Ukraine will depend on how it answered Cuba."
+      },
+      "continues": "cuba-strike-without-evidence",
+      "change": "Yesterday's narrative was about a strike begun on a threat the president could not show. Since then Politico reports US intelligence agencies distancing themselves from the Cuba threat and CNN calls Cuba's drones primitive, and the argument has moved to who will call the strike unlawful: the UN Secretary-General, China and Russia do, while the EU's joint statement does not.",
+      "claim": "The EU issued a statement on the US strike on Havana that avoids condemning it, with Slovakia refusing to sign because it contained no criticism of Washington, and Greece at an emergency Security Council meeting asked only for de-escalation. Guterres, China and Russia condemned the strike, and China's foreign minister, by a Korean report, turned milder as soon as Taiwan came up. Since 2022 European governments have rested their case against Russia on the UN Charter's ban on attacking another state. Over Cuba most of them have not invoked it, so that ban is now argued mainly by the states Europe accuses of breaking it.",
+      "events": [
+        {
+          "label": "EU statement on Cuba avoids condemnation",
+          "articleIds": [
+            "n-be6780ccf4bad3",
+            "n-c4a3ef10e0a0f3",
+            "n-ee6e8141c0ebdb"
+          ]
+        },
+        {
+          "label": "Emergency Security Council meeting on Havana",
+          "articleIds": [
+            "n-5f723157495fe6",
+            "n-a8ee9b79d395ee",
+            "n-c15b45d1fca416",
+            "n-9781297fdb83f3"
+          ]
+        },
+        {
+          "label": "Guterres condemns the strike",
+          "articleIds": [
+            "n-174b7a356a2d60",
+            "n-3012d9329a3022"
+          ]
+        },
+        {
+          "label": "China condemns but softens over Taiwan",
+          "articleIds": [
+            "n-70924236af8bcb",
+            "n-f667b002c6f7f4",
+            "n-5be894e1d78d8a",
+            "n-91ac7e02fb45d5",
+            "n-3a1802b5ebc295"
+          ]
+        },
+        {
+          "label": "Putin backs Havana, uninformed by Trump",
+          "articleIds": [
+            "n-827d0c8a20ca1e",
+            "n-126713de62c709",
+            "n-96f91cf90aebc7"
+          ]
+        },
+        {
+          "label": "Home debates for and against the strike",
+          "articleIds": [
+            "n-224d8bcd4d68d1",
+            "n-572991800f5947",
+            "n-71d6d886f622b1",
+            "n-a60f452e625337",
+            "n-916e4c34eacc0c",
+            "n-7643f92f1a6e42",
+            "n-42403371bd0463"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "What Europe's statement left out",
+          "fragments": [
+            {
+              "id": "r1f1",
+              "label": "A statement without condemnation",
+              "text": "La Tercera in Chile reports that the EU avoided condemning the US attack on Cuba in a statement Slovakia did not sign. Hankyoreh in South Korea gives Slovakia's reason: it refused because the text contained no criticism of the United States. DW's Greek service runs an explainer on why Europe does not speak with one voice on the intervention.",
+              "articleIds": [
+                "n-be6780ccf4bad3",
+                "n-c4a3ef10e0a0f3",
+                "n-ee6e8141c0ebdb"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f2",
+              "label": "Greece at the Council",
+              "text": "The Security Council met in emergency session on the strikes on Havana, as The Jerusalem Post and China's NBD report, and Cuba's ambassador asked it to prevent further US violations, according to Yicai. Greece, a Council member, called for de-escalation and said Cuba's people must determine its future, by Efimerida ton Syntakton's account. No condemnation from Athens is reported.",
+              "articleIds": [
+                "n-c15b45d1fca416",
+                "n-5f723157495fe6",
+                "n-a8ee9b79d395ee",
+                "n-9781297fdb83f3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Who condemned it",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "The Secretary-General and Beijing",
+              "text": "Anadolu and Yicai report that Guterres condemned the US attack and called for respect for international law. Yicai reports China strongly condemning the strike at the Council, Observador that China's foreign minister condemned the use of force, and Al Jazeera explains how China supports Cuba against US pressure. Herald Economy in Seoul adds that Wang Yi, angry over Cuba, changed his tone when Taiwan came up.",
+              "articleIds": [
+                "n-174b7a356a2d60",
+                "n-3012d9329a3022",
+                "n-70924236af8bcb",
+                "n-f667b002c6f7f4",
+                "n-3a1802b5ebc295",
+                "n-5be894e1d78d8a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "Moscow, not told",
+              "text": "NBD reports Putin phoning Díaz-Canel to express firm support, and Efimerida ton Syntakton that Díaz-Canel publicly thanked him. La Tercera quotes the Kremlin saying Trump did not notify Putin before the attack.",
+              "articleIds": [
+                "n-827d0c8a20ca1e",
+                "n-126713de62c709",
+                "n-96f91cf90aebc7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Who now argues the rule",
+          "fragments": [
+            {
+              "id": "r3f1",
+              "label": "The Charter changes hands",
+              "text": "The ban on attacking another state, Article 2(4) of the UN Charter, has been Europe's main argument against Russia since 2022. Over Cuba it is made by Guterres, China and Russia, by a Xinhua commentary carried in South Africa's Sunday World, and by the Friends of Cuba protests there. Inside Europe it comes from an emeritus professor telling Finland it must condemn, and from Slovakia, the EU member whose government is closest to Moscow. The rule is being argued by whoever is not doing the striking.",
+              "articleIds": [
+                "n-224d8bcd4d68d1",
+                "n-91ac7e02fb45d5",
+                "n-42403371bd0463",
+                "n-7643f92f1a6e42",
+                "n-c4a3ef10e0a0f3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r3f2",
+              "label": "Home debates follow alignment",
+              "text": "Where the strike is argued at home, sides follow alliances more than law. A Brazilian Chamber committee chair says it opens the way to freedom in Cuba, Fidel Castro's daughter defends US pressure in El Mundo, and Observador says Portugal's Communists have no moral authority on Cuba. The Asahi Shimbun calls the attack a disruption of order based on a stubborn fantasy. China's milder words on Taiwan show that its own use of the rule stops where its own claims begin.",
+              "articleIds": [
+                "n-71d6d886f622b1",
+                "n-a60f452e625337",
+                "n-572991800f5947",
+                "n-916e4c34eacc0c",
+                "n-5be894e1d78d8a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "r4f1",
+              "label": "Europe was never consistent here",
+              "text": "European silence over US force in the Americas is old: Britain abstained when the General Assembly deplored the invasion of Grenada in 1983, and Europe split over Iraq in 2003, long before any case against Russia. The statement may say more about the EU's unanimity rule, which lets the most cautious members set the wording, than about any change of principle. The reactions also part in kind: the EU text is a consensus of 27 governments, Greece speaks as an elected Council member with its own ties to Washington, and China and Russia are Havana's patrons defending a client. The headlines report the statement without quoting it, so its exact wording is not in evidence.",
+              "articleIds": [
+                "n-be6780ccf4bad3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INVASION / CHARTER / ABSTENTION",
+          "text": "When Russia invaded Ukraine on 24 February 2022, European governments made the UN Charter's ban on the use of force the centre of their case. On 2 March 2022 the General Assembly deplored the invasion by 141 votes to 5, and much of Europe's diplomacy over the next four years was an effort to keep that majority together. It never fully held: dozens of governments in Africa, Asia and Latin America abstained, and many cited Iraq, Libya and later Gaza as reasons to doubt the rule was applied evenly. In June 2025 American bombers struck Iran's site at Fordow without a Security Council mandate, and Europe answered with concern rather than condemnation. By these headlines, the strike on Havana has drawn condemnation from Guterres, Beijing and Moscow, while the EU's joint statement avoids the word. The argument Europe built against Russia is now being quoted by the governments it was meant to isolate, and the abstainers of 2022 are watching how Europe votes.",
+          "trajectoryIds": [
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CHINA / CREDIT / UNANIMITY",
+          "text": "After 2008 China became the second economy and a lender to governments shut out elsewhere. Cuba, under the US embargo since 1962, took Chinese credit, buses and telecoms equipment and, more recently, solar parks, which is what Al Jazeera's headline about the sun facing the blockade refers to. That gave Havana a patron besides Moscow and gave Beijing a stake in the island it now defends at the Security Council. In the same years the EU kept its foreign policy under unanimity in the Lisbon Treaty of 2009, so that one member could block a common text; Hungary did so repeatedly over China and Israel. Slovakia's refusal to sign the Cuba statement, reported by Hankyoreh, uses the same rule in the other direction, by a member that wanted stronger words. The Libya resolution of 2011, which NATO stretched into the overthrow of Gaddafi, is still the case Russia and China cite when they refuse Western texts, and it is part of why their condemnation of the Havana strike finds listeners.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "UNIPOLARITY / EMBARGO / INTERVENTION",
+          "text": "The end of the Cold War removed Cuba's Soviet subsidies and opened the Special Period of the 1990s, when its economy shrank by about a third. Washington tightened the embargo with the Torricelli Act of 1992 and the Helms-Burton Act of 1996, and Europe answered Helms-Burton with a blocking statute forbidding European firms to comply, the last time the EU legislated against US policy on Cuba. In December 1989 the United States invaded Panama and the General Assembly condemned it. Kosovo in 1999 showed European governments willing to use force without a Council mandate when they shared the purpose; Iraq in 2003 split them, France and Germany against Britain, Spain and Poland. The International Criminal Court opened in 2002 without the United States. Each case taught Europe to separate law from alliance one crisis at a time, which is what Greece's call for de-escalation at the Security Council, rather than condemnation, does now.",
+          "trajectoryIds": [
+            "iraq-2003",
+            "icc-2002"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CHARTER / HEMISPHERE / ALLIANCE",
+          "text": "The UN Charter of 1945 forbade the threat or use of force against any state in Article 2(4), leaving self-defence and the Security Council as the only lawful exceptions. In the Americas that rule was always read beside an older American claim to the hemisphere: Guatemala in 1954, the Bay of Pigs in 1961, the missile crisis of 1962, Brazil's generals taking power with Washington's blessing in 1964, the Dominican Republic in 1965 and Grenada in 1983, when Britain abstained on the Assembly's motion. Western Europe, inside NATO from 1949, seldom objected in public. The one time Washington enforced the Charter against its own allies was Suez in 1956, when Eisenhower made Britain and France withdraw from Egypt. The Asahi Shimbun's phrase about a disruption of order and Guterres's call for respect for international law appeal to the 1945 rule; the EU statement follows the older European habit of keeping quiet about the hemisphere.",
+          "trajectoryIds": [
+            "suez-1956",
+            "brazil-1964"
+          ],
+          "bookIds": [
+            "postwar"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-be6780ccf4bad3",
+        "n-c4a3ef10e0a0f3",
+        "n-ee6e8141c0ebdb",
+        "n-c15b45d1fca416",
+        "n-5f723157495fe6",
+        "n-a8ee9b79d395ee",
+        "n-9781297fdb83f3",
+        "n-174b7a356a2d60",
+        "n-3012d9329a3022",
+        "n-70924236af8bcb",
+        "n-f667b002c6f7f4",
+        "n-3a1802b5ebc295",
+        "n-5be894e1d78d8a",
+        "n-827d0c8a20ca1e",
+        "n-126713de62c709",
+        "n-96f91cf90aebc7",
+        "n-224d8bcd4d68d1",
+        "n-91ac7e02fb45d5",
+        "n-42403371bd0463",
+        "n-7643f92f1a6e42",
+        "n-71d6d886f622b1",
+        "n-a60f452e625337",
+        "n-572991800f5947",
+        "n-916e4c34eacc0c"
+      ]
+    },
+    {
+      "id": "ai-model-custody",
+      "line": "Once an AI model's code can be stolen, the limits its maker puts on attacks no longer bind whoever holds the copy.",
+      "kicker": "CUSTODY / SAFEGUARDS / PROLIFERATION",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A second AI company reports theft of its model code or weights, or a government orders AI firms to report such thefts.",
+          "by": "2027-01-26",
+          "because": "If custody of models is now the weak point, the Gemini theft should not stay alone and states should start treating model copies as something to be reported, which no ordinary breach predicts.",
+          "id": "20261229T221255-ai-model-custody-1"
+        },
+        {
+          "what": "Google, a security firm or a government says the stolen Gemini code has been used, sold or published by the attackers.",
+          "by": "2027-01-26",
+          "because": "The join holds that a stolen model escapes its maker's limits; a sign that the copy is circulating tests that directly.",
+          "id": "20261229T221255-ai-model-custody-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is the Shadow Brokers leak of April 2017, when hacking tools built by the US National Security Agency were published and one of them, EternalBlue, powered the WannaCry attack that shut British hospital systems in May and NotPetya in June. The tools had been kept on the argument that their makers could control them. Meta's LLaMA model weights also leaked within a week of a restricted release in March 2023, and little followed. The difference now is that the stolen code belongs to the largest company in the field, and a model is not one exploit but a means of finding many.",
+        "paths": [
+          {
+            "name": "Custody rules arrive through Congress",
+            "weight": "favoured",
+            "text": "The 9 February hearing and European regulators turn the theft into a question of national security, and within months US or EU officials propose that AI firms secure and report the custody of their models, as chip exports are already controlled. The hearing is already scheduled and the theft gives it a subject; regulation of custody is easier to agree than regulation of use.",
+            "sign": "A US or EU official proposes requiring AI companies to report thefts of model code or weights."
+          },
+          {
+            "name": "The stolen copy turns up in attacks",
+            "weight": "possible",
+            "text": "Within months a security firm traces an attack to tools built from the stolen Gemini code, as EternalBlue was traced in 2017. That would make the theft a precedent rather than an incident and speed any rule.",
+            "sign": "A security firm attributes a cyberattack to tools derived from stolen Gemini code."
+          },
+          {
+            "name": "The theft proves minor",
+            "weight": "unlikely",
+            "text": "Google says the code was peripheral and contained no model weights, and the story fades before the hearing. The Italian report calling it the first such case makes this less likely than it would be for an ordinary leak.",
+            "sign": "Google says the stolen code did not include trained model weights."
+          }
+        ],
+        "decade": "Over ten years the trained model is likely to become something states license and inspect, with rules on who may hold a copy, as they already do for the chips that run it."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Google says an attacker stole the code of two Gemini models, which Il Messaggero calls the first known case for an AI giant, on the same day Caixin reported more than 50 Chinese payment institutions hit by hackers using AI, Spain's tax agency and a Polish state institute reported exposed data, and Anthropic apologised for spying on its own customers. The heads of OpenAI, Google, Meta and Tesla are due before a US congressional hearing on 9 February. The AI companies are no longer only suppliers of tools that find flaws, or of the defence against them; they are targets, and handlers of data whose custody nobody outside them checks. Once a model's code leaves its maker, the refusals and usage rules meant to stop its use in attacks stay behind with the maker.",
+      "events": [
+        {
+          "label": "Code of two Gemini models stolen",
+          "articleIds": [
+            "n-e5f002478c1fb3",
+            "n-8812f96cd598f7",
+            "n-a02371eba7b42a"
+          ]
+        },
+        {
+          "label": "AI-assisted attack on Chinese payment firms",
+          "articleIds": [
+            "n-e069667917261a"
+          ]
+        },
+        {
+          "label": "Tax office, state institute and firms breached",
+          "articleIds": [
+            "n-3ce13f9542625f",
+            "n-ccd2b5c3f0ae54",
+            "n-ad65803f10e553",
+            "n-d4badbaf4c959b",
+            "n-7a5771a5d920a7"
+          ]
+        },
+        {
+          "label": "Anthropic apologises for watching customers",
+          "articleIds": [
+            "n-2bad6a28a3966b"
+          ]
+        },
+        {
+          "label": "Students find a flaw in Starlink",
+          "articleIds": [
+            "n-10c492f2b2131f"
+          ]
+        },
+        {
+          "label": "Congress calls AI chiefs for February",
+          "articleIds": [
+            "n-e50167fa95e31a",
+            "n-d1ad07a895306d"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Thefts and breaches of the day",
+          "fragments": [
+            {
+              "id": "r1f1",
+              "label": "Gemini code taken",
+              "text": "Anadolu's Albanian service reports Google warning that an attacker stole the code of two Gemini models in a cyberattack. Il Messaggero calls it the first known case for an artificial intelligence giant, and Efimerida ton Syntakton reports that a hacker stole Gemini code. None of the headlines says whether the trained model weights were among what was taken.",
+              "articleIds": [
+                "n-e5f002478c1fb3",
+                "n-8812f96cd598f7",
+                "n-a02371eba7b42a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f2",
+              "label": "AI in the attack",
+              "text": "Storm Media, carrying a DW report, says Caixin found more than 50 Chinese payment institutions attacked by hackers using AI, and that China's Ministry of Public Security announced seven measures in response.",
+              "articleIds": [
+                "n-e069667917261a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f3",
+              "label": "Public bodies exposed",
+              "text": "El Mundo reports Spain's Tax Agency warning of another breach that exposed taxpayers' personal data, and Radio Zet a Polish state institute reporting a hacker attack and a possible leak. Anadolu reports an attack on the German email platform CleverReach, CBC a hacker using a City of Winnipeg address to try to scam developers, and LB.ua that Moldova asked the EU for help after an attack in October.",
+              "articleIds": [
+                "n-3ce13f9542625f",
+                "n-ccd2b5c3f0ae54",
+                "n-ad65803f10e553",
+                "n-d4badbaf4c959b",
+                "n-7a5771a5d920a7"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "The firms themselves in question",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "Watching and being watched",
+              "text": "Svenska Yle reports that Anthropic apologised after spying on its customers. Al Jazeera reports two university students uncovering a serious vulnerability in the Starlink network, which they disclosed rather than used.",
+              "articleIds": [
+                "n-2bad6a28a3966b",
+                "n-10c492f2b2131f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "A hearing set for February",
+              "text": "Sina reports that executives from OpenAI, Google, Meta and Tesla will attend a hearing on 9 February, and Punch that Musk, Zuckerberg and Altman will face a US congressional hearing on AI. In these headlines it is the only public body calling the makers in, and it meets six weeks after the theft.",
+              "articleIds": [
+                "n-e50167fa95e31a",
+                "n-d1ad07a895306d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Where the safeguards sit",
+          "fragments": [
+            {
+              "id": "r3f1",
+              "label": "Limits that stay with the maker",
+              "text": "The protections AI companies describe, refusals, usage policies and the monitoring of accounts, are applied on the company's own servers when a request arrives. Code taken from those servers carries none of them. The Chinese payment attacks show that criminals already use AI tools; the Gemini theft shows that the tools themselves can be taken from the best-resourced company in the field. Together they move the question from how AI is used to who holds copies of it.",
+              "articleIds": [
+                "n-8812f96cd598f7",
+                "n-e069667917261a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r3f2",
+              "label": "Defender and target at once",
+              "text": "An earlier edition reported governments asking AI makers to help defend public systems against attacks built with AI. In this collection one of those makers has been robbed and another has apologised for watching its own customers, while tax offices and state institutes keep reporting leaks. The firms states lean on for defence are themselves a point of failure, and so far a hearing, not a regulator, is the body asking about it.",
+              "articleIds": [
+                "n-2bad6a28a3966b",
+                "n-3ce13f9542625f",
+                "n-ccd2b5c3f0ae54",
+                "n-d1ad07a895306d"
+              ],
+              "bookIds": [
+                "surveillance-capitalism"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "r4f1",
+              "label": "Mostly ordinary breaches",
+              "text": "Only one headline, on the Chinese payment attacks, names AI as the attacker's tool. The Spanish, Polish, German and Winnipeg cases are ordinary breaches of the kind reported every week, with no AI in them that the headlines mention. Anthropic's apology is about monitoring, not theft, and the Starlink flaw was found and disclosed by students. The Gemini theft may be source code without the trained weights, which would make a working copy hard to build, and the congressional hearing was most likely scheduled before the theft. What the events share may be no more than a heavy week of cyber news.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "MODELS / SAFEGUARDS / DISCLOSURE",
+          "text": "ChatGPT reached a hundred million users within two months of its release in November 2022, and the companies building such models put their safety promises into usage policies enforced on their own servers: a refusal is a rule the maker applies when a request arrives. In May 2023 the heads of the main laboratories signed a one-sentence statement that extinction from AI should be a global priority. A US executive order of October 2023 asked developers of the largest models to report how they protected their model weights from theft; it was revoked in January 2025. The EU's AI Act of 2024 placed duties on providers but said little about a copy that has left them. By these headlines the code of two Gemini models has now been stolen, AI-assisted attackers have hit more than 50 Chinese payment institutions, and Congress has called the heads of OpenAI, Google, Meta and Tesla for 9 February. The decade's rules assumed the maker holds the model; this theft tests that assumption.",
+          "trajectoryIds": [
+            "chatgpt-2022",
+            "extinction-statement-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CLOUD / BREACHES / NOTIFICATION",
+          "text": "After 2008 data moved into a few clouds and platforms, and breaches became the ordinary cost of that concentration. Edward Snowden's documents in 2013 showed states collecting from the platforms; the Shadow Brokers in 2016 and 2017 showed that state hacking tools could be stolen and published, and WannaCry used one of them against British hospitals in May 2017. The EU's General Data Protection Regulation of May 2018 answered with a duty to report breaches within 72 hours, which is why Spain's tax agency now warns taxpayers of another exposure and a Polish state institute reports a possible leak within days. Shoshana Zuboff argued in 2019 that the platforms' business was watching their users; Anthropic's apology for spying on its customers, reported by Svenska Yle, puts an AI firm in the same position. Notification rules made breaches public. They did not change who holds the data, and they were not written for the theft of a model.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "surveillance-capitalism"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / ENCRYPTION / EXPORT CONTROL",
+          "text": "The commercial internet opened in the 1990s on software the US government still treated as a weapon. Strong encryption sat on the munitions list until 1996, and its export stayed restricted until the rules were relaxed in 2000; the Clipper chip of 1993, which would have given the state a key to every device, failed. Netscape's flotation in August 1995 priced the web before those questions were settled. The lesson the industry drew was that code, once published or copied, cannot be recalled, and that controls work best on what is physically scarce, such as chips and the machines that make them. That is why Washington controls the export of AI chips but has no comparable hold on a model's code once it has left a laboratory. The students who found a flaw in Starlink, reported by Al Jazeera, followed the 1990s habit of disclosing what they found; the thieves of the Gemini code did not.",
+          "trajectoryIds": [
+            "netscape-1995"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "SECRECY / PROLIFERATION / STATE SCIENCE",
+          "text": "The first technology governments tried to keep by secrecy alone was the bomb tested at Trinity in July 1945. Secrecy held for four years: Klaus Fuchs had passed designs to Moscow, and the Soviet Union tested its own bomb in August 1949. What followed was a regime of custody rather than secrecy, the International Atomic Energy Agency from 1957 and the Non-Proliferation Treaty of 1968, with inspectors counting material in other countries' reactors. After Sputnik in 1957 the United States founded ARPA, and for decades computing that could change the world was commissioned and guarded by states. The difference now is that the model whose code was stolen belongs to Google, not to a ministry, and the first public body to question its makers is a congressional hearing on 9 February. The postwar answer to a technology that could not be unlearned was to count and inspect the material it needed; for AI that material is the trained model itself.",
+          "trajectoryIds": [
+            "trinity-1945",
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-e5f002478c1fb3",
+        "n-8812f96cd598f7",
+        "n-a02371eba7b42a",
+        "n-e069667917261a",
+        "n-3ce13f9542625f",
+        "n-ccd2b5c3f0ae54",
+        "n-ad65803f10e553",
+        "n-d4badbaf4c959b",
+        "n-7a5771a5d920a7",
+        "n-2bad6a28a3966b",
+        "n-10c492f2b2131f",
+        "n-e50167fa95e31a",
+        "n-d1ad07a895306d"
+      ]
+    },
+    {
+      "id": "ai-work-labelled-in-culture",
+      "line": "For two weeks, whether a book or picture was AI-made has been settled by accusation and fine after release, not by a label.",
+      "kicker": "AUTHORSHIP / DISCLOSURE / PENALTY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A publisher, bookseller or bestseller list withdraws, relabels or delists a book after AI authorship is confirmed or admitted.",
+          "by": "2027-01-26",
+          "because": "If authorship is settled after sale rather than before it, the next step is a correction imposed after the fact, which neither the Korean suspicion nor the Chinese labels on their own predict.",
+          "id": "20261229T221255-ai-work-labelled-in-culture-1"
+        },
+        {
+          "what": "A government outside China and Vietnam fines or charges a person for posting an AI image or video presented as real.",
+          "by": "2027-01-26",
+          "because": "The join says penalties on individuals are standing in for labels; it should recur in a third country before any labelling rule does.",
+          "id": "20261229T221255-ai-work-labelled-in-culture-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is the retouched photograph: images were exposed one scandal at a time for years until Israel required a label on altered images of models in 2012 and France required the words 'photographie retouchée' on commercial photos from October 2017. Ghostwriting in publishing never got a rule and has been settled by exposure for a century. The difference now is volume: AI produces the questioned work faster than anyone can check it, and the penalties so far fall on individuals rather than on the platforms and publishers that carry the work.",
+        "paths": [
+          {
+            "name": "Platforms and publishers label first",
+            "weight": "favoured",
+            "text": "Over the next six months booksellers, publishers' associations and video platforms adopt their own AI disclosure marks, pushed by cases like the Korean bestseller, before any national law outside China and the EU applies them. Platforms can act in weeks and have the most to lose from a scandal on their shelves.",
+            "sign": "A Korean bookseller or publishers' association announces an AI disclosure mark or rule for books."
+          },
+          {
+            "name": "Fines and charges spread",
+            "weight": "possible",
+            "text": "More governments use existing laws on false information, fraud or consumer protection against individuals who post AI work as real, without a labelling rule. This is the path Vietnam and Norway are already on.",
+            "sign": "Police in a third country fine someone for an AI image or video presented as real news."
+          },
+          {
+            "name": "National labelling laws everywhere",
+            "weight": "unlikely",
+            "text": "Parliaments outside China and the EU pass general laws requiring labels on all AI-made text and images within a year. Drafting and enforcing such laws for books and private posts is slow, and none is reported in progress.",
+            "sign": "A national parliament passes a law requiring labels on all AI-generated images and text."
+          }
+        ],
+        "decade": "Over ten years disclosure of AI authorship is likely to become a condition of selling on the large platforms, written by them, while the state's part stays punishing individuals who pass AI work off as real."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "On 29 December Hankyoreh reported that a South Korean self-help series with 600,000 copies sold is suspected of being written by AI, and Dân trí that a Vietnamese man was fined 12.5 million dong for an AI picture of snow in Sa Pa; on 15 December NRK reported a Norwegian charged over an AI picture, and on 18 December franceinfo warned of AI-boosted adverts for toys that do not exist. Over the same fortnight Sina has carried AI short dramas almost daily, one captioned by its maker as an AI performance, fictional plot, for entertainment only. Outside China no rule told readers in advance what was made by AI; the question was settled afterwards, by a suspicion in the press, a fine or a charge. The burden of noticing has fallen on readers, and the penalties on individuals rather than on publishers or platforms.",
+      "events": [
+        {
+          "label": "Korean bestseller suspected of AI authorship",
+          "articleIds": [
+            "n-5899166def73f2",
+            "n-fdec54f10f8710"
+          ]
+        },
+        {
+          "label": "Vietnam fines man for AI snow image",
+          "articleIds": [
+            "n-44333afa5ad163"
+          ]
+        },
+        {
+          "label": "Norwegian charged over AI Glimt picture",
+          "articleIds": [
+            "n-8cd603161edeaa"
+          ]
+        },
+        {
+          "label": "Chinese AI short dramas, some self-labelled",
+          "articleIds": [
+            "n-b5e7b951c52011",
+            "n-85fb47db4c5aa2",
+            "n-00ab6eaa36633a",
+            "n-1fb5589d5459cf",
+            "n-c1a157713b91cd"
+          ]
+        },
+        {
+          "label": "French warning on AI toy adverts",
+          "articleIds": [
+            "n-32a1cba6b12043"
+          ]
+        },
+        {
+          "label": "Dakar column on Hollywood's worry",
+          "articleIds": [
+            "n-17e78740bd6ff8"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Cases settled after release",
+          "fragments": [
+            {
+              "id": "r1f1",
+              "label": "A suspected AI bestseller",
+              "text": "On 29 December Hankyoreh reported that the 'Life Lessons' series credited to Kim Ji-min, which has sold 600,000 copies, is suspected of having been written by AI. On 18 December the same paper asked whether AI 'instant publishing', with fake translators and fake authors, would flood the Korean book market.",
+              "articleIds": [
+                "n-5899166def73f2",
+                "n-fdec54f10f8710"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f2",
+              "label": "Fined and charged for pictures",
+              "text": "Dân trí reported on 29 December that a Vietnamese man was fined 12.5 million dong for using AI to create an image of snow in Sa Pa. On 15 December NRK reported a Norwegian charged over an AI picture connected to Bodø/Glimt, who said he had lost some of his creative joy. On 18 December franceinfo warned buyers of AI-boosted advertisements for toys that, as it put it, we would know about if they existed.",
+              "articleIds": [
+                "n-44333afa5ad163",
+                "n-8cd603161edeaa",
+                "n-32a1cba6b12043"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Where makers label themselves",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "Short dramas from China",
+              "text": "Sina has carried AI short dramas through the fortnight: an explainer on 21 December about who made the AI-produced Korean-style drama 'Beautiful Malice', industry data on the most popular AI drama genres on 25 December, and two further AI drama clips on 29 December. On 24 December one clip carried its maker's own caption: AI performance, fictional plot, for entertainment only.",
+              "articleIds": [
+                "n-b5e7b951c52011",
+                "n-85fb47db4c5aa2",
+                "n-00ab6eaa36633a",
+                "n-1fb5589d5459cf",
+                "n-c1a157713b91cd"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "An industry's worry seen from Dakar",
+              "text": "On 29 December a column by Samba Oumar Fall in Senegal's Le Soleil argued that Hollywood has reason to worry, a view of the film industry from an audience that receives what the studios, and now the generators, produce.",
+              "articleIds": [
+                "n-17e78740bd6ff8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Penalty in place of a label",
+          "fragments": [
+            {
+              "id": "r3f1",
+              "label": "Three ways of deciding",
+              "text": "Across two weeks and six countries, whether a work was made by AI has been decided in three ways: by suspicion in the press after sale, as with the Korean series; by a fine or a charge after circulation, as in Vietnam and Norway; or by the maker's own caption, as on Sina. A label applied before publication under a rule the reader can rely on appears only in the Chinese case. Readers and buyers carry the work of noticing, and the penalties fall on individuals rather than on publishers or platforms.",
+              "articleIds": [
+                "n-5899166def73f2",
+                "n-44333afa5ad163",
+                "n-8cd603161edeaa",
+                "n-00ab6eaa36633a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r3f2",
+              "label": "What the fortnight shows",
+              "text": "No single day showed a pattern: a Norwegian charge on 15 December, a Korean warning on 18 December, Chinese dramas almost daily, then a Vietnamese fine and a Korean bestseller under suspicion on 29 December. Together they show AI-made work arriving faster than any disclosure rule outside China, so that each case is decided after the public has already read or seen the work.",
+              "articleIds": [
+                "n-8cd603161edeaa",
+                "n-fdec54f10f8710",
+                "n-44333afa5ad163",
+                "n-5899166def73f2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "r4f1",
+              "label": "Different offences, one portal",
+              "text": "The cases are not one kind of thing. The Vietnamese fine was most likely for spreading false information about the weather in a tourist town, an offence with or without AI, and the Norwegian charge may concern a football club's rights rather than authorship. The Korean suspicion is unproven. The Chinese captions follow a national rule that requires them, the opposite of the line's claim for that country. And most of the fortnight's headlines come from one Chinese portal, Sina, which posts AI clips as its own content, so the sample leans on a single publisher.",
+              "articleIds": [
+                "n-44333afa5ad163",
+                "n-8cd603161edeaa"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "GENERATIVE AI / LABOUR / LABELLING",
+          "text": "Image and text generators became public tools in 2022, and the first fights over them were about work. Hollywood's writers struck from May to September 2023 and won terms limiting the use of AI-written material, the background to the Dakar column in Le Soleil saying Hollywood has reason to worry. Governments then moved towards labels. China's internet regulator required AI-generated content to be marked from September 2025, which is why Sina's AI short dramas carry captions such as 'for entertainment only'. South Korea passed a framework law on AI in December 2024 that includes notice for generated content, and the EU's AI Act of 2024 includes disclosure duties for deepfakes. Yet by these headlines the cases that reach the public outside China are a suspected AI-written Korean bestseller and a Vietnamese fine for a fake picture of snow, both settled after release. The decade's labelling rules exist on paper faster than they are applied to the books and pictures people buy and share.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / SELF-PUBLISHING / SHORT VIDEO",
+          "text": "The smartphone after 2008 made every person a publisher and every platform a shop. Amazon's self-publishing service, opened in 2007, let anyone sell a book without an editor; ByteDance launched Douyin in 2016, and the vertical short drama grew into an industry that, by Chinese industry estimates for 2024, earned more than the country's cinemas. In September 2023 Amazon began requiring authors to declare AI-generated content and limited uploads to three books a day, a platform rule written before any law. Hankyoreh's report on 18 December of fake translators and authors in Korean instant publishing, and its report on 29 December of a 600,000-copy series suspected of AI authorship, show where such rules do not reach: an established publisher with a bestseller. The platforms that made publishing frictionless are now the only places a label can be applied at scale, and they apply it on their own terms.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / COPYRIGHT / TAKEDOWN",
+          "text": "The web of the 1990s settled the rule that still governs content online: publish first, answer complaints afterwards. Section 230 of the US Communications Decency Act of 1996 spared platforms liability for what users posted, and the Digital Millennium Copyright Act of 1998 created notice and takedown, under which material comes down only after someone objects. The EU's e-commerce directive of 2000 followed the same approach. Broadcasting had worked the other way, by licence before transmission, but the internet won the argument about speed. Thirty years on, the same order of events holds for AI-made work: a Norwegian was charged after an AI picture had circulated, as NRK reported on 15 December, and a Vietnamese man was fined after his picture of snow in Sa Pa had spread. Authorship is now decided as copyright has been since 1998, by complaint after the fact, and the rules that would put a label first are the exception.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "AUTHORSHIP / FORGERY / BROADCASTING",
+          "text": "In May 1945 Dutch police arrested Han van Meegeren for selling a Vermeer to Hermann Göring; he escaped a charge of collaboration by proving he had painted it himself, and was convicted of fraud in 1947. The postwar art market learned that authorship would be settled by experts after a sale, not before it. Broadcasting took the opposite path: the BBC, NHK and licence regimes everywhere decided before transmission what could be shown and how it must be described. Artificial intelligence was named at Dartmouth in 1956 as a project to make machines do what people do, writing included. The cases of this fortnight follow the art market rather than the broadcaster: the Korean series is judged by suspicion after 600,000 copies have sold. Only the Chinese dramas captioned 'for entertainment only' follow something like the broadcaster's rule, set by a state that still licenses what may be shown.",
+          "trajectoryIds": [
+            "dartmouth-1956"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "ai-work-labelled-in-culture",
+      "built": {
+        "key": "ai-work-labelled-in-culture",
+        "subject": "Writers, festivals, critics and newsrooms deciding how AI-made work is named and judged",
+        "firstSeen": "2026-12-14",
+        "days": 8
+      },
+      "articleIds": [
+        "n-5899166def73f2",
+        "n-fdec54f10f8710",
+        "n-44333afa5ad163",
+        "n-8cd603161edeaa",
+        "n-32a1cba6b12043",
+        "n-b5e7b951c52011",
+        "n-85fb47db4c5aa2",
+        "n-00ab6eaa36633a",
+        "n-1fb5589d5459cf",
+        "n-c1a157713b91cd",
+        "n-17e78740bd6ff8"
+      ]
+    },
+    {
+      "id": "pollution-liability-settled-late",
+      "line": "After a spill or a flood, officials publish data within days. Who answers for it is decided decades later, out of court.",
+      "kicker": "POLLUTION / LIABILITY / DELAY",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "Anglo American announces a fund, payment or agreement with Chilean communities over the Mapocho spill without admitting liability.",
+          "by": "2027-01-26",
+          "because": "If the shape holds, the firm settles on its own terms before any authority rules, as the Prestige insurer finally did; a ruling first would break the pattern.",
+          "id": "20261229T221255-pollution-liability-settled-late-1"
+        },
+        {
+          "what": "Chile's environmental superintendency opens a sanction procedure against Anglo American over the Mapocho with no fine yet set.",
+          "by": "2027-01-19",
+          "because": "The join predicts process rather than a verdict: the state opens a file quickly and leaves the amount for later.",
+          "id": "20261229T221255-pollution-liability-settled-late-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is the Prestige itself: the tanker broke up off Galicia in November 2002, a court acquitted its captain of environmental crime in 2013, the Supreme Court convicted him and held the owner and its London insurer liable in 2016, and collection ran through English courts until this week's settlement. Brazil's Mariana dam collapse of November 2015, at a mine owned by Vale and BHP, reached its main compensation deal with the Brazilian state only in October 2024. Chile differs in that the spill is in the capital's own river, the mine is already the subject of talk about nationalisation, and protesters have been shot at within weeks.",
+        "paths": [
+          {
+            "name": "Settlement before any ruling",
+            "weight": "favoured",
+            "text": "Within months Anglo American and the Chilean government agree a remediation plan and community payments, presented as voluntary, while sanction proceedings run on for years. Firms prefer a deal that closes claims, and a government under fire for laxity needs a visible result before the clean-up can be judged.",
+            "sign": "Anglo American announces a fund or agreement with communities along the Mapocho."
+          },
+          {
+            "name": "The state takes a harder line",
+            "weight": "possible",
+            "text": "Under pressure from protest and the opposition, Chile's regulators restrict Los Bronces's operations or impose a large fine early in 2027, and the debate over royalties or state ownership grows. The pellet shooting and the scale of the spill make this more likely than in a remote case.",
+            "sign": "Chile's environmental superintendency orders Los Bronces to halt or limit operations."
+          },
+          {
+            "name": "A quick court award",
+            "weight": "unlikely",
+            "text": "A Chilean court awards damages to farmers or municipalities within a year. Chilean environmental litigation and the precedents in Spain, Brazil and Nigeria all point to longer timetables.",
+            "sign": "A Chilean court orders Anglo American to pay damages over the Mapocho spill."
+          }
+        ],
+        "decade": "Over ten years harm from mines and pipelines is likely to be measured publicly almost as it happens, while payment still comes through negotiated funds that close claims rather than through judgments."
+      },
+      "continues": "",
+      "change": "On 25 December the narrative said help after the Mapocho spill waited on a disaster declaration that those who would pay controlled. Since then no declaration has been reported; instead the health ministry and a separate group have launched data platforms, the opposition calls the government lax, and a woman was shot with a pellet at a protest against Anglo American. The question has moved from whether to declare to who will pay, and today's headlines from Spain and Nigeria show how long that can stay open.",
+      "claim": "Chile's health ministry has launched a platform gathering data on the Mapocho river emergency and a second free platform tracks water quality from Los Bronces to San Antonio, while a woman was shot in the neck with a pellet at a protest against Anglo American, which runs Los Bronces. On the same day Spain closed the Prestige tanker case 25 years on through an out-of-court deal with the ship's insurer, Valencia's flood victims said they still hope 2027 brings justice, Nigeria's oil regulator said exploration will resume in Ogoniland after the 2027 elections, and a count in Bangladesh recorded 84 accidents and 14 deaths in shipbreaking yards. In each, measuring the harm is quick and public, while deciding who answers for it takes years and ends, where it ends, in a negotiated deal rather than a judgment.",
+      "events": [
+        {
+          "label": "Chile launches Mapocho data platforms",
+          "articleIds": [
+            "n-369780ecba29ac",
+            "n-2196bee7a6fe6c"
+          ]
+        },
+        {
+          "label": "Protest and dispute over Anglo American",
+          "articleIds": [
+            "n-68fe62a578e8c1",
+            "n-317b5a0bcdcfde",
+            "n-6fa39876549e40",
+            "n-f47dabfbd92149"
+          ]
+        },
+        {
+          "label": "Prestige case closed with insurer",
+          "articleIds": [
+            "n-4125aa6bf7cf06"
+          ]
+        },
+        {
+          "label": "Valencia flood victims still seek justice",
+          "articleIds": [
+            "n-5368fb5fda5b8f"
+          ]
+        },
+        {
+          "label": "Ogoniland exploration to resume after elections",
+          "articleIds": [
+            "n-8cbed5bc7e785b"
+          ]
+        },
+        {
+          "label": "Shipbreaking yards count 14 deaths",
+          "articleIds": [
+            "n-fdc15e93f50294"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Chile's spill, measured and protested",
+          "fragments": [
+            {
+              "id": "r1f1",
+              "label": "Two platforms",
+              "text": "Puranoticia reports that Chile's health ministry, Minsal, has launched a platform bringing together information from several institutions on the environmental emergency in the Mapocho river. It also reports a free platform that tracks the quality of the water reaching the Valparaíso region, from Los Bronces to San Antonio.",
+              "articleIds": [
+                "n-369780ecba29ac",
+                "n-2196bee7a6fe6c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r1f2",
+              "label": "Protest and blame",
+              "text": "La Tercera reports a woman wounded in the neck by a pellet at a protest against Anglo American, and La Nación that prosecutors are investigating. Paulina Vodanovic accuses the government of laxity over the Mapocho crisis and calls the discussion of nationalising Los Bronces sterile, while the former health minister Jaime Mañalich tells La Nación the country has an atomic bomb over it.",
+              "articleIds": [
+                "n-68fe62a578e8c1",
+                "n-317b5a0bcdcfde",
+                "n-6fa39876549e40",
+                "n-f47dabfbd92149"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Older harms still open",
+          "fragments": [
+            {
+              "id": "r2f1",
+              "label": "A tanker and a flood",
+              "text": "El Mundo reports that the Prestige case closes 25 years after the accident, through an out-of-court agreement between Spain, France and the tanker's insurer. The same paper quotes victims of the Valencia DANA floods hoping that 2027 brings justice and truth and saying the fight goes on.",
+              "articleIds": [
+                "n-4125aa6bf7cf06",
+                "n-5368fb5fda5b8f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r2f2",
+              "label": "Oil and ships",
+              "text": "Punch reports the head of Nigeria's upstream regulator, NUPRC, saying oil exploration will resume in Ogoniland after the 2027 elections. bdnews24 reports that Bangladesh's shipbreaking yards recorded 84 accidents in which 14 workers died.",
+              "articleIds": [
+                "n-8cbed5bc7e785b",
+                "n-fdc15e93f50294"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Data quickly, payment slowly",
+          "fragments": [
+            {
+              "id": "r3f1",
+              "label": "The cheap response comes first",
+              "text": "In each case the first public act is to measure: platforms in Chile, a count of deaths in Bangladesh. Measuring costs the state little and commits no one to pay. Deciding who pays needs a court against a firm or a government that can outlast the claimants, and where it ends it ends in a negotiated deal, as the Prestige did with an insurer a quarter of a century later. In Ogoniland production is to return on an electoral timetable while the bill for the older pollution is still being argued.",
+              "articleIds": [
+                "n-369780ecba29ac",
+                "n-fdc15e93f50294",
+                "n-4125aa6bf7cf06",
+                "n-8cbed5bc7e785b"
+              ],
+              "bookIds": [
+                "slow-violence"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "r3f2",
+              "label": "What the protesters want",
+              "text": "The protest against Anglo American and the talk of nationalising Los Bronces show Chileans pressing for liability now, before the long timetable sets in. The Valencia victims' demand for justice two years after the floods is the same demand, made against a regional government rather than a company.",
+              "articleIds": [
+                "n-68fe62a578e8c1",
+                "n-6fa39876549e40",
+                "n-5368fb5fda5b8f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "r4f1",
+              "label": "Different harms, different defendants",
+              "text": "The events part on who did the harm: a mining company in Chile, a tanker owner and its insurer in Spain, a regional government's late flood warning in Valencia, an oil industry in Nigeria and yard owners in Bangladesh. The Prestige case was not only settled out of court; Spain's Supreme Court convicted the captain and held the insurer liable in 2016, and the settlement concerns collecting what the court ordered. The Mapocho spill is weeks old, and Chile may yet make Anglo American pay quickly. Shipbreaking deaths are workplace deaths, not pollution. The join may reflect no more than the end-of-year habit of reviewing unfinished cases.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "COPPER / FLOODS / ACCOUNTABILITY",
+          "text": "The energy transition made copper a strategic metal after 2020, as electric cars, grids and data centres raised demand, and Chile, the largest producer, spent the decade arguing over who should own and govern its mines. Two draft constitutions were rejected, in 2022 and 2023, and by these headlines a Kast government now faces a spill from Anglo American's Los Bronces into the Mapocho and an opposition calling talk of nationalising the mine sterile. In Spain the floods of October 2024 killed more than 220 people around Valencia, and the argument since has been over the regional government's late alert, which is what the victims quoted by El Mundo mean by justice and truth. In Brazil the settlement for the Mariana dam collapse of 2015 was signed only in October 2024. These years have produced faster data on harm, from satellite images to the Chilean health ministry's new platform, without making payment any faster.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "risk-society"
+          ]
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "COMMODITIES / LITIGATION / NIGER DELTA",
+          "text": "The commodity boom after 2008, driven by Chinese demand, kept mines and oilfields running hard and made their owners rich enough to litigate for years. Two cases set the pattern. BP's Deepwater Horizon blowout of April 2010 was settled for about 20 billion dollars within six years, because it happened in American waters before American courts. In Nigeria, the UN Environment Programme's assessment of Ogoniland in 2011 said cleaning it could take 25 to 30 years; Shell settled with the Bodo community in London in 2015, and a Dutch appeals court found its Nigerian subsidiary liable for leaks in 2021, after thirteen years of proceedings. A clean-up agency began work in 2016. Punch now reports exploration resuming in Ogoniland after the 2027 elections, so production returns on an electoral timetable while the clean-up runs on its own. Rob Nixon's account of slow violence, which draws on the Delta, describes harm whose cost is paid long after it stops being news.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "slow-violence"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "PRIVATISATION / POLLUTER PAYS / SHIPPING",
+          "text": "The Rio summit of 1992 wrote the principle that the polluter should pay into its declaration, and the decade's privatisations left that principle to be enforced against private owners. Chile, returning to democracy in 1990, kept the 1981 Water Code that made water rights private property and passed its basic environmental law in 1994; specialised environmental courts came only in 2012. Anglo American bought the Disputada mines, including Los Bronces, from Exxon in 2002. The same year the Prestige broke up off Galicia, and the EU brought forward its ban on single-hull tankers in response. In Bangladesh, shipbreaking on the beaches near Chittagong grew in the 1990s as owners sent old ships where labour was cheap and rules were loose, which is why bdnews24 can still count 84 accidents and 14 deaths in a year. The principle that polluters pay was adopted almost everywhere; the means of making them pay quickly were not.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "OIL / MARITIME LAW / NATIONALISATION",
+          "text": "The postwar order handled pollution at sea by capping it in law. After the Torrey Canyon ran aground off Cornwall in 1967, states agreed the Civil Liability Convention of 1969 and the oil pollution fund of 1971, which limit what a shipowner pays and route claims through insurers and a common fund; the Prestige claims ran through that system, and El Mundo's report of a settlement with the tanker's insurer is its end point. Oil was first found in commercial quantities in Nigeria in 1956, and production in Ogoniland began soon after under concessions granted before independence in 1960. Chile nationalised its large copper mines in July 1971, under Allende, by a unanimous vote of Congress, and Codelco still holds them, while Los Bronces stayed private. The nationalisation Vodanovic dismisses is the 1971 question returned. Daniel Yergin's history of oil describes concessions that gave companies the resource and left states to bargain over the damage.",
+          "trajectoryIds": [
+            "santiago-1970"
+          ],
+          "bookIds": [
+            "the-prize"
+          ]
+        }
+      ],
+      "resumes": "20261225T023332/disaster-status-decides-who-pays",
+      "builds": "",
+      "articleIds": [
+        "n-369780ecba29ac",
+        "n-2196bee7a6fe6c",
+        "n-68fe62a578e8c1",
+        "n-317b5a0bcdcfde",
+        "n-6fa39876549e40",
+        "n-f47dabfbd92149",
+        "n-4125aa6bf7cf06",
+        "n-5368fb5fda5b8f",
+        "n-8cbed5bc7e785b",
+        "n-fdc15e93f50294"
+      ]
+    }
+  ]
+}
