@@ -1,0 +1,2014 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-30T22:30:34Z",
+  "newsGeneratedAt": "2026-12-30T22:04:21Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-29T22:12:55Z",
+  "usage": {
+    "input": 97248,
+    "output": 85930,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-c76ee5051d2225",
+      "title": "Donald Trump amenazó a Cuba con nuevos ataques militares si la isla no acepta sus condiciones",
+      "titleEnglish": "Donald Trump threatened Cuba with new military attacks if the island does not accept his conditions",
+      "url": "https://www.minutouno.com/mundo/donald-trump-amenazo-cuba-nuevos-ataques-militares-si-la-isla-no-acepta-sus-condiciones-n6360933",
+      "publisher": "Minuto Uno",
+      "publisherDomain": "minutouno.com",
+      "publishedAt": "2026-12-30T15:47:00Z",
+      "seenAt": "2026-12-30T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-51889c56d3e8a9",
+      "title": "\"Queremos una Cuba libre y va a suceder\", dice Trump dos días después del ataque a La Habana",
+      "titleEnglish": "\"We want a free Cuba and it will happen,\" says Trump two days after the attack on Havana",
+      "url": "https://www.clarin.com/mundo/queremos-cuba-libre-va-suceder-dice-trump-dias-despues-ataque-habana_0_6fU9SStapE.html",
+      "publisher": "Clarín",
+      "publisherDomain": "clarin.com",
+      "publishedAt": "2026-12-30T12:06:27Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-29023d02319585",
+      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "titleEnglish": "Cuba vows never to 'kneel' before US in wake of airstrike",
+      "url": "https://www.nzherald.co.nz/world/cuba-vows-never-to-kneel-before-us-after-airstrike/QM3PP2EHTRBL5GPJPOUMM5WRF4/",
+      "publisher": "NZ Herald",
+      "publisherDomain": "nzherald.co.nz",
+      "publishedAt": "2026-12-30T18:47:00Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "New Zealand",
+      "sourceCountryCode": "NZ",
+      "sourceRegion": "Oceania",
+      "sourceLat": -41,
+      "sourceLon": 174,
+      "language": "en"
+    },
+    {
+      "id": "n-73cb44cb1e4373",
+      "title": "美攻擊古巴 在安理會被圍剿孤立 | 聯合新聞網",
+      "titleEnglish": "US attacks Cuba, isolated and besieged at the UN Security Council | United Daily News",
+      "url": "https://udn.com/news/story/125104/9972072",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-30T17:21:10Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-cc89e45f7c89f2",
+      "title": "Benjamin Netanyahu never knew of Cuban drone threat, his office says | The Jerusalem Post",
+      "titleEnglish": "Benjamin Netanyahu never knew of Cuban drone threat, his office says | The Jerusalem Post",
+      "url": "https://www.jpost.com:443/israel-news/article-919813",
+      "publisher": "The Jerusalem Post | JPost.com",
+      "publisherDomain": "jpost.com",
+      "publishedAt": "2026-12-30T15:47:00Z",
+      "seenAt": "2026-12-30T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-9c6cbfadbcd092",
+      "title": "特朗普召集伊朗议题会议，评估是否发动新一轮打击_7x24小时财经新闻_新浪网",
+      "titleEnglish": "Trump convenes meeting on Iran issue to assess whether to launch new round of strikes_7x24 Financial News_Sina.com",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-31/doc-inkfyhpu0504263.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-30T21:47:00Z",
+      "seenAt": "2026-12-30T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-74328bc77d0997",
+      "title": "Iran claims Israel behind truck blast that killed scientist west of Tehran | The Jerusalem Post",
+      "titleEnglish": "Iran claims Israel behind truck blast that killed scientist west of Tehran | The Jerusalem Post",
+      "url": "https://www.jpost.com:443/middle-east/iran-news/article-919816",
+      "publisher": "The Jerusalem Post | JPost.com",
+      "publisherDomain": "jpost.com",
+      "publishedAt": "2026-12-30T15:47:00Z",
+      "seenAt": "2026-12-30T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-0150efd9239033",
+      "title": "דריכות בישראל מחשש למתקפה איראנית ושל חיזבאללה על העורף | וואלה חדשות",
+      "titleEnglish": "Alert in Israel over fear of an Iranian and Hezbollah attack on the home front | Walla News",
+      "url": "https://www.walla.co.il:443/news/israel/383968708",
+      "publisher": "walla.co.il",
+      "publisherDomain": "walla.co.il",
+      "publishedAt": "2026-12-30T18:47:00Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-c504f33c2bb75b",
+      "title": "Rusya ile Ukrayna arasında yılbaşı dolayısıyla ilan edilen geçici ateşkes başladı",
+      "titleEnglish": "Temporary ceasefire between Russia and Ukraine declared for New Year's begins",
+      "url": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-ilan-edilen-gecici-ateskes-basladi/4176307",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-31T00:23:28Z",
+      "seenAt": "2026-12-30T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-619c1efde34c67",
+      "title": "Tổng thống Donald Trump: Tổng thống Nga muốn chấm dứt cuộc chiến Ukraine",
+      "titleEnglish": "President Donald Trump: The Russian president wants to end the war in Ukraine",
+      "url": "https://dantri.com.vn/the-gioi/tong-thong-donald-trump-tong-thong-nga-muon-cham-dut-cuoc-chien-ukraine-20261230215536507.htm",
+      "publisher": "Báo điện tử Dân trí",
+      "publisherDomain": "dantri.com.vn",
+      "publishedAt": "2026-12-30T15:47:00Z",
+      "seenAt": "2026-12-30T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Vietnam",
+      "sourceCountryCode": "VN",
+      "sourceRegion": "Asia",
+      "sourceLat": 16,
+      "sourceLon": 107,
+      "language": "vi"
+    },
+    {
+      "id": "n-21f3a742c40d8c",
+      "title": "صحيفة عمون : ترامب: بوتين يريد إنهاء الحرب في أوكرانيا وتحقيق السلام",
+      "titleEnglish": "Ammon newspaper: Trump: Putin wants to end the war in Ukraine and achieve peace",
+      "url": "https://www.ammonnews.net/article/1056027",
+      "publisher": "وكالة عمون الاخبارية",
+      "publisherDomain": "ammonnews.net",
+      "publishedAt": "2026-12-30T15:47:00Z",
+      "seenAt": "2026-12-30T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Jordan",
+      "sourceCountryCode": "JO",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31,
+      "sourceLon": 36,
+      "language": "ar"
+    },
+    {
+      "id": "n-4db357f56b4713",
+      "title": "普京：俄方寻求持久、全面、和平解决乌克兰问题",
+      "titleEnglish": "Putin: Russia seeks a lasting, comprehensive and peaceful settlement of the Ukraine issue",
+      "url": "https://www.nbd.com.cn/articles/2026-12-31/4692141.html",
+      "publisher": "nbd.com.cn",
+      "publisherDomain": "nbd.com.cn",
+      "publishedAt": "2026-12-30T21:47:00Z",
+      "seenAt": "2026-12-30T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-48ba24ef66bc04",
+      "title": "Kim Jong Un Brands US a 'Rogue State' and Vows to Expand North Korea's Nuclear Arsenal After Trump's Cuba Strikes",
+      "titleEnglish": "Kim Jong Un Brands US a 'Rogue State' and Vows to Expand North Korea's Nuclear Arsenal After Trump's Cuba Strikes",
+      "url": "https://www.ibtimes.co.uk/kim-jong-un-north-korea-nuclear-forces-icbm-units-1842019",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2026-12-30T18:00:24Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-43f16a0fc44677",
+      "title": "Abuse of force will open Pandora's box - China warns US",
+      "titleEnglish": "Abuse of force will open Pandora's box - China warns US",
+      "url": "https://dailypost.ng/2026/12/30/abuse-of-force-will-open-pandoras-box-china-warns-us/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-12-30T12:33:34Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-7e773cfdd712e5",
+      "title": "الخارجية الصينية: ندعم كوبا في الحفاظ على استقلاليتها ونحث واشنطن على الإصغاء لصوت المجتمع الدولي - جريدة الأنباء الإلكترونية",
+      "titleEnglish": "Chinese Foreign Ministry: we support Cuba in preserving its independence and urge Washington to listen to the voice of the international community - Al-Anbaa Electronic Newspaper",
+      "url": "https://anbaaonline.com/news/354039",
+      "publisher": "جريدة الأنباء الإلكترونية",
+      "publisherDomain": "anbaaonline.com",
+      "publishedAt": "2026-12-30T07:15:28Z",
+      "seenAt": "2026-12-30T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Lebanon",
+      "sourceCountryCode": "LB",
+      "sourceRegion": "Middle East",
+      "sourceLat": 33.9,
+      "sourceLon": 35.9,
+      "language": "ar"
+    },
+    {
+      "id": "n-a4f024d7eef4e4",
+      "title": "美最新中國軍力報告：陸擴大軍事 保留對台動武 | 聯合新聞網",
+      "titleEnglish": "US latest report on Chinese military power: China expands military, retains option to use force against Taiwan | United Daily News",
+      "url": "https://udn.com/news/story/6809/9972037",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-30T16:26:16Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-929f9a87ac1e82",
+      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+      "titleEnglish": "Turkiye says Russian-made S-400 missile systems have left the country",
+      "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+      "publisher": "Al Jazeera",
+      "publisherDomain": "aljazeera.com",
+      "publishedAt": "2026-12-30T09:47:00Z",
+      "seenAt": "2026-12-30T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "en"
+    },
+    {
+      "id": "n-c0262b87590b7e",
+      "title": "Τουρκικά F-35: Τι αλλάζει μετά την ανακοίνωση για τους S-400 -Πώς διαβάζει η Αθήνα τα νέα δεδομένα - iefimerida.gr",
+      "titleEnglish": "Turkish F-35s: What changes after the announcement on the S-400s - How Athens reads the new data - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/ellada/toyrkia-f-35-ti-allazei-apomakrynsi-s-400-athina",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-30T18:32:21Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-655d444b94f08c",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "titleEnglish": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.com/news/articles/c9gkkg7pr32no",
+      "publisher": "bbc.com",
+      "publisherDomain": "bbc.com",
+      "publishedAt": "2026-12-30T18:49:24Z",
+      "seenAt": "2026-12-30T20:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-6ab80fbc542c34",
+      "title": "Competition Authority launches inquiry into Kenya’s mobile money and retail payments market",
+      "titleEnglish": "Competition Authority launches inquiry into Kenya’s mobile money and retail payments market",
+      "url": "https://kenya-today.com/report-competition-authority-launches-inquiry-into-kenyas-mobile-money-and-retail-payments-market-49266/",
+      "publisher": "Kenya Today",
+      "publisherDomain": "kenya-today.com",
+      "publishedAt": "2026-12-30T09:28:44Z",
+      "seenAt": "2026-12-30T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Kenya",
+      "sourceCountryCode": "KE",
+      "sourceRegion": "Africa",
+      "sourceLat": 0.1,
+      "sourceLon": 38,
+      "language": "en"
+    },
+    {
+      "id": "n-aa3016c4e7e5ae",
+      "title": "Câmara retira projeto que prevê fiscalização de movimentações via Pix | Gazeta Digital",
+      "titleEnglish": "Chamber withdraws bill that would provide for oversight of Pix transfers | Gazeta Digital",
+      "url": "https://www.gazetadigital.com.br/editorias/politica-de-mt/camara-retira-projeto-que-preve-fiscalizacao-de-movimentacoes-via-pix/869456",
+      "publisher": "Câmara retira projeto que prevê fiscalização de movimentações via Pix | Gazeta Digital",
+      "publisherDomain": "gazetadigital.com.br",
+      "publishedAt": "2026-12-30T13:17:00Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-ba9b0fcce9e64e",
+      "title": "Euro circula há 25 anos e quer passar do bolso para o digital",
+      "titleEnglish": "Euro has been in circulation for 25 years and wants to move from the wallet to digital",
+      "url": "https://observador.pt/2026/12/30/euro-circula-ha-25-anos-e-quer-passar-do-bolso-para-o-digital/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-30T12:47:00Z",
+      "seenAt": "2026-12-30T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-695298fd075867",
+      "title": "De euro is 25 jaar: stormen doorstaan, maar nieuwe uitdagingen in zicht",
+      "titleEnglish": "The euro is 25 years old: weathered storms, but new challenges in sight",
+      "url": "https://nos.nl/artikel/2645913-de-euro-is-25-jaar-stormen-doorstaan-maar-nieuwe-uitdagingen-in-zicht",
+      "publisher": "nos.nl",
+      "publisherDomain": "nos.nl",
+      "publishedAt": "2026-12-30T21:47:00Z",
+      "seenAt": "2026-12-30T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-189c7104043f62",
+      "title": "أول شركة اتصالات تتيح للمصريين بالخارج استخدام تطبيقاتهم البنكية | مصراوي",
+      "titleEnglish": "First telecom company to let Egyptians abroad use their banking apps | Masrawy",
+      "url": "https://www.masrawy.com/news/news_economy/details/2026/12/30/3101685/%D8%A3%D9%88%D9%84-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%AA%D9%8A%D8%AD-%D9%84%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%D9%87%D9%85-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D9%85%D8%B5%D8%A7%D8%B1%D9%8A%D9%81-%D8%AA%D8%AC%D9%88%D8%A7%D9%84",
+      "publisher": "مصراوي.كوم",
+      "publisherDomain": "masrawy.com",
+      "publishedAt": "2026-12-30T18:47:00Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    },
+    {
+      "id": "n-0009b3bb75d9d8",
+      "title": "5 best ways to convert USDT to Naira and withdraw to Nigerian banks",
+      "titleEnglish": "5 best ways to convert USDT to Naira and withdraw to Nigerian banks",
+      "url": "https://dailypost.ng/2026/12/30/5-best-ways-to-convert-usdt-to-naira-and-withdraw-to-nigerian-banks/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-12-30T12:42:42Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-47930b685fbbae",
+      "title": "BTN Ingin Pangkas Ketergantungan MBR pada Pinjaman Online untuk Beli Kendaraan | Republika",
+      "titleEnglish": "BTN Wants to Cut MBR Dependence on Online Loans to Buy Vehicles | Republika",
+      "url": "https://ekonomi.republika.co.id/berita/tqv76v370/btn-ingin-pangkas-ketergantungan-mbr-pada-pinjaman-online-untuk-beli-kendaraan",
+      "publisher": "Republika Online",
+      "publisherDomain": "ekonomi.republika.co.id",
+      "publishedAt": "2026-12-30T15:32:55Z",
+      "seenAt": "2026-12-30T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-6aacc669d12b53",
+      "title": "Ciberataque à CGD. Paulo Macedo lamenta “incómodos” aos clientes e justifica apagão digital com proteção de \"dados\" e \"património\"",
+      "titleEnglish": "Cyberattack on CGD. Paulo Macedo regrets \"inconvenience\" to clients and justifies digital blackout with protection of \"data\" and \"assets\"",
+      "url": "https://observador.pt/2026/12/30/ciberataque-a-cgd-paulo-macedo-lamenta-incomodos-aos-clientes-e-justifica-apagao-digital-com-protecao-de-dados-e-patrimonio/",
+      "publisher": "Observador",
+      "publisherDomain": "observador.pt",
+      "publishedAt": "2026-12-30T09:47:00Z",
+      "seenAt": "2026-12-30T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Portugal",
+      "sourceCountryCode": "PT",
+      "sourceRegion": "Europe",
+      "sourceLat": 39.5,
+      "sourceLon": -8,
+      "language": "pt"
+    },
+    {
+      "id": "n-84c80d68d66314",
+      "title": "Κυβερνοεπίθεση στην Telekom Payments: Διέρρευσαν προσωπικά δεδομένα, πήραν χρήματα από λογαριασμούς",
+      "titleEnglish": "Cyberattack on Telekom Payments: personal data leaked, money taken from accounts",
+      "url": "https://www.efsyn.gr/oikonomia/1540913/kyvernoepithesi-stin-telekom-payments-dierreysan-prosopika-dedomena-piran-hrimata-apo-logariasmoys/",
+      "publisher": "Η Εφημερίδα των Συντακτών",
+      "publisherDomain": "efsyn.gr",
+      "publishedAt": "2026-12-30T17:37:36Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-ac8ae872ceced0",
+      "title": "Setiap Gereja di Solo Dijaga 7 Polisi Selama 24 Jam Saat Natal - merdeka.com",
+      "titleEnglish": "Every Church in Solo Guarded by 7 Police for 24 Hours During Christmas - merdeka.com",
+      "url": "https://www.merdeka.com/peristiwa/read/8359407/setiap-gereja-di-solo-dijaga-7-polisi-selama-24-jam-saat-natal",
+      "publisher": "merdeka.com",
+      "publisherDomain": "merdeka.com",
+      "publishedAt": "2026-12-23T14:12:22Z",
+      "seenAt": "2026-12-23T17:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-687d52a69ca2f7",
+      "title": "Kapolda Jateng Minta Gereja Dikawal Ketat, Pengamanan Nataru Tak Cuma Urus Macet - merdeka.com",
+      "titleEnglish": "Central Java police chief asks for churches to be guarded tightly; Nataru security is not only about traffic - merdeka.com",
+      "url": "https://www.merdeka.com/peristiwa/read/8359414/kapolda-jateng-minta-gereja-dikawal-ketat-pengamanan-nataru-tak-cuma-urus-macet",
+      "publisher": "merdeka.com",
+      "publisherDomain": "merdeka.com",
+      "publishedAt": "2026-12-23T15:18:41Z",
+      "seenAt": "2026-12-23T17:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-2617d9ef785cde",
+      "title": "Polda Metro Jaya Siagakan 3.267 Personel Gabungan Selama Libur Natal dan Tahun Baru",
+      "titleEnglish": "Greater Jakarta Metro Police deploys 3,267 joint personnel during Christmas and New Year holidays",
+      "url": "https://www.viva.co.id/berita/metro/1952696-polda-metro-jaya-siagakan-3267-personel-gabungan-selama-libur-natal-dan-tahun-baru",
+      "publisher": "viva.co.id",
+      "publisherDomain": "viva.co.id",
+      "publishedAt": "2026-12-24T01:50:00Z",
+      "seenAt": "2026-12-24T02:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-4779165c041084",
+      "title": "Polda Maluku Petakan 20 Titik Keramaian Jelang Malam Tahun Baru 2027 | Republika",
+      "titleEnglish": "Maluku Police map 20 crowd points ahead of New Year's Eve 2027 | Republika",
+      "url": "https://news.republika.co.id/berita/tqk78f8530000/polda-maluku-petakan-20-titik-keramaian-jelang-malam-tahun-baru-2027",
+      "publisher": "Republika Online",
+      "publisherDomain": "news.republika.co.id",
+      "publishedAt": "2026-12-24T17:00:15Z",
+      "seenAt": "2026-12-24T17:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-36212b78e4e3e0",
+      "title": "Polícia prende suspeito de planejar ataque a feira de Natal em Berlim",
+      "titleEnglish": "Police Arrest Suspect Planning Attack on Christmas Market in Berlin",
+      "url": "https://www.dw.com/pt-br/pol%C3%ADcia-prende-suspeito-de-planejar-ataque-a-feira-de-natal-em-berlim/a-80268180",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-20T16:02:00Z",
+      "seenAt": "2026-12-20T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "pt"
+    },
+    {
+      "id": "n-7efe942b88cf4f",
+      "title": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+      "titleEnglish": "Shooting at northern California Sikh temple leaves 6 hospitalized",
+      "url": "https://www.wsls.com/news/national/2026/12/28/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-12-28T04:30:52Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-6ae66dd4664767",
+      "title": "При стрельбе в сикхском храме в США погиб человек",
+      "titleEnglish": "One person killed in shooting at Sikh temple in US",
+      "url": "https://www.kommersant.ru/doc/9226046",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-29T00:28:58Z",
+      "seenAt": "2026-12-29T00:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-7131dc5c7c0614",
+      "title": "Long rifles, knife searches await NYE troublemakers",
+      "titleEnglish": "Long rifles, knife searches await NYE troublemakers",
+      "url": "https://www.katherinetimes.com.au/story/9415193/long-rifles-knife-searches-await-nye-troublemakers/",
+      "publisher": "katherinetimes.com.au",
+      "publisherDomain": "katherinetimes.com.au",
+      "publishedAt": "2026-12-30T03:11:53Z",
+      "seenAt": "2026-12-30T03:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Australia",
+      "sourceCountryCode": "AU",
+      "sourceRegion": "Oceania",
+      "sourceLat": -25,
+      "sourceLon": 134,
+      "language": "en"
+    },
+    {
+      "id": "n-9dec9a31b10212",
+      "title": "More than 8,500 drivers arrested since start of festive season",
+      "titleEnglish": "More than 8,500 drivers arrested since start of festive season",
+      "url": "https://www.businessday.co.za/motoring/2026-12-30-more-than-8500-drivers-arrested-since-start-of-festive-season/",
+      "publisher": "Business Day",
+      "publisherDomain": "businessday.co.za",
+      "publishedAt": "2026-12-30T06:47:00Z",
+      "seenAt": "2026-12-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-1ae97e0ee7fdf1",
+      "title": "Traffic accidents kill 22 on first day of New Year road safety campaign",
+      "titleEnglish": "Traffic accidents kill 22 on first day of New Year road safety campaign",
+      "url": "https://www.bangkokpost.com/thailand/general/3379962/traffic-accidents-kill-22-on-first-day-of-new-year-road-safety-campaign",
+      "publisher": "https://www.bangkokpost.com",
+      "publisherDomain": "bangkokpost.com",
+      "publishedAt": "2026-12-30T09:47:00Z",
+      "seenAt": "2026-12-30T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Thailand",
+      "sourceCountryCode": "TH",
+      "sourceRegion": "Asia",
+      "sourceLat": 15,
+      "sourceLon": 101,
+      "language": "en"
+    },
+    {
+      "id": "n-0ac11bf097681e",
+      "title": "Op ruim 60 plekken mag toch vuurwerk worden afgestoken tijdens jaarwisseling",
+      "titleEnglish": "Fireworks may still be set off at more than 60 locations during New Year's Eve",
+      "url": "https://nos.nl/artikel/2645922-op-ruim-60-plekken-mag-toch-vuurwerk-worden-afgestoken-tijdens-jaarwisseling",
+      "publisher": "nos.nl",
+      "publisherDomain": "nos.nl",
+      "publishedAt": "2026-12-30T21:47:00Z",
+      "seenAt": "2026-12-30T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-2d211d9f105a8b",
+      "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+      "titleEnglish": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+      "url": "https://www.wsls.com/news/world/2026/12/28/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-12-28T12:36:01Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-48d444343ed3a5",
+      "title": "Dozens of Christians found beheaded in Mozambique, Jihadists burn churches | The Jerusalem Post",
+      "titleEnglish": "Dozens of Christians found beheaded in Mozambique, Jihadists burn churches | The Jerusalem Post",
+      "url": "https://www.jpost.com:443/international/article-919776",
+      "publisher": "The Jerusalem Post | JPost.com",
+      "publisherDomain": "jpost.com",
+      "publishedAt": "2026-12-30T15:47:00Z",
+      "seenAt": "2026-12-30T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "en"
+    },
+    {
+      "id": "n-aebfc6131235d2",
+      "title": "Dışişleri Bakanlığı, Mozambik'te gerçekleştirilen terör saldırılarını şiddetle kınadı",
+      "titleEnglish": "Foreign Ministry strongly condemns terrorist attacks carried out in Mozambique",
+      "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakanligi-mozambikte-gerceklestirilen-teror-saldirilarini-siddetle-kinadi/4176310",
+      "publisher": "Anadolu Ajansı",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-31T00:40:00Z",
+      "seenAt": "2026-12-30T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "tr"
+    },
+    {
+      "id": "n-36c25816ceb38a",
+      "title": "Wuru emerges as security flashpoint amid concerns over jihadists infiltration along Ghana-Burkina Faso border - MyJoyOnline",
+      "titleEnglish": "Wuru emerges as security flashpoint amid concerns over jihadists infiltration along Ghana-Burkina Faso border - MyJoyOnline",
+      "url": "https://www.myjoyonline.com/wuru-emerges-as-security-flashpoint-amid-concerns-over-jihadists-infiltration-along-ghana-burkina-faso-border/",
+      "publisher": "MyJoyOnline",
+      "publisherDomain": "myjoyonline.com",
+      "publishedAt": "2026-12-30T12:32:04Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ghana",
+      "sourceCountryCode": "GH",
+      "sourceRegion": "Africa",
+      "sourceLat": 8,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-6972d3def882a2",
+      "title": "Google confirms theft of code from two Gemini AI models",
+      "titleEnglish": "Google confirms theft of code from two Gemini AI models",
+      "url": "https://punchng.com/google-confirms-theft-of-code-from-two-gemini-ai-models/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-30T05:49:03Z",
+      "seenAt": "2026-12-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-b6cf7e8e13e9f7",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack - MyJoyOnline",
+      "titleEnglish": "Google says cutting-edge AI code stolen in Christmas hack - MyJoyOnline",
+      "url": "https://www.myjoyonline.com/google-says-cutting-edge-ai-code-stolen-in-christmas-hack/",
+      "publisher": "MyJoyOnline",
+      "publisherDomain": "myjoyonline.com",
+      "publishedAt": "2026-12-30T12:20:07Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ghana",
+      "sourceCountryCode": "GH",
+      "sourceRegion": "Africa",
+      "sourceLat": 8,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-651a0f210c9084",
+      "title": "Google: Hackerangriff auf Google alarmiert die KI-Branche",
+      "titleEnglish": "Google: Hacker attack on Google alarms the AI industry",
+      "url": "https://www.handelsblatt.com/technik/ki/google-hackerangriff-auf-google-alarmiert-die-ki-branche/100280926.html",
+      "publisher": "handelsblatt.com",
+      "publisherDomain": "handelsblatt.com",
+      "publishedAt": "2026-12-30T12:19:00Z",
+      "seenAt": "2026-12-30T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-21a152ca038d7d",
+      "title": "구글 차세대 AI '제미나이4' 코드 해킹 당해",
+      "titleEnglish": "Google's next-generation AI 'Gemini 4' code hacked",
+      "url": "https://www.fnnews.com/news/202612302122580041",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-30T12:22:43Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-c5c830f2513c77",
+      "title": "Одна уязвимость в ИИ-коде может привести к серии взломов российских компаний в 2027 году",
+      "titleEnglish": "A single vulnerability in AI code could lead to a series of hacks of Russian companies in 2027",
+      "url": "https://www.kommersant.ru/doc/9227066",
+      "publisher": "Коммерсантъ",
+      "publisherDomain": "kommersant.ru",
+      "publishedAt": "2026-12-30T09:26:32Z",
+      "seenAt": "2026-12-30T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Russia",
+      "sourceCountryCode": "RU",
+      "sourceRegion": "Europe",
+      "sourceLat": 61,
+      "sourceLon": 100,
+      "language": "ru"
+    },
+    {
+      "id": "n-b438af5513f29b",
+      "title": "360携手金蝶推进安全防护智能体建设，以AI对抗AI",
+      "titleEnglish": "360 teams up with Kingdee to advance security protection intelligent agent construction, using AI against AI",
+      "url": "https://k.sina.com.cn/article_5953189932_162d6782c0670575tv.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2026-12-30T21:06:40Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-bb3ed67122da11",
+      "title": "【独自】ＧＭＯ攻撃、朝鮮労働党系の痕跡 不審なＸ、感染ソフトを海外拡散",
+      "titleEnglish": "[Exclusive] GMO attack, traces of North Korea's Workers' Party linked; suspicious X, infection software spread abroad",
+      "url": "https://373news.com/news/national/detail/2026123001000969/",
+      "publisher": "南日本新聞デジタル",
+      "publisherDomain": "373news.com",
+      "publishedAt": "2026-12-30T12:47:00Z",
+      "seenAt": "2026-12-30T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Japan",
+      "sourceCountryCode": "JP",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 138,
+      "language": "ja"
+    },
+    {
+      "id": "n-ed00044ed5dc13",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "titleEnglish": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "publisher": "CNBC",
+      "publisherDomain": "cnbc.com",
+      "publishedAt": "2026-12-30T06:23:11Z",
+      "seenAt": "2026-12-30T06:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-0bb47d55a4c0c9",
+      "title": "Investors eye space as extension of AI infrastructure bets​",
+      "titleEnglish": "Investors eye space as extension of AI infrastructure bets​",
+      "url": "https://telecom.economictimes.indiatimes.com/news/industry/investors-eye-space-as-extension-of-ai-infrastructure-bets/137168252",
+      "publisher": "ET Telecom",
+      "publisherDomain": "telecom.economictimes.indiatimes.com",
+      "publishedAt": "2026-12-30T15:47:00Z",
+      "seenAt": "2026-12-30T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-83fde469df5624",
+      "title": "المحاسبون والمحامون في خطر.. مايكروسوفت تتوقع أتمتة الوظائف المكتبية في 2027 - اليوم السابع",
+      "titleEnglish": "Accountants and lawyers at risk.. Microsoft expects automation of office jobs in 2027 - Youm7",
+      "url": "https://www.youm7.com/story/2026/12/30/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D9%88%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%88%D9%86-%D9%81%D9%8A-%D8%AE%D8%B7%D8%B1-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D8%AA%D9%85%D8%AA%D8%A9-%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A/7673822",
+      "publisher": "اليوم السابع",
+      "publisherDomain": "youm7.com",
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Egypt",
+      "sourceCountryCode": "EG",
+      "sourceRegion": "Africa",
+      "sourceLat": 27,
+      "sourceLon": 30,
+      "language": "ar"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261215T073913-deals-made-in-person-2",
+      "status": "failed",
+      "how": "headline"
+    },
+    {
+      "id": "20261218T012925-apps-judged-by-design-2",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261208T215630-health-services-withdrawn-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "force-and-the-bomb",
+      "line": "The US negotiates with nuclear-armed rivals and strikes non-nuclear ones, and those it threatens now say aloud what that teaches.",
+      "kicker": "DETERRENCE / FORCE / PROLIFERATION",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "An Iranian leader or MPs cite the US strike on Cuba as a reason to keep enrichment, limit inspectors or leave the non-proliferation treaty.",
+          "by": "2027-01-20",
+          "because": "If the strikes are read as a lesson about lacking the bomb, the next state on Washington's list should draw it in public, not only North Korea.",
+          "id": "20261230T220421-force-and-the-bomb-1"
+        },
+        {
+          "what": "Venezuela, Nicaragua or Belarus cites the Cuba strike when asking Russia or China for missiles, a defence pact or nuclear protection.",
+          "by": "2027-01-27",
+          "because": "The join predicts the second answer as well: states that cannot build a deterrent will look for a nuclear patron's cover rather than accept US terms.",
+          "id": "20261230T220421-force-and-the-bomb-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Libya is the case this most resembles. Muammar Gaddafi gave up his weapons programme in December 2003, and in 2011 NATO aircraft helped overthrow him; North Korean officials said within weeks that Libya showed the cost of disarming. The present differs in that the strikes on non-nuclear states and the courting of a nuclear rival are happening in the same week and are ordered by one president, so no historian is needed to set them side by side.",
+        "paths": [
+          {
+            "name": "Iran hardens and talks stall",
+            "weight": "favoured",
+            "text": "Over January and February, Iran's leaders cite Cuba in refusing to give up enrichment, and the meeting Trump convened leads to further US or Israeli strikes on Iran in the first half of 2027. North Korea tests or displays new weapons and repeats the Cuba argument. This is favoured because the two governments most exposed to US force are the ones with the most to gain from saying the lesson aloud.",
+            "sign": "An Iranian official names the strike on Cuba in a statement on the nuclear programme."
+          },
+          {
+            "name": "A Cuba deal cools the argument",
+            "weight": "possible",
+            "text": "Rubio's contacts with Havana produce terms within weeks, the strikes stop, and the comparison with Russia fades from statements. This is less likely because the Cuban envoy denies talks exist and Trump's demand is a change of government, which Havana cannot accept.",
+            "sign": "Cuba and the US announce a meeting, a prisoner release or a pause in US threats."
+          },
+          {
+            "name": "Washington offers guarantees to non-nuclear states",
+            "weight": "unlikely",
+            "text": "The US pairs its strikes with security assurances to states that forgo weapons, as it did with the 1994 Budapest Memorandum. Nothing in these headlines points this way, and Ukraine's experience since 2014 has made such assurances hard to sell.",
+            "sign": "The US announces a security assurance to a state outside its alliances in return for limits on weapons."
+          }
+        ],
+        "decade": "Over ten years, more governments that expect US hostility will seek their own weapons or a nuclear patron's protection, and the 1968 bargain of giving up the bomb in exchange for safety will hold for fewer of them."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "The US struck Cuba and Trump now threatens more attacks unless Havana accepts his terms, while he convenes advisers on a new round of strikes against Iran; in the same days he says Putin wants peace, and a second New Year truce begins in Ukraine. Kim Jong Un has called the US a rogue state and vowed to expand North Korea's nuclear arsenal, citing the Cuba strikes, while Turkey has sent its Russian S-400s away to regain American F-35s. The join is who receives talks and who receives strikes: the nuclear-armed power is negotiated with, the states without the weapon are bombed, and the governments watching are choosing between a deterrent of their own and alignment with Washington.",
+      "events": [
+        {
+          "label": "US strikes Cuba and threatens more",
+          "articleIds": [
+            "n-c76ee5051d2225",
+            "n-51889c56d3e8a9",
+            "n-29023d02319585",
+            "n-73cb44cb1e4373",
+            "n-cc89e45f7c89f2",
+            "n-655d444b94f08c"
+          ]
+        },
+        {
+          "label": "New strikes on Iran weighed",
+          "articleIds": [
+            "n-9c6cbfadbcd092",
+            "n-74328bc77d0997",
+            "n-0150efd9239033"
+          ]
+        },
+        {
+          "label": "New Year truce and talks with Russia",
+          "articleIds": [
+            "n-619c1efde34c67",
+            "n-21f3a742c40d8c",
+            "n-4db357f56b4713",
+            "n-c504f33c2bb75b"
+          ]
+        },
+        {
+          "label": "North Korea vows a larger arsenal",
+          "articleIds": [
+            "n-48ba24ef66bc04"
+          ]
+        },
+        {
+          "label": "China warns Washington over force",
+          "articleIds": [
+            "n-43f16a0fc44677",
+            "n-7e773cfdd712e5",
+            "n-a4f024d7eef4e4"
+          ]
+        },
+        {
+          "label": "Turkey sends S-400s away for F-35s",
+          "articleIds": [
+            "n-929f9a87ac1e82",
+            "n-c0262b87590b7e"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Strikes on states without the bomb",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Cuba struck and threatened",
+              "text": "Argentina's Minuto Uno reports Trump threatening Cuba with new military attacks if the island does not accept his conditions, and Clarín quotes him two days after the attack on Havana: we want a free Cuba and it will happen. New Zealand's Herald carries Cuba's vow never to kneel, and Taiwan's United Daily News describes the US as isolated at the Security Council. The Jerusalem Post reports Netanyahu's office saying he never knew of the Cuban drone threat.",
+              "articleIds": [
+                "n-c76ee5051d2225",
+                "n-51889c56d3e8a9",
+                "n-29023d02319585",
+                "n-73cb44cb1e4373",
+                "n-cc89e45f7c89f2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Iran weighed again",
+              "text": "China's Sina reports Trump convening a meeting on Iran to assess whether to launch a new round of strikes. The Jerusalem Post reports Iran blaming Israel for a truck blast that killed a scientist west of Tehran, and Walla reports an alert in Israel over a feared Iranian and Hezbollah attack on the home front. Iran, like Cuba, has no nuclear weapon.",
+              "articleIds": [
+                "n-9c6cbfadbcd092",
+                "n-74328bc77d0997",
+                "n-0150efd9239033"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "fordow-2025"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Talks with Russia, answers from Asia",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "A truce and a peace offer",
+              "text": "Anadolu reports a temporary New Year ceasefire between Russia and Ukraine beginning. Vietnam's Dân trí and Jordan's Ammon report Trump saying Putin wants to end the war, and China's nbd quotes Putin seeking a lasting, comprehensive settlement. The country with the largest nuclear arsenal is in a negotiation the US president describes warmly.",
+              "articleIds": [
+                "n-c504f33c2bb75b",
+                "n-619c1efde34c67",
+                "n-21f3a742c40d8c",
+                "n-4db357f56b4713"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Pyongyang and Beijing reply",
+              "text": "International Business Times UK reports Kim Jong Un branding the US a rogue state and vowing to expand North Korea's nuclear arsenal after the Cuba strikes. Nigeria's Daily Post reports China warning that abuse of force will open Pandora's box, and Lebanon's Al-Anbaa carries China's foreign ministry backing Cuba's independence. In Taiwan, the United Daily News reports a US finding that China keeps the option of force against the island.",
+              "articleIds": [
+                "n-48ba24ef66bc04",
+                "n-43f16a0fc44677",
+                "n-7e773cfdd712e5",
+                "n-a4f024d7eef4e4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Who is talked to, who is struck",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "One line between two treatments",
+              "text": "Across these headlines Washington's two modes fall along one line. Russia, with nuclear weapons, receives a truce and praise for its leader's wish for peace; Cuba and Iran, without them, receive strikes and ultimatums. North Korea is the first government this week to state the inference, and its stated answer is more warheads.",
+              "articleIds": [
+                "n-48ba24ef66bc04",
+                "n-619c1efde34c67",
+                "n-9c6cbfadbcd092",
+                "n-c76ee5051d2225"
+              ],
+              "bookIds": [],
+              "trajectoryIds": [
+                "iraq-2003"
+              ]
+            },
+            {
+              "id": "f6",
+              "label": "Alignment as the other answer",
+              "text": "Al Jazeera reports Türkiye saying its Russian-made S-400s have left the country, and iefimerida asks what that changes for Turkish F-35s. Turkey shows the alternative to building a deterrent: buying protection by moving back towards Washington. Pyongyang's answer and Ankara's are the two choices the strike puts before any government that expects US pressure.",
+              "articleIds": [
+                "n-929f9a87ac1e82",
+                "n-c0262b87590b7e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f7",
+              "label": "An old lesson restated",
+              "text": "North Korea drew this conclusion from Iraq in 2003 and Libya in 2011, and Kim Jong Un promises a larger arsenal every year. His statement after Cuba may be routine, and the pattern is decades old rather than this week's.",
+              "articleIds": [
+                "n-48ba24ef66bc04"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f8",
+              "label": "Different reasons in each case",
+              "text": "The events do not share a cause. Washington talks to Russia about a war it is not fighting, not because of Russia's warheads; it struck Cuba over a claimed drone threat Netanyahu says he never heard of, and amid what the BBC describes as Vance and Rubio's 2028 calculations; its quarrel with Iran is about the enrichment programme itself. China is nuclear-armed too and is offered no truce. What joins the events is a pattern an observer draws, not a policy anyone in Washington has stated.",
+              "articleIds": [
+                "n-cc89e45f7c89f2",
+                "n-655d444b94f08c",
+                "n-a4f024d7eef4e4"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "WAR / DETERRENCE / BARGAINING",
+          "text": "The years since 2020 supplied two demonstrations side by side. When Russia invaded Ukraine in February 2022, Vladimir Putin's warnings about his nuclear forces helped keep NATO troops out of the war, and by August 2025 Washington was negotiating with him directly at a summit in Anchorage. In June 2025 American bombers struck Fordow and other Iranian sites to end a twelve-day war between Israel and Iran, against a state that had enriched uranium but never built a weapon. By these headlines, December 2026 repeats the pairing within days: a second New Year truce in Ukraine and Trump's word that Putin wants peace, beside strikes on Havana and a White House meeting on whether to hit Iran again. North Korea, which tested its first device in 2006 and has refused every offer since, is the state that reads the two together aloud, in Kim Jong Un's vow to enlarge his arsenal. The decade did not invent the lesson. It placed both halves in the same week's news.",
+          "trajectoryIds": [
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "DISARMAMENT / INTERVENTION / SUMMITRY",
+          "text": "The years after 2008 produced the cases every argument for the bomb now cites. Muammar Gaddafi had given up Libya's weapons programme in December 2003; in March 2011, during the uprisings that began in Tunis and Cairo, NATO aircraft enforced a UN resolution against him, and he was killed that October. North Korea's foreign ministry said within weeks that Libya showed what disarmament bought. In 2014 Russia annexed Crimea from a Ukraine that had handed its Soviet warheads to Moscow twenty years earlier. The Vienna agreement of July 2015 capped Iran's enrichment, and the United States left it in May 2018, the same year Trump met Kim Jong Un in Singapore without asking him to give up a single weapon first. A state that disarmed was bombed, a state that accepted limits was abandoned, and a state that kept its bombs got a summit. Kim's statement after the Cuba strikes, reported by International Business Times UK, draws on all three.",
+          "trajectoryIds": [
+            "tahrir-2011",
+            "jcpoa-2015"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "NON-PROLIFERATION / UNIPOLARITY / ASSURANCES",
+          "text": "The end of the Cold War made disarming look safe. South Africa dismantled its six bombs between 1989 and 1991; Ukraine, Belarus and Kazakhstan gave up Soviet warheads under the Budapest Memorandum of December 1994 in return for assurances rather than guarantees; and in May 1995 the non-proliferation treaty was extended indefinitely. Cuba, which lost its Soviet patron and much of its economy in the early 1990s, signed the Tlatelolco treaty for a nuclear-free Latin America in 1995 and joined the NPT in 2002. The counter-case came with the invasion of Iraq in March 2003, justified by weapons that were not there; North Korea had announced its withdrawal from the NPT that January and tested in October 2006. The single superpower of the 1990s could offer safety to states that disarmed, and the offer held only while it chose. Kim Jong Un's description of the US as a rogue state is the claim that it no longer does.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "THE BOMB / SOVEREIGNTY / HEMISPHERE",
+          "text": "The order of 1945 rested on two things that pull against each other: the UN Charter, whose Article 2(4) forbids the threat or use of force against any state, and the test in New Mexico that July, which made a few states untouchable in practice. Cuba sits where the two met. After the failed Bay of Pigs landing of April 1961, Soviet missiles on the island in October 1962 brought the world closest to nuclear war, and the settlement included an American undertaking not to invade. The treaty of 1968 then offered a bargain: states without weapons would forgo them, those with them would disarm over time, and all would have the Charter's protection. For sixty years Cuba relied on that protection rather than on missiles of its own. The isolation of the US at the Security Council, reported by Taiwan's United Daily News, is a test of whether the bargain still covers a state that kept its side.",
+          "trajectoryIds": [
+            "trinity-1945"
+          ],
+          "bookIds": [
+            "age-of-extremes"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-c76ee5051d2225",
+        "n-51889c56d3e8a9",
+        "n-29023d02319585",
+        "n-73cb44cb1e4373",
+        "n-cc89e45f7c89f2",
+        "n-9c6cbfadbcd092",
+        "n-74328bc77d0997",
+        "n-0150efd9239033",
+        "n-c504f33c2bb75b",
+        "n-619c1efde34c67",
+        "n-21f3a742c40d8c",
+        "n-4db357f56b4713",
+        "n-48ba24ef66bc04",
+        "n-43f16a0fc44677",
+        "n-7e773cfdd712e5",
+        "n-a4f024d7eef4e4",
+        "n-929f9a87ac1e82",
+        "n-c0262b87590b7e",
+        "n-655d444b94f08c"
+      ]
+    },
+    {
+      "id": "money-channels-on-phones",
+      "line": "Payments have moved to phones faster than rules for them, so states are deciding only now whether to police them or build their own.",
+      "kicker": "MONEY / INFRASTRUCTURE / OVERSIGHT",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A central bank or regulator outside Kenya opens an inquiry, caps fees or limits market share in mobile money or app payments.",
+          "by": "2027-01-27",
+          "because": "If states are deciding late about channels people already rely on, Kenya's inquiry should not be the only one as new budget and regulatory years begin.",
+          "id": "20261230T220421-money-channels-on-phones-1"
+        },
+        {
+          "what": "A bank or payments firm in Europe reports its app or online banking down for a day or more after a cyberattack.",
+          "by": "2027-01-20",
+          "because": "The join holds that phone channels carry everyday money without a required fallback, so outages like CGD's should recur rather than stay a single case.",
+          "id": "20261230T220421-money-channels-on-phones-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Kenya is the closest case: Safaricom launched M-Pesa in 2007 on a no-objection letter from the Central Bank of Kenya, and a payments law followed only in 2011, after the service was national. Brazil is the other: its central bank built Pix itself in 2020, and in January 2025 the federal tax authority withdrew a rule extending monitoring to Pix after false claims of a Pix tax spread. The present differs in that stablecoins and cyberattacks now add risks neither case was designed for.",
+        "paths": [
+          {
+            "name": "Central banks build or open rails",
+            "weight": "favoured",
+            "text": "Through 2027 more governments follow Brazil and India rather than Kenya: central banks run instant-payment systems or require private ones to interconnect, and the EU moves the digital euro law forward. The Kenyan inquiry ends with orders to open the dominant network to rivals rather than a break-up. This is favoured because each retreat on oversight, like the bill dropped in Mato Grosso, leaves governments preferring to own a channel rather than police someone else's.",
+            "sign": "The European Parliament votes on the digital euro regulation, or an African central bank announces a state instant-payment system."
+          },
+          {
+            "name": "Inquiries end in fee caps",
+            "weight": "possible",
+            "text": "Regulators stop at capping transfer charges and requiring disclosure, and the channels stay with telecoms and apps. This is possible because caps are quick and popular, but they leave untouched the question of who answers when a channel fails.",
+            "sign": "Kenya or another regulator announces a cap on mobile money transfer or withdrawal fees."
+          },
+          {
+            "name": "Outages force fallback rules",
+            "weight": "unlikely",
+            "text": "After a long outage, regulators require banks and payment firms to keep an offline route or cash access for customers. This is unlikely within a year because supervisors have so far treated attacks as each firm's own problem.",
+            "sign": "A bank supervisor orders payment firms to maintain an offline or cash fallback for customers."
+          }
+        ],
+        "decade": "Over ten years, everyday money will move mostly on rails owned or tightly licensed by central banks, as governments that left payments to telecoms and apps take back the channel they now rely on to tax and to pay benefits."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Kenya's Competition Authority has opened an inquiry into mobile money and retail payments, a chamber in Brazil's Mato Grosso has withdrawn a bill to oversee Pix transfers, an Egyptian telecom now lets Egyptians abroad use their banking apps, a Nigerian paper explains how to turn the USDT stablecoin into naira, Indonesia's state bank BTN wants low-income buyers off online loans, and the euro marks 25 years by planning a digital form. In Portugal the state-owned CGD switched off its digital services after a cyberattack, and in Greece money was taken from accounts after an attack on Telekom Payments. The join is the phone payment channel: people already depend on it, and governments are only now choosing whether to police it, leave it alone or build their own, while no one has required a second route for when it fails.",
+      "events": [
+        {
+          "label": "Kenya inquiry into mobile money",
+          "articleIds": [
+            "n-6ab80fbc542c34"
+          ]
+        },
+        {
+          "label": "Brazilian chamber drops Pix oversight bill",
+          "articleIds": [
+            "n-aa3016c4e7e5ae"
+          ]
+        },
+        {
+          "label": "Phone routes for money from abroad",
+          "articleIds": [
+            "n-189c7104043f62",
+            "n-0009b3bb75d9d8"
+          ]
+        },
+        {
+          "label": "Indonesian state bank against online loans",
+          "articleIds": [
+            "n-47930b685fbbae"
+          ]
+        },
+        {
+          "label": "Euro at 25 plans a digital form",
+          "articleIds": [
+            "n-ba9b0fcce9e64e",
+            "n-695298fd075867"
+          ]
+        },
+        {
+          "label": "Attacks take payment channels down",
+          "articleIds": [
+            "n-6aacc669d12b53",
+            "n-84c80d68d66314"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Authorities and the payment channels",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Kenya inquires, a Brazilian chamber retreats",
+              "text": "Kenya Today reports the Competition Authority launching an inquiry into Kenya's mobile money and retail payments market. Gazeta Digital in Cuiabá reports a chamber withdrawing a bill that would have provided for oversight of Pix transfers, on a day the same chamber held four sessions on the mayor's contested projects. One authority moves towards the channel and the other backs away from it.",
+              "articleIds": [
+                "n-6ab80fbc542c34",
+                "n-aa3016c4e7e5ae"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "Europe plans its own channel",
+              "text": "Portugal's Observador reports that the euro, 25 years in circulation, wants to move from the wallet to digital, and the Dutch NOS marks the anniversary with new challenges in sight. The state's own money is the one asking for a phone channel, years after private apps and card networks took the role.",
+              "articleIds": [
+                "n-ba9b0fcce9e64e",
+                "n-695298fd075867"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Where people move money themselves",
+          "fragments": [
+            {
+              "id": "f3",
+              "label": "Routes from abroad and app loans",
+              "text": "Egypt's Masrawy reports the first telecom company letting Egyptians abroad use their banking apps. Nigeria's Daily Post offers five ways to convert USDT to naira and withdraw to Nigerian banks, a consumer guide that treats a stablecoin route as ordinary. Republika reports BTN wanting to cut low-income households' dependence on online loans to buy vehicles. English Wikipedia's most-viewed pages on 29 December included India's National Payments Corporation.",
+              "articleIds": [
+                "n-189c7104043f62",
+                "n-0009b3bb75d9d8",
+                "n-47930b685fbbae"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f4",
+              "label": "Channels switched off or emptied",
+              "text": "Observador reports CGD's chief regretting the inconvenience of a cyberattack and justifying a digital blackout to protect data and assets. Greece's Efimerida ton Syntakton reports an attack on Telekom Payments in which personal data leaked and money was taken from accounts. In both cases the customer's route to their money was the thing that failed.",
+              "articleIds": [
+                "n-6aacc669d12b53",
+                "n-84c80d68d66314"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Who answers for the channel",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "One object, many owners",
+              "text": "The join is the payment channel itself, held by a telecom in Kenya and Egypt, a central bank in Brazil and the euro area, a stablecoin issuer in the Nigerian case, app lenders in Indonesia, and a state bank and a payments subsidiary in Portugal and Greece. In each place an authority is deciding, after people already depend on the channel, whether to inquire, retreat or build. When a channel goes down, as CGD's did, customers have no second route because no rule required one.",
+              "articleIds": [
+                "n-6ab80fbc542c34",
+                "n-aa3016c4e7e5ae",
+                "n-ba9b0fcce9e64e",
+                "n-6aacc669d12b53"
+              ],
+              "bookIds": [
+                "seeing-like-a-state"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "Six different questions",
+              "text": "These events do not share a development. Kenya's inquiry is about market power, the Brazilian bill about tax or surveillance, the euro items are anniversary features, the Nigerian item a consumer guide, BTN's a lending product, and the CGD and Telekom Payments outages are security incidents with nothing to do with regulation. The frame of states deciding late is imposed on them, and several are the kind of feature that appears every year.",
+              "articleIds": [
+                "n-0009b3bb75d9d8",
+                "n-695298fd075867"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INSTANT PAYMENTS / STABLECOINS / DEVALUATION",
+          "text": "Brazil's central bank launched Pix in November 2020, in the pandemic year when shops stopped wanting cash, and within three years most adult Brazilians used it. Its reach made it a target for the tax authority: in January 2025 the Receita Federal withdrew a rule extending its monitoring to Pix after false claims spread that Pix would be taxed, and the withdrawn bill in Mato Grosso reported by Gazeta Digital repeats that retreat at a smaller scale. India's UPI grew the same way, as a public rail. Elsewhere money moved for other reasons. Nigeria's naira lost more than half its value after the 2023 float and Egypt devalued in March 2024, so families abroad and savers looked for routes outside banks, which is why a Lagos paper now explains how to turn USDT into naira. The United States passed its first stablecoin law, the GENIUS Act, in July 2025, making dollar tokens a regulated product that travels far beyond its jurisdiction.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "PLATFORMS / INCLUSION / DISTRUST",
+          "text": "Safaricom launched M-Pesa in Kenya in March 2007 under a letter from the central bank rather than a law, and Kenya passed its National Payment System Act only in 2011, when the service already carried a large share of the country's money. After Lehman Brothers failed in September 2008, the Bitcoin paper and its first block followed within four months, on the argument that banks could not be trusted with money. The smartphone, the platform and distrust of banks then ran together: financial inclusion through telecoms across Africa and South Asia, India's demonetisation of November 2016 that pushed millions onto digital payments, and app lenders in Indonesia that the state bank BTN now wants low-income buyers to leave. Kenya's Competition Authority inquiry asks the question this period postponed: whether a payment network a whole country depends on is a company to compete with or a utility to regulate.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "LIBERALISATION / TELECOMS / MONETARY UNION",
+          "text": "The 1990s split up jobs that a state bank or post office once did. Across Africa and Asia, telecom monopolies were privatised or opened to licensed competitors, and mobile networks reached villages no bank branch had, which is why Egypt's first banking route for citizens abroad is offered by a telecom company. In Europe the Maastricht Treaty of 1992 set out a single currency; the euro was launched for accounts in January 1999 and as notes and coins on 1 January 2002, the anniversary NOS and Observador mark this week. The euro was designed as a central bank's money in paper and metal. Since then most euro payments have come to run on cards and apps owned by private and largely American networks, and the European Central Bank's digital euro project is an attempt to give public money a phone channel of its own. The division set in the 1990s, state money on private rails, is what is now under review.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CURRENCY / SOVEREIGNTY / LEGIBILITY",
+          "text": "After 1945 a national currency and a central bank were among the first institutions a new state built: Bank Indonesia in 1953, the Central Bank of Nigeria, which issued its first notes in 1959, and the Central Bank of Kenya in 1966. Until 1971 these currencies were tied through Bretton Woods to the dollar. Payment itself was the business of banks licensed by those central banks, so the state could see money as it moved and tax what it saw. James Scott's account of how states make their populations legible fits closely: a payment system is one of the ways a state reads its people. Money that moves through a telecom ledger, a stablecoin wallet or an app lender sits partly outside that view. The withdrawn Pix bill and Kenya's inquiry are both arguments over how much of that view the state should take back, and on what terms.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-6ab80fbc542c34",
+        "n-aa3016c4e7e5ae",
+        "n-ba9b0fcce9e64e",
+        "n-695298fd075867",
+        "n-189c7104043f62",
+        "n-0009b3bb75d9d8",
+        "n-47930b685fbbae",
+        "n-6aacc669d12b53",
+        "n-84c80d68d66314"
+      ]
+    },
+    {
+      "id": "christmas-gatherings-guarded",
+      "line": "For ten days, the holidays have been policed as security operations where states are strong, and attacked where they are absent.",
+      "kicker": "FESTIVALS / ORDER / TERRITORY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Police in Europe, Asia or Australia report arresting someone over a planned attack on New Year's Eve crowds or a church service.",
+          "by": "2027-01-04",
+          "because": "The join says strong states run the holidays as operations led by intelligence, so the season should end as it began in Berlin, with a plot stopped rather than an attack completed.",
+          "id": "20261230T220421-christmas-gatherings-guarded-1"
+        },
+        {
+          "what": "Mozambique asks Rwanda, SADC or another state for more troops in Cabo Delgado, or one announces them, after the Christmas attacks.",
+          "by": "2027-01-27",
+          "because": "If the attacks follow the absence of state reach, the response will be borrowed reach from foreign troops rather than holiday policing.",
+          "id": "20261230T220421-christmas-gatherings-guarded-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Berlin in December 2016 is the closest case: a truck killed twelve at the Breitscheidplatz Christmas market, German markets have stood behind barriers every winter since, and still a car killed six at Magdeburg's market in December 2024. Cabo Delgado's insurgency has struck at Christmas and other seasons since 2017, and Rwanda's troops retook towns from July 2021 but not the countryside. The present differs in that both patterns run side by side in the same ten days of reporting.",
+        "paths": [
+          {
+            "name": "Guarded holidays pass, borderland attacks continue",
+            "weight": "favoured",
+            "text": "New Year's Eve passes in the guarded states with arrests, road deaths and seized fireworks but no mass-casualty attack. In January attacks on villages and churches continue in Cabo Delgado and along the Sahel's southern edge, and Maputo turns to foreign troops. This is favoured because the fortnight's evidence shows the difference lies in reach, which does not change in a month.",
+            "sign": "Further attacks on villages or churches in Cabo Delgado are reported in the first half of January."
+          },
+          {
+            "name": "An attack inside a guarded city",
+            "weight": "possible",
+            "text": "An attacker gets through in Europe, Asia or Australia over New Year, as at Magdeburg in 2024, and governments add restrictions on gatherings. This is possible because policing reduces but does not remove the risk, as the California temple shooting showed.",
+            "sign": "A government announces new limits on public gatherings after a New Year attack."
+          },
+          {
+            "name": "Mozambique regains the north",
+            "weight": "unlikely",
+            "text": "Reinforced Mozambican and foreign forces push the insurgents out of Cabo Delgado's villages within the year. Nine years of fighting make this unlikely on that timetable.",
+            "sign": "Mozambique reports displaced villagers returning to Cabo Delgado districts in large numbers."
+          }
+        ],
+        "decade": "Over ten years, festivals in states that can pay for it will carry permanent searches, barriers and armed patrols, while attacks on worshippers concentrate in borderlands such as northern Mozambique and the Sahel's southern edge, where no state has the staff to guard a church."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 21 December, police in Indonesia have guarded every church in Solo around the clock and deployed thousands of officers around Jakarta, German police arrested a man planning to attack a Berlin Christmas market, and on 30 December Australian police promised long rifles and knife searches at New Year's Eve, South Africa reported 8,500 drivers arrested and Thailand counted road deaths in its holiday campaign. In the same ten days gunmen killed at least eight at a Mozambique market on Christmas Day, and by 30 December dozens of Christians had been found beheaded and churches burned there. The fortnight shows the year-end festivals handled as security operations by states that can staff them, and the attacks falling where no state is present to guard.",
+      "events": [
+        {
+          "label": "Indonesian police guard churches and crowds",
+          "articleIds": [
+            "n-ac8ae872ceced0",
+            "n-687d52a69ca2f7",
+            "n-2617d9ef785cde",
+            "n-4779165c041084"
+          ]
+        },
+        {
+          "label": "Berlin Christmas market plot stopped",
+          "articleIds": [
+            "n-36212b78e4e3e0"
+          ]
+        },
+        {
+          "label": "Shooting at a Californian Sikh temple",
+          "articleIds": [
+            "n-7efe942b88cf4f",
+            "n-6ae66dd4664767"
+          ]
+        },
+        {
+          "label": "New Year's Eve searches, arrests and limits",
+          "articleIds": [
+            "n-7131dc5c7c0614",
+            "n-9dec9a31b10212",
+            "n-1ae97e0ee7fdf1",
+            "n-0ac11bf097681e"
+          ]
+        },
+        {
+          "label": "Christmas killings and church burnings in Mozambique",
+          "articleIds": [
+            "n-2d211d9f105a8b",
+            "n-48d444343ed3a5",
+            "n-aebfc6131235d2"
+          ]
+        },
+        {
+          "label": "Jihadist fears on Ghana-Burkina border",
+          "articleIds": [
+            "n-36c25816ceb38a"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "Ten days of guarded holidays",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Churches under guard in Indonesia",
+              "text": "On 24 December merdeka.com reported every church in Solo guarded by seven police for 24 hours, and Central Java's police chief asking for churches to be guarded tightly; viva.co.id reported 3,267 joint personnel deployed in greater Jakarta for Christmas and New Year. On 25 December Republika reported Maluku police mapping 20 crowd points ahead of New Year's Eve.",
+              "articleIds": [
+                "n-ac8ae872ceced0",
+                "n-687d52a69ca2f7",
+                "n-2617d9ef785cde",
+                "n-4779165c041084"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f2",
+              "label": "A plot stopped, a temple attacked",
+              "text": "On 21 December DW reported police in Berlin arresting a suspect planning an attack on a Christmas market. On 29 December WSLS in the US reported a shooting at a northern California Sikh temple that left six in hospital, and Kommersant reported one dead.",
+              "articleIds": [
+                "n-36212b78e4e3e0",
+                "n-7efe942b88cf4f",
+                "n-6ae66dd4664767"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f3",
+              "label": "New Year's Eve as an operation",
+              "text": "On 30 December the Katherine Times reported long rifles and knife searches awaiting New Year's Eve troublemakers in Australia, Business Day reported more than 8,500 drivers arrested in South Africa since the festive season began, and the Bangkok Post counted 22 road deaths on the first day of Thailand's New Year safety campaign. NOS reported fireworks allowed at only 60-odd locations in the Netherlands.",
+              "articleIds": [
+                "n-7131dc5c7c0614",
+                "n-9dec9a31b10212",
+                "n-1ae97e0ee7fdf1",
+                "n-0ac11bf097681e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Attacks where the state is thin",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "Mozambique at Christmas",
+              "text": "On 29 December WSLS reported gunmen killing at least eight in a Christmas Day attack on a Mozambique market, according to police. On 30 December the Jerusalem Post reported dozens of Christians found beheaded and churches burned by jihadists, and Anadolu reported Turkey's foreign ministry condemning the attacks. MyJoyOnline the same day described Wuru, on Ghana's border with Burkina Faso, as a security flashpoint over feared jihadist infiltration.",
+              "articleIds": [
+                "n-2d211d9f105a8b",
+                "n-48d444343ed3a5",
+                "n-aebfc6131235d2",
+                "n-36c25816ceb38a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "Reach decides the holiday",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "The same date, two outcomes",
+              "text": "What separates the two lists is less the threat than the state's reach. Indonesia, the largest Muslim-majority country, can put officers at each church and its holidays pass as a police operation; Australia, South Africa and the Netherlands treat New Year's Eve the same way. In northern Mozambique the state has not controlled the villages for years, and Christmas there is the date on which attackers choose Christians. The fortnight shows the festival's safety tracking the state's staffing, not the believers' risk.",
+              "articleIds": [
+                "n-ac8ae872ceced0",
+                "n-7131dc5c7c0614",
+                "n-48d444343ed3a5",
+                "n-2d211d9f105a8b"
+              ],
+              "bookIds": [
+                "invention-of-tradition"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f6",
+              "label": "Strong states attacked, weak ones not only at Christmas",
+              "text": "The Sikh temple shooting happened in the United States, a state with every resource to guard it, and the Berlin plot was stopped by luck and informants as much as by patrols. Thailand's and South Africa's campaigns are about drink-driving and road deaths, not attacks, so they show policing of traffic rather than of faith. Cabo Delgado's insurgents kill in every season, and Christmas may only be when foreign outlets notice. The events share a calendar, not a cause: one is a road campaign, one a market plot, one a temple shooting, one a nine-year insurgency, and the heavy share of Indonesian regional outlets in the sample may make Indonesia's guarding look more exceptional than it is.",
+              "articleIds": [
+                "n-7efe942b88cf4f",
+                "n-1ae97e0ee7fdf1",
+                "n-9dec9a31b10212"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "GATHERINGS / PERMISSION / INSURGENCY",
+          "text": "From 2020 to 2022, governments decided in peacetime who could gather and where, and the permits, fencing and counted crowds of those years did not all leave. German Christmas markets reopened behind concrete blocks, and in December 2024 a car driven into the Magdeburg market killed six people despite them. Indonesia's police operations for Christmas and New Year, shown in these headlines guarding each church in Solo with seven officers for 24 hours, grew larger each year after the pandemic. In Mozambique the decade went the other way. Insurgents linked to the Islamic State took the town of Palma in March 2021, TotalEnergies suspended its gas project there, and Rwandan troops arrived that July and retook towns, but the state never fully returned to the villages of Cabo Delgado. The beheadings and church burnings reported on 30 December happened in that gap. The same years taught strong states to manage crowds and left weak ones unable to reach theirs.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "TERROR / BARRIERS / FAITH",
+          "text": "Attacks aimed at festivals and worship belong largely to the years after 2008. The Islamic State declared its caliphate in June 2014 and urged followers to strike crowds with vehicles and knives. In July 2016 a truck killed 86 people on the Nice promenade on Bastille Day, and in December 2016 another killed twelve at the Berlin Breitscheidplatz Christmas market, after which German cities placed bollards around their markets each winter. In May 2018 suicide bombers attacked three churches in Surabaya, and on Easter Sunday 2019 bombs in Sri Lankan churches and hotels killed more than 250. Each attack added to the next year's policing: the bollards, bag searches and long guns that the Katherine Times says await New Year's Eve crowds in Australia, and the arrest of a man planning to attack a Berlin market reported on 21 December. The protection grew with the threat in the places that could pay for it.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "DEMOCRATISATION / RELIGION / BORDERLANDS",
+          "text": "Indonesia's guarding of churches dates from the years after Suharto fell in May 1998. On Christmas Eve 2000 Jemaah Islamiyah bombed churches in several cities, and the Bali bombings of October 2002 followed; the new democracy built a counter-terrorism police unit, Densus 88, in 2003, and made the protection of Christian worship part of its own claim to tolerance. Mozambique went another way. The Rome peace accord of 1992 ended its civil war, but the far north kept little state presence, and the gas finds off Cabo Delgado from 2010 brought money that local people did not see. The insurgency that began in Mocímboa da Praia in October 2017 grew in that space. The Ghana-Burkina Faso border, where MyJoyOnline reports fears of jihadist infiltration at Wuru, is the newest edge of the Sahel conflict that spread south after Mali's crisis of 2012.",
+          "trajectoryIds": [
+            "jakarta-1998"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "DECOLONISATION / SOVEREIGNTY / CEREMONY",
+          "text": "The postwar state promised two things these headlines set side by side: a monopoly of force over its territory, and a public calendar of festivals it would protect. Many states making the first promise were new. Portugal's Carnation Revolution of April 1974 ended its African wars, and Mozambique became independent in June 1975, inheriting borders drawn at the Berlin Conference and a colonial administration that had barely reached the Rovuma valley; a civil war began within two years. In richer states, Christmas markets and city firework displays were rebuilt after the war as civic occasions, many of them younger than they look, as Hobsbawm and Ranger showed of other traditions. The Dutch rule allowing fireworks at only 60-odd sites, reported by NOS, is that kind of civic ceremony under state licence. Where the state's reach is complete, the festival is its ceremony and the police are part of it; where it is not, the same date marks a target.",
+          "trajectoryIds": [
+            "lisbon-1974",
+            "berlin-conference-1884"
+          ],
+          "bookIds": [
+            "invention-of-tradition"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "christmas-gatherings-guarded",
+      "built": {
+        "key": "christmas-gatherings-guarded",
+        "subject": "Police guarding Christmas markets, churches and holiday travel against attacks",
+        "firstSeen": "2026-12-21",
+        "days": 6
+      },
+      "articleIds": [
+        "n-ac8ae872ceced0",
+        "n-687d52a69ca2f7",
+        "n-2617d9ef785cde",
+        "n-4779165c041084",
+        "n-36212b78e4e3e0",
+        "n-7efe942b88cf4f",
+        "n-6ae66dd4664767",
+        "n-7131dc5c7c0614",
+        "n-9dec9a31b10212",
+        "n-1ae97e0ee7fdf1",
+        "n-0ac11bf097681e",
+        "n-2d211d9f105a8b",
+        "n-48d444343ed3a5",
+        "n-aebfc6131235d2",
+        "n-36c25816ceb38a"
+      ]
+    },
+    {
+      "id": "shared-ai-code-shared-flaws",
+      "line": "Firms now write their code with the same few AI models, so a stolen model or one shared flaw reaches all of them at once.",
+      "kicker": "CONCENTRATION / SOFTWARE / CONTAGION",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A security firm or government agency reports one flaw in AI-generated code exploited at several companies at once.",
+          "by": "2027-01-27",
+          "because": "If firms share models, they share the flaws those models write, so the first incident should arrive as a campaign across firms rather than a single breach.",
+          "id": "20261230T220421-shared-ai-code-shared-flaws-1"
+        },
+        {
+          "what": "A government or regulator orders firms to inventory or audit code written with AI tools in banks, utilities or other critical systems.",
+          "by": "2027-01-27",
+          "because": "After SolarWinds and Log4j, governments answered a shared component with inventories; the join predicts the same answer once the shared component is a model.",
+          "id": "20261230T220421-shared-ai-code-shared-flaws-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "SolarWinds, found in December 2020, is the closest case: one supplier's update carried a Russian intelligence backdoor into about 18,000 customers, and the US answered in May 2021 with an executive order requiring software inventories. Log4j in December 2021 showed one free library inside hundreds of millions of systems. The present differs because the shared element is a model that writes different code each time, so customers cannot list exactly what they share.",
+        "paths": [
+          {
+            "name": "A shared flaw becomes a campaign",
+            "weight": "favoured",
+            "text": "Within months, a kind of flaw common in AI-written code is exploited across many firms and reported as one campaign, and agencies issue advisories naming AI-generated code. Governments then require inventories of where such code runs, as after Log4j. This is favoured because the Russian warning and the theft of Gemini code both point to the supplier as the place where one fault becomes many.",
+            "sign": "A national cyber agency issues an advisory naming AI-generated code as the source of a widely exploited flaw."
+          },
+          {
+            "name": "The stolen model is used",
+            "weight": "possible",
+            "text": "The Gemini code turns up in attacks or for sale, and the debate narrows to custody of model weights rather than the code firms write with them. This is possible because stolen tools have been reused before, as with the NSA exploit behind WannaCry in 2017.",
+            "sign": "Google or a security firm reports stolen Gemini code used, sold or published by attackers."
+          },
+          {
+            "name": "Firms slow AI coding",
+            "weight": "unlikely",
+            "text": "Banks and utilities restrict AI coding tools until audits catch up. Cost pressure and the forecast automation of office work make this unlikely in a year.",
+            "sign": "A large bank or utility announces a ban or pause on AI coding tools for production systems."
+          }
+        ],
+        "decade": "Over ten years, most software will be written with a handful of models, and governments will regulate their makers as they regulate clearing houses, with audits and duties to report, because a fault in one spreads to everything built with it."
+      },
+      "continues": "ai-model-custody",
+      "change": "Since the previous edition, Google has confirmed that code from two Gemini models was taken, and Handelsblatt reports alarm across the AI industry. The concern has widened from the stolen model's safety limits to the code companies write with such models: Kommersant reports a warning that one flaw in AI code could bring a series of hacks of Russian companies in 2027.",
+      "claim": "Google has confirmed that code from two Gemini models was stolen in a Christmas hack, Handelsblatt reports alarm across the AI industry, and Kommersant reports a warning that a single vulnerability in AI code could bring a series of hacks of Russian companies in 2027. In Japan an attack on GMO carries traces of North Korea's Workers' Party, in China the security firm 360 and Kingdee are building AI agents to defend against AI, Oracle is reported lining up $15.7 billion of Broadcom chips for OpenAI, and Microsoft expects office jobs to be automated in 2027. The join is concentration: as more firms write and defend their code with the same few models, a theft or a flaw in one of them is shared by all, so attacks travel through the supplier rather than one company at a time.",
+      "events": [
+        {
+          "label": "Google confirms Gemini code stolen",
+          "articleIds": [
+            "n-6972d3def882a2",
+            "n-b6cf7e8e13e9f7",
+            "n-651a0f210c9084",
+            "n-21a152ca038d7d"
+          ]
+        },
+        {
+          "label": "Russian warning on flaws in AI code",
+          "articleIds": [
+            "n-c5c830f2513c77"
+          ]
+        },
+        {
+          "label": "Chinese firms build AI defences against AI",
+          "articleIds": [
+            "n-b438af5513f29b"
+          ]
+        },
+        {
+          "label": "GMO attack traced to North Korea",
+          "articleIds": [
+            "n-bb3ed67122da11"
+          ]
+        },
+        {
+          "label": "Chips for AI concentrated in few buyers",
+          "articleIds": [
+            "n-ed00044ed5dc13",
+            "n-0bb47d55a4c0c9"
+          ]
+        },
+        {
+          "label": "Microsoft expects office work automated",
+          "articleIds": [
+            "n-83fde469df5624"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "r1",
+          "kind": "observation",
+          "label": "The Gemini theft confirmed",
+          "fragments": [
+            {
+              "id": "f1",
+              "label": "Four countries report one theft",
+              "text": "Nigeria's Punch reports Google confirming theft of code from two Gemini models, and Ghana's MyJoyOnline that cutting-edge AI code was stolen in a Christmas hack. Handelsblatt says the attack has alarmed the AI industry, and Korea's Financial News reports the code of Google's next-generation Gemini 4 hacked.",
+              "articleIds": [
+                "n-6972d3def882a2",
+                "n-b6cf7e8e13e9f7",
+                "n-651a0f210c9084",
+                "n-21a152ca038d7d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "kind": "observation",
+          "label": "Warnings and answers elsewhere",
+          "fragments": [
+            {
+              "id": "f2",
+              "label": "Moscow, Beijing and Tokyo",
+              "text": "Kommersant reports that a single vulnerability in AI code could lead to a series of hacks of Russian companies in 2027. Sina reports 360 teaming up with Kingdee on AI security agents, described as using AI against AI. Minami-Nippon Shimbun reports traces linked to North Korea's Workers' Party in the attack on GMO, with infection software spread abroad.",
+              "articleIds": [
+                "n-c5c830f2513c77",
+                "n-b438af5513f29b",
+                "n-bb3ed67122da11"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "f3",
+              "label": "Where the computing and the work go",
+              "text": "CNBC reports Oracle lining up as much as $15.7 billion from Broadcom for OpenAI chips, and ET Telecom that investors see space as an extension of AI infrastructure bets. Egypt's Youm7 reports Microsoft expecting office jobs, including accountants' and lawyers', to be automated in 2027. Computing and the work done with it are gathering in a few suppliers.",
+              "articleIds": [
+                "n-ed00044ed5dc13",
+                "n-0bb47d55a4c0c9",
+                "n-83fde469df5624"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "kind": "interpretation",
+          "label": "One supplier, many users",
+          "fragments": [
+            {
+              "id": "f4",
+              "label": "The supplier as the point of failure",
+              "text": "The Russian warning names the mechanism: when many companies build with the same AI code, one flaw in it is a flaw in all of them. The Gemini theft is the same mechanism from the other side, since whoever holds a model's code can study the habits it passes to every firm that uses it. The Chinese answer, AI agents to defend against AI, adds a further layer from the same small set of suppliers rather than spreading the risk.",
+              "articleIds": [
+                "n-c5c830f2513c77",
+                "n-6972d3def882a2",
+                "n-b438af5513f29b"
+              ],
+              "bookIds": [
+                "risk-society"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "f5",
+              "label": "No incident yet, and an old risk",
+              "text": "Nothing in these headlines shows a firm hacked through AI-written code. The GMO attack is an ordinary state-backed intrusion with no stated AI element, the Oracle deal is a purchase, the Microsoft item a forecast and the Kommersant item a warning. Shared libraries and cloud providers have concentrated risk for twenty years, so the novelty may be the word AI. The events part sharply: one is theft from a model maker, one a Russian forecast, one a Chinese product launch, one a Japanese hack, one a chip contract.",
+              "articleIds": [
+                "n-bb3ed67122da11",
+                "n-ed00044ed5dc13",
+                "n-c5c830f2513c77"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "SUPPLY CHAINS / AUTOMATION / ATTRIBUTION",
+          "text": "In December 2020 investigators found that attackers attributed to Russia's foreign intelligence service had placed code in an update of SolarWinds' Orion software, which about 18,000 customers installed. A year later the Log4j flaw showed a single free logging library sitting inside hundreds of millions of systems, and in July 2024 one faulty CrowdStrike update stopped airlines, banks and hospitals worldwide. Between those dates, writing code became a product: GitHub's Copilot in 2021, ChatGPT in November 2022, and, by these headlines, Microsoft now expecting office work itself to be automated in 2027. The lesson of SolarWinds and Log4j was that a shared component carries a shared fault. Kommersant's warning that one vulnerability in AI code could bring a series of hacks of Russian companies applies that lesson to the models that now write the components, and the theft of Gemini code puts one of those models in hands nobody has named.",
+          "trajectoryIds": [
+            "chatgpt-2022",
+            "extinction-statement-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CLOUD / CONCENTRATION / STATE HACKERS",
+          "text": "After 2008, cheap money and the cloud gathered computing into a few companies: Amazon Web Services, Microsoft and Google came to host much of the world's software, and Oracle's reported deal for up to $15.7 billion of Broadcom chips for OpenAI carries that concentration into AI hardware. The same years made states regular attackers. North Korea's hackers were blamed for the Sony Pictures attack of 2014, the theft of $81 million from Bangladesh Bank through the SWIFT network in 2016, and the WannaCry ransomware of 2017, which spread through a flaw stolen from the US National Security Agency. That last case is the nearest precedent for a stolen tool: built by one party, taken, and used against everyone who shared the flaw. The North Korean traces in the GMO attack fit the decade's pattern; what is new is that the stolen tool may now be a model that writes code for thousands of firms.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / MONOCULTURE / OPEN SOURCE",
+          "text": "The internet opened to commerce in the early 1990s, and Netscape's listing in August 1995 put a price on it before it earned. The same decade produced a software monoculture: by 2000 most of the world's desktops ran Windows, and worms such as ILOVEYOU in May 2000 and Code Red and Nimda in 2001 spread across millions of identical machines within days. In 2003 the security researcher Dan Geer and colleagues argued in CyberInsecurity: The Cost of Monopoly that one dominant software supplier made the whole network fragile, comparing it to a farm planted with a single crop variety. The answer of that era, diversity and open source, depended on many people writing code in different ways. A few AI models writing code for many firms brings back the conditions Geer described, and the AI defence agents announced by 360 and Kingdee in China come from the same narrow set of suppliers.",
+          "trajectoryIds": [
+            "netscape-1995",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "STATE RESEARCH / COMPUTING / RISK",
+          "text": "Computing after 1945 was a state project. Machines built for artillery tables and bomb design, the Dartmouth workshop that named artificial intelligence in 1956, and ARPA, founded after Sputnik in 1958, whose network became the internet, were paid for by governments that also kept them secret and decided who could use them. Ulrich Beck argued in 1986 that modern societies produce risks they cannot see or insure and then argue over who bears them. Shared code is such a risk: no single firm that adopts an AI coding model can measure the flaws it inherits. The difference from the postwar decades is ownership. The models in these headlines belong to Google and OpenAI, not to a defence ministry, so a theft from Google is disclosed by Google, in its own time, and governments in Nigeria, Ghana, Germany and Korea learn of it from their newspapers.",
+          "trajectoryIds": [
+            "dartmouth-1956",
+            "sputnik-1957"
+          ],
+          "bookIds": [
+            "risk-society"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-6972d3def882a2",
+        "n-b6cf7e8e13e9f7",
+        "n-651a0f210c9084",
+        "n-21a152ca038d7d",
+        "n-c5c830f2513c77",
+        "n-b438af5513f29b",
+        "n-bb3ed67122da11",
+        "n-ed00044ed5dc13",
+        "n-0bb47d55a4c0c9",
+        "n-83fde469df5624"
+      ]
+    }
+  ]
+}
