@@ -1,0 +1,2022 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2026-12-31T22:02:44Z",
+  "newsGeneratedAt": "2026-12-31T21:52:25Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-30T22:04:21Z",
+  "usage": {
+    "input": 91547,
+    "output": 87212,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-e6f94444adae4e",
+      "title": "Putin evoca lo «spirito di Shenzhen». Russia, Cina e Usa dettano la «pace eterna» a Kiev",
+      "titleEnglish": "Putin invokes the \"spirit of Shenzhen\". Russia, China and US dictate \"eternal peace\" to Kyiv",
+      "url": "https://www.corriere.it/esteri/26_dicembre_31/putin-evoca-lo-spirito-di-shenzhen-russia-cina-e-usa-dettano-la-pace-eterna-a-kiev-938d257e-1284-4c03-aaa3-a51584594xlk.shtml",
+      "publisher": "Corriere della sera",
+      "publisherDomain": "corriere.it",
+      "publishedAt": "2026-12-31T09:02:31Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-57768792fb3df8",
+      "title": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo' - Notizie - Ansa.it",
+      "titleEnglish": "Putin in New Year message to Russians, 'together we will win' - News - Ansa.it",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_df4deddb-e96c-4619-aa2b-063693a63136.html",
+      "publisher": "Agenzia ANSA",
+      "publisherDomain": "ansa.it",
+      "publishedAt": "2026-12-31T12:56:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-12def0aa9664d6",
+      "title": "O Μακρόν εύχεται «ενότητα» και ζητά στήριξη στην Ουκρανία, στο τελευταίο πρωτοχρονιάτικο μήνυμά του - iefimerida.gr",
+      "titleEnglish": "Macron calls for \"unity\" and seeks support for Ukraine in his last New Year's message - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/kosmos/makron-eyhetai-enotita-kai-zita-stirixi-stin-oykrania",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-31T21:30:02Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-39178162b287fe",
+      "title": "Большинство немцев считает, что война в Украине не закончится в 2027 году, - опрос",
+      "titleEnglish": "Most Germans believe the war in Ukraine will not end in 2027, poll finds",
+      "url": "https://www.unian.net/world/voyna-v-ukraine-prodlitsya-ves-2027-god-skolko-nemcev-ne-veryat-v-skoroe-zavershenie-13608189.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-31T10:17:00Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-54974d02f6a427",
+      "title": "Russia and Ukraine begin two-day ceasefire and swap hundreds more prisoners",
+      "titleEnglish": "Russia and Ukraine begin two-day ceasefire and swap hundreds more prisoners",
+      "url": "https://www.thisisoxfordshire.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
+      "publisher": "This is Oxfordshire",
+      "publisherDomain": "thisisoxfordshire.co.uk",
+      "publishedAt": "2026-12-31T15:47:00Z",
+      "seenAt": "2026-12-31T15:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-049539736701aa",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "titleEnglish": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "url": "https://www.wsls.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
+      "publisher": "WSLS",
+      "publisherDomain": "wsls.com",
+      "publishedAt": "2026-12-31T07:45:02Z",
+      "seenAt": "2026-12-31T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United States",
+      "sourceCountryCode": "US",
+      "sourceRegion": "North America",
+      "sourceLat": 39,
+      "sourceLon": -98,
+      "language": "en"
+    },
+    {
+      "id": "n-42930221f3359f",
+      "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+      "titleEnglish": "Russia, Ukraine exchange 350 POWs each in latest swap",
+      "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-31T12:47:00Z",
+      "seenAt": "2026-12-31T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "en"
+    },
+    {
+      "id": "n-6e4fc50271a150",
+      "title": "Ουκρανία: Τρεις νεκροί και 11 τραυματίες σε \"παραβιάσεις της εκεχειρίας\" από τη Ρωσία - iefimerida.gr",
+      "titleEnglish": "Ukraine: Three dead and 11 injured in \"ceasefire violations\" by Russia - iefimerida.gr",
+      "url": "https://www.iefimerida.gr/kosmos/oykrania-treis-nekroi-kai-11-traymaties",
+      "publisher": "iefimerida.gr",
+      "publisherDomain": "iefimerida.gr",
+      "publishedAt": "2026-12-31T20:50:00Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Greece",
+      "sourceCountryCode": "GR",
+      "sourceRegion": "Europe",
+      "sourceLat": 39,
+      "sourceLon": 23,
+      "language": "el"
+    },
+    {
+      "id": "n-ba6674d8491e81",
+      "title": "德语媒体：特朗普“牺牲”台湾，德国只能旁观？",
+      "titleEnglish": "German media: Trump \"sacrifices\" Taiwan, Germany can only watch?",
+      "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%BA%E7%89%B2%E5%8F%B0%E6%B9%BE-%E5%BE%B7%E5%9B%BD%E6%97%A0%E5%8A%9B%E5%BA%94%E5%AF%B9/a-80325645",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-31T13:17:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "zh"
+    },
+    {
+      "id": "n-3307dbd311884d",
+      "title": "過去4年共7次環台軍演，共軍今年未宣布大型演習！中國國防部避答原因 | 中央社 | 新聞",
+      "titleEnglish": "Seven circum-Taiwan military drills in the past four years, but PLA has not announced a large-scale exercise this year; Chinese defence ministry avoids explaining why | Central News Agency | News",
+      "url": "https://www.storm.mg/article/11196505",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-31T12:23:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-9adb913d618e15",
+      "title": "Giro radical de Cuba ante Estados Unidos luego de bombardeos: inesperada carta de Díaz-Canel a Trump - Pulzo",
+      "titleEnglish": "Radical turn by Cuba toward United States after bombings: unexpected letter from Díaz-Canel to Trump - Pulzo",
+      "url": "https://www.pulzo.com/mundo/cambio-cuba-estados-unidos-bombardeos-propuesta-diaz-canel-trump-PP5391900",
+      "publisher": "pulzo.com",
+      "publisherDomain": "pulzo.com",
+      "publishedAt": "2026-12-31T21:47:00Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-7f9c3fb9f865e2",
+      "title": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
+      "titleEnglish": "The Cuban government releases opposition leader Manuel Costa Morúa",
+      "url": "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html",
+      "publisher": "El Mundo",
+      "publisherDomain": "elmundo.es",
+      "publishedAt": "2026-12-31T12:42:14Z",
+      "seenAt": "2026-12-31T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Spain",
+      "sourceCountryCode": "ES",
+      "sourceRegion": "Europe",
+      "sourceLat": 40,
+      "sourceLon": -4,
+      "language": "es"
+    },
+    {
+      "id": "n-7fcc858df87372",
+      "title": "古巴副外长：内政问题不应成为美古双边讨论的议题",
+      "titleEnglish": "Cuban Deputy Foreign Minister: Internal affairs should not be a topic of US-Cuba bilateral discussions",
+      "url": "https://k.sina.com.cn/article_1893892941_70e2834d020025ryv.html",
+      "publisher": "新浪网",
+      "publisherDomain": "k.sina.com.cn",
+      "publishedAt": "2027-01-01T00:16:31Z",
+      "seenAt": "2026-12-31T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-f8b31d85fbec16",
+      "title": "Trump’s Cuba strikes trigger global backlash",
+      "titleEnglish": "Trump’s Cuba strikes trigger global backlash",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/31/trumps-cuba-strikes-trigger-global-backlash",
+      "publisher": "The Star",
+      "publisherDomain": "thestar.com.my",
+      "publishedAt": "2026-12-31T20:27:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Malaysia",
+      "sourceCountryCode": "MY",
+      "sourceRegion": "Asia",
+      "sourceLat": 4,
+      "sourceLon": 109,
+      "language": "en"
+    },
+    {
+      "id": "n-e8213ef0bbf764",
+      "title": "NLC condemns US attacks on Cuba",
+      "titleEnglish": "NLC condemns US attacks on Cuba",
+      "url": "https://punchng.com/nlc-condemns-us-attacks-on-cuba/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-31T21:11:26Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-5250900d3ff3e1",
+      "title": "Cubans celebrate New Year despite fears of US strikes",
+      "titleEnglish": "Cubans celebrate New Year despite fears of US strikes",
+      "url": "https://punchng.com/cubans-celebrate-new-year-despite-fears-of-us-strikes/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-31T20:36:54Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-dd28ee478d1666",
+      "title": "\"Trump jest szalony\". Kubańczycy walczą o przetrwanie. \"Brakuje nam wszystkiego\"",
+      "titleEnglish": "\"Trump is crazy\". Cubans fight for survival. \"We lack everything\"",
+      "url": "https://wiadomosci.onet.pl/swiat/tak-wyglada-zycie-na-kubie-mieszkancy-maja-dosc-brakuje-nam-wszystkiego/3kgp7wg",
+      "publisher": "wiadomosci.onet.pl",
+      "publisherDomain": "wiadomosci.onet.pl",
+      "publishedAt": "2026-12-31T10:17:00Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Poland",
+      "sourceCountryCode": "PL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 20,
+      "language": "pl"
+    },
+    {
+      "id": "n-3ee17b8ac265b6",
+      "title": "Colombia reafirma su postura crítica ante el régimen cubano en la ONU bajo liderazgo de Abelardo de la Espriella - Pulzo",
+      "titleEnglish": "Colombia reaffirms its critical stance toward the Cuban regime at the UN under the leadership of Abelardo de la Espriella - Pulzo",
+      "url": "https://www.pulzo.com/nacion/colombia-endurece-postura-ante-el-regimen-cubano-directriz-de-de-la-espriella-en-la-onu-PP5391020A",
+      "publisher": "pulzo.com",
+      "publisherDomain": "pulzo.com",
+      "publishedAt": "2026-12-31T21:47:00Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-0815f848537274",
+      "title": "Trump reportedly mulling new attacks on Iran",
+      "titleEnglish": "Trump reportedly mulling new attacks on Iran",
+      "url": "https://nationalpost.com/news/world/trump-reportedly-mulling-new-attacks-on-iran/",
+      "publisher": "National Post",
+      "publisherDomain": "nationalpost.com",
+      "publishedAt": "2026-12-31T12:11:22Z",
+      "seenAt": "2026-12-31T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-0d290b67692ac5",
+      "title": "Hamburg: Tankrabatt-Ende sorgt für Ansturm auf Tankstellen",
+      "titleEnglish": "Hamburg: end of fuel discount causes rush on petrol stations",
+      "url": "https://www.ndr.de/nachrichten/info/hamburg-tankrabatt-ende-sorgt-fuer-ansturm-auf-tankstellen,ndrinfo-21154.html",
+      "publisher": "ndr.de",
+      "publisherDomain": "ndr.de",
+      "publishedAt": "2026-12-29T16:02:00Z",
+      "seenAt": "2026-12-29T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-7ba98eb6d8665d",
+      "title": "Vor Ende des Tankrabatts: Vorgezogene Preiserhöhungen? - WELT",
+      "titleEnglish": "Before end of fuel discount: Advance price increases? - WELT",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b365452ef53c0d3c695f44e/vor-ende-des-tankrabatts-vorgezogene-preiserhoehungen.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2026-12-31T13:17:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-9d5ceb11f1b999",
+      "title": "휘발유 최고가격제 1일부터 해제…정부, 리터당 가격 20원 하락 기대",
+      "titleEnglish": "Maximum gasoline price cap lifted from the 1st; government expects prices per liter to fall by 20 won",
+      "url": "https://www.fnnews.com/news/202612311721042402",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-31T09:00:00Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-7dac5eb7a22726",
+      "title": "Viajar será más caro desde el primer día del año: el subte costará más $ 2.000 y también aumentan colectivos y peajes",
+      "titleEnglish": "Travel will get more expensive from the first day of the year: subway fare to rise by more than $2,000, and buses and tolls also increase",
+      "url": "https://www.clarin.com/ciudades/viajar-caro-primer-dia-ano-subte-costara-2000-aumentan-colectivos-peajes_0_wQQ64Nh1hq.html",
+      "publisher": "Clarín",
+      "publisherDomain": "clarin.com",
+      "publishedAt": "2026-12-30T09:01:32Z",
+      "seenAt": "2026-12-30T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-2d120b9134a995",
+      "title": "El Gobierno autorizó las nuevas tarifas de luz y gas para enero",
+      "titleEnglish": "The Government authorised the new electricity and gas tariffs for January",
+      "url": "https://www.lv12.com.ar/gobierno/el-gobierno-autorizo-las-nuevas-tarifas-luz-y-gas-enero-n208864",
+      "publisher": "www.lv12.com.ar",
+      "publisherDomain": "lv12.com.ar",
+      "publishedAt": "2026-12-31T12:47:00Z",
+      "seenAt": "2026-12-31T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Argentina",
+      "sourceCountryCode": "AR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -35,
+      "sourceLon": -64,
+      "language": "es"
+    },
+    {
+      "id": "n-a2e405df1ee975",
+      "title": "Поставщики обнародовали новые цены на газ: сколько заплатим в январе 2027 года",
+      "titleEnglish": "Suppliers publish new gas prices: how much we will pay in January 2027",
+      "url": "https://www.unian.net/economics/energetics/gaz-dlya-nekotoryh-ukraincev-podesheveet-v-yanvare-skolko-stoit-1-kub-gaza-dlya-naseleniya-13607397.html",
+      "publisher": "unian.net",
+      "publisherDomain": "unian.net",
+      "publishedAt": "2026-12-30T13:17:00Z",
+      "seenAt": "2026-12-30T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "ru"
+    },
+    {
+      "id": "n-283eec599113e4",
+      "title": "Die Kosten für Krankenversicherte steigen 2027",
+      "titleEnglish": "Costs for health insurance policyholders rise in 2027",
+      "url": "https://www.ndr.de/nachrichten/info/wirtschaft-wirds-immer-teurer-kosten-fuer-krankenversicherte-2027,audio-3682552.html",
+      "publisher": "ndr.de",
+      "publisherDomain": "ndr.de",
+      "publishedAt": "2026-12-30T18:47:00Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-76fa0f2ca1847c",
+      "title": "¿Quiénes pagarán más por salud desde enero de 2027 en Colombia?",
+      "titleEnglish": "Who will pay more for health from January 2027 in Colombia?",
+      "url": "https://www.eluniversal.com.co/colombia/2026/12/29/quienes-pagaran-mas-por-salud-desde-enero-de-2027-en-colombia/",
+      "publisher": "www.eluniversal.com.co",
+      "publisherDomain": "eluniversal.com.co",
+      "publishedAt": "2026-12-29T12:56:04Z",
+      "seenAt": "2026-12-29T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Colombia",
+      "sourceCountryCode": "CO",
+      "sourceRegion": "Latin America",
+      "sourceLat": 4,
+      "sourceLon": -73,
+      "language": "es"
+    },
+    {
+      "id": "n-974535cfe89258",
+      "title": "ISEE 2027, cambia la DSU: nuovi modelli per bonus, sussidi e agevolazioni. Cosa bisogna dichiarare",
+      "titleEnglish": "ISEE 2027, DSU changes: new forms for bonuses, subsidies and benefits. What you need to declare",
+      "url": "https://www.ilmessaggero.it:443/economia/schede/isee_2027_come_cambia_dsu_cosa_bisogna_dichiarare-9980129.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-31T09:02:55Z",
+      "seenAt": "2026-12-31T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-1c703fd4f988a6",
+      "title": "Bollo auto 2027, esenzione anche in Alto Adige. Come evitare di pagare, le regole (diverse) Regione per Regione: dalla Lombardia al Lazio",
+      "titleEnglish": "2027 car tax, exemption also in South Tyrol. How to avoid paying, the (different) rules region by region: from Lombardy to Lazio",
+      "url": "https://www.ilmessaggero.it/economia/schede/bollo_auto_2027_come_non_pagare_regole_regione_per_regione-9976957.html",
+      "publisher": "ilmessaggero.it",
+      "publisherDomain": "ilmessaggero.it",
+      "publishedAt": "2026-12-29T18:26:01Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-065ab534f41e02",
+      "title": "This couple missed out on the HST rebate. But they still don’t have their new home",
+      "titleEnglish": "This couple missed out on the HST rebate. But they still don’t have their new home",
+      "url": "https://www.niagarafallsreview.ca/business/this-couple-missed-out-on-the-hst-rebate-but-they-still-don-t-have-their-new-home/article_32587a58-9442-50a1-a6a8-8d2013cff5a5.html",
+      "publisher": "Niagara Falls Review",
+      "publisherDomain": "niagarafallsreview.ca",
+      "publishedAt": "2026-12-31T13:17:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-976c7abcc75a8a",
+      "title": "2027深圳消费补贴1月1日开启，无人机、黄金珠宝等纳入补贴",
+      "titleEnglish": "Shenzhen 2027 consumer subsidies open on 1 January, drones and gold jewellery included",
+      "url": "https://www.nbd.com.cn/articles/2026-12-31/4693133.html",
+      "publisher": "nbd.com.cn",
+      "publisherDomain": "nbd.com.cn",
+      "publishedAt": "2026-12-31T13:17:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-a2f3c0ecfa5f85",
+      "title": "Morebus bus fares capped at £2 across three zones from January 1",
+      "titleEnglish": "Morebus bus fares capped at £2 across three zones from January 1",
+      "url": "https://www.bournemouthecho.co.uk/news/26855689.three-zone-single-bus-fares-capped-2-january/",
+      "publisher": "Bournemouth Echo",
+      "publisherDomain": "bournemouthecho.co.uk",
+      "publishedAt": "2026-12-31T12:47:00Z",
+      "seenAt": "2026-12-31T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-18b55e0de355c0",
+      "title": "1560원 찍고 1320원으로…반도체와 금리인상이 ‘상반기 환율 공포’ 지웠다 [머니뭐니]",
+      "titleEnglish": "From 1560 won to 1320 won... semiconductors and rate hikes erased 'first-half exchange rate fear' [Money Story]",
+      "url": "https://biz.heraldcorp.com/article/10985720",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-31T09:39:44Z",
+      "seenAt": "2026-12-31T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-526df847eec8f3",
+      "title": "日月光成AI浪潮下的大贏家之一 2026年股價、市值雙雙翻倍 | 聯合新聞網",
+      "titleEnglish": "ASE becomes one of the big winners of the AI wave; 2026 share price and market cap both double | UDN News",
+      "url": "https://udn.com/news/story/7252/9973633",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-31T09:43:48Z",
+      "seenAt": "2026-12-31T09:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-9e773a66bfbc62",
+      "title": "\"삼성전자·마이크론보다 하이닉스\"…반도체주 하나만 고른다면",
+      "titleEnglish": "\"SK Hynix over Samsung Electronics and Micron\"... if you pick just one chip stock",
+      "url": "https://www.fnnews.com/news/202612311830322192",
+      "publisher": "파이낸셜뉴스",
+      "publisherDomain": "fnnews.com",
+      "publishedAt": "2026-12-31T09:30:33Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-07db15d9298492",
+      "title": "SK海力士美股盘前涨超2%，现报119.365美元",
+      "titleEnglish": "SK Hynix rises over 2% in US pre-market trading, now at $119.365",
+      "url": "https://www.nbd.com.cn/articles/2026-12-31/4693128.html",
+      "publisher": "nbd.com.cn",
+      "publisherDomain": "nbd.com.cn",
+      "publishedAt": "2026-12-31T13:17:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-55715a25bd18ef",
+      "title": "중국 2026년 성장률 4.6%…코로나 시기 빼면 36년 만에 최저",
+      "titleEnglish": "China's 2026 growth rate at 4.6%, lowest in 36 years excluding the COVID period",
+      "url": "https://www.hani.co.kr/arti/international/china/1294592.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-31T12:57:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-b11addc2875adf",
+      "title": "시진핑 “中 경제 강한 회복력 보여”…신년사서 AI 발전 강조",
+      "titleEnglish": "Xi Jinping: \"China's economy shows strong resilience\"… stresses AI development in New Year address",
+      "url": "https://biz.heraldcorp.com/article/10985794",
+      "publisher": "헤럴드경제",
+      "publisherDomain": "biz.heraldcorp.com",
+      "publishedAt": "2026-12-31T13:05:42Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-7db3f0c6644d7f",
+      "title": "Rupiah Menguat Tipis, Tapi Bayang-Bayang The Fed Mengintai",
+      "titleEnglish": "Rupiah Strengthens Slightly, but The Fed's Shadow Looms",
+      "url": "https://www.liputan6.com/bisnis/read/8362883/rupiah-menguat-tipis-tapi-bayang-bayang-the-fed-mengintai",
+      "publisher": "liputan6.com",
+      "publisherDomain": "liputan6.com",
+      "publishedAt": "2026-12-31T11:42:37Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-2a232e3640317f",
+      "title": "Hanya 9 Perusahaan Gelar IPO pada 2026, Ini Penyebabnya",
+      "titleEnglish": "Only 9 Companies Hold IPOs in 2026, Here's the Reason",
+      "url": "https://www.liputan6.com/bisnis/read/8362830/hanya-9-perusahaan-gelar-ipo-pada-2026-ini-penyebabnya",
+      "publisher": "liputan6.com",
+      "publisherDomain": "liputan6.com",
+      "publishedAt": "2026-12-31T11:21:46Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-3bb5b88ad2e793",
+      "title": "BSP puts 5 major banks on watch for crisis readiness",
+      "titleEnglish": "BSP puts 5 major banks on watch for crisis readiness",
+      "url": "https://www.philstar.com/business/2027/01/01/2580234/bsp-puts-5-major-banks-watch-crisis-readiness",
+      "publisher": "Philstar.com",
+      "publisherDomain": "philstar.com",
+      "publishedAt": "2026-12-31T18:47:00Z",
+      "seenAt": "2026-12-31T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Philippines",
+      "sourceCountryCode": "PH",
+      "sourceRegion": "Asia",
+      "sourceLat": 12,
+      "sourceLon": 122,
+      "language": "en"
+    },
+    {
+      "id": "n-40a4bc483032b8",
+      "title": "למה תשואות האג״ח בארה״ב שוב מטפסות?",
+      "titleEnglish": "Why are US bond yields climbing again?",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001569790",
+      "publisher": "גלובס",
+      "publisherDomain": "globes.co.il",
+      "publishedAt": "2026-12-31T09:51:00Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Israel",
+      "sourceCountryCode": "IL",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31.5,
+      "sourceLon": 35,
+      "language": "he"
+    },
+    {
+      "id": "n-d03789bf85abdd",
+      "title": "صحيفة عمون : مؤشرات الأسهم الآسيوية تختتم 2026 بأداء متباين",
+      "titleEnglish": "Ammon newspaper: Asian stock indices close 2026 with mixed performance",
+      "url": "https://www.ammonnews.net/article/1056155",
+      "publisher": "وكالة عمون الاخبارية",
+      "publisherDomain": "ammonnews.net",
+      "publishedAt": "2026-12-31T13:17:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Jordan",
+      "sourceCountryCode": "JO",
+      "sourceRegion": "Middle East",
+      "sourceLat": 31,
+      "sourceLon": 36,
+      "language": "ar"
+    },
+    {
+      "id": "n-1450ef67758f9b",
+      "title": "Delayed IMF programme could undermine Ugandan shilling stability: Central Bank - Channel Africa",
+      "titleEnglish": "Delayed IMF programme could undermine Ugandan shilling stability: Central Bank - Channel Africa",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/delayed-imf-programme-could-undermine-ugandan-shilling-stability-central-bank/",
+      "publisher": "Channel Africa",
+      "publisherDomain": "channelafrica.co.za",
+      "publishedAt": "2026-12-31T13:17:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Africa",
+      "sourceCountryCode": "ZA",
+      "sourceRegion": "Africa",
+      "sourceLat": -30,
+      "sourceLon": 25,
+      "language": "en"
+    },
+    {
+      "id": "n-4c440b9a71dd21",
+      "title": "Trump impone arancel del 15% al cobre refinado desde 2027: Subirá a...",
+      "titleEnglish": "Trump imposes 15% tariff on refined copper from 2027: It will rise to...",
+      "url": "https://www.lanacion.cl/trump-impone-arancel-del-15-al-cobre-refinado-desde-2027-subira-al-30-en-2028/",
+      "publisher": "La Nación",
+      "publisherDomain": "lanacion.cl",
+      "publishedAt": "2026-12-31T11:54:59Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-73af6689154f87",
+      "title": "트럼프, 1월 1일부터 정제 구리에 15% 관세…2028년엔 30%로 인상",
+      "titleEnglish": "Trump imposes 15% tariff on refined copper from January 1, raising it to 30% in 2028",
+      "url": "https://www.newspim.com/news/view/20261231000466",
+      "publisher": "뉴스핌",
+      "publisherDomain": "newspim.com",
+      "publishedAt": "2026-12-31T03:34:00Z",
+      "seenAt": "2026-12-31T03:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-172c6fe8f095b3",
+      "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+      "titleEnglish": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+      "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2026-12-31T10:08:36Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-a402f94ca44f79",
+      "title": "Mining shares rally as Trump’s copper tariffs send prices rising",
+      "titleEnglish": "Mining shares rally as Trump’s copper tariffs send prices rising",
+      "url": "https://www.bournemouthecho.co.uk/news/national/26857076.mining-shares-rally-trumps-copper-tariffs-send-prices-rising/",
+      "publisher": "Bournemouth Echo",
+      "publisherDomain": "bournemouthecho.co.uk",
+      "publishedAt": "2026-12-31T12:47:00Z",
+      "seenAt": "2026-12-31T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-57e225f9a4ec46",
+      "title": "Kina akuzon SHBA-në për “politizim dhe armatosje” të tregtisë pas ndalimit 15-vjeçar për automjetet kineze",
+      "titleEnglish": "China accuses the US of \"politicisation and weaponisation\" of trade after 15-year ban on Chinese vehicles",
+      "url": "https://www.aa.com.tr/sq/politik%c3%ab/kina-akuzon-shba-n%c3%ab-p%c3%abr-politizim-dhe-armatosje-t%c3%ab-tregtis%c3%ab-pas-ndalimit-15-vjecar-p%c3%abr-automjetet-kineze/4176695",
+      "publisher": "Anadolu",
+      "publisherDomain": "aa.com.tr",
+      "publishedAt": "2026-12-31T12:03:18Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Turkey",
+      "sourceCountryCode": "TR",
+      "sourceRegion": "Middle East",
+      "sourceLat": 39,
+      "sourceLon": 35,
+      "language": "sq"
+    },
+    {
+      "id": "n-84b2a9a25a53d9",
+      "title": "현대차 독일법인장 “중국차 공세는 기회…아시아 브랜드로 시선 끌어”",
+      "titleEnglish": "Hyundai Germany head: \"Chinese car offensive is an opportunity... we will attract attention as an Asian brand\"",
+      "url": "https://www.hani.co.kr/arti/economy/car/1294441.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2026-12-30T20:00:00Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-adcf6136e35b5a",
+      "title": "智邦強勢反彈漲停1875元！美國工業安全局確認為獨立法人，實體清單限制不適用 | 中央社 | 新聞",
+      "titleEnglish": "Accton surges to limit up at NT$1,875; US Bureau of Industry and Security confirms it is an independent legal entity, so Entity List restrictions do not apply | Central News Agency | News",
+      "url": "https://www.storm.mg/article/11196507",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2026-12-31T12:35:00Z",
+      "seenAt": "2026-12-31T13:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-0916d3ea0fca2a",
+      "title": "美國「換鎖」期限提前！2027年底禁用P-256等小曲線 RSA延至2032年底 | 聯合新聞網",
+      "titleEnglish": "US \"lock change\" deadline brought forward: P-256 and other small curves banned from end of 2027, RSA extended to end of 2032 | UDN",
+      "url": "https://udn.com/news/story/6813/9973845",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2026-12-31T12:11:58Z",
+      "seenAt": "2026-12-31T12:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261230T220421-christmas-gatherings-guarded-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261202T075857-blockade-leaks-fuel-costs-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261202T075857-pre-election-political-violence-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261202T075857-frontline-states-defend-themselves-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261202T075857-frontline-states-defend-themselves-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261202T075857-el-nino-season-arrives-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "small-states-terms-set-above",
+      "line": "Small states beside a great power now see their future agreed among great powers, with the US a party, not their backer.",
+      "kicker": "SPHERES / GUARANTEES / SMALL STATES",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "US and Cuban officials are reported meeting or exchanging written proposals after Díaz-Canel's letter to Trump.",
+          "by": "2027-01-21",
+          "because": "If the strikes are the US settling its own neighbourhood alone while it agrees terms elsewhere with its rivals, they lead to direct bargaining with Havana rather than a UN or third-party process.",
+          "id": "20261231T215225-small-states-terms-set-above-1"
+        },
+        {
+          "what": "Taiwan's president or foreign minister publicly asks Washington for assurance that Taiwan is not part of any US-China agreement.",
+          "by": "2027-01-21",
+          "because": "If the futures of states on rivals' borders are being set among the powers, the governments left out first ask their old backer whether they have been included.",
+          "id": "20261231T215225-small-states-terms-set-above-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is October 1962, when Kennedy and Khrushchev ended the missile crisis by letter: Soviet missiles left Cuba and, under a secret pledge, US missiles left Turkey, and neither Castro nor the Turkish government was asked. Castro learned of the deal from the radio and refused UN inspection. The difference now is that the US is not leading one bloc against another but bargaining with both rivals at once, while using force on the small state in its own region.",
+        "paths": [
+          {
+            "name": "Settlements made over their heads",
+            "weight": "favoured",
+            "text": "Through the first half of 2027 the outline for Ukraine that Corriere describes is pressed on Kyiv, with European money the main thing Europe can add. Cuba opens talks with Washington on the US agenda, offering more prisoner releases or economic terms, and Taiwan hears reassurance in words while the PLA stays quiet. This is favoured because all three cases move the same way in today's headlines and none of the small states has a seat where the terms are drafted.",
+            "sign": "US and Cuban officials are reported meeting, with the release of further prisoners on the table."
+          },
+          {
+            "name": "Europe and Japan become the backers",
+            "weight": "possible",
+            "text": "Europe funds and arms Ukraine outside the US outline and Japan takes a larger part in Taiwan's defence, giving the small states a second patron within the year. It is less likely because Macron is giving his last New Year address and most Germans already expect the war to run through 2027, which points to fatigue rather than a new commitment.",
+            "sign": "EU leaders agree a Ukraine aid or security package presented as independent of any US-Russia-China terms."
+          },
+          {
+            "name": "Congress restores the old guarantees",
+            "weight": "unlikely",
+            "text": "Congress legislates arms deliveries and guarantees for Taiwan and Ukraine against the president's bargains. It is unlikely because Congress has not stopped the Cuba strikes or earlier executive deals.",
+            "sign": "Congress passes a bill requiring arms deliveries to Taiwan or Ukraine over White House objection."
+          }
+        ],
+        "decade": "Over ten years this points to a map in which a state's security depends on which great power is nearest, and small states deal with each power directly rather than counting on an alliance to stand behind them."
+      },
+      "continues": "force-and-the-bomb",
+      "change": "The previous edition read the Cuba strike as a lesson about nuclear weapons. Since then Havana has freed opposition leader Manuel Costa Morúa and Díaz-Canel has written to Trump, while a deputy minister says Cuba's internal affairs are not for discussion. Corriere now reports terms for Kyiv set by Russia, China and the US together, and German media ask whether Taiwan is being traded.",
+      "claim": "Corriere della Sera reports that Russia, China and the United States are dictating an 'eternal peace' to Kyiv as Putin invokes the 'spirit of Shenzhen'; Deutsche Welle's Chinese service asks whether Trump is sacrificing Taiwan; and Cuba, bombed by the US, has freed an opposition leader and written to Trump while saying its internal affairs are not up for discussion. These are one arrangement seen from three places: the futures of states on the borders of great powers are being settled in talks among those powers, and the US, for decades the outside backer of Ukraine and Taiwan, now sits at the table as one of the settlers. Cuba shows the other half of the arrangement, a small state in the US's own region with no backer at any table, bargaining alone after the strikes.",
+      "events": [
+        {
+          "label": "Terms for Kyiv set by three powers",
+          "articleIds": [
+            "n-e6f94444adae4e",
+            "n-57768792fb3df8",
+            "n-12def0aa9664d6",
+            "n-39178162b287fe"
+          ]
+        },
+        {
+          "label": "Two-day truce and prisoner swaps",
+          "articleIds": [
+            "n-54974d02f6a427",
+            "n-42930221f3359f",
+            "n-6e4fc50271a150",
+            "n-049539736701aa"
+          ]
+        },
+        {
+          "label": "Fears that Taiwan is traded away",
+          "articleIds": [
+            "n-ba6674d8491e81",
+            "n-3307dbd311884d"
+          ]
+        },
+        {
+          "label": "Cuba frees a dissident and writes to Trump",
+          "articleIds": [
+            "n-9adb913d618e15",
+            "n-7fcc858df87372",
+            "n-7f9c3fb9f865e2",
+            "n-5250900d3ff3e1",
+            "n-dd28ee478d1666"
+          ]
+        },
+        {
+          "label": "Backlash, UN votes and talk of new strikes",
+          "articleIds": [
+            "n-f8b31d85fbec16",
+            "n-e8213ef0bbf764",
+            "n-3ee17b8ac265b6",
+            "n-0815f848537274"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-obs-1",
+          "kind": "observation",
+          "label": "Terms for Ukraine and Taiwan",
+          "fragments": [
+            {
+              "id": "a-obs-1-f1",
+              "label": "Kyiv's terms",
+              "text": "Corriere della Sera (Italy) reports Putin invoking the 'spirit of Shenzhen' and Russia, China and the US dictating an 'eternal peace' to Kyiv. ANSA carries Putin's New Year message, 'together we will win'. Iefimerida (Greece) reports Macron using his last New Year message to seek support for Ukraine, and UNIAN reports a poll in which most Germans expect the war not to end in 2027.",
+              "articleIds": [
+                "n-e6f94444adae4e",
+                "n-57768792fb3df8",
+                "n-12def0aa9664d6",
+                "n-39178162b287fe"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-obs-1-f2",
+              "label": "A short truce",
+              "text": "This is Oxfordshire (UK), WSLS (US) and DW report a two-day New Year ceasefire and a swap of 350 prisoners on each side. Iefimerida reports three dead and eleven injured in what it quotes as Russian ceasefire violations. The truce is the visible part of the bargaining; the terms are reported elsewhere.",
+              "articleIds": [
+                "n-54974d02f6a427",
+                "n-049539736701aa",
+                "n-42930221f3359f",
+                "n-6e4fc50271a150"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-obs-1-f3",
+              "label": "Taiwan",
+              "text": "DW's Chinese service carries German press asking whether Trump is 'sacrificing' Taiwan while Germany can only watch. Storm Media (Taiwan), citing CNA, notes seven PLA drills around Taiwan in four years but no large exercise announced this year, with China's defence ministry declining to explain.",
+              "articleIds": [
+                "n-ba6674d8491e81",
+                "n-3307dbd311884d"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-obs-2",
+          "kind": "observation",
+          "label": "Cuba after the strikes",
+          "fragments": [
+            {
+              "id": "a-obs-2-f1",
+              "label": "What Havana offers",
+              "text": "Pulzo (Colombia) reports an unexpected letter from Díaz-Canel to Trump after the bombings. El Mundo (Spain) reports the release of opposition leader Manuel Costa Morúa. Sina (China) quotes a Cuban deputy foreign minister saying internal affairs should not be a topic of US-Cuba talks.",
+              "articleIds": [
+                "n-9adb913d618e15",
+                "n-7f9c3fb9f865e2",
+                "n-7fcc858df87372"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-obs-2-f2",
+              "label": "Around the strikes",
+              "text": "The Star (Malaysia) reports a global backlash and Nigeria's labour congress condemns the attacks, while Punch describes Cubans celebrating New Year despite fear of more strikes and Onet (Poland) quotes Cubans saying 'we lack everything'. Pulzo reports Colombia, under De la Espriella, reaffirming its criticism of the Cuban government at the UN. The National Post reports Trump considering new attacks on Iran.",
+              "articleIds": [
+                "n-f8b31d85fbec16",
+                "n-e8213ef0bbf764",
+                "n-5250900d3ff3e1",
+                "n-dd28ee478d1666",
+                "n-3ee17b8ac265b6",
+                "n-0815f848537274"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-int-1",
+          "kind": "interpretation",
+          "label": "Who sits at the table",
+          "fragments": [
+            {
+              "id": "a-int-1-f1",
+              "label": "From backer to party",
+              "text": "For thirty years the US stood behind Ukraine and Taiwan against the powers next to them. In today's reports it appears beside those powers, with Kyiv receiving terms and Taipei reading silence from the PLA as a sign something has been agreed. Macron asking for support for Ukraine reads as Europe lobbying a table it does not sit at.",
+              "articleIds": [
+                "n-e6f94444adae4e",
+                "n-ba6674d8491e81",
+                "n-3307dbd311884d",
+                "n-12def0aa9664d6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-int-1-f2",
+              "label": "The state with no seat",
+              "text": "Cuba has nobody bargaining for it. Its moves are the ones open to a small state alone: a concession in freeing a dissident, a direct letter to the president, and a stated limit on what it will discuss. Colombia's stance at the UN shows a neighbour siding with the stronger power rather than with the rule against force.",
+              "articleIds": [
+                "n-7f9c3fb9f865e2",
+                "n-9adb913d618e15",
+                "n-7fcc858df87372",
+                "n-3ee17b8ac265b6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-break-f1",
+              "label": "Commentary, not terms",
+              "text": "'Dictate eternal peace' is Corriere's description, not a published agreement, and DW's Taiwan headline is a question from German commentary. The PLA's quiet year may reflect China's own politics or its tariff truce with Washington rather than a bargain over Taiwan. Cuba has freed prisoners in exchanges before, including a release through the Vatican in January 2025, so Costa Morúa's release may be domestic management rather than an answer to the strikes.",
+              "articleIds": [
+                "n-e6f94444adae4e",
+                "n-ba6674d8491e81",
+                "n-7f9c3fb9f865e2"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-break-f2",
+              "label": "Where the cases part",
+              "text": "Ukraine is at war with Russia, Taiwan is at peace, and Cuba was attacked by the very power said to be bargaining over the others. The US still says it supports Ukraine and still sells arms to Taiwan. The join holds only if the reported terms for Kyiv and the fears over Taiwan turn into decisions; on today's evidence they are reports and worries.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INVASION / PATRONAGE / BARGAINING",
+          "text": "Russia's full invasion of Ukraine in February 2022 made the United States the main outside backer of a state on a rival's border: by April 2024 Congress had approved about 175 billion dollars for Ukraine. The same years showed what happens to a small state whose patron trades it. In November 2020 Moscow brokered the end of the Karabakh war, and in September 2023 Azerbaijan took the territory while Russian peacekeepers stood aside. In June 2025 American bombers struck Fordow, showing that a state without a bomb can be hit by the power it is negotiating with. By these headlines the American role has changed again: a two-day New Year truce and swaps of 350 prisoners each run alongside terms that Corriere describes as set by Russia, China and the US together. Díaz-Canel's letter to Trump belongs to the same years: once force has been used, the small state bargains directly with the power that used it.",
+          "trajectoryIds": [
+            "karabakh-2020",
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CEASEFIRES / RESETS / REVERSALS",
+          "text": "The war in Georgia in August 2008 ended on a ceasefire drafted by France's president with Moscow, and Georgia signed what it was given. After Russia took Crimea in 2014, the Minsk agreements of September 2014 and February 2015 were negotiated by Germany and France with Russia and Ukraine, with the US outside the room and Kyiv bound to terms it called unworkable. The US moved toward Cuba and back: Obama and Raúl Castro announced restored relations in December 2014, embassies reopened in July 2015, Trump reversed much of it in 2017, and Cuba was returned to the terrorism list in January 2021. The Iran nuclear deal of July 2015 was made by six powers and abandoned by one in 2018. These years taught small states that agreements about them are made by a few governments and last as long as those governments do. That is why Havana writes to the president himself, and why German commentators ask what Berlin can do about Taiwan.",
+          "trajectoryIds": [
+            "jcpoa-2015"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "ASSURANCES / ENLARGEMENT / EMBARGO",
+          "text": "The end of the Cold War made the US the backer of the small states along its former rival's edge. In the Budapest Memorandum of December 1994 Ukraine gave up the nuclear weapons on its soil for assurances, not guarantees, from the US, Britain and Russia. In March 1996 Clinton sent two carrier groups near Taiwan during Chinese missile tests. NATO took in Poland, Hungary and the Czech Republic in 1999 and the Baltic states in 2004, and the invasion of Iraq in 2003 showed the US would also remake states by force. Cuba went the other way: Soviet subsidies ended, the Special Period began, and the Torricelli Act of 1992 and the Helms-Burton Act of 1996 wrote the embargo into law. Krastev and Holmes describe the years after 1989 as an age when smaller states copied the West in return for its protection. Today's headlines show both halves revised: assurances to Kyiv and Taipei turned into talks with Moscow and Beijing, and the embargo on Havana turned into strikes and a released dissident.",
+          "trajectoryIds": [
+            "iraq-2003"
+          ],
+          "bookIds": [
+            "light-that-failed"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "YALTA / CHARTER / MISSILE CRISIS",
+          "text": "At Yalta in February 1945 three leaders drew the post-war zones of Europe, and in June the UN Charter's Article 2(4) promised every state, however small, protection from force against its territory. The Security Council veto exempted the five powers that wrote it. The following decades ran on both texts. In 1956 Britain and France learned at Suez that a settlement in someone else's region lasts as long as the outside power behind it. In October 1962 Kennedy and Khrushchev ended the missile crisis without asking Castro. In February 1972 Nixon and Zhou Enlai wrote the Shanghai Communiqué's language on Taiwan without Taipei, and in 1979 the US moved its embassy to Beijing. Hobsbawm's history of the century reads the Cold War as two powers that mostly kept to their own zones. Cuba's deputy foreign minister, saying internal affairs are not a subject for talks with Washington, appeals to the Charter's version of that order against the Yalta version.",
+          "trajectoryIds": [
+            "suez-1956"
+          ],
+          "bookIds": [
+            "age-of-extremes"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-e6f94444adae4e",
+        "n-57768792fb3df8",
+        "n-12def0aa9664d6",
+        "n-39178162b287fe",
+        "n-54974d02f6a427",
+        "n-049539736701aa",
+        "n-42930221f3359f",
+        "n-6e4fc50271a150",
+        "n-ba6674d8491e81",
+        "n-3307dbd311884d",
+        "n-9adb913d618e15",
+        "n-7f9c3fb9f865e2",
+        "n-7fcc858df87372",
+        "n-f8b31d85fbec16",
+        "n-e8213ef0bbf764",
+        "n-5250900d3ff3e1",
+        "n-dd28ee478d1666",
+        "n-3ee17b8ac265b6",
+        "n-0815f848537274"
+      ]
+    },
+    {
+      "id": "january-charges-as-relief-ends",
+      "line": "Over three days of year-end notices, caps that every buyer got have ended, and help now goes to those who qualify and apply.",
+      "kicker": "SUBSIDY / ELIGIBILITY / PAPERWORK",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A government outside Germany and Korea ends a fuel or energy price cap in January and replaces it with payments for named households.",
+          "by": "2027-01-28",
+          "because": "If the notices show a change in how relief is spent rather than ordinary year-end repricing, other governments under the same budget strain will make the same swap.",
+          "id": "20261231T215225-january-charges-as-relief-ends-1"
+        },
+        {
+          "what": "A government, auditor or regulator reports that fewer people than expected claimed a targeted energy, housing or cost-of-living benefit.",
+          "by": "2027-01-28",
+          "because": "Help that must be claimed misses some who qualify, as the Niagara couple's lost rebate shows, and the move from caps to claims makes that gap a reported figure.",
+          "id": "20261231T215225-january-charges-as-relief-ends-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is 2023, when European governments wound down the universal energy caps and fuel discounts of 2022, Germany's three-month fuel tax cut among them, and moved to targeted support. Inflation fell and the switch held, though take-up of targeted help was uneven. The difference now is that the relief being withdrawn came with a war around Iran that, by these headlines, is not settled, with Trump reported to be weighing new attacks, so the price the relief absorbed may come back.",
+        "paths": [
+          {
+            "name": "Targeted help replaces caps",
+            "weight": "favoured",
+            "text": "Through the first quarter of 2027 governments keep narrowing help to households that qualify, and complaints move from prices to forms, deadlines and missed claims. This is favoured because budgets are strained and lower oil prices, which Korea cites, give governments cover to end caps without a visible price jump.",
+            "sign": "A government announces a payment for low-income households in place of a price cap it has just ended."
+          },
+          {
+            "name": "Caps return after a price spike",
+            "weight": "possible",
+            "text": "If fighting around Iran resumes and fuel prices rise again in the spring, governments reintroduce discounts and caps within weeks, as Korea did several times after 2021. This is less likely in the short run because world prices are reported falling.",
+            "sign": "A government reintroduces a fuel discount or price cap within two months of ending it."
+          },
+          {
+            "name": "Protest forces relief back",
+            "weight": "unlikely",
+            "text": "Strikes or protests over January tariffs, in Argentina or elsewhere, push a government to suspend increases for everyone. It is unlikely because most of the rises are small, staggered and set by regulators rather than announced by ministers.",
+            "sign": "A government suspends a January tariff or fare increase after a strike or protest."
+          }
+        ],
+        "decade": "Over ten years, help with living costs looks set to arrive more often as a claim to be filed than as a lower price, so a household's ability to qualify and apply will count as much as its income."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Since 29 December, headlines from nine countries have announced what changes on 1 January: Germany's fuel discount ends and Korea lifts its petrol price cap, Argentina authorises new electricity, gas and transport tariffs, Ukrainian suppliers publish January gas prices, and health contributions rise in Germany and Colombia. In the same three days the help that remains has been tied to forms and conditions: Italy's new ISEE declaration for bonuses and benefits, region-by-region car tax exemptions, Shenzhen subsidies for named goods, and a Canadian couple who missed a housing rebate. Read together, the notices show governments moving their spending on prices from caps that reach every buyer to schemes a household must qualify for and claim, which costs less and reaches fewer people.",
+      "events": [
+        {
+          "label": "Fuel caps and discounts end",
+          "articleIds": [
+            "n-0d290b67692ac5",
+            "n-7ba98eb6d8665d",
+            "n-9d5ceb11f1b999"
+          ]
+        },
+        {
+          "label": "Energy and transport tariffs reset",
+          "articleIds": [
+            "n-7dac5eb7a22726",
+            "n-2d120b9134a995",
+            "n-a2e405df1ee975"
+          ]
+        },
+        {
+          "label": "Health contributions rise",
+          "articleIds": [
+            "n-283eec599113e4",
+            "n-76fa0f2ca1847c"
+          ]
+        },
+        {
+          "label": "Means tests and rebates decide help",
+          "articleIds": [
+            "n-974535cfe89258",
+            "n-1c703fd4f988a6",
+            "n-065ab534f41e02"
+          ]
+        },
+        {
+          "label": "Subsidies and caps kept for named things",
+          "articleIds": [
+            "n-976c7abcc75a8a",
+            "n-a2f3c0ecfa5f85"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-obs-1",
+          "kind": "observation",
+          "label": "What ends on 1 January",
+          "fragments": [
+            {
+              "id": "b-obs-1-f1",
+              "label": "Fuel caps and discounts",
+              "text": "On 29 December NDR (Germany) reported a rush on Hamburg petrol stations before the end of the fuel discount, and on 31 December WELT asks whether prices are being raised in advance. Financial News (Korea) reports the maximum petrol price cap lifted from 1 January, with the government expecting prices to fall by 20 won a litre.",
+              "articleIds": [
+                "n-0d290b67692ac5",
+                "n-7ba98eb6d8665d",
+                "n-9d5ceb11f1b999"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-obs-1-f2",
+              "label": "Tariffs and contributions",
+              "text": "On 30 December Clarín reported Buenos Aires subway fares rising by more than 2,000 pesos with buses and tolls also up, and on 31 December LV12 reports the government authorising new electricity and gas tariffs for January. UNIAN reported Ukrainian suppliers' January gas prices on 30 December. NDR reported higher health insurance costs in Germany on 30 December, and El Universal asked on 29 December who will pay more for health in Colombia.",
+              "articleIds": [
+                "n-7dac5eb7a22726",
+                "n-2d120b9134a995",
+                "n-a2e405df1ee975",
+                "n-283eec599113e4",
+                "n-76fa0f2ca1847c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-obs-2",
+          "kind": "observation",
+          "label": "Help that remains, and its terms",
+          "fragments": [
+            {
+              "id": "b-obs-2-f1",
+              "label": "Forms and conditions",
+              "text": "Il Messaggero (Italy) explains new ISEE forms that decide access to bonuses, subsidies and benefits in 2027, after setting out on 29 December the region-by-region rules for avoiding car tax. The Niagara Falls Review reports a couple who missed the HST rebate on a new home they still do not have.",
+              "articleIds": [
+                "n-974535cfe89258",
+                "n-1c703fd4f988a6",
+                "n-065ab534f41e02"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-obs-2-f2",
+              "label": "Help for named goods",
+              "text": "NBD (China) reports Shenzhen's 2027 consumer subsidies opening on 1 January for listed goods, drones and gold jewellery among them. Buyers get the money only for what is on the list.",
+              "articleIds": [
+                "n-976c7abcc75a8a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-int-1",
+          "kind": "interpretation",
+          "label": "From caps to claims",
+          "fragments": [
+            {
+              "id": "b-int-1-f1",
+              "label": "Why the switch",
+              "text": "A cap acts on the price and reaches everyone at the till, including those who could pay. A means-tested benefit or rebate reaches only those who file, which makes it cheaper and leaves some eligible people out. Korea's case shows a cap ending because world prices fell; Germany's shows a discount ending while drivers expect rises. The Niagara couple is what the second design costs a household that misses a rule.",
+              "articleIds": [
+                "n-9d5ceb11f1b999",
+                "n-7ba98eb6d8665d",
+                "n-065ab534f41e02",
+                "n-974535cfe89258"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-int-1-f2",
+              "label": "Charges for all, help for some",
+              "text": "The rises in the notices fall on every payer: health premiums in Germany and Colombia, regulated tariffs in Argentina and Ukraine. The relief does not. Over three days the year's last decisions have widened what everyone pays and narrowed who is helped.",
+              "articleIds": [
+                "n-283eec599113e4",
+                "n-76fa0f2ca1847c",
+                "n-2d120b9134a995",
+                "n-a2e405df1ee975"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-break-f1",
+              "label": "Every January looks like this",
+              "text": "New prices on 1 January are routine: insurers reset contributions, regulators reprice energy and transit authorities change fares every year, so three days of such notices may show nothing more than the calendar. Against the join, Morebus in Bournemouth caps bus fares at 2 pounds across three zones from 1 January, a universal cap being extended, and Shenzhen's subsidies are tied to goods, not to income. The events also differ in kind: some are regulated price rises, some taxes, one a rebate rule, one a consumer stimulus, and the Korean cap ends because petrol is falling, not to save money.",
+              "articleIds": [
+                "n-a2f3c0ecfa5f85",
+                "n-976c7abcc75a8a",
+                "n-9d5ceb11f1b999"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "ENERGY SHOCK / PRICE CAPS / WAR",
+          "text": "Governments learned to cap prices again in 2022. After Russia's invasion, European gas reached about 340 euros a megawatt hour in August 2022; Germany cut fuel tax for three months that summer and then spent heavily on gas and electricity price brakes that ran through 2023. Korea cut its fuel tax from November 2021 and extended the cut again and again. Argentina began in 2022 to withdraw utility subsidies from households that did not register and qualify, the first large switch from price to claimant. The Iran war, from the June 2025 strikes on Fordow onwards, brought a second round of fuel relief. By these headlines that round is now ending: Hamburg drivers rushed to fill up before the discount lapsed, and Korea lifts its petrol cap expecting prices to fall by 20 won a litre. The tools of 2022 were caps for everyone; what the January notices keep is the narrower help.",
+          "trajectoryIds": [
+            "fordow-2025"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / TARGETING / OIL SLUMP",
+          "text": "The years after 2008 made targeted help the standard advice to governments. Eurozone rules and IMF programmes told borrowers to replace general subsidies with transfers to the poor. The oil price collapse of 2014 gave the opening: Egypt raised fuel prices sharply that July, India freed diesel prices in October, and Indonesia ended most of its petrol subsidy in January 2015. Italy rebuilt its means test in a 2013 decree in force from 2015; the ISEE declaration Il Messaggero explains for 2027 is that test, now the gate to most bonuses and benefits. Argentina raised utility tariffs from 2016 until its Supreme Court required public hearings for gas increases that August. The lesson these years left was that caps are easiest to remove when world prices fall, which is the condition Korea's government cites as it lifts its petrol cap on 1 January.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "MEANS TEST / CASH TRANSFERS / TAKE-UP",
+          "text": "The 1990s moved anti-poverty spending from prices to people. Mexico's Progresa of 1997 paid poor mothers in cash on conditions, and Brazil's Bolsa Família of 2003 was built on a single register of eligible households. Canada introduced its goods and services tax in 1991 with a credit for low-income households and a rebate for buyers of new homes, the line of help the Niagara couple missed under the harmonised tax. Germany's Hartz reforms of 2003 to 2005 merged benefits under one means test. With targeting came the problem economists have measured since: a share of eligible people never claim, through ignorance, stigma or paperwork. James Scott's account of how states make citizens readable through registers and forms fits the shift, since a household the form cannot read is not helped. That cost is the one the January notices leave out.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "seeing-like-a-state"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "WELFARE STATE / RATIONING / UNIVERSALISM",
+          "text": "The post-war welfare states treated basic prices as public business. Britain kept food rationing until 1954 and built universal flat-rate benefits on the Beveridge Report of 1942. Perón's Argentina nationalised utilities and held tariffs low from 1946, the start of the subsidy that the tariffs authorised for January are still unwinding. Italy and Korea controlled the prices of staples for decades. Richard Titmuss argued in the 1960s that services only for the poor become poor services, the case for universal provision. Polanyi wrote in 1944 that markets left to themselves provoke society to pull them back, and the price caps of the 2020s were one such pull. The January notices show the post-war answer giving way: contributions such as German and Colombian health premiums still fall on every payer, while relief is kept for those who apply.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "great-transformation"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "january-charges-as-relief-ends",
+      "built": {
+        "key": "january-charges-as-relief-ends",
+        "subject": "New charges and ended discounts taking effect on 1 January",
+        "firstSeen": "2026-12-29",
+        "days": 2
+      },
+      "articleIds": [
+        "n-0d290b67692ac5",
+        "n-7ba98eb6d8665d",
+        "n-9d5ceb11f1b999",
+        "n-7dac5eb7a22726",
+        "n-2d120b9134a995",
+        "n-a2e405df1ee975",
+        "n-283eec599113e4",
+        "n-76fa0f2ca1847c",
+        "n-974535cfe89258",
+        "n-1c703fd4f988a6",
+        "n-065ab534f41e02",
+        "n-976c7abcc75a8a",
+        "n-a2f3c0ecfa5f85"
+      ]
+    },
+    {
+      "id": "chips-hold-asian-currencies",
+      "line": "In Asia a currency now holds its value if its country makes AI chips, and otherwise leans on central banks and the Fed.",
+      "kicker": "SEMICONDUCTORS / EXCHANGE RATES / CONCENTRATION",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Bank Indonesia or the Philippine central bank intervenes in the currency market or holds or raises its rate, naming the dollar or the Federal Reserve.",
+          "by": "2027-01-28",
+          "because": "If currencies without a chip export depend on policy rather than earnings, their central banks have to act whenever US yields rise, as Globes reports they are doing.",
+          "id": "20261231T215225-chips-hold-asian-currencies-1"
+        },
+        {
+          "what": "Korea or Taiwan reports record chip exports for December or for 2026, cited as support for the currency or for growth.",
+          "by": "2027-01-15",
+          "because": "The join rests on one export carrying the currency; export figures showing chips' weight rising would confirm the mechanism behind the won's recovery.",
+          "id": "20261231T215225-chips-hold-asian-currencies-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is 1999 to 2001, when the first internet boom lifted Korean and Taiwanese chip exports and currencies, and the Nasdaq's fall from March 2000 then pushed Taiwan into its first recession in 2001 and cut Korea's growth from about 9 per cent to under 5. The difference now is concentration: a few firms such as SK Hynix and the Taiwanese packagers carry a larger share of exports and share prices than any firm did then, and US interest rates are higher.",
+        "paths": [
+          {
+            "name": "The split holds into mid-2027",
+            "weight": "favoured",
+            "text": "American AI server spending continues through the first half of 2027, the won and Taiwanese markets stay firm, and Indonesia and the Philippines defend their currencies with high rates and intervention while listings stay thin. This is favoured because the year-end figures show the gap widening, not closing, and US yields are climbing again.",
+            "sign": "Bank Indonesia or the BSP intervenes or keeps rates high, naming the Fed."
+          },
+          {
+            "name": "A chip correction reaches the won",
+            "weight": "possible",
+            "text": "A pause in US AI orders or a fall in memory prices takes chip shares down and the won gives back much of its gain within months. It is possible because the gain rests on a few firms and one kind of customer.",
+            "sign": "SK Hynix or Samsung shares fall more than 15 per cent in a month on reports of slowing AI orders."
+          },
+          {
+            "name": "Fed cuts lift the whole region",
+            "weight": "unlikely",
+            "text": "US yields fall sharply, the dollar weakens and currencies without chip exports rise with the won, ending the split. It is unlikely in the coming months because yields are reported rising and US jobless claims remain low.",
+            "sign": "The Fed cuts rates and the rupiah and peso rise alongside the won."
+          }
+        ],
+        "decade": "Over ten years, if this holds, savings and pensions in Korea and Taiwan will be tied ever more closely to the spending plans of a few American AI builders, while the rest of Asia measures its currencies against theirs and against the Fed."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Herald Business reports that semiconductors and rate rises took the Korean won from 1,560 back to 1,320 to the dollar this year; Taiwan's ASE doubled its share price and market value on the AI wave, and Korean analysts name SK Hynix as the one chip stock to hold. In the same year-end round-up China's growth is 4.6 per cent, the lowest in 36 years outside the pandemic, Indonesia's rupiah firms only slightly under 'the Fed's shadow' after a year of nine listings, and the Philippine central bank puts five major banks on watch for crisis readiness. One export, memory and packaging for AI servers, divides the region's year: where it is made, money held its value, and where it is not, currencies and markets rest on central banks at home and on rates in Washington.",
+      "events": [
+        {
+          "label": "Korean won recovers on chips",
+          "articleIds": [
+            "n-18b55e0de355c0"
+          ]
+        },
+        {
+          "label": "Chip shares surge in Seoul and Taipei",
+          "articleIds": [
+            "n-526df847eec8f3",
+            "n-9e773a66bfbc62",
+            "n-07db15d9298492"
+          ]
+        },
+        {
+          "label": "China's growth lowest in 36 years",
+          "articleIds": [
+            "n-55715a25bd18ef",
+            "n-b11addc2875adf"
+          ]
+        },
+        {
+          "label": "Rupiah under the Fed, few listings",
+          "articleIds": [
+            "n-7db3f0c6644d7f",
+            "n-2a232e3640317f"
+          ]
+        },
+        {
+          "label": "Banks watched, yields rising, shilling exposed",
+          "articleIds": [
+            "n-3bb5b88ad2e793",
+            "n-40a4bc483032b8",
+            "n-1450ef67758f9b",
+            "n-d03789bf85abdd"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-obs-1",
+          "kind": "observation",
+          "label": "The chip side of the year",
+          "fragments": [
+            {
+              "id": "c-obs-1-f1",
+              "label": "The won",
+              "text": "Herald Business (Korea) reports the won moving from 1,560 to 1,320 to the dollar, saying semiconductors and rate rises erased the first half's fear over the exchange rate. The headline names both causes.",
+              "articleIds": [
+                "n-18b55e0de355c0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-obs-1-f2",
+              "label": "The shares",
+              "text": "UDN (Taiwan) reports ASE among the big winners of the AI wave, its share price and market value both doubling in 2026. Financial News (Korea) names SK Hynix over Samsung and Micron if one chip stock is chosen, and NBD (China) reports SK Hynix up more than 2 per cent in US pre-market trading.",
+              "articleIds": [
+                "n-526df847eec8f3",
+                "n-9e773a66bfbc62",
+                "n-07db15d9298492"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-obs-2",
+          "kind": "observation",
+          "label": "The other side",
+          "fragments": [
+            {
+              "id": "c-obs-2-f1",
+              "label": "China",
+              "text": "Hankyoreh (Korea) reports China's 2026 growth at 4.6 per cent, the lowest in 36 years outside the Covid period. Herald Business carries Xi's New Year address claiming strong resilience and stressing AI development.",
+              "articleIds": [
+                "n-55715a25bd18ef",
+                "n-b11addc2875adf"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-obs-2-f2",
+              "label": "Rupiah, peso banks, yields",
+              "text": "Liputan6 (Indonesia) reports the rupiah slightly stronger but under the Fed's shadow, and only nine IPOs in 2026. Philstar reports the Bangko Sentral putting five major banks on watch for crisis readiness. Globes (Israel) asks why US bond yields are climbing again, Ammon (Jordan) reports Asian indices closing the year mixed, and Channel Africa reports Uganda's central bank warning that a delayed IMF programme could weaken the shilling.",
+              "articleIds": [
+                "n-7db3f0c6644d7f",
+                "n-2a232e3640317f",
+                "n-3bb5b88ad2e793",
+                "n-40a4bc483032b8",
+                "n-d03789bf85abdd",
+                "n-1450ef67758f9b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-int-1",
+          "kind": "interpretation",
+          "label": "One export as the currency's support",
+          "fragments": [
+            {
+              "id": "c-int-1-f1",
+              "label": "Earnings or policy",
+              "text": "Dollars paid by American AI builders for memory and packaging are converted by Korean and Taiwanese exporters, and that flow supports their currencies whatever the Fed does. Economies without that export have only the second cause the won headline names, interest rates, and must set them with one eye on US yields. Xi's stress on AI development reads as a plan to move China onto the first side.",
+              "articleIds": [
+                "n-18b55e0de355c0",
+                "n-7db3f0c6644d7f",
+                "n-40a4bc483032b8",
+                "n-b11addc2875adf"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-int-1-f2",
+              "label": "The risk on the winning side",
+              "text": "A currency held up by one export moves when that export does. The analyst's single pick and ASE's doubling show how much of Seoul's and Taipei's year rests on a few firms selling to a few customers, which is the exposure the losing side does not have.",
+              "articleIds": [
+                "n-9e773a66bfbc62",
+                "n-526df847eec8f3"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-break-f1",
+              "label": "Other causes, missing evidence",
+              "text": "The won headline gives rate rises equal weight with chips, so Korean policy did part of the work. China's slowdown comes mainly from property and weak demand, and China makes many chips under US export controls, so it is not simply on the non-chip side. Indonesia's thin listings and the Philippine watch list may reflect local rules or routine supervision. Taiwan's currency does not appear in the headlines at all, and Japan, a large maker of chip equipment, is absent. What the events do not share: one is an exchange rate, one a growth figure, one a list of banks, one a count of listings.",
+              "articleIds": [
+                "n-18b55e0de355c0",
+                "n-55715a25bd18ef",
+                "n-2a232e3640317f",
+                "n-3bb5b88ad2e793"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "AI SPENDING / MEMORY / DOLLAR RATES",
+          "text": "ChatGPT's release in November 2022 started a spending race among American cloud firms, which by these headlines and company reports now put hundreds of billions of dollars a year into servers. Each AI accelerator needs stacks of high-bandwidth memory, a product SK Hynix has led since 2023, and advanced packaging, where Taiwanese firms such as ASE and TSMC hold most capacity. That is why one chip stock is the analysts' single pick in Seoul and why ASE's value doubled. The same years brought the fastest US rate rises in four decades, from near zero in March 2022 to 5.25 to 5.5 per cent by July 2023, and the won weakened past 1,400 to the dollar more than once. By these headlines it reached 1,560 early this year before chip earnings and Korean rate rises brought it back to 1,320. The decade's two forces, AI spending and dollar rates, now set the region's currencies between them.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "LIQUIDITY / TAPER / CAPITAL FLIGHT",
+          "text": "The 2008 crisis and the Federal Reserve's bond buying that followed pushed money into emerging markets in search of yield, and its withdrawal showed who depended on it. When the Fed signalled in May 2013 that it would slow its purchases, Morgan Stanley's analysts named a Fragile Five of currencies with current-account deficits, Indonesia's among them, and the rupiah lost about a fifth of its value that year. Korea and Taiwan, running surpluses, were largely spared. China's devaluation of August 2015 showed a second source of strain. Tooze's account of the decade shows how the Fed became the lender and rate-setter for the world's dollar borrowers. The habit of Asian central banks watching Washington before they act dates from these years, and it is what Liputan6 means by the Fed's shadow over a rupiah that firms only slightly at the year's end.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "EXPORT-LED GROWTH / CRISIS / RESERVES",
+          "text": "The 1997 crisis decided how Asia would hold its money. The won fell from about 900 to almost 2,000 to the dollar in December 1997 and Korea took an IMF package of about 58 billion dollars; the rupiah fell from about 2,400 to near 16,000 by mid-1998, and Suharto resigned that May after students occupied parliament. The lesson drawn was to export, run surpluses and hoard dollars: Korea's reserves rose from about 20 billion dollars in 1997 to more than 400 billion. The same years made Korea and Taiwan chip countries. Samsung became the largest maker of memory chips in 1992, and TSMC, founded in 1987, became the main contract maker. The dot-com crash of 2000 then showed the risk when Taiwan's economy shrank in 2001. The won rescued by semiconductors is the post-1997 model working, and Indonesia's nine listings a reminder of which side of 1998 a country landed on.",
+          "trajectoryIds": [
+            "jakarta-1998",
+            "dotcom-2000"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "DEVELOPMENTAL STATE / ALLIANCE / MARKET ACCESS",
+          "text": "Korea and Taiwan were built after 1945 as American allies with access to the American market, a bargain made predictable by the Bretton Woods system of fixed dollar rates until 1971. Both governments directed credit to chosen industries. Park Chung-hee announced the heavy and chemical industry drive in 1973; Taiwan set up its Industrial Technology Research Institute the same year and in 1985 brought in Morris Chang to run it, which led to TSMC. Chalmers Johnson called this the developmental state, after Japan, whose Meiji leaders had industrialised to avoid being colonised. Park's assassination in October 1979 ended the man but not the method. The Plaza Accord of 1985, which pushed up the yen, moved electronics production toward Korea and Taiwan. Xi's New Year address stressing AI development is China's version of the same plan, attempted late and under US export controls that Korea and Taiwan never faced.",
+          "trajectoryIds": [
+            "meiji-1868",
+            "seoul-1979"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-18b55e0de355c0",
+        "n-526df847eec8f3",
+        "n-9e773a66bfbc62",
+        "n-07db15d9298492",
+        "n-55715a25bd18ef",
+        "n-b11addc2875adf",
+        "n-7db3f0c6644d7f",
+        "n-2a232e3640317f",
+        "n-3bb5b88ad2e793",
+        "n-40a4bc483032b8",
+        "n-d03789bf85abdd",
+        "n-1450ef67758f9b"
+      ]
+    },
+    {
+      "id": "us-rules-dated-years-ahead",
+      "line": "Washington's trade and security rules now come with dates years ahead, so firms abroad plan around them rather than wait for a deal.",
+      "kicker": "TIMETABLES / LEVERAGE / RELOCATION",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "A company announces a new or expanded copper smelter or refinery in the United States and names the refined copper tariff.",
+          "by": "2027-01-28",
+          "because": "If suppliers plan around dated rules, a tariff stepping up on a published date in 2028 should draw refining investment rather than requests for exemptions.",
+          "id": "20261231T215225-us-rules-dated-years-ahead-1"
+        },
+        {
+          "what": "A Chinese carmaker announces a factory site or plant agreement in an EU country and names US restrictions as a reason.",
+          "by": "2027-01-28",
+          "because": "A vehicle ban set for fifteen years closes the US market for any planning horizon, so Chinese makers commit capacity elsewhere instead of waiting for a deal.",
+          "id": "20261231T215225-us-rules-dated-years-ahead-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is 1981, when Japan agreed limits on car exports to the US under pressure from Washington; Honda began building cars in Ohio in 1982 and Toyota and Nissan followed, so the limit became a reason to build in America. Those restraints were renewed year by year and lapsed in 1994. The difference now is that the US rules are set years ahead by decree under security law, and the vehicle ban closes the market rather than inviting producers in.",
+        "paths": [
+          {
+            "name": "Suppliers move to the timetable",
+            "weight": "favoured",
+            "text": "Through 2027 copper refiners and buyers sign US refining and supply plans ahead of the 2028 step, Chinese carmakers push capacity into Europe and Latin America, and firms in Taiwan and Korea move their products to the new encryption dates. This is favoured because the dates leave suppliers no reason to wait, and the reactions in today's headlines, from India and from Hyundai's German chief, are already plans rather than appeals.",
+            "sign": "A copper refining investment in the US is announced naming the 2028 tariff step."
+          },
+          {
+            "name": "Exemptions bought in person",
+            "weight": "possible",
+            "text": "Chile or another ally wins an exemption or quota after talks with the president, as Australia did for steel in 2018, and the schedule becomes a bargaining position after all. This remains possible because earlier editions found US market access granted in person.",
+            "sign": "The White House grants a named country an exemption or quota from the refined copper tariff."
+          },
+          {
+            "name": "Courts or Congress stop the schedules",
+            "weight": "unlikely",
+            "text": "A US court or Congress blocks the copper tariff or the vehicle ban before they bite. It is unlikely because Section 232 and national security bans give the president wide discretion that courts have rarely overturned.",
+            "sign": "A US court blocks the refined copper tariff or the Chinese vehicle ban."
+          }
+        ],
+        "decade": "Over ten years, where metals are refined, cars built and code rewritten will follow the dates on US rules more closely than prices or trade talks, and suppliers abroad will plan their factories to a calendar set in Washington."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "The US tariff on refined copper starts at 15 per cent on 1 January and is set to rise to 30 per cent in 2028, as reported from Chile, Korea, India and Britain; China protests a 15-year US ban on Chinese vehicles; the US Bureau of Industry and Security has ruled Taiwan's Accton a separate legal entity outside the Entity List; and the US has brought forward its encryption deadline, banning P-256 and other small curves from the end of 2027 while allowing RSA until 2032. Each is a US rule made under security powers with a date years away, and each gives suppliers abroad a timetable instead of an opening bid. The answers reported so far are plans rather than appeals: Indian experts say their exports will not be hit, and Hyundai's head in Germany prepares for Chinese cars in Europe.",
+      "events": [
+        {
+          "label": "Refined copper tariff scheduled to 2028",
+          "articleIds": [
+            "n-4c440b9a71dd21",
+            "n-73af6689154f87",
+            "n-172c6fe8f095b3",
+            "n-a402f94ca44f79"
+          ]
+        },
+        {
+          "label": "Fifteen-year ban on Chinese vehicles",
+          "articleIds": [
+            "n-57e225f9a4ec46",
+            "n-84b2a9a25a53d9"
+          ]
+        },
+        {
+          "label": "Entity List ruling clears Accton",
+          "articleIds": [
+            "n-adcf6136e35b5a"
+          ]
+        },
+        {
+          "label": "Encryption deadline brought forward",
+          "articleIds": [
+            "n-0916d3ea0fca2a"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "d-obs-1",
+          "kind": "observation",
+          "label": "Copper and cars",
+          "fragments": [
+            {
+              "id": "d-obs-1-f1",
+              "label": "The copper schedule",
+              "text": "La Nación (Chile) reports a 15 per cent US tariff on refined copper from 2027 that will rise further, and Newspim (Korea) gives the dates: 1 January, then 30 per cent in 2028. The Hindu reports Section 232 widened to refined copper, with experts saying Indian exports will not be hit. The Bournemouth Echo reports mining shares rallying as the tariff lifts copper prices.",
+              "articleIds": [
+                "n-4c440b9a71dd21",
+                "n-73af6689154f87",
+                "n-172c6fe8f095b3",
+                "n-a402f94ca44f79"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-obs-1-f2",
+              "label": "The vehicle ban",
+              "text": "Anadolu's Albanian service reports China accusing the US of politicising and weaponising trade after a 15-year ban on Chinese vehicles. Hankyoreh quotes Hyundai's head in Germany calling the Chinese car offensive in Europe an opportunity for an Asian brand.",
+              "articleIds": [
+                "n-57e225f9a4ec46",
+                "n-84b2a9a25a53d9"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-obs-2",
+          "kind": "observation",
+          "label": "A list and a lock",
+          "fragments": [
+            {
+              "id": "d-obs-2-f1",
+              "label": "Accton and encryption",
+              "text": "Storm Media, citing CNA, reports Accton's shares rising to the daily limit at NT$1,875 after the Bureau of Industry and Security confirmed it is an independent legal entity to which Entity List restrictions do not apply. UDN reports the US 'lock change' deadline moved forward: P-256 and other small curves banned from the end of 2027, RSA allowed until the end of 2032.",
+              "articleIds": [
+                "n-adcf6136e35b5a",
+                "n-0916d3ea0fca2a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-int-1",
+          "kind": "interpretation",
+          "label": "Dates instead of bids",
+          "fragments": [
+            {
+              "id": "d-int-1-f1",
+              "label": "The shared form",
+              "text": "The four rules share a form: a US security power, whether Section 232, a national security ban, an export blacklist or a federal cryptography standard, plus a calendar. A tariff that steps up on a published date is not an opening position in talks; it tells smelters and buyers when they must have moved. Markets price the date and the letter: London mining shares rise, and Accton hits its limit in Taipei on one ruling.",
+              "articleIds": [
+                "n-73af6689154f87",
+                "n-a402f94ca44f79",
+                "n-adcf6136e35b5a",
+                "n-0916d3ea0fca2a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-int-1-f2",
+              "label": "Planning, not lobbying",
+              "text": "The reactions in the headlines are plans. India points out that its exports fall outside the tariff, Hyundai prepares for Chinese cars diverted to Europe, and China protests a ban whose fifteen years outlast any truce. For suppliers abroad the US calendar is now a cost to plan for, like a wage or a freight rate.",
+              "articleIds": [
+                "n-172c6fe8f095b3",
+                "n-84b2a9a25a53d9",
+                "n-57e225f9a4ec46"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-break",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "d-break-f1",
+              "label": "Old schedules, waivable dates",
+              "text": "The copper schedule was set out in mid-2025, so its start now is the arrival of an old decision, not a new habit. Dated tariffs have been waived before: the 2018 steel and aluminium tariffs were soon riddled with exemptions and quotas, and earlier editions found access to the US market granted in person by the president. The encryption deadline is a technical standard set on engineering grounds by US security agencies, not trade leverage, and Accton's ruling loosens a rule rather than fixing one in time. What the events do not share: one is a tax, one a ban, one a blacklist clarification and one a technical standard, and only the first two are aimed at foreign producers.",
+              "articleIds": [
+                "n-0916d3ea0fca2a",
+                "n-adcf6136e35b5a"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INDUSTRIAL POLICY / EXPORT CONTROLS / CRYPTOGRAPHY",
+          "text": "The decade turned dated US security rules into industrial policy. The CHIPS and Science Act of August 2022 paid for factories in the US, and the Inflation Reduction Act tied electric-car credits to sourcing rules that tightened year by year. In October 2022 the Commerce Department restricted advanced chip exports to China. In May 2024 the tariff on Chinese electric cars rose to 100 per cent, and in January 2025 Commerce barred Chinese software in connected cars from model year 2027 and hardware from 2030, a ban written years ahead. In July 2025 the White House set out a phased tariff on refined copper, 15 per cent from 2027 and 30 per cent from 2028, the schedule reported this week from Santiago to Seoul. Cryptography followed the same pattern when NIST published its first post-quantum standards in August 2024 with retirement dates for older methods. By these headlines the vehicle ban now runs fifteen years and the P-256 date has moved to the end of 2027.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "TARIFFS / BLACKLISTS / EXEMPTIONS",
+          "text": "After 2008 Washington used trade rules more often, and mostly as bargaining positions. Obama put a safeguard tariff on Chinese tyres in 2009. In March 2018 Trump used Section 232 of the 1962 trade law to tax steel at 25 per cent and aluminium at 10 per cent, then traded exemptions: Korea accepted a steel quota that year and Australia was spared. ZTE was barred from buying US parts in April 2018 and freed in July after Trump spoke to Xi. Huawei was put on the Entity List in May 2019. Those years made every listing and tariff look provisional, open to a phone call between leaders. Accton's rise to its daily limit on one letter from the Bureau of Industry and Security shows how much a single ruling still moves a company's value; the schedules now attached to copper and vehicles are an attempt to make the rules last longer than any call.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "OFFSHORING / STANDARDS / WTO",
+          "text": "The 1990s spread production along the cheapest route and let Washington set technical standards for everyone. The WTO began in 1995 and China joined in December 2001, after which its share of the world's refined copper output rose above 40 per cent while US smelters closed. Software ran on different rules: Netscape's browser of 1995 shipped weakened encryption for export because of US controls, which were eased between 1996 and 2000, and in 2001 the US adopted AES as the federal standard the world then used. In May 2000 Washington switched off the deliberate error in GPS, one government's decision changing navigation everywhere. The encryption date reported by UDN works the same way: a US federal deadline that Taiwanese firms selling to American buyers must meet. The copper tariff, in turn, is an attempt to undo the refining map that the years from 1995 to 2001 drew.",
+          "trajectoryIds": [
+            "gps-2000",
+            "netscape-1995"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "GATT / CONTROLS / SECURITY EXCEPTION",
+          "text": "The legal tools in this week's headlines date from after the war. The GATT of 1947 let members restrict trade to protect essential security interests under Article XXI, a clause seldom used. CoCom, from 1949, coordinated Western export controls against the Soviet bloc and is the ancestor of the Entity List. The Trade Expansion Act of 1962 contained Section 232, letting the president restrict imports that threaten national security; it was used on oil and little else before 2018, and The Hindu's headline now names it for refined copper. These rules were written by people who had watched the Smoot-Hawley tariffs of 1930 and the collapse of world trade that followed, which is why the security clauses were meant to be exceptions. The copper schedule and the 15-year vehicle ban show the exception now used with fixed dates years ahead, as standing policy rather than emergency.",
+          "trajectoryIds": [
+            "great-depression-1929"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-4c440b9a71dd21",
+        "n-73af6689154f87",
+        "n-172c6fe8f095b3",
+        "n-a402f94ca44f79",
+        "n-57e225f9a4ec46",
+        "n-84b2a9a25a53d9",
+        "n-adcf6136e35b5a",
+        "n-0916d3ea0fca2a"
+      ]
+    }
+  ]
+}
