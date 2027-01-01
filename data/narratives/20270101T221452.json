@@ -1,0 +1,1881 @@
+{
+  "schemaVersion": 6,
+  "generatedAt": "2027-01-01T22:24:46Z",
+  "newsGeneratedAt": "2027-01-01T22:14:52Z",
+  "method": "claude-api-batch",
+  "model": "claude-opus-5-5",
+  "promptVersion": "narrative-10",
+  "previousNewsGeneratedAt": "2026-12-31T21:52:25Z",
+  "usage": {
+    "input": 83624,
+    "output": 98590,
+    "tier": "batch"
+  },
+  "notes": [
+    "Edition composed by Claude from the collected headlines, reading titles and metadata only.",
+    "Each narrative is an idea that joins several different events; what it joins is listed at the top. It commits to a claim, and the last rung of every narrative is the case against it. Read both.",
+    "Where a narrative continues one from the previous edition it says what has changed since; every edition is kept, so the reader can step back to where we were.",
+    "A narrative may also resume one that stopped in the last four weeks ('resumes' gives that edition's stamp and the narrative's id), and may be written from a subject the site's notebook has been keeping ('builds'); such a narrative can cite headlines from earlier days, each shown with its date, beside at least three of the day's own.",
+    "Each narrative ends with 'How we got here': four horizons, since 2020, since 2008, since 1989 and since 1945, each the start of a regime the headlines are living inside, and sometimes a fifth that reaches further back and names its own starting year. They are a trajectory, not a verdict.",
+    "Each narrative sets one or two things to watch for: what should follow, by when, if its join is right. Later editions check them against their headlines; the ledger is data/watch.json and the count stands beside the narrative's firmness.",
+    "Each narrative looks ahead: the precedent its join most resembles, two or three paths with one favoured, and where the trajectory points over a decade. That is the writer's anticipation, drawn on what it knows of history and not only on the headlines; the expectations are the earliest dated signs of the favoured path, and are how the site checks it.",
+    "The connections are made by the model, not by the publishers. Follow any headline to the original report before repeating it.",
+    "Books and trajectories appear only where they change how a fragment or a horizon reads."
+  ],
+  "sourceArticles": [
+    {
+      "id": "n-1e564e29b304ff",
+      "title": "Face aux cyberattaques, des dizaines de banques italiennes bloquent leurs applications",
+      "titleEnglish": "Facing Cyberattacks, Dozens of Italian Banks Block Their Apps",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/face-aux-cyberattaques-des-dizaines-de-banques-italiennes-bloquent-leurs-applications_8352416.html",
+      "publisher": "franceinfo",
+      "publisherDomain": "franceinfo.fr",
+      "publishedAt": "2027-01-01T12:46:29Z",
+      "seenAt": "2027-01-01T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-658dee419a31b1",
+      "title": "駭客宣稱竊1億2040萬筆資料！法國身分證網站再遭駭下線，2026年4月才外洩近1200萬人個資 | 國際中心 | 新聞",
+      "titleEnglish": "Hacker claims theft of 120.4 million records; French ID card website hacked again and taken offline, about 12 million personal data leaked in April 2026 | International | News",
+      "url": "https://www.storm.mg/article/11196565",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2027-01-01T15:11:00Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-3ac26b7bf8fbea",
+      "title": "Mutmaßlicher Cyberangriff - Landtag betroffen - WELT",
+      "titleEnglish": "Suspected Cyberattack - State Parliament Affected - WELT",
+      "url": "https://www.welt.de/regionales/berlin/article6b37a5d20547fc4e3fd4c0a9/mutmasslicher-cyberangriff-landtag-betroffen.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2027-01-01T13:32:00Z",
+      "seenAt": "2027-01-01T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-89938c1b09d2c8",
+      "title": "AI網攻逼出緊急狀態！維吉尼亞州動員國民兵，成2026年12月第5州 | 國際中心 | 新聞",
+      "titleEnglish": "AI Cyberattacks Force State of Emergency! Virginia Mobilizes National Guard, Fifth State in December 2026 | International Center | News",
+      "url": "https://www.storm.mg/article/11196627",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2027-01-01T14:45:00Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-fb59c32215f34f",
+      "title": "華爾街喊美股今年藏六風險 點名AI融資與資安問題、中國可能封鎖台灣 | 聯合新聞網",
+      "titleEnglish": "Wall Street warns of six risks for US stocks this year, pointing to AI financing and cybersecurity issues, and possible Chinese blockade of Taiwan | United Daily News",
+      "url": "https://udn.com/news/story/6811/9975504",
+      "publisher": "聯合新聞網",
+      "publisherDomain": "udn.com",
+      "publishedAt": "2027-01-01T19:45:45Z",
+      "seenAt": "2027-01-01T21:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-43aa774738ff88",
+      "title": "公安部刑侦局：银企直联遭AI攻击致资金被盗，请企事业单位立即排查安全风险",
+      "titleEnglish": "Criminal Investigation Bureau of the Ministry of Public Security: direct banking links attacked by AI led to stolen funds; enterprises and institutions urged to check security risks immediately",
+      "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkharus0047166.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-31T21:39:21Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-b3e563e1690e65",
+      "title": "构建安全风险防治体系，中国人工智能法草案提请初次审议",
+      "titleEnglish": "Building a security risk prevention system, China's draft artificial intelligence law submitted for first reading",
+      "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkharuu0627591.shtml",
+      "publisher": "finance.sina.com.cn",
+      "publisherDomain": "finance.sina.com.cn",
+      "publishedAt": "2026-12-31T21:38:51Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "China",
+      "sourceCountryCode": "CN",
+      "sourceRegion": "Asia",
+      "sourceLat": 35,
+      "sourceLon": 104,
+      "language": "zh"
+    },
+    {
+      "id": "n-2e039fdebfb1b8",
+      "title": "Singapore mobilising all available resources to counter surge in cyberattacks: PM Wong",
+      "titleEnglish": "Singapore mobilising all available resources to counter surge in cyberattacks: PM Wong",
+      "url": "https://www.channelnewsasia.com/singapore/pm-wong-new-year-message-resources-surge-cyberattacks-6744421",
+      "publisher": "CNA",
+      "publisherDomain": "channelnewsasia.com",
+      "publishedAt": "2026-12-31T10:17:00Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Singapore",
+      "sourceCountryCode": "SG",
+      "sourceRegion": "Asia",
+      "sourceLat": 1.35,
+      "sourceLon": 103.8,
+      "language": "en"
+    },
+    {
+      "id": "n-dc50242167a27e",
+      "title": "High Court blocks IEBC’s KSh14.3 bn contract with South Korean vendor",
+      "titleEnglish": "High Court blocks IEBC’s KSh14.3 bn contract with South Korean vendor",
+      "url": "https://kenya-today.com/report-high-court-blocks-iebcs-ksh143-bn-contract-with-south-korean-vendor-49762/",
+      "publisher": "Kenya Today",
+      "publisherDomain": "kenya-today.com",
+      "publishedAt": "2027-01-01T01:58:36Z",
+      "seenAt": "2027-01-01T04:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Kenya",
+      "sourceCountryCode": "KE",
+      "sourceRegion": "Africa",
+      "sourceLat": 0.1,
+      "sourceLon": 38,
+      "language": "en"
+    },
+    {
+      "id": "n-bef644c5644a38",
+      "title": "حوار أم احتجاج.. 6 محطات تشرح خلاف المعارضة ومفوضية الانتخابات في كينيا",
+      "titleEnglish": "Dialogue or protest: 6 stages explaining the dispute between the opposition and the electoral commission in Kenya",
+      "url": "https://www.aljazeera.net/news/2026/12/28/%D8%AD%D9%88%D8%A7%D8%B1-%D8%A3%D9%85-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC-6-%D9%85%D8%AD%D8%B7%D8%A7%D8%AA-%D8%AA%D8%B4%D8%B1%D8%AD-%D8%AE%D9%84%D8%A7%D9%81",
+      "publisher": "الجزيرة نت",
+      "publisherDomain": "aljazeera.net",
+      "publishedAt": "2026-12-28T13:02:00Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Qatar",
+      "sourceCountryCode": "QA",
+      "sourceRegion": "Middle East",
+      "sourceLat": 25.3,
+      "sourceLon": 51.2,
+      "language": "ar"
+    },
+    {
+      "id": "n-2c887929c7cb14",
+      "title": "Tinubu inaugurates four INEC commissioners",
+      "titleEnglish": "Tinubu inaugurates four INEC commissioners",
+      "url": "https://dailypost.ng/2026/12/29/tinubu-inaugurates-four-new-inec-commissioners/",
+      "publisher": "Daily Post Nigeria",
+      "publisherDomain": "dailypost.ng",
+      "publishedAt": "2026-12-29T12:59:09Z",
+      "seenAt": "2026-12-29T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-75a91cafb021c6",
+      "title": "2027: INEC posts new RECs to Osun, FCT",
+      "titleEnglish": "2027: INEC posts new RECs to Osun, FCT",
+      "url": "https://punchng.com/2027-inec-posts-new-recs-to-osun-fct/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-29T18:22:45Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-b99e6ab599e53c",
+      "title": "2027: Governor Okpebholo urges Edo voters to back Tinubu’s re-election, APC candidates",
+      "titleEnglish": "2027: Governor Okpebholo urges Edo voters to back Tinubu’s re-election, APC candidates",
+      "url": "https://nigerianobservernews.com/2027/01/2027-governor-okpebholo-urges-edo-voters-to-back-tinubus-re-election-apc-candidates/",
+      "publisher": "The Nigerian Observer",
+      "publisherDomain": "nigerianobservernews.com",
+      "publishedAt": "2026-12-31T23:05:33Z",
+      "seenAt": "2027-01-01T04:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-026570bffc6231",
+      "title": "Anggota DPR Minta Timsel Telusuri Rekam Jejak Calon Anggota KPU dan Bawaslu",
+      "titleEnglish": "House member asks selection committee to investigate track records of KPU and Bawaslu member candidates",
+      "url": "https://www.viva.co.id/berita/nasional/1954649-anggota-dpr-minta-timsel-telusuri-rekam-jejak-calon-anggota-kpu-dan-bawaslu",
+      "publisher": "viva.co.id",
+      "publisherDomain": "viva.co.id",
+      "publishedAt": "2027-01-01T09:30:00Z",
+      "seenAt": "2027-01-01T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Indonesia",
+      "sourceCountryCode": "ID",
+      "sourceRegion": "Asia",
+      "sourceLat": -2,
+      "sourceLon": 118,
+      "language": "id"
+    },
+    {
+      "id": "n-9a52d91c762971",
+      "title": "Ibrahim Kamal perd ses mandats à Dembéni, déclaré inéligible suite au rejet de ses comptes de campagne pour les municipales - Outre-mer La 1ère",
+      "titleEnglish": "Ibrahim Kamal loses his mandates in Dembéni, declared ineligible after rejection of his campaign accounts for the municipal elections - Overseas La 1ère",
+      "url": "https://la1ere.franceinfo.fr/mayotte/ibrahim-kamal-perd-ses-mandats-a-dembeni-declare-ineligible-suite-au-rejet-de-ses-comptes-de-campagne-pour-les-municipales-1772144.html",
+      "publisher": "Mayotte La 1ère",
+      "publisherDomain": "la1ere.franceinfo.fr",
+      "publishedAt": "2026-12-31T10:17:00Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "France",
+      "sourceCountryCode": "FR",
+      "sourceRegion": "Europe",
+      "sourceLat": 46,
+      "sourceLon": 2,
+      "language": "fr"
+    },
+    {
+      "id": "n-66f75b18e19957",
+      "title": "Alessandri y Longueira responden a impugnación de su lista en la UDI y piden rechazar recurso de Hube y Sanhueza - La Tercera",
+      "titleEnglish": "Alessandri and Longueira respond to challenge of their list in the UDI and ask to reject appeal by Hube and Sanhueza - La Tercera",
+      "url": "https://www.latercera.com/politica/noticia/alessandri-y-longueira-responden-a-impugnacion-de-su-lista-en-la-udi-y-piden-rechazar-recurso-de-hube-y-sanhueza/",
+      "publisher": "La Tercera",
+      "publisherDomain": "latercera.com",
+      "publishedAt": "2026-12-31T21:38:45Z",
+      "seenAt": "2026-12-31T21:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Chile",
+      "sourceCountryCode": "CL",
+      "sourceRegion": "Latin America",
+      "sourceLat": -33,
+      "sourceLon": -71,
+      "language": "es"
+    },
+    {
+      "id": "n-bb8daa5cd265d0",
+      "title": "আইনশৃঙ্খলা বাহিনীর সঙ্গে আওয়ামী লীগের সংঘর্ষ ও হতাহতের পর গোপালগঞ্জে ১৪৪ ধারা",
+      "titleEnglish": "Section 144 imposed in Gopalganj after clashes and casualties between law enforcement and Awami League",
+      "url": "https://bangla.bdnews24.com/samagrabangladesh/%E0%A6%9F%E0%A7%81%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BF%E0%A6%AA%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%89%E0%A6%AA%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2027-01-01T17:40:10Z",
+      "seenAt": "2027-01-01T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-a4c04b0c80798f",
+      "title": "কিশোরগঞ্জে আওয়ামী লীগ-বিএনপি সংঘর্ষে নিহত ২",
+      "titleEnglish": "2 killed in Awami League-BNP clash in Kishoreganj",
+      "url": "https://bangla.bdnews24.com/samagrabangladesh/s373wt5mmz",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-12-28T12:08:26Z",
+      "seenAt": "2026-12-28T13:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-2c70e5bc193be4",
+      "title": "গোপালগঞ্জে সেনাবাহিনী, সড়কে গাছের গুঁড়ি অপসারণ, স্বাভাবিক হচ্ছে জনজীবন",
+      "titleEnglish": "Army in Gopalganj, tree trunks removed from roads, public life returning to normal",
+      "url": "https://bangla.bdnews24.com/samagrabangladesh/c2qg82o9ig",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bangla.bdnews24.com",
+      "publishedAt": "2026-12-30T17:41:43Z",
+      "seenAt": "2026-12-30T18:47:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "bn"
+    },
+    {
+      "id": "n-971a8dd13e9760",
+      "title": "Hasina wants to return because she can’t give up lure of money, says BNP’s Rizvi",
+      "titleEnglish": "Hasina wants to return because she can’t give up lure of money, says BNP’s Rizvi",
+      "url": "https://bdnews24.com/bangladesh/skknzwnwd6",
+      "publisher": "bdnews24.com",
+      "publisherDomain": "bdnews24.com",
+      "publishedAt": "2027-01-01T12:58:48Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Bangladesh",
+      "sourceCountryCode": "BD",
+      "sourceRegion": "Asia",
+      "sourceLat": 24,
+      "sourceLon": 90,
+      "language": "en"
+    },
+    {
+      "id": "n-dfe2b125c02207",
+      "title": "Police arrest four over political attack that killed 25-year-old in Gombe",
+      "titleEnglish": "Police arrest four over political attack that killed 25-year-old in Gombe",
+      "url": "https://punchng.com/police-arrest-four-over-political-attack-that-killed-25-year-old-in-gombe/",
+      "publisher": "Punch Newspapers",
+      "publisherDomain": "punchng.com",
+      "publishedAt": "2026-12-31T10:13:43Z",
+      "seenAt": "2026-12-31T10:17:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Nigeria",
+      "sourceCountryCode": "NG",
+      "sourceRegion": "Africa",
+      "sourceLat": 9,
+      "sourceLon": 8,
+      "language": "en"
+    },
+    {
+      "id": "n-1d61f6b0a125fb",
+      "title": "Rais Samia: Vurugu za uchaguzi zililenga kuiangusha serikali",
+      "titleEnglish": "President Samia: Election violence aimed to topple the government",
+      "url": "https://www.dw.com/sw/rais-samia-vurugu-za-uchaguzi-zilikuwa-mpango-wa-kuiangusha-serikali/live-74978538",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2026-12-29T19:02:00Z",
+      "seenAt": "2026-12-29T19:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "sw"
+    },
+    {
+      "id": "n-4bc924e8b8ac3d",
+      "title": "Vuurwerkverbod 2026-2027: alle boetes, regels en straffen",
+      "titleEnglish": "Fireworks ban 2026-2027: all fines, rules and penalties",
+      "url": "https://nieuws.nl/algemeen/vuurwerkverbod-duizenden-kilos-onderschept-bij-grenscontroles-boetes-kunnen-flink-oplopen",
+      "publisher": "Nieuws.nl",
+      "publisherDomain": "nieuws.nl",
+      "publishedAt": "2026-12-30T23:31:00Z",
+      "seenAt": "2027-01-01T10:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Netherlands",
+      "sourceCountryCode": "NL",
+      "sourceRegion": "Europe",
+      "sourceLat": 52,
+      "sourceLon": 5,
+      "language": "nl"
+    },
+    {
+      "id": "n-6739d7f0ecff89",
+      "title": "Ainakin neljä kuollut ilotuliteonnettomuuksissa vuodenvaihteessa Euroopassa",
+      "titleEnglish": "At Least Four Dead in Firework Accidents Over New Year in Europe",
+      "url": "https://www.lansi-savo.fi/uutissuomalainen/10085499",
+      "publisher": "Länsi-Savo",
+      "publisherDomain": "lansi-savo.fi",
+      "publishedAt": "2027-01-01T13:45:35Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "fi"
+    },
+    {
+      "id": "n-cc5828b62f0a54",
+      "title": "Botti di Capodanno a Roma, due feriti gravi e decine di accessi negli ospedali. Soccorsi anche giovani per abuso di alcol",
+      "titleEnglish": "Fireworks in Rome, Two Seriously Injured and Dozens of Hospital Admissions. Young People Also Rescued for Alcohol Abuse",
+      "url": "https://roma.corriere.it/notizie/cronaca/27_gennaio_01/botti-di-capodanno-a-roma-due-feriti-gravi-e-decine-di-accessi-negli-ospedali-soccorsi-anche-giovani-per-abusi-di-alcol-d7c9f590-7d8c-4db0-82fd-49b628d9exlk.shtml",
+      "publisher": "Corriere della sera",
+      "publisherDomain": "roma.corriere.it",
+      "publishedAt": "2027-01-01T12:12:02Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Italy",
+      "sourceCountryCode": "IT",
+      "sourceRegion": "Europe",
+      "sourceLat": 42,
+      "sourceLon": 12,
+      "language": "it"
+    },
+    {
+      "id": "n-24cd1e1231015b",
+      "title": "Silvester-Bilanz: Unbekannte sprengen Blitzer, die Menge jubelt – Heftige Attacken auf Polizei – Tote durch Feuerwerk ++ Liveticker - WELT",
+      "titleEnglish": "New Year's Eve Tally: Unknown Persons Blow Up Speed Camera as Crowd Cheers – Heavy Attacks on Police – Deaths From Fireworks ++ Live Ticker - WELT",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-bilanz-unbekannte-sprengen-blitzer-die-menge-jubelt-heftige-attacken-auf-polizei-tote-durch-feuerwerk-liveticker.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2027-01-01T13:32:00Z",
+      "seenAt": "2027-01-01T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-8dc8d6067dc3a1",
+      "title": "Böllerverletzungen und Angriffe überschatten Silvesterfeiern - WELT",
+      "titleEnglish": "Firecracker Injuries and Attacks Overshadow New Year's Eve Celebrations - WELT",
+      "url": "https://www.welt.de/regionales/nrw/article6b37a6865a25007e0a373dbd/boellerverletzungen-und-angriffe-ueberschatten-silvesterfeiern.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2027-01-01T13:32:00Z",
+      "seenAt": "2027-01-01T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-bfd474ea58a82c",
+      "title": "Redmann zu Angriffen: Täter schnell zur Verantwortung ziehen - WELT",
+      "titleEnglish": "Redmann on Attacks: Perpetrators Must Be Held Accountable Quickly - WELT",
+      "url": "https://www.welt.de/regionales/berlin/article6b37a2125a25007e0a373d54/redmann-zu-angriffen-taeter-schnell-zur-verantwortung-ziehen.html",
+      "publisher": "DIE WELT",
+      "publisherDomain": "welt.de",
+      "publishedAt": "2027-01-01T13:32:00Z",
+      "seenAt": "2027-01-01T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "de"
+    },
+    {
+      "id": "n-ef1380286f3f41",
+      "title": "بريطانيا تحظر بيع السجائر مدى الحياة على مواليد 2009 وما بعده!",
+      "titleEnglish": "Britain Bans Lifetime Cigarette Sales to Those Born in 2009 and Later!",
+      "url": "https://www.dw.com/ar/%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B8%D8%B1-%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D8%B3%D8%AC%D8%A7%D8%A6%D8%B1-%D9%85%D8%AF%D9%89-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D9%84%D9%8A%D8%AF-2009-%D9%88%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF%D9%87/a-80331333",
+      "publisher": "dw.com",
+      "publisherDomain": "dw.com",
+      "publishedAt": "2027-01-01T13:32:00Z",
+      "seenAt": "2027-01-01T13:32:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Germany",
+      "sourceCountryCode": "DE",
+      "sourceRegion": "Europe",
+      "sourceLat": 51,
+      "sourceLon": 10,
+      "language": "ar"
+    },
+    {
+      "id": "n-afbd7fd08f6869",
+      "title": "Health Canada declines to renew exemption for Kelowna supervised drug consumption site | CBC News",
+      "titleEnglish": "Health Canada declines to renew exemption for Kelowna supervised drug consumption site | CBC News",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/kelowna-outeach-urban-health-supervised-drug-consumption-site-9.7478785",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2027-01-01T04:02:00Z",
+      "seenAt": "2027-01-01T04:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-0abc121559e6a8",
+      "title": "Kerala HC directs ADM to consider Thiruvambady devaswom’s plea to conduct fireworks display",
+      "titleEnglish": "Kerala HC directs ADM to consider Thiruvambady devaswom’s plea to conduct fireworks display",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-directs-adm-to-consider-thiruvambady-devaswoms-plea-to-conduct-fireworks-display/article71880916.ece",
+      "publisher": "The Hindu",
+      "publisherDomain": "thehindu.com",
+      "publishedAt": "2027-01-01T15:52:32Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "India",
+      "sourceCountryCode": "IN",
+      "sourceRegion": "Asia",
+      "sourceLat": 22,
+      "sourceLon": 79,
+      "language": "en"
+    },
+    {
+      "id": "n-90be272d9b1c30",
+      "title": "Birmingham Crowds Gather for Non-Existent New Year Fireworks for Third Year Running Despite Council Warning",
+      "titleEnglish": "Birmingham Crowds Gather for Non-Existent New Year Fireworks for Third Year Running Despite Council Warning",
+      "url": "https://www.ibtimes.co.uk/birmingham-fake-new-years-eve-fireworks-claims-1842385",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2027-01-01T20:52:38Z",
+      "seenAt": "2027-01-01T21:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-69e3bb5cb79ff6",
+      "title": "A City of 32 Million Looks Up: Chongqing Marks New Year 2027 With a Flawless 10,000-Drone Light Show",
+      "titleEnglish": "A City of 32 Million Looks Up: Chongqing Marks New Year 2027 With a Flawless 10,000-Drone Light Show",
+      "url": "https://www.ibtimes.co.uk/chongqing-10000-drone-show-new-year-2027-1842382",
+      "publisher": "International Business Times UK",
+      "publisherDomain": "ibtimes.co.uk",
+      "publishedAt": "2027-01-01T20:37:04Z",
+      "seenAt": "2027-01-01T21:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "United Kingdom",
+      "sourceCountryCode": "GB",
+      "sourceRegion": "Europe",
+      "sourceLat": 54,
+      "sourceLon": -2,
+      "language": "en"
+    },
+    {
+      "id": "n-52f7fa9774844f",
+      "title": "習近平2027年新年賀辭喊台灣參與「祖國統一大業」，肯定中俄美「歷史性會晤」 | 國際中心 | 新聞",
+      "titleEnglish": "Xi Jinping's 2027 New Year message calls on Taiwan to take part in the 'great cause of motherland reunification', praises 'historic meeting' of China, Russia and US | International Center | News",
+      "url": "https://www.storm.mg/article/11196510",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2027-01-01T03:47:00Z",
+      "seenAt": "2027-01-01T04:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-d686746d8b29a1",
+      "title": "習近平對台口吻變了？10年新年賀詞揭關鍵變化，今年少了「1句話」 | 風生活綜合報導 | 風生活",
+      "titleEnglish": "Has Xi Jinping's tone toward Taiwan changed? His 10th New Year message reveals key changes, with one sentence missing this year | Feng Life Comprehensive Report | Feng Life",
+      "url": "https://www.storm.mg/lifestyle/11196712",
+      "publisher": "storm.mg",
+      "publisherDomain": "storm.mg",
+      "publishedAt": "2027-01-01T14:47:00Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Taiwan",
+      "sourceCountryCode": "TW",
+      "sourceRegion": "Asia",
+      "sourceLat": 23.7,
+      "sourceLon": 121,
+      "language": "zh-Hant"
+    },
+    {
+      "id": "n-37910660e2e6f0",
+      "title": "Reuters: президент Тайваню відреагував на слова Трампа який назвав острів частиною Китаю",
+      "titleEnglish": "Reuters: Taiwan's president responds to Trump's remarks calling the island part of China",
+      "url": "https://lb.ua/world/2027/01/01/792540_reuters_prezident_tayvanyu.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2027-01-01T16:02:00Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    },
+    {
+      "id": "n-268994fb35836d",
+      "title": "Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições - Jornal de Brasília",
+      "titleEnglish": "Raúl Castro says Cuba will overcome US attack; Trump wants dialogue under conditions - Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/noticias/mundo/raul-castro-diz-que-cuba-superara-ataque-dos-eua-trump-quer-dialogo-sob-condicoes/",
+      "publisher": "Jornal de Brasília",
+      "publisherDomain": "jornaldebrasilia.com.br",
+      "publishedAt": "2027-01-01T16:02:00Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Brazil",
+      "sourceCountryCode": "BR",
+      "sourceRegion": "Latin America",
+      "sourceLat": -14,
+      "sourceLon": -52,
+      "language": "pt"
+    },
+    {
+      "id": "n-248a47ed111fdb",
+      "title": "АНУ, Кубын сөргөлдөөн удаан үргэлжлэх төлөвтэй байна",
+      "titleEnglish": "US-Cuba confrontation expected to last long",
+      "url": "https://www.sonin.mn/newsDetail/20851",
+      "publisher": "sonin.mn",
+      "publisherDomain": "sonin.mn",
+      "publishedAt": "2027-01-01T10:02:00Z",
+      "seenAt": "2027-01-01T10:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Mongolia",
+      "sourceCountryCode": "MN",
+      "sourceRegion": "Asia",
+      "sourceLat": 46,
+      "sourceLon": 104,
+      "language": "mn"
+    },
+    {
+      "id": "n-c9830046f8bb02",
+      "title": "김정은, 쿠바 대통령에 축전 “적대세력 침략…자주권 수호 기원”",
+      "titleEnglish": "Kim Jong Un sends congratulatory message to Cuban president: 'hopes for defence of sovereignty against hostile forces' aggression'",
+      "url": "https://www.hani.co.kr/arti/politics/politics_general/1294646.html",
+      "publisher": "한겨레",
+      "publisherDomain": "hani.co.kr",
+      "publishedAt": "2027-01-01T02:27:00Z",
+      "seenAt": "2027-01-01T04:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "South Korea",
+      "sourceCountryCode": "KR",
+      "sourceRegion": "Asia",
+      "sourceLat": 36,
+      "sourceLon": 128,
+      "language": "ko"
+    },
+    {
+      "id": "n-e32f589bf4af21",
+      "title": "Elavbrott och kyla präglar nyåret i Ukraina – Zelenskyj pekar ut Starlink för ”förräderi” i nyårstalet",
+      "titleEnglish": "Power Outages and Cold Mark New Year in Ukraine – Zelensky Blames Starlink for \"Betrayal\" in New Year Address",
+      "url": "https://yle.fi/a/7-10111230",
+      "publisher": "Svenska Yle",
+      "publisherDomain": "yle.fi",
+      "publishedAt": "2027-01-01T14:09:29Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Finland",
+      "sourceCountryCode": "FI",
+      "sourceRegion": "Europe",
+      "sourceLat": 64,
+      "sourceLon": 26,
+      "language": "sv"
+    },
+    {
+      "id": "n-86434314f2e513",
+      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations | CBC News",
+      "titleEnglish": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations | CBC News",
+      "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906",
+      "publisher": "CBC",
+      "publisherDomain": "cbc.ca",
+      "publishedAt": "2027-01-01T16:02:00Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Canada",
+      "sourceCountryCode": "CA",
+      "sourceRegion": "North America",
+      "sourceLat": 56,
+      "sourceLon": -106,
+      "language": "en"
+    },
+    {
+      "id": "n-f3786e25a36810",
+      "title": "Сибіга: Україна розраховує на підтримку Литви під час її головування в Раді ЄС",
+      "titleEnglish": "Sybiha: Ukraine counts on Lithuania's support during its Presidency of the EU Council",
+      "url": "https://lb.ua/world/2027/01/01/792552_sibiga_ukrayina_rozrahovuie.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2027-01-01T16:02:00Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    },
+    {
+      "id": "n-1aa8897546af7e",
+      "title": "Корецький: Україна планує закрити перші переговорні розділи щодо вступу до ЄС у 2027 році",
+      "titleEnglish": "Koretsky: Ukraine plans to close the first negotiating chapters on EU accession in 2027",
+      "url": "https://lb.ua/world/2027/01/01/792532_koretskiy_ukrayina_planuie.html",
+      "publisher": "LB.ua",
+      "publisherDomain": "lb.ua",
+      "publishedAt": "2027-01-01T16:02:00Z",
+      "seenAt": "2027-01-01T16:02:00Z",
+      "dateBasis": "published-or-first-seen",
+      "sourceCountry": "Ukraine",
+      "sourceCountryCode": "UA",
+      "sourceRegion": "Europe",
+      "sourceLat": 49,
+      "sourceLon": 32,
+      "language": "uk"
+    }
+  ],
+  "settled": [
+    {
+      "id": "20261226T021959-truce-read-as-a-pause-1",
+      "status": "kept",
+      "how": "headline"
+    },
+    {
+      "id": "20261203T123525-fuel-relief-ends-distillates-dear-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261203T123525-budgets-cut-investment-first-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261203T123525-encryption-deadline-moves-to-ai-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261203T123525-encryption-deadline-moves-to-ai-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261203T123525-ai-cheating-and-false-alarms-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261203T123525-ai-cheating-and-false-alarms-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261204T085629-encryption-fear-moves-money-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261204T085629-europe-supplies-its-own-defence-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261204T085629-europe-supplies-its-own-defence-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261204T085629-syria-changes-sides-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261204T085629-removal-powers-contested-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261205T131850-seat-rules-rewritten-before-votes-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261205T131850-verdicts-on-the-past-reissued-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261207T151717-interceptor-output-decided-in-washington-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261212T081253-breach-costs-left-with-customers-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261214T095902-russia-measures-fixed-in-europe-2",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261215T073913-deals-made-in-person-1",
+      "status": "failed",
+      "how": "expired"
+    },
+    {
+      "id": "20261215T073913-borrowing-follows-the-dollar-1",
+      "status": "failed",
+      "how": "expired"
+    }
+  ],
+  "readings": [
+    {
+      "id": "ai-attacks-reach-banks-and-states",
+      "line": "Against attacks built with AI, banks and states now switch services off themselves, so customers lose access either way.",
+      "kicker": "CYBER DEFENCE / SHUTDOWN / EMERGENCY POWERS",
+      "firmness": "firm",
+      "watch": [
+        {
+          "what": "A government outside the US declares an emergency or deploys its armed forces at home in response to a cyberattack.",
+          "by": "2027-01-22",
+          "because": "If shutdowns and emergency powers are becoming the usual answer to AI-built attacks, not a US habit, another state should use them within weeks.",
+          "id": "20270101T221452-ai-attacks-reach-banks-and-states-1"
+        },
+        {
+          "what": "Italian consumer groups, the Bank of Italy or bank customers publicly criticise the app blocking or seek compensation for it.",
+          "by": "2027-01-15",
+          "because": "The join says the cost of this defence falls on users, so the first dispute should be over lost access, not over the attackers.",
+          "id": "20270101T221452-ai-attacks-reach-banks-and-states-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The closest case is Estonia in April and May 2007, when banks, ministries and newspapers were attacked for about three weeks after the move of a Soviet war memorial; banks cut access from abroad to keep online banking running at home, and NATO opened a cyber defence centre in Tallinn in 2008. The attacks stopped and the restrictions ended. The present differs because the attacks are reported in several countries at once, are described as built with AI and so are cheap to repeat, and many firms are choosing to switch off at the same time.",
+        "paths": [
+          {
+            "name": "Shutdowns written into the rules",
+            "weight": "favoured",
+            "text": "Over the next six months banking supervisors and governments turn the switch-off into procedure: when an app may be closed, how customers are told and how long it may last. Emergency declarations like Virginia's become a standing tool. This is favoured because the banks and the US states have already acted, and regulators usually codify what firms do under pressure.",
+            "sign": "A banking supervisor in Europe or Asia issues guidance on when banks may suspend app or online services during an attack."
+          },
+          {
+            "name": "Armies given home network roles",
+            "weight": "possible",
+            "text": "More governments give soldiers a role at home against cyberattacks, as Virginia did with its National Guard and as Singapore signalled on 31 December. This becomes likely if an attack takes a public service down for days. It is less likely within a year because most European constitutions limit the army's use at home.",
+            "sign": "A European parliament debates or passes a law letting its armed forces defend civilian networks at home."
+          },
+          {
+            "name": "Offline channels restored",
+            "weight": "unlikely",
+            "text": "Banks and states reopen counters and keep cash machines and paper forms as a guaranteed fallback. This is unlikely because the branch closures of the last fifteen years were made to save money the banks do not want to spend again.",
+            "sign": "A bank announces it is reopening branches or extending counter hours and names cyberattacks as the reason."
+          }
+        ],
+        "decade": "Over ten years, online services will carry expected downtime for attacks in the way power grids carry planned cuts, and the right to an offline route to money and documents will become a political demand."
+      },
+      "continues": "",
+      "change": "On 29 December the story was households switching off app banking and keeping cash at home. Since then China's police have warned of AI attacks on direct bank links and Singapore has mobilised against a surge, and today the banks and states themselves are switching services off: dozens of Italian banks blocked their apps and Virginia declared an emergency.",
+      "claim": "Dozens of Italian banks blocked their own apps against cyberattacks, France's identity card website was hacked again and taken offline, a German state parliament was hit by a suspected attack, and Virginia became the fifth US state in December to declare an emergency and call out the National Guard over AI cyberattacks. On 31 December China's police warned of AI attacks on bank links and Singapore mobilised against a surge. In each case the visible defence is to withdraw the service or put it under emergency powers. The system is protected by cutting off the people who depend on it, so the cost of defence falls on customers and citizens.",
+      "events": [
+        {
+          "label": "Italian banks block their own apps",
+          "articleIds": [
+            "n-1e564e29b304ff"
+          ]
+        },
+        {
+          "label": "Virginia declares cyber emergency, calls Guard",
+          "articleIds": [
+            "n-89938c1b09d2c8"
+          ]
+        },
+        {
+          "label": "German state parliament hit by attack",
+          "articleIds": [
+            "n-3ac26b7bf8fbea"
+          ]
+        },
+        {
+          "label": "French identity card site taken offline",
+          "articleIds": [
+            "n-658dee419a31b1"
+          ]
+        },
+        {
+          "label": "China and Singapore mobilise against attacks",
+          "articleIds": [
+            "n-43aa774738ff88",
+            "n-b3e563e1690e65",
+            "n-2e039fdebfb1b8"
+          ]
+        },
+        {
+          "label": "Wall Street lists cyber risk for shares",
+          "articleIds": [
+            "n-fb59c32215f34f"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "a-o1",
+          "kind": "observation",
+          "label": "Services switched off",
+          "fragments": [
+            {
+              "id": "a-o1-f1",
+              "label": "Italian banks close their apps",
+              "text": "Franceinfo (France) reports that dozens of Italian banks blocked their own apps in the face of cyberattacks. The headline describes a choice the banks made to protect their systems, not a breach they suffered. For a customer the result is the same as an outage: no app banking until the banks reopen it.",
+              "articleIds": [
+                "n-1e564e29b304ff"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-o1-f2",
+              "label": "An identity site and a parliament",
+              "text": "Storm Media (Taiwan) reports a hacker's claim to have stolen 120.4 million records and that France's identity card website was hacked again and taken offline, after about 12 million personal records leaked in April 2026. Die Welt (Germany) reports a suspected cyberattack affecting a state parliament, without naming the state in the headline. In both cases a public institution is the target and the service is what is lost.",
+              "articleIds": [
+                "n-658dee419a31b1",
+                "n-3ac26b7bf8fbea"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-o2",
+          "kind": "observation",
+          "label": "Emergency powers and police warnings",
+          "fragments": [
+            {
+              "id": "a-o2-f1",
+              "label": "A fifth US state",
+              "text": "Storm Media reports that AI cyberattacks have forced a state of emergency in Virginia, which has mobilised its National Guard, the fifth US state to declare one in December 2026. United Daily News (Taiwan) reports Wall Street naming cybersecurity beside AI financing among six risks for US shares this year.",
+              "articleIds": [
+                "n-89938c1b09d2c8",
+                "n-fb59c32215f34f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-o2-f2",
+              "label": "China and Singapore on 31 December",
+              "text": "On 31 December Sina Finance (China) reported the criminal investigation bureau of the Ministry of Public Security saying AI attacks on direct banking links had led to stolen funds, and urging firms to check their systems at once. The same day it reported China's draft AI law going to first reading. CNA reported Singapore's prime minister Lawrence Wong mobilising all available resources against a surge in cyberattacks.",
+              "articleIds": [
+                "n-43aa774738ff88",
+                "n-b3e563e1690e65",
+                "n-2e039fdebfb1b8"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-i1",
+          "kind": "interpretation",
+          "label": "What the responses share",
+          "fragments": [
+            {
+              "id": "a-i1-f1",
+              "label": "Withdrawal as the defence",
+              "text": "In Italy, France and Virginia the measure the public sees is the same: the service is withdrawn or placed under emergency command. An attack that is cheap to repeat, as AI-built attacks are described, leaves defenders little time to repair, so they close the service and reopen later. The protection is for the system, and the cost is carried by the people who use it, who lose the app, the identity site or normal administration for a time.",
+              "articleIds": [
+                "n-1e564e29b304ff",
+                "n-658dee419a31b1",
+                "n-89938c1b09d2c8"
+              ],
+              "bookIds": [
+                "risk-society"
+              ],
+              "trajectoryIds": []
+            },
+            {
+              "id": "a-i1-f2",
+              "label": "From households to institutions",
+              "text": "On 29 December this site read households switching off app banking and holding cash. The Italian banks have now done the same from the other side. When both the bank and the customer decide the safest app is a closed one, the move to digital money and documents that governments pressed for has a standing gap in it.",
+              "articleIds": [
+                "n-1e564e29b304ff",
+                "n-43aa774738ff88"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "a-b",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "a-b-f1",
+              "label": "Old practice, different incidents",
+              "text": "Shutting systems down to contain an attack is old practice: Maersk rebuilt its network after NotPetya in 2017 and Colonial Pipeline closed its pipeline in May 2021. Only the Virginia headline names AI; the Italian, French and German items say cyberattack without saying how the attacks were built, and China's warning was about stolen funds, not shutdowns. The events also part in what happened: Italian banks chose to close apps, France lost data to a thief and then closed a site, Germany's case is a suspicion, and Virginia's is a legal declaration. A holiday week with little other news can make routine incidents read as a wave.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "RANSOMWARE / EMERGENCY LAW / GENERATIVE AI",
+          "text": "The pandemic of 2020 moved banking, schooling and government counters online within weeks, and much of it never came back to the counter. The first sign of what followed came in May 2021, when Colonial Pipeline shut its own fuel pipeline along the US East Coast after a ransomware attack on its business systems, and Washington used emergency orders to keep fuel moving. The defence was a shutdown chosen by the victim. ChatGPT's release in November 2022 lowered the cost of writing convincing phishing and working attack code, and by these headlines the attacks of late 2026 are described as built with AI. Virginia's emergency, the fifth by a US state in December 2026, uses a legal tool built for storms and riots, and Italy's banks did what Colonial did, at many firms at once. The decade's addition is frequency: a shutdown that was an exceptional decision in 2021 is becoming a routine step.",
+          "trajectoryIds": [
+            "chatgpt-2022"
+          ],
+          "bookIds": [
+            "risk-society"
+          ]
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "BRANCHES / APPS / OPEN BANKING",
+          "text": "After the crash of 2008, European banks cut costs by closing branches and moving customers to phones. Italy, which had one of the densest branch networks in the euro area, closed thousands of branches in the following decade, and for many customers the app became the only way into an account. The iPhone of 2007 and the app stores after it made that possible, and European law then required accounts to be opened to others: the revised Payment Services Directive, applied from 2018, forced banks to let outside firms connect directly, the kind of direct link China's police said on 31 December had been attacked with AI. Each step removed a fallback: fewer counters, less cash, more connections. So when franceinfo reports Italian banks blocking their apps, the customer is often not moved to another channel, because there is none. Adam Tooze's account of the crisis years explains why cutting costs became the banks' main strategy.",
+          "trajectoryIds": [
+            "lehman-2008"
+          ],
+          "bookIds": [
+            "crashed"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "INTERNET / STATE DATABASES / CYBERWAR",
+          "text": "The web was opened to commerce in the early 1990s, and the Netscape listing of 1995 told governments that the public would follow shoppers online. States then built central files: identity registers, tax portals and online services for documents. France's website for identity cards is one of them, and by the Storm Media headline it has now been hacked twice in a year, with 12 million records leaked in April 2026 and a claim of 120.4 million now. The first time a whole state was attacked through its networks was Estonia in 2007, when banks, ministries and newspapers were knocked offline for weeks after a row with Moscow over a Soviet war memorial. The lesson drawn then was to build more resilience into the same systems, not to keep paper alternatives. David Edgerton's argument, that most of technology's history is the upkeep of old machines, fits states that keep decades-old databases running behind new login pages.",
+          "trajectoryIds": [
+            "netscape-1995"
+          ],
+          "bookIds": [
+            "shock-of-the-old"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "CIVIL DEFENCE / NATIONAL GUARD / CONTINUITY",
+          "text": "The idea that a government may declare an emergency and call out soldiers at home for something other than war belongs to the Cold War. The US Federal Civil Defense Act of 1950 built a system of state emergency declarations, with governors commanding the National Guard for disasters and attack. The same fear of losing command under attack led, after Sputnik in 1957, to ARPA, whose network of 1969 was the ancestor of the internet now under attack. European states wrote civil protection laws in the same decades, mostly for floods and nuclear accidents. Virginia's governor is using the 1950 tool against a threat of the 2020s: the Storm Media headline says the National Guard has been mobilised, as it would be for snow. What the postwar system never had to settle is who defends against an attack that arrives through privately owned banks and websites, and it has not settled it yet.",
+          "trajectoryIds": [
+            "sputnik-1957"
+          ],
+          "bookIds": []
+        }
+      ],
+      "resumes": "20261229T003727/households-unplug-against-ai-fraud",
+      "builds": "ai-attacks-reach-banks-and-states",
+      "built": {
+        "key": "ai-attacks-reach-banks-and-states",
+        "subject": "Attacks using AI on banks and public systems, met by police warnings and state mobilisation",
+        "firstSeen": "2026-12-31",
+        "days": 1
+      },
+      "articleIds": [
+        "n-1e564e29b304ff",
+        "n-658dee419a31b1",
+        "n-3ac26b7bf8fbea",
+        "n-89938c1b09d2c8",
+        "n-fb59c32215f34f",
+        "n-43aa774738ff88",
+        "n-b3e563e1690e65",
+        "n-2e039fdebfb1b8"
+      ]
+    },
+    {
+      "id": "pre-election-clashes-and-referees",
+      "line": "For five days, election fights have been over who appoints and equips the bodies that run the vote, where voters have no say.",
+      "kicker": "COMMISSIONS / PATRONAGE / LEGITIMACY",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "A court or parliament in a country other than Kenya halts, reverses or reopens an appointment or contract of its national election body.",
+          "by": "2027-01-29",
+          "because": "If the contest before votes has moved to the election bodies themselves, challenges to them should appear beyond the one Kenyan ruling.",
+          "id": "20270101T221452-pre-election-clashes-and-referees-1"
+        },
+        {
+          "what": "An opposition party in Nigeria or Kenya publicly calls for a named election commissioner to be removed or the commission to be reconstituted.",
+          "by": "2027-01-22",
+          "because": "The join says appointments made by governments that are also candidates are the point of attack, so oppositions should target people and posts, not only allege rigging.",
+          "id": "20270101T221452-pre-election-clashes-and-referees-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "Kenya in 2017 is the nearest case. The opposition contested the IEBC's results transmission system, the Supreme Court annulled the presidential election on 1 September 2017, Raila Odinga boycotted the October rerun, and the dispute ended only with his 'handshake' with Uhuru Kenyatta in March 2018. The present differs in that the fight over the commission has begun months before the vote, and in several countries at once.",
+        "paths": [
+          {
+            "name": "Courts settle disputes case by case",
+            "weight": "favoured",
+            "text": "Through 2027 courts in Kenya, Nigeria and elsewhere rule on commission contracts, appointments and candidate lists one case at a time, and the votes go ahead on schedule with their legitimacy argued afterwards. This is favoured because each of these countries already sends such disputes to judges, as Kenya's High Court and the French and Chilean cases show.",
+            "sign": "A court rules on a further election commission contract, appointment or party list in Kenya, Nigeria or Indonesia."
+          },
+          {
+            "name": "Boycott threats over the commission",
+            "weight": "possible",
+            "text": "An opposition coalition says it will not take part unless the commission is changed, as Kenya's did in 2017. This becomes more likely if Kenya's High Court ruling is overturned on appeal or if Nigeria's new commissioners are seen as partisan.",
+            "sign": "An opposition party announces it may boycott an election unless the election body is reconstituted."
+          },
+          {
+            "name": "Agreed cross-party commissions",
+            "weight": "unlikely",
+            "text": "Governments and oppositions agree panels to select commissioners before the votes. This is unlikely because incumbents who now appoint have no reason to give that power away in an election year.",
+            "sign": "A government and its opposition announce an agreed panel to choose election commissioners."
+          }
+        ],
+        "decade": "Over ten years, the credibility of elections in these countries will be decided less on polling day than in appointments, procurement and court rulings, so election bodies will need the consent of all main parties to be trusted at all."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "Kenya's High Court blocked the IEBC's KSh14.3 billion contract with a South Korean vendor, an Indonesian MP asked for the track records of candidates for the KPU and Bawaslu to be investigated, and on 29 December Nigeria's President Tinubu, who is seeking re-election, installed four new INEC commissioners. Over the same five days Bangladesh imposed Section 144 in Gopalganj after clashes between police and the Awami League, Nigerian police made arrests over a political killing, and candidates were struck off or challenged in Mayotte and Chile. The fight ahead of coming votes is over the bodies that run them and over who may stand, a stage settled by presidents, parliaments, auditors and courts. Where that stage has already failed, as in Bangladesh, the contest moves to police lines and curfews.",
+      "events": [
+        {
+          "label": "Kenyan court blocks election body's contract",
+          "articleIds": [
+            "n-dc50242167a27e",
+            "n-bef644c5644a38"
+          ]
+        },
+        {
+          "label": "Tinubu installs new election commissioners",
+          "articleIds": [
+            "n-2c887929c7cb14",
+            "n-75a91cafb021c6",
+            "n-b99e6ab599e53c"
+          ]
+        },
+        {
+          "label": "Indonesian MP seeks vetting of KPU candidates",
+          "articleIds": [
+            "n-026570bffc6231"
+          ]
+        },
+        {
+          "label": "Candidates struck off in Mayotte and Chile",
+          "articleIds": [
+            "n-9a52d91c762971",
+            "n-66f75b18e19957"
+          ]
+        },
+        {
+          "label": "Police and party clashes in Bangladesh",
+          "articleIds": [
+            "n-bb8daa5cd265d0",
+            "n-a4c04b0c80798f",
+            "n-2c70e5bc193be4",
+            "n-971a8dd13e9760"
+          ]
+        },
+        {
+          "label": "Election violence in Nigeria and Tanzania",
+          "articleIds": [
+            "n-dfe2b125c02207",
+            "n-1d61f6b0a125fb"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "b-o1",
+          "kind": "observation",
+          "label": "Who appoints and equips the count",
+          "fragments": [
+            {
+              "id": "b-o1-f1",
+              "label": "Kenya's commission and its contract",
+              "text": "Kenya Today reports that the High Court has blocked the electoral commission IEBC's KSh14.3 billion contract with a South Korean vendor. On 29 December Al Jazeera (Qatar) set out in six stages the dispute between Kenya's opposition and the commission, framed as a choice between dialogue and protest. The headline does not say what the contract buys.",
+              "articleIds": [
+                "n-dc50242167a27e",
+                "n-bef644c5644a38"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-o1-f2",
+              "label": "Appointments in Nigeria and Indonesia",
+              "text": "On 29 December Daily Post reported President Tinubu inaugurating four INEC commissioners, and Punch reported INEC posting new resident electoral commissioners to Osun and the Federal Capital Territory. Today The Nigerian Observer reports Edo's governor urging voters to back Tinubu's re-election, so the man who appointed the commissioners is a candidate before them. In Indonesia, Viva reports a House member asking the selection committee to investigate the track records of candidates for the election commission KPU and the supervisory body Bawaslu.",
+              "articleIds": [
+                "n-2c887929c7cb14",
+                "n-75a91cafb021c6",
+                "n-b99e6ab599e53c",
+                "n-026570bffc6231"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-o2",
+          "kind": "observation",
+          "label": "Lists struck out and streets closed",
+          "fragments": [
+            {
+              "id": "b-o2-f1",
+              "label": "Candidates removed on paper",
+              "text": "On 31 December Mayotte La 1ère (France) reported the mayor of Dembéni losing his mandates, declared ineligible after his campaign accounts were rejected, and La Tercera reported an appeal against a party list inside Chile's UDI. Who may stand was being decided by account reviewers and party tribunals.",
+              "articleIds": [
+                "n-9a52d91c762971",
+                "n-66f75b18e19957"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-o2-f2",
+              "label": "Bangladesh's clashes",
+              "text": "Bdnews24 reports Section 144, a ban on gatherings, imposed in Gopalganj after clashes with casualties between police and the Awami League. The same outlet reported two killed in an Awami League-BNP clash in Kishoreganj on 29 December and the army clearing tree trunks from Gopalganj's roads on 30 December. Today the BNP's Rizvi says Sheikh Hasina wants to return because she cannot give up money.",
+              "articleIds": [
+                "n-bb8daa5cd265d0",
+                "n-a4c04b0c80798f",
+                "n-2c70e5bc193be4",
+                "n-971a8dd13e9760"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "b-o2-f3",
+              "label": "Killings and accusations",
+              "text": "On 31 December Punch reported four people arrested over a political attack in Gombe that killed a 25-year-old. On 29 December DW reported Tanzania's President Samia saying election violence had aimed to topple the government.",
+              "articleIds": [
+                "n-dfe2b125c02207",
+                "n-1d61f6b0a125fb"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-i1",
+          "kind": "interpretation",
+          "label": "The stage before the vote",
+          "fragments": [
+            {
+              "id": "b-i1-f1",
+              "label": "The election body as the prize",
+              "text": "Across five days the disputes in Kenya, Nigeria and Indonesia have not been about what candidates offer but about who names and supplies the body that will count. That stage is run by presidents, parliaments and judges, and voters have no part in it. Where it has already broken down, as with a party shut out of politics in Bangladesh, the contest moves to police lines and curfews. Trust in next year's results is being won or lost now, in appointments and contracts.",
+              "articleIds": [
+                "n-dc50242167a27e",
+                "n-2c887929c7cb14",
+                "n-026570bffc6231",
+                "n-bb8daa5cd265d0"
+              ],
+              "bookIds": [
+                "how-democracies-die"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "b-b",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "b-b-f1",
+              "label": "Different calendars, different quarrels",
+              "text": "These countries are at different points: Kenya votes in August 2027, Nigeria in 2027, Indonesia not until 2029, Tanzania voted in October 2025, and Bangladesh's clashes involve a party excluded from politics rather than any election body. Nigeria's president has always appointed INEC's commissioners and Kenyan courts have ruled on IEBC procurement before nearly every vote since 2013, so this may be the normal calendar of two countries. The Mayotte and Chile cases are about campaign accounts and party rules, not commissions. The sample also leans on English-language outlets in Kenya, Nigeria and Bangladesh over a holiday week.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "DENIAL / VOTING TECHNOLOGY / COURTS",
+          "text": "The years since 2020 made the machinery of counting the main target of electoral dispute. In the United States the claim that voting machines had been rigged led to the storming of the Capitol on 6 January 2021 and to defamation suits by the machine makers; Brazil's version came on 8 January 2023. Kenya's came in between: in August 2022 four of the seven IEBC commissioners disowned the presidential result their own chairman announced, and the Supreme Court upheld it. The commission has been rebuilt since, and the contract Kenya's High Court has now blocked is for a body preparing the 2027 vote. Nigeria introduced its BVAS device for the 2023 election and then failed to upload results in real time as promised, which became the core of the opposition's court case. In each country the argument moved from whether a candidate won to whether the count could be trusted, and that is where it now starts.",
+          "trajectoryIds": [
+            "washington-2021",
+            "brasilia-2023"
+          ],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "POST-ELECTION VIOLENCE / REFORM / PROCUREMENT",
+          "text": "Kenya's present election body is a product of the violence after the December 2007 vote, in which more than a thousand people were killed by early 2008. The Kriegler commission found the old electoral commission unfit, and the 2010 constitution created the IEBC with independent commissioners and electronic voter identification. Every election since has brought a fight over technology: failed biometric kits in 2013, then the results transmission system that led the Supreme Court to annul the presidential election in September 2017, the first such annulment in Africa. Procurement became a point of contest because the commission's credibility was made to rest on machines bought abroad, and the KSh14.3 billion contract with a South Korean vendor blocked this week is the latest case. Levitsky and Ziblatt describe the unwritten rule of mutual toleration between parties; where it is missing, parties look for guarantees in equipment and courts, and the guarantees become the fight.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "how-democracies-die"
+          ]
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "THIRD WAVE / MULTIPARTY / COMMISSIONS",
+          "text": "Most of the election bodies in these headlines were built in the decade after 1989, when one-party and military states returned to competitive voting. Kenya repealed the one-party clause of its constitution in December 1991. Bangladesh returned to parliamentary elections in 1991 and in 1996 adopted a caretaker government to run each vote; its abolition in 2011 opened the disputes that ended with Sheikh Hasina's fall in 2024 and that leave her party fighting police in Gopalganj today. Nigeria's INEC was set up in 1998 for the return to civilian rule in 1999. Indonesia's KPU ran the first free election after Suharto in June 1999, and the Indonesian MP's demand this week to vet its candidates is about who guards that inheritance. Samuel Huntington counted the countries that learned to vote in those years; the independent commission was the device meant to make losers accept the count.",
+          "trajectoryIds": [
+            "jakarta-1998",
+            "dhaka-2024"
+          ],
+          "bookIds": [
+            "third-wave"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "DECOLONISATION / FIRST ELECTIONS / ONE-PARTY RULE",
+          "text": "The first national elections in these countries were run by departing colonial officials or under rules they left: Nigeria voted in 1959 before independence in 1960, Kenya in May 1963, and Indonesia held its first general election in 1955. Bangladesh, then East Pakistan, voted in Pakistan's first general election in December 1970, and the refusal to honour that result led to the war of 1971. Within a decade of independence most of these systems had been set aside: Nigeria had its first coup in January 1966, Indonesia ended open voting after Sukarno's decree of 1959, and Kenya became a one-party state in law in 1982. The generation that rebuilt them concluded that whoever runs the vote must not be the government's servant. That is why a sitting president appointing commissioners, as Tinubu did on 29 December, is still the thing opponents dispute first.",
+          "trajectoryIds": [],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "pre-election-clashes-and-referees",
+      "built": {
+        "key": "pre-election-clashes-and-referees",
+        "subject": "Disputes over electoral bodies and violence between parties before votes",
+        "firstSeen": "2026-12-29",
+        "days": 3
+      },
+      "articleIds": [
+        "n-dc50242167a27e",
+        "n-bef644c5644a38",
+        "n-2c887929c7cb14",
+        "n-75a91cafb021c6",
+        "n-b99e6ab599e53c",
+        "n-026570bffc6231",
+        "n-9a52d91c762971",
+        "n-66f75b18e19957",
+        "n-bb8daa5cd265d0",
+        "n-a4c04b0c80798f",
+        "n-2c70e5bc193be4",
+        "n-971a8dd13e9760",
+        "n-dfe2b125c02207",
+        "n-1d61f6b0a125fb"
+      ]
+    },
+    {
+      "id": "private-risks-banned",
+      "line": "Harm from private habits is now met with bans rather than managed, whether the habit is fireworks, tobacco or drug use.",
+      "kicker": "TOLERANCE / PROHIBITION / THIRD PARTIES",
+      "firmness": "tentative",
+      "watch": [
+        {
+          "what": "A German federal or state minister proposes a ban or new limits on private fireworks, citing this New Year's attacks or deaths.",
+          "by": "2027-01-20",
+          "because": "The join says harm to others is what turns tolerance into a ban, and Germany is where that harm was reported this week while private fireworks stay legal.",
+          "id": "20270101T221452-private-risks-banned-1"
+        },
+        {
+          "what": "Another supervised drug consumption site in Canada is refused renewal of its exemption or ordered to close.",
+          "by": "2027-01-29",
+          "because": "If the turn from managing harm to banning the habit is general, Kelowna should not be the only site to lose its licence.",
+          "id": "20270101T221452-private-risks-banned-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "New Zealand is the nearest case: in December 2022 it passed a law banning tobacco sales to anyone born on or after 1 January 2009, and in February 2024 a new coalition repealed it before it took effect, citing tax revenue and the risk of a black market. The Dutch and German bans on fireworks sales in 2020 and 2021 were also lifted once Covid passed. Britain's tobacco ban and the Dutch fireworks ban differ in having taken effect as permanent law with support across the main parties.",
+        "paths": [
+          {
+            "name": "Bans stay, enforcement stays light",
+            "weight": "favoured",
+            "text": "The Dutch and British bans remain through 2027, enforced by fines on sellers and some buyers rather than many prosecutions, and Germany answers its New Year with more local firework-free zones rather than a national ban. This is favoured because each ban rests on harm to others, which does not go away, and because light enforcement costs governments little.",
+            "sign": "German cities announce new firework-free zones, or Dutch police publish the number of fines issued under the first national ban."
+          },
+          {
+            "name": "Germany moves to a national ban",
+            "weight": "possible",
+            "text": "The German federal government amends its explosives rules to stop private sales, as police unions have long demanded. This becomes more likely if this New Year's deaths and attacks on police keep the debate going into the spring.",
+            "sign": "The German interior ministry presents a draft restricting the sale of fireworks to private buyers."
+          },
+          {
+            "name": "Repeal after a black market",
+            "weight": "unlikely",
+            "text": "A ban is reversed after smuggling grows, as New Zealand's tobacco ban was before it began. This is unlikely within a year because the British and Dutch bans are new and neither country has a general election due.",
+            "sign": "Dutch police report record seizures of illegal fireworks and MPs call for the ban to be reviewed."
+          }
+        ],
+        "decade": "Over ten years, more private risks will be licensed only to institutions or closed off by birth year, and the argument will move from whether the state may ban to what enforcement and black markets cost."
+      },
+      "continues": "",
+      "change": "",
+      "claim": "The Netherlands saw in the year under its first national ban on consumer fireworks, Britain's ban on selling cigarettes to anyone born in 2009 or later took effect, and Health Canada refused to renew the exemption that let a supervised drug consumption site in Kelowna operate. Where private fireworks stayed legal, as in Germany and Italy, the night brought deaths, hospital admissions and attacks on police. In each field a risk the state used to manage by rules is being withdrawn, on the argument that others pay for it. What survives is the licensed version: a temple display a court may allow, a council show, a city's drones.",
+      "events": [
+        {
+          "label": "Dutch fireworks ban's first New Year",
+          "articleIds": [
+            "n-4bc924e8b8ac3d"
+          ]
+        },
+        {
+          "label": "German New Year injuries and police attacked",
+          "articleIds": [
+            "n-8dc8d6067dc3a1",
+            "n-24cd1e1231015b",
+            "n-bfd474ea58a82c"
+          ]
+        },
+        {
+          "label": "Firework deaths in Europe, injuries in Rome",
+          "articleIds": [
+            "n-6739d7f0ecff89",
+            "n-cc5828b62f0a54"
+          ]
+        },
+        {
+          "label": "Britain's generational cigarette ban begins",
+          "articleIds": [
+            "n-ef1380286f3f41"
+          ]
+        },
+        {
+          "label": "Kelowna drug site loses its exemption",
+          "articleIds": [
+            "n-afbd7fd08f6869"
+          ]
+        },
+        {
+          "label": "Displays left to courts, councils and drones",
+          "articleIds": [
+            "n-0abc121559e6a8",
+            "n-90be272d9b1c30",
+            "n-69e3bb5cb79ff6"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "c-o1",
+          "kind": "observation",
+          "label": "Fireworks on New Year's night",
+          "fragments": [
+            {
+              "id": "c-o1-f1",
+              "label": "A ban and its fines",
+              "text": "Nieuws.nl (Netherlands) sets out the fines, rules and penalties of the 2026-27 fireworks ban, the first New Year under the Dutch ban on consumer fireworks. Where private fireworks stayed legal, Länsi-Savo (Finland) counts at least four dead in firework accidents across Europe, and Corriere della Sera reports two seriously injured and dozens taken to hospital in Rome.",
+              "articleIds": [
+                "n-4bc924e8b8ac3d",
+                "n-6739d7f0ecff89",
+                "n-cc5828b62f0a54"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-o1-f2",
+              "label": "Germany's night",
+              "text": "Die Welt's running tally reports a speed camera blown up by unknown persons as a crowd cheered, heavy attacks on police and deaths from fireworks, and a second Welt headline reports firecracker injuries and attacks overshadowing the celebrations. A third quotes Redmann saying perpetrators must be held to account quickly. The German argument is already about people other than the one lighting the rocket.",
+              "articleIds": [
+                "n-24cd1e1231015b",
+                "n-8dc8d6067dc3a1",
+                "n-bfd474ea58a82c"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-o2",
+          "kind": "observation",
+          "label": "Tobacco, drug sites and licensed shows",
+          "fragments": [
+            {
+              "id": "c-o2-f1",
+              "label": "Cigarettes and a drug site",
+              "text": "DW's Arabic service reports that Britain now bans cigarette sales for life to anyone born in 2009 or later. CBC (Canada) reports that Health Canada has declined to renew the exemption that let a supervised drug consumption site in Kelowna operate, so the site cannot legally continue.",
+              "articleIds": [
+                "n-ef1380286f3f41",
+                "n-afbd7fd08f6869"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "c-o2-f2",
+              "label": "What remains is licensed",
+              "text": "The Hindu reports Kerala's High Court directing an official to consider a temple's request to hold a fireworks display. International Business Times UK reports crowds gathering in Birmingham for the third year for fireworks the council does not put on, and a 10,000-drone show in Chongqing. Where the display survives, a court, a council or a city decides whether it happens.",
+              "articleIds": [
+                "n-0abc121559e6a8",
+                "n-90be272d9b1c30",
+                "n-69e3bb5cb79ff6"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-i1",
+          "kind": "interpretation",
+          "label": "From managing harm to banning it",
+          "fragments": [
+            {
+              "id": "c-i1-f1",
+              "label": "The same turn in three fields",
+              "text": "Each of these governments had managed a private risk by rules: fireworks sold to adults for set hours, cigarettes sold to adults, drugs used under supervision. Each is now ending that tolerance. The argument that carried it is harm to others: emergency workers attacked, hospital beds filled, drug use in public places. The Netherlands, Britain and Health Canada acted on that argument, and Germany's New Year is supplying it again.",
+              "articleIds": [
+                "n-4bc924e8b8ac3d",
+                "n-ef1380286f3f41",
+                "n-afbd7fd08f6869",
+                "n-24cd1e1231015b"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "c-b",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "c-b-f1",
+              "label": "Three origins and one night",
+              "text": "The decisions have different origins: the Dutch ban was pushed by police and ambulance unions after years of attacks on New Year's night, Britain's is a public health law, and the Kelowna refusal comes from a Canadian turn against drug sites after complaints about public use. Other governments went the other way in the same years: Germany partly legalised cannabis in April 2024, several US states legalised it, and licensed fireworks displays continue everywhere. New Year is the one night when fireworks fill every paper, so a one-night sample may show only the season.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "LOCKDOWN / PUBLIC ORDER / OVERDOSE",
+          "text": "The bans now in force were first tried as emergency measures. In December 2020 the Netherlands and Germany both banned the sale of consumer fireworks to keep hospital beds free for Covid patients, and both did so again in 2021. The nights were quieter, and the argument that a ban could be enforced was won. Dutch police and ambulance unions kept pressing after the emergency ended, and the 2026-27 ban whose fines Nieuws.nl lists is the result. New Zealand passed a law in December 2022 banning tobacco sales to anyone born after 2008, and its next government repealed it in February 2024 before it took effect; Britain's version, reported by DW as now in force, is the first in a large country. In Canada, British Columbia's decriminalisation of small amounts of drugs from January 2023 was narrowed in 2024 after complaints about use in public places, the same turn that lies behind the refusal for Kelowna.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "AUSTERITY / EMERGENCY WORKERS / LOCAL BUDGETS",
+          "text": "After 2008 the cost of private risk fell on public services with less money. English councils lost a large share of their central grant in the austerity years, and Birmingham City Council issued a section 114 notice in September 2023, in effect declaring that it could not balance its budget; crowds waiting for a display that no longer exists, as International Business Times reports for a third year, are what that looks like on New Year's Eve. Police and ambulance crews became the ones who absorbed the disorder. Germany raised penalties for attacks on police and rescue workers in 2017, and Berlin's New Year of 2022-23, when rockets were fired at firefighters, made the question national. The Welt headlines today of attacks on police, and Redmann's demand for quick accountability, repeat that pattern. The case for a ban has come less from the health of the person lighting the rocket than from the cost to the services sent to deal with the result.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "HARM REDUCTION / AIDS / TOBACCO CONTROL",
+          "text": "The opposite policy, managing harm instead of banning the habit, became official doctrine in the years around 1989. The AIDS epidemic made needle exchanges respectable in Europe and Canada; Switzerland began heroin-assisted treatment in 1994, and Vancouver's Insite, the first supervised injection site in North America, opened in September 2003. Canada's Supreme Court kept Insite open in 2011, and the federal exemption system that Kelowna's site depended on grew out of that ruling. Tobacco went the other way over the same years: the US Master Settlement Agreement of 1998 and the WHO Framework Convention on Tobacco Control, in force from 2005, moved policy from taxes and warnings towards an ever smaller permitted market. Health Canada's refusal for Kelowna and Britain's generational ban stand at the ends of these two lines, one of which is being reversed and the other extended.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "WELFARE STATE / EPIDEMIOLOGY / LIBERTY",
+          "text": "In liberal theory the question of whether a state may forbid what harms only the person doing it had been settled against the state in John Stuart Mill's On Liberty of 1859. What changed after the war was who pays. Britain's National Health Service, opened in July 1948, made the public the insurer of private risk, and in 1950 Richard Doll and Austin Bradford Hill published the first of their studies linking smoking to lung cancer. The Royal College of Physicians report of 1962 and the US Surgeon General's report of 1964 followed. From then on the case for restricting smoking, and later fireworks or drug use, could be made as a claim on shared budgets and on other people's safety rather than as a matter of morals. Britain's ban on cigarette sales to those born in 2009 or later, in force this week by DW's report, is the furthest that argument has gone in the country where the evidence was first gathered.",
+          "trajectoryIds": [],
+          "bookIds": []
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-4bc924e8b8ac3d",
+        "n-6739d7f0ecff89",
+        "n-cc5828b62f0a54",
+        "n-24cd1e1231015b",
+        "n-8dc8d6067dc3a1",
+        "n-bfd474ea58a82c",
+        "n-ef1380286f3f41",
+        "n-afbd7fd08f6869",
+        "n-0abc121559e6a8",
+        "n-90be272d9b1c30",
+        "n-69e3bb5cb79ff6"
+      ]
+    },
+    {
+      "id": "small-states-answer-washington",
+      "line": "Small states that depend on US support now contradict Washington in public, as its words about them have become part of the danger.",
+      "kicker": "PROTECTION / STATUS / GREAT POWERS",
+      "firmness": "plausible",
+      "watch": [
+        {
+          "what": "Taiwan's president or premier says in public that Taiwan's status is not for Washington and Beijing to decide between them.",
+          "by": "2027-01-20",
+          "because": "The join says small states now answer their protector in public because they are not in the talks, so Taipei should say so again while the three-power contacts continue.",
+          "id": "20270101T221452-small-states-answer-washington-1"
+        },
+        {
+          "what": "A statement after a meeting of US, Chinese or Russian leaders or ministers names Taiwan, Ukraine or Cuba.",
+          "by": "2027-01-29",
+          "because": "If the terms for small states are set among the great powers, their names should appear in the great powers' own texts, not only in speeches.",
+          "id": "20270101T221452-small-states-answer-washington-2"
+        }
+      ],
+      "ahead": {
+        "precedent": "The nearest case is October 1962, when Kennedy and Khrushchev ended the Cuban missile crisis by exchanging letters and Fidel Castro learned of the Soviet withdrawal from the news; Cuba refused UN inspection and stayed tied to Moscow, resentful but dependent, for three decades. The Shanghai Communiqué of February 1972 did the same to Taipei. The present differs in that the power setting terms over the small state is its own protector, and the small state says so openly.",
+        "paths": [
+          {
+            "name": "Reassurance in words, hedging in deeds",
+            "weight": "favoured",
+            "text": "Washington restates its Taiwan policy and its support for Ukraine in words over the coming weeks, while Taipei raises defence spending and Kyiv presses the EU accession track under Lithuania's presidency. This is favoured because both small states gain more from a US restatement than from a public break, and Washington has repaired presidential remarks this way before.",
+            "sign": "A US State Department spokesperson says US policy on Taiwan has not changed."
+          },
+          {
+            "name": "Great powers name them in writing",
+            "weight": "possible",
+            "text": "A US-China or US-Russia meeting produces a statement that names Taiwan or Ukraine, fixing in a text what is now said in speeches. This becomes more likely if the three-power contacts Xi praised continue into the spring.",
+            "sign": "A joint statement after a US-China or US-Russia meeting mentions Taiwan or Ukraine."
+          },
+          {
+            "name": "Direct deals with the rival",
+            "weight": "unlikely",
+            "text": "Taipei opens political talks with Beijing, or Kyiv agrees territorial terms with Moscow, outside the US channel. This is unlikely because neither government could survive at home doing so this year.",
+            "sign": "Taiwan's government announces political talks with Beijing at ministerial level."
+          }
+        ],
+        "decade": "Over ten years, states beside a great power will put more of their security into regional bodies such as the EU and into their own arms, and treat a US guarantee as something to be restated each year rather than relied on."
+      },
+      "continues": "small-states-terms-set-above",
+      "change": "Yesterday the join rested on a Cuban letter to Trump and on great-power summitry. Today Xi's New Year message names a 'historic meeting' of China, Russia and the US and calls Taiwan to 'reunification', Taiwan's president has answered Trump's remark that the island is part of China, and Zelensky turned his New Year address against Starlink. What is new is the smaller state's public reply to its own side.",
+      "claim": "Xi Jinping's New Year message called on Taiwan to join 'reunification' and praised a 'historic meeting' of China, Russia and the US, Taiwan's president answered Trump's remark that the island is part of China, and Zelensky used his New Year address to accuse Starlink of betrayal as power cuts hit Ukraine. After the US strike on Cuba, Trump offers Havana talks on his own conditions. The small states in these stories are answering their protector or its suppliers as well as their adversary, and doing it in public because they are not party to what the great powers discuss. Ukraine is also moving its hopes to the EU, the one process in which it has a seat.",
+      "events": [
+        {
+          "label": "Trump calls Taiwan part of China",
+          "articleIds": [
+            "n-37910660e2e6f0"
+          ]
+        },
+        {
+          "label": "Xi praises three-power meeting",
+          "articleIds": [
+            "n-52f7fa9774844f",
+            "n-d686746d8b29a1"
+          ]
+        },
+        {
+          "label": "Zelensky accuses Starlink of betrayal",
+          "articleIds": [
+            "n-e32f589bf4af21",
+            "n-86434314f2e513"
+          ]
+        },
+        {
+          "label": "Ukraine turns to the EU accession track",
+          "articleIds": [
+            "n-f3786e25a36810",
+            "n-1aa8897546af7e"
+          ]
+        },
+        {
+          "label": "Trump's conditions for talks with Cuba",
+          "articleIds": [
+            "n-268994fb35836d",
+            "n-248a47ed111fdb",
+            "n-c9830046f8bb02"
+          ]
+        }
+      ],
+      "rungs": [
+        {
+          "id": "d-o1",
+          "kind": "observation",
+          "label": "What the great powers said",
+          "fragments": [
+            {
+              "id": "d-o1-f1",
+              "label": "Xi and Trump on Taiwan",
+              "text": "Storm Media (Taiwan) reports Xi Jinping's New Year message calling on Taiwan to take part in 'the great cause of reunification' and praising a 'historic meeting' of China, Russia and the US; a second Storm Media piece says one sentence from earlier messages was missing this year. LB.ua (Ukraine), citing Reuters, reports Taiwan's president answering Trump's remarks calling the island part of China.",
+              "articleIds": [
+                "n-52f7fa9774844f",
+                "n-d686746d8b29a1",
+                "n-37910660e2e6f0"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-o1-f2",
+              "label": "Terms for Cuba",
+              "text": "Jornal de Brasília reports Raúl Castro saying Cuba will overcome the US attack while Trump wants dialogue under conditions. Sonin (Mongolia) reports that the US-Cuba confrontation is expected to last a long time, and Hankyoreh (South Korea) reports Kim Jong Un's message to Cuba's president on defending sovereignty.",
+              "articleIds": [
+                "n-268994fb35836d",
+                "n-248a47ed111fdb",
+                "n-c9830046f8bb02"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-o2",
+          "kind": "observation",
+          "label": "What Kyiv said",
+          "fragments": [
+            {
+              "id": "d-o2-f1",
+              "label": "Ukraine's New Year",
+              "text": "Svenska Yle (Finland) reports power cuts and cold marking New Year in Ukraine and Zelensky using his address to blame Starlink for 'betrayal'. CBC reports Russian attacks killing six as both sides trade accusations of ceasefire violations. LB.ua reports Foreign Minister Sybiha counting on Lithuania's support during its presidency of the EU Council, and a plan to close the first EU accession chapters in 2027.",
+              "articleIds": [
+                "n-e32f589bf4af21",
+                "n-86434314f2e513",
+                "n-f3786e25a36810",
+                "n-1aa8897546af7e"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-i1",
+          "kind": "interpretation",
+          "label": "Answering one's own side",
+          "fragments": [
+            {
+              "id": "d-i1-f1",
+              "label": "The protector as a source of risk",
+              "text": "The two states that most depend on the US answered it on New Year's Day: Taipei replied to the president's words and Kyiv's leader attacked an American company whose satellites carry much of his army's communications. Cuba, a target of US force, is offered talks on terms set in Washington. In all three, the small state hears what is decided about it from a great power's speech and replies in public, because it was not in the meeting Xi praised.",
+              "articleIds": [
+                "n-37910660e2e6f0",
+                "n-e32f589bf4af21",
+                "n-268994fb35836d",
+                "n-52f7fa9774844f"
+              ],
+              "bookIds": [],
+              "trajectoryIds": []
+            },
+            {
+              "id": "d-i1-f2",
+              "label": "Europe as the fallback",
+              "text": "Ukraine's reply is also a change of address. The LB.ua headlines place its hopes on the EU Council under a Lithuanian presidency and on accession chapters, a process in which Ukraine itself negotiates. Taiwan has no such process, which leaves the public answer as its main channel.",
+              "articleIds": [
+                "n-f3786e25a36810",
+                "n-1aa8897546af7e",
+                "n-37910660e2e6f0"
+              ],
+              "bookIds": [
+                "light-that-failed"
+              ],
+              "trajectoryIds": []
+            }
+          ]
+        },
+        {
+          "id": "d-b",
+          "kind": "break",
+          "label": "The case against",
+          "fragments": [
+            {
+              "id": "d-b-f1",
+              "label": "Three cases that part",
+              "text": "The three cases part on the main point. Taiwan's dispute is over a president's words, which may be loose speech rather than policy, since the Taiwan Relations Act of 1979 has not changed. Ukraine's complaint is about a private firm's service, and the headline does not say what Starlink did or whether the US government had any hand in it. Cuba is not a US client at all. Small states rebuking their patrons is also old: Zelensky quarrelled with Washington openly in February 2025, and these are three holiday speeches reached second-hand through Reuters and Ukrainian and Finnish outlets.",
+              "articleIds": [],
+              "bookIds": [],
+              "trajectoryIds": []
+            }
+          ]
+        }
+      ],
+      "horizons": [
+        {
+          "span": "since-2020",
+          "from": "",
+          "label": "Since 2020",
+          "lens": "INVASION / SATELLITES / CONDITIONAL AID",
+          "text": "Russia's full invasion in February 2022 made Ukraine's defence depend on supplies and services it did not control. SpaceX shipped Starlink terminals within days, and by autumn 2022 it was clear that the company, not any government, decided where its coverage reached; in September 2023 its owner said he had declined a request to enable it for an attack near Crimea. The Pentagon later bought Starlink service for Ukraine, but the dependence on one firm stayed. The Oval Office meeting of 28 February 2025 and the pause in US intelligence sharing that followed showed the same dependence at the level of the state. Zelensky's New Year charge of 'betrayal' against Starlink, reported by Svenska Yle, is a complaint about a supplier his front cannot easily replace. By these headlines the decade has since added a meeting of the US, China and Russia that Xi now praises, and a US strike on Cuba with terms for talks set afterwards.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-2008",
+          "from": "",
+          "label": "Since 2008",
+          "lens": "CHINA'S RISE / CROSS-STRAIT / PRESIDENTIAL WORDS",
+          "text": "The years after 2008 made China the world's second economy and made Taiwan's status a question between Beijing and Washington more than between Beijing and Taipei. Ma Ying-jeou's government signed the cross-strait trade agreement ECFA in 2010; Tsai Ing-wen's election in 2016 ended that phase, and president-elect Trump's telephone call with Tsai in December 2016 first showed that an American president's words alone could move the issue. Xi Jinping, party leader since 2012, has used his New Year messages to restate the aim of unification, and Storm Media's reading of a missing sentence this year shows how closely Taiwanese readers now parse each text for policy. Ukraine learned a version of the same lesson in 2014, when Russia annexed Crimea and Western governments answered with sanctions rather than troops. In both places the small state's position came to depend on what larger powers said about it, in speeches, calls and communiqués.",
+          "trajectoryIds": [],
+          "bookIds": []
+        },
+        {
+          "span": "since-1989",
+          "from": "",
+          "label": "Since 1989",
+          "lens": "UNIPOLARITY / GUARANTEES / ENLARGEMENT",
+          "text": "The end of the Cold War offered small states two kinds of promise. One was the assurance: in the Budapest Memorandum of December 1994 Ukraine gave up the nuclear weapons left on its soil in return for assurances about its borders from the US, Britain and Russia, with no obligation on them to defend it. The other was membership: the EU and NATO enlargements of 2004 took in Lithuania, Latvia and Estonia and turned promises into treaty. Today's LB.ua headlines show Ukraine reaching for the second after the first failed, with its foreign minister counting on Lithuania's presidency of the EU Council and its negotiators aiming to close accession chapters this year. Cuba went through the same decade with neither: the Helms-Burton Act of 1996 wrote the US embargo into law, so terms for talks are set in Washington. Krastev and Holmes describe what thirty years of imitating the West did to its neighbours; for these states the cost was also depending on it.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "light-that-failed"
+          ]
+        },
+        {
+          "span": "since-1945",
+          "from": "",
+          "label": "Since 1945",
+          "lens": "SPHERES / CRISIS DIPLOMACY / RECOGNITION",
+          "text": "The order of 1945 began with small states' futures agreed by great powers: at Yalta in February 1945 Roosevelt, Churchill and Stalin settled Poland's borders and government while Poland's exiled government was not present. The pattern returned over the islands in today's headlines. In October 1962 Kennedy and Khrushchev ended the missile crisis by letter and radio, and Fidel Castro learned of the Soviet withdrawal from the news. In 1971 the UN General Assembly gave China's seat to Beijing, and in the Shanghai Communiqué of February 1972 Washington acknowledged that Chinese on both sides of the strait held there was one China, without consulting Taipei; the Taiwan Relations Act of 1979 was Congress's repair. Read against that history, Trump's remark that Taiwan is part of China and Xi's praise for a three-power meeting are familiar. What differs is that the US now speaks as a party to the settlement rather than as the small state's backer.",
+          "trajectoryIds": [],
+          "bookIds": [
+            "age-of-extremes"
+          ]
+        }
+      ],
+      "resumes": "",
+      "builds": "",
+      "articleIds": [
+        "n-52f7fa9774844f",
+        "n-d686746d8b29a1",
+        "n-37910660e2e6f0",
+        "n-268994fb35836d",
+        "n-248a47ed111fdb",
+        "n-c9830046f8bb02",
+        "n-e32f589bf4af21",
+        "n-86434314f2e513",
+        "n-f3786e25a36810",
+        "n-1aa8897546af7e"
+      ]
+    }
+  ]
+}
